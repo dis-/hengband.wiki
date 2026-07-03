@@ -1,1 +1,21 @@
-Welcome to the hengband wiki!
+# 変愚蛮怒 データ仕様 Wiki / Hengband Data Reference
+
+変愚蛮怒 (Hengband) のゲームデータ (`lib/edit/*.jsonc`) から自動生成した、日英併記のリファレンスです。
+
+Bilingual (Japanese / English) reference tables auto-generated from Hengband's game data (`lib/edit/*.jsonc`).
+
+## ページ / Pages
+
+- 👹 **[モンスター / Monsters](Monsters)** — 1407 種 / entries
+- 🗡️ **[ベースアイテム / Base Items](Items)** — 642
+- 💎 **[アーティファクト / Artifacts](Artifacts)** — 270
+- 🏰 **[ダンジョン / Dungeons](Dungeons)** — 21
+- 🌲 **[地形 / Terrain](Terrain)** — 190
+- ✨ **[呪文 / Spells](Spells)** — 13 領域 / realms
+- 🎓 **[クラス別魔法 / Class Magic](Class-Magic)** — 29 職業 / classes
+
+---
+
+> 🤖 全ページ自動生成。手動編集しないでください（`tools/generate-wiki.mjs` で再生成）。
+> All pages auto-generated — do not edit by hand (regenerate via `tools/generate-wiki.mjs`).
+> 生成 / Generated: 2026-07-03 22:37 UTC · hengband `5ebae9734`

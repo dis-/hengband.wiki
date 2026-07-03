@@ -1,0 +1,58 @@
+# Wiki 生成ツール / Wiki generator
+
+このディレクトリの `generate-wiki.mjs` は、変愚蛮怒本体の `lib/edit/*.jsonc`
+（ゲームデータの正）から、Wikiのデータ仕様ページ（日英併記の表）を**決定的に自動生成**します。
+表の中身は手入力ではなくデータから生成されるため、データ更新後に再実行すれば全ページが最新化されます。
+
+`generate-wiki.mjs` in this directory deterministically generates the wiki's
+data-reference pages (bilingual JA/EN tables) from Hengband's `lib/edit/*.jsonc`
+(the source of truth for game data). The tables are generated from data, not hand-authored,
+so re-running after a data change refreshes every page.
+
+## 生成されるページ / Generated pages
+
+`Home.md`, `_Sidebar.md`, `Monsters*.md`（階層帯別＋ユニーク＋索引）, `Items.md`,
+`Artifacts.md`, `Dungeons.md`, `Terrain.md`, `Spells.md`, `Class-Magic.md`
+
+> ⚠️ これらのページは自動生成物です。**直接編集しないでください**（再生成で上書きされます）。
+> 表の内容を変えたい場合は本体の `lib/edit/*.jsonc` を、体裁を変えたい場合はこのスクリプトを編集してください。
+>
+> These pages are generated artifacts — **do not edit them directly** (they are overwritten).
+> To change table contents edit `lib/edit/*.jsonc` in the main repo; to change layout edit this script.
+
+## 再生成手順 / How to regenerate
+
+Node.js（18+ 推奨）が必要です。本体リポジトリのパスを `--src` で渡します。
+Requires Node.js (18+). Pass the main repo's data path via `--src`.
+
+```sh
+# このWikiリポジトリのルートで / from this wiki repo root:
+node tools/generate-wiki.mjs --src=/path/to/hengband/lib/edit
+
+# 省略時のデフォルト / default when omitted:
+#   --src=C:/hengband/lib/edit
+```
+
+生成後に `git add -A && git commit && git push` でWikiへ反映されます。
+After generating, `git add -A && git commit && git push` publishes to the wiki.
+
+## 構成 / Files
+
+| File | 役割 / Role |
+| --- | --- |
+| `generate-wiki.mjs` | メインの生成スクリプト / main generator |
+| `jsonc.mjs` | 依存ゼロのJSONCパーサ（コメント・末尾カンマ対応） / zero-dep JSONC parser |
+| `specs.json` | 各カテゴリの表設計・列・enum値の日英対応・解説文 / per-category table design, columns, bilingual enum legends, intros |
+
+`specs.json` はカテゴリごとの「列の並び」「enumトークンの日英ラベル」「ページ解説」を保持します。
+モンスターフラグや打撃属性などの日本語ラベルを増やしたいときはここを編集します。
+
+`specs.json` holds each category's column order, bilingual enum-token labels, and page intros.
+Edit it to extend labels (e.g. add more monster flags or blow effects).
+
+## 注記 / Notes
+
+- 表示シンボルの色は、GitHubがinline styleを除去するため、近似の絵文字（🔴🟢🔵…）で表現しています。正確な色名は各ページの「凡例 / Legend」を参照。
+- Symbol colors are shown with approximate emoji circles (GitHub strips inline styles); exact color names are in each page's Legend.
+- 一部の巨大なenum領域（モンスターフラグ約200種、アイテム発動約140種等）は、実データで頻出する部分集合のみ日英ラベルを用意しています。未対応トークンは生の識別子で表示されます。
+- Some large enum domains only have bilingual labels for the frequently-used subset; unmapped tokens render as their raw identifier.

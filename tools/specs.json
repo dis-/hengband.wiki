@@ -1,0 +1,4765 @@
+[
+  {
+    "category": "Monster",
+    "sourceFile": "lib/edit/MonraceDefinitions.jsonc",
+    "entriesPath": "monsters[]",
+    "isNested": false,
+    "pageIntroJa": "変愚蛮怒に登場する全モンスター種族(モンスターレース)の定義データです。各エントリはダンジョンやフィールドで生成される1種類のモンスターを表し、表示シンボルと色、加速度・体力(XdYダイス)・視認範囲・防御力・警戒度、出現階層(level)・希少度(rarity)・撃破経験値、近接打撃(手段と属性の組)、種族/耐性/行動を示すフラグ、発動型能力(ブレス・魔法・召喚)、進化先、護衛やドロップするアーティファクトなどを規定します。ユニークモンスター(UNIQUEフラグ)はゲーム内に1体しか存在しない固有の敵で、プレイヤーの深層攻略における主要な壁となります。この表はゲームの戦闘バランスとモンスター図鑑(思い出)の基礎データです。",
+    "pageIntroEn": "Definition data for every monster race in Hengband. Each entry describes one kind of monster that can be generated in the dungeon or wilderness, specifying its display symbol and color, its speed, hit-point dice (XdY), vision range, armor class and alertness, the dungeon level and rarity at which it appears, the experience awarded for killing it, its melee blows (a method paired with an effect), its flags (race type, resistances, and behaviors), activated abilities (breaths, spells, summons), evolution target, and any escorts or artifacts it drops. Monsters carrying the UNIQUE flag are one-of-a-kind bosses that exist only once per game and form the major obstacles of a descent. This table is the backbone of the game's combat balance and its monster-recall (lore) system.",
+    "columns": [
+      {
+        "field": "id",
+        "ja": "ID",
+        "en": "ID",
+        "render": "plain",
+        "note": ""
+      },
+      {
+        "field": "@symbol",
+        "ja": "記号",
+        "en": "Sym",
+        "render": "symbol",
+        "note": "symbol.character rendered in the color named by symbol.color; map color name to a hex swatch for display"
+      },
+      {
+        "field": "name.ja",
+        "ja": "名前",
+        "en": "Name (JA)",
+        "render": "plain",
+        "note": ""
+      },
+      {
+        "field": "name.en",
+        "ja": "英名",
+        "en": "Name (EN)",
+        "render": "plain",
+        "note": ""
+      },
+      {
+        "field": "level",
+        "ja": "階層",
+        "en": "Lv",
+        "render": "plain",
+        "note": "native dungeon depth"
+      },
+      {
+        "field": "rarity",
+        "ja": "希少度",
+        "en": "Rar",
+        "render": "plain",
+        "note": "higher = rarer"
+      },
+      {
+        "field": "@speed",
+        "ja": "速度",
+        "en": "Spd",
+        "render": "custom",
+        "note": "display speed as base 110 + value (e.g. speed 0 -> 110, speed +10 -> 120); optionally also show the raw signed value"
+      },
+      {
+        "field": "hit_point",
+        "ja": "体力",
+        "en": "HP",
+        "render": "dice",
+        "note": "XdY dice string"
+      },
+      {
+        "field": "armor_class",
+        "ja": "AC",
+        "en": "AC",
+        "render": "plain",
+        "note": ""
+      },
+      {
+        "field": "exp",
+        "ja": "経験値",
+        "en": "Exp",
+        "render": "plain",
+        "note": ""
+      },
+      {
+        "field": "sex",
+        "ja": "性別",
+        "en": "Sex",
+        "render": "localized",
+        "note": "MALE/FEMALE via sex legend; blank when absent"
+      },
+      {
+        "field": "@blows",
+        "ja": "打撃",
+        "en": "Blows",
+        "render": "custom",
+        "note": "join blows[] as method+effect(+dice); use blowMethod and blowEffect legends for bilingual labels, e.g. 'Bite HURT 3d4'; up to 4"
+      },
+      {
+        "field": "@flags",
+        "ja": "主要フラグ",
+        "en": "Key Flags",
+        "render": "custom",
+        "note": "join flags[] filtered to salient tokens (race kinds UNIQUE/UNDEAD/DRAGON/DEMON/ANIMAL/EVIL/GOOD/ORC/TROLL/GIANT/HUMAN/ANGEL, plus RES_ALL, IM_*, NO_CONF/NO_SLEEP, MULTIPLY, POWERFUL, QUESTOR, CAN_FLY); label via monsterFlag legend"
+      },
+      {
+        "field": "@abilities",
+        "ja": "発動能力",
+        "en": "Abilities",
+        "render": "custom",
+        "note": "join skill.list[] (breaths/spells/summons) with skill.probability (e.g. '1_IN_5'); token labels are self-descriptive prefixes BR_=breath, BA_=ball, BO_=bolt, S_=summon"
+      },
+      {
+        "field": "vision",
+        "ja": "感知",
+        "en": "Vis",
+        "render": "plain",
+        "note": "sensing range in tiles"
+      },
+      {
+        "field": "alertness",
+        "ja": "警戒",
+        "en": "Alert",
+        "render": "plain",
+        "note": "0 = awake on generation; higher = harder to wake"
+      },
+      {
+        "field": "evolve.to",
+        "ja": "進化先",
+        "en": "Evolves To",
+        "render": "plain",
+        "note": "target monster id; pair with evolve.need_exp; omit when no evolve object"
+      },
+      {
+        "field": "flavor.ja",
+        "ja": "解説",
+        "en": "Flavor",
+        "render": "plain",
+        "note": "flavor.ja / flavor.en descriptive text; long, consider a detail/expandable cell"
+      }
+    ],
+    "pagination": {
+      "strategy": "levelBand",
+      "detail": "1425 rows is too many for one page. Split by the 'level' field into dungeon-depth bands, e.g. 0-4, 5-9, 10-19, 20-29, 30-39, 40-49, 50-69, 70-99, 100-128. Optionally offer a separate 'Uniques' view filtered to the UNIQUE flag, since players most often look those up by name. Within each band, sort by level then id."
+    },
+    "enumLegends": [
+      {
+        "name": "color",
+        "titleJa": "シンボル色",
+        "titleEn": "Symbol Color",
+        "sourceHint": "schema enum symbol.color (Angband terminal palette); JA translated",
+        "values": [
+          {
+            "token": "Black",
+            "ja": "黒",
+            "en": "Black"
+          },
+          {
+            "token": "White",
+            "ja": "白",
+            "en": "White"
+          },
+          {
+            "token": "Gray",
+            "ja": "灰色",
+            "en": "Gray"
+          },
+          {
+            "token": "Orange",
+            "ja": "橙色",
+            "en": "Orange"
+          },
+          {
+            "token": "Red",
+            "ja": "赤",
+            "en": "Red"
+          },
+          {
+            "token": "Green",
+            "ja": "緑",
+            "en": "Green"
+          },
+          {
+            "token": "Blue",
+            "ja": "青",
+            "en": "Blue"
+          },
+          {
+            "token": "Brown",
+            "ja": "茶色",
+            "en": "Brown"
+          },
+          {
+            "token": "Dark Gray",
+            "ja": "暗い灰色",
+            "en": "Dark Gray"
+          },
+          {
+            "token": "Light Gray",
+            "ja": "明るい灰色",
+            "en": "Light Gray"
+          },
+          {
+            "token": "Violet",
+            "ja": "紫",
+            "en": "Violet"
+          },
+          {
+            "token": "Yellow",
+            "ja": "黄色",
+            "en": "Yellow"
+          },
+          {
+            "token": "Light Red",
+            "ja": "明るい赤",
+            "en": "Light Red"
+          },
+          {
+            "token": "Light Green",
+            "ja": "明るい緑",
+            "en": "Light Green"
+          },
+          {
+            "token": "Light Blue",
+            "ja": "明るい青",
+            "en": "Light Blue"
+          },
+          {
+            "token": "Light Brown",
+            "ja": "明るい茶色",
+            "en": "Light Brown"
+          }
+        ]
+      },
+      {
+        "name": "sex",
+        "titleJa": "性別",
+        "titleEn": "Sex",
+        "sourceHint": "schema enum; translated",
+        "values": [
+          {
+            "token": "MALE",
+            "ja": "男性",
+            "en": "Male"
+          },
+          {
+            "token": "FEMALE",
+            "ja": "女性",
+            "en": "Female"
+          }
+        ]
+      },
+      {
+        "name": "blowMethod",
+        "titleJa": "打撃手段",
+        "titleEn": "Blow Method",
+        "sourceHint": "src/view/display-lore-attacks.cpp build_melee_method_abbrev + src/lore/combat-types-setter.cpp set_monster_blow_method (_() macro)",
+        "values": [
+          {
+            "token": "HIT",
+            "ja": "殴る",
+            "en": "Hit"
+          },
+          {
+            "token": "TOUCH",
+            "ja": "触る",
+            "en": "Touch"
+          },
+          {
+            "token": "PUNCH",
+            "ja": "パンチする",
+            "en": "Punch"
+          },
+          {
+            "token": "KICK",
+            "ja": "蹴る",
+            "en": "Kick"
+          },
+          {
+            "token": "CLAW",
+            "ja": "ひっかく",
+            "en": "Claw"
+          },
+          {
+            "token": "BITE",
+            "ja": "噛む",
+            "en": "Bite"
+          },
+          {
+            "token": "STING",
+            "ja": "刺す",
+            "en": "Sting"
+          },
+          {
+            "token": "SLASH",
+            "ja": "斬る",
+            "en": "Slash"
+          },
+          {
+            "token": "BUTT",
+            "ja": "角で突く",
+            "en": "Butt"
+          },
+          {
+            "token": "CRUSH",
+            "ja": "押し潰す",
+            "en": "Crush"
+          },
+          {
+            "token": "ENGULF",
+            "ja": "飲み込む",
+            "en": "Engulf"
+          },
+          {
+            "token": "CHARGE",
+            "ja": "請求書をよこす",
+            "en": "Charge"
+          },
+          {
+            "token": "CRAWL",
+            "ja": "体の上を這い回る",
+            "en": "Crawl"
+          },
+          {
+            "token": "DROOL",
+            "ja": "よだれをたらす",
+            "en": "Drool"
+          },
+          {
+            "token": "SPIT",
+            "ja": "つばを吐く",
+            "en": "Spit"
+          },
+          {
+            "token": "EXPLODE",
+            "ja": "爆発する",
+            "en": "Explode"
+          },
+          {
+            "token": "GAZE",
+            "ja": "にらむ",
+            "en": "Gaze"
+          },
+          {
+            "token": "WAIL",
+            "ja": "泣き叫ぶ",
+            "en": "Wail"
+          },
+          {
+            "token": "SPORE",
+            "ja": "胞子を飛ばす",
+            "en": "Spore"
+          },
+          {
+            "token": "BEG",
+            "ja": "金をせがむ",
+            "en": "Beg"
+          },
+          {
+            "token": "INSULT",
+            "ja": "侮辱する",
+            "en": "Insult"
+          },
+          {
+            "token": "MOAN",
+            "ja": "うめく",
+            "en": "Moan"
+          },
+          {
+            "token": "SHOW",
+            "ja": "歌う",
+            "en": "Sing/Show"
+          }
+        ]
+      },
+      {
+        "name": "blowEffect",
+        "titleJa": "打撃属性",
+        "titleEn": "Blow Effect",
+        "sourceHint": "src/view/display-lore-attacks.cpp build_melee_effect_abbrev (_() macro); HURT/FLAVOR = plain hit, translated",
+        "values": [
+          {
+            "token": "HURT",
+            "ja": "通常ダメージ",
+            "en": "Hurt"
+          },
+          {
+            "token": "POISON",
+            "ja": "毒",
+            "en": "Poison"
+          },
+          {
+            "token": "UN_BONUS",
+            "ja": "劣化(装備)",
+            "en": "Disenchant"
+          },
+          {
+            "token": "UN_POWER",
+            "ja": "充填吸収",
+            "en": "Drain Charges"
+          },
+          {
+            "token": "EAT_GOLD",
+            "ja": "金を盗む",
+            "en": "Eat Gold"
+          },
+          {
+            "token": "EAT_ITEM",
+            "ja": "アイテムを盗む",
+            "en": "Eat Item"
+          },
+          {
+            "token": "EAT_FOOD",
+            "ja": "食料を食べる",
+            "en": "Eat Food"
+          },
+          {
+            "token": "EAT_LITE",
+            "ja": "光源を吸収",
+            "en": "Eat Light"
+          },
+          {
+            "token": "ACID",
+            "ja": "酸",
+            "en": "Acid"
+          },
+          {
+            "token": "ELEC",
+            "ja": "電撃",
+            "en": "Elec"
+          },
+          {
+            "token": "FIRE",
+            "ja": "火炎",
+            "en": "Fire"
+          },
+          {
+            "token": "COLD",
+            "ja": "冷気",
+            "en": "Cold"
+          },
+          {
+            "token": "BLIND",
+            "ja": "盲目",
+            "en": "Blind"
+          },
+          {
+            "token": "CONFUSE",
+            "ja": "混乱",
+            "en": "Confuse"
+          },
+          {
+            "token": "TERRIFY",
+            "ja": "恐怖",
+            "en": "Terrify"
+          },
+          {
+            "token": "PARALYZE",
+            "ja": "麻痺",
+            "en": "Paralyze"
+          },
+          {
+            "token": "LOSE_STR",
+            "ja": "腕力減少",
+            "en": "Lose STR"
+          },
+          {
+            "token": "LOSE_INT",
+            "ja": "知能減少",
+            "en": "Lose INT"
+          },
+          {
+            "token": "LOSE_WIS",
+            "ja": "賢さ減少",
+            "en": "Lose WIS"
+          },
+          {
+            "token": "LOSE_DEX",
+            "ja": "器用さ減少",
+            "en": "Lose DEX"
+          },
+          {
+            "token": "LOSE_CON",
+            "ja": "耐久減少",
+            "en": "Lose CON"
+          },
+          {
+            "token": "LOSE_CHR",
+            "ja": "魅力減少",
+            "en": "Lose CHR"
+          },
+          {
+            "token": "LOSE_ALL",
+            "ja": "全能力減少",
+            "en": "Lose All Stats"
+          },
+          {
+            "token": "SHATTER",
+            "ja": "地震",
+            "en": "Shatter"
+          },
+          {
+            "token": "EXP_10",
+            "ja": "経験値吸収(小)",
+            "en": "Drain Exp 10"
+          },
+          {
+            "token": "EXP_20",
+            "ja": "経験値吸収",
+            "en": "Drain Exp 20"
+          },
+          {
+            "token": "EXP_40",
+            "ja": "経験値吸収(大)",
+            "en": "Drain Exp 40"
+          },
+          {
+            "token": "EXP_80",
+            "ja": "経験値吸収(特大)",
+            "en": "Drain Exp 80"
+          },
+          {
+            "token": "DISEASE",
+            "ja": "病気",
+            "en": "Disease"
+          },
+          {
+            "token": "TIME",
+            "ja": "時間逆転",
+            "en": "Time"
+          },
+          {
+            "token": "EXP_VAMP",
+            "ja": "生命力吸収",
+            "en": "Drain Life"
+          },
+          {
+            "token": "DR_MANA",
+            "ja": "魔力吸収",
+            "en": "Drain Mana"
+          },
+          {
+            "token": "SUPERHURT",
+            "ja": "痛恨の一撃",
+            "en": "Super Hurt"
+          },
+          {
+            "token": "INERTIA",
+            "ja": "減速",
+            "en": "Inertia"
+          },
+          {
+            "token": "STUN",
+            "ja": "朦朧",
+            "en": "Stun"
+          },
+          {
+            "token": "HUNGRY",
+            "ja": "空腹化",
+            "en": "Hunger"
+          },
+          {
+            "token": "CHAOS",
+            "ja": "カオス",
+            "en": "Chaos"
+          },
+          {
+            "token": "FLAVOR",
+            "ja": "演出のみ",
+            "en": "Flavor (no damage)"
+          }
+        ]
+      },
+      {
+        "name": "monsterFlag",
+        "titleJa": "モンスターフラグ",
+        "titleEn": "Monster Flag",
+        "sourceHint": "race-kind labels from src/view/display-lore.cpp (_() macro); resistance/behavior flags translated per convention",
+        "values": [
+          {
+            "token": "UNIQUE",
+            "ja": "ユニーク",
+            "en": "Unique"
+          },
+          {
+            "token": "QUESTOR",
+            "ja": "クエスト対象",
+            "en": "Questor"
+          },
+          {
+            "token": "HUMAN",
+            "ja": "人間",
+            "en": "Human"
+          },
+          {
+            "token": "ORC",
+            "ja": "オーク",
+            "en": "Orc"
+          },
+          {
+            "token": "TROLL",
+            "ja": "トロル",
+            "en": "Troll"
+          },
+          {
+            "token": "GIANT",
+            "ja": "巨人",
+            "en": "Giant"
+          },
+          {
+            "token": "DRAGON",
+            "ja": "ドラゴン",
+            "en": "Dragon"
+          },
+          {
+            "token": "DEMON",
+            "ja": "デーモン",
+            "en": "Demon"
+          },
+          {
+            "token": "UNDEAD",
+            "ja": "アンデッド",
+            "en": "Undead"
+          },
+          {
+            "token": "ANGEL",
+            "ja": "天使",
+            "en": "Angel"
+          },
+          {
+            "token": "AMBERITE",
+            "ja": "アンバーの王族",
+            "en": "Amberite"
+          },
+          {
+            "token": "QUANTUM",
+            "ja": "量子生物",
+            "en": "Quantum"
+          },
+          {
+            "token": "ANIMAL",
+            "ja": "自然界の動物",
+            "en": "Animal"
+          },
+          {
+            "token": "EVIL",
+            "ja": "邪悪",
+            "en": "Evil"
+          },
+          {
+            "token": "GOOD",
+            "ja": "善良",
+            "en": "Good"
+          },
+          {
+            "token": "NONLIVING",
+            "ja": "生きていない",
+            "en": "Nonliving"
+          },
+          {
+            "token": "RES_ALL",
+            "ja": "全属性耐性",
+            "en": "Resist All"
+          },
+          {
+            "token": "IM_ACID",
+            "ja": "酸免疫",
+            "en": "Immune Acid"
+          },
+          {
+            "token": "IM_ELEC",
+            "ja": "電撃免疫",
+            "en": "Immune Elec"
+          },
+          {
+            "token": "IM_FIRE",
+            "ja": "火炎免疫",
+            "en": "Immune Fire"
+          },
+          {
+            "token": "IM_COLD",
+            "ja": "冷気免疫",
+            "en": "Immune Cold"
+          },
+          {
+            "token": "IM_POIS",
+            "ja": "毒免疫",
+            "en": "Immune Poison"
+          },
+          {
+            "token": "NO_CONF",
+            "ja": "混乱しない",
+            "en": "No Confuse"
+          },
+          {
+            "token": "NO_SLEEP",
+            "ja": "眠らない",
+            "en": "No Sleep"
+          },
+          {
+            "token": "NO_FEAR",
+            "ja": "恐怖しない",
+            "en": "No Fear"
+          },
+          {
+            "token": "NO_STUN",
+            "ja": "朦朧しない",
+            "en": "No Stun"
+          },
+          {
+            "token": "MULTIPLY",
+            "ja": "増殖する",
+            "en": "Multiply"
+          },
+          {
+            "token": "REGENERATE",
+            "ja": "急速回復",
+            "en": "Regenerate"
+          },
+          {
+            "token": "POWERFUL",
+            "ja": "強力",
+            "en": "Powerful"
+          },
+          {
+            "token": "REFLECTING",
+            "ja": "反射",
+            "en": "Reflecting"
+          },
+          {
+            "token": "INVISIBLE",
+            "ja": "透明",
+            "en": "Invisible"
+          },
+          {
+            "token": "COLD_BLOOD",
+            "ja": "冷血",
+            "en": "Cold Blood"
+          },
+          {
+            "token": "PASS_WALL",
+            "ja": "壁抜け",
+            "en": "Pass Wall"
+          },
+          {
+            "token": "KILL_WALL",
+            "ja": "壁破壊",
+            "en": "Kill Wall"
+          },
+          {
+            "token": "CAN_FLY",
+            "ja": "飛行",
+            "en": "Can Fly"
+          },
+          {
+            "token": "CAN_SWIM",
+            "ja": "泳ぐ",
+            "en": "Can Swim"
+          },
+          {
+            "token": "AQUATIC",
+            "ja": "水棲",
+            "en": "Aquatic"
+          },
+          {
+            "token": "NEVER_MOVE",
+            "ja": "移動しない",
+            "en": "Never Move"
+          },
+          {
+            "token": "OPEN_DOOR",
+            "ja": "扉を開ける",
+            "en": "Open Door"
+          },
+          {
+            "token": "BASH_DOOR",
+            "ja": "扉を打ち破る",
+            "en": "Bash Door"
+          },
+          {
+            "token": "TAKE_ITEM",
+            "ja": "アイテムを拾う",
+            "en": "Take Item"
+          },
+          {
+            "token": "SMART",
+            "ja": "賢い",
+            "en": "Smart"
+          },
+          {
+            "token": "STUPID",
+            "ja": "愚か",
+            "en": "Stupid"
+          },
+          {
+            "token": "FRIENDS",
+            "ja": "群れで出現",
+            "en": "Appears in Groups"
+          },
+          {
+            "token": "ESCORT",
+            "ja": "護衛を伴う",
+            "en": "Has Escort"
+          },
+          {
+            "token": "RIDING",
+            "ja": "騎乗可能",
+            "en": "Rideable"
+          },
+          {
+            "token": "ELDRITCH_HORROR",
+            "ja": "狂気を誘う",
+            "en": "Sanity-blasting"
+          },
+          {
+            "token": "FORCE_MAXHP",
+            "ja": "最大体力固定",
+            "en": "Force Max HP"
+          }
+        ]
+      },
+      {
+        "name": "ability",
+        "titleJa": "発動型能力",
+        "titleEn": "Activated Ability",
+        "sourceHint": "schema skill.list enum; naming convention BR_=breath BA_=ball BO_=bolt CAUSE_=cause wounds S_=summon; representative subset translated",
+        "values": [
+          {
+            "token": "SHRIEK",
+            "ja": "叫び(仲間を呼ぶ)",
+            "en": "Shriek"
+          },
+          {
+            "token": "ROCKET",
+            "ja": "ロケット",
+            "en": "Rocket"
+          },
+          {
+            "token": "BR_ACID",
+            "ja": "酸のブレス",
+            "en": "Breathe Acid"
+          },
+          {
+            "token": "BR_ELEC",
+            "ja": "電撃のブレス",
+            "en": "Breathe Elec"
+          },
+          {
+            "token": "BR_FIRE",
+            "ja": "火炎のブレス",
+            "en": "Breathe Fire"
+          },
+          {
+            "token": "BR_COLD",
+            "ja": "冷気のブレス",
+            "en": "Breathe Cold"
+          },
+          {
+            "token": "BR_POIS",
+            "ja": "毒のブレス",
+            "en": "Breathe Poison"
+          },
+          {
+            "token": "BR_NETH",
+            "ja": "地獄のブレス",
+            "en": "Breathe Nether"
+          },
+          {
+            "token": "BR_LITE",
+            "ja": "閃光のブレス",
+            "en": "Breathe Light"
+          },
+          {
+            "token": "BR_DARK",
+            "ja": "暗黒のブレス",
+            "en": "Breathe Dark"
+          },
+          {
+            "token": "BR_CONF",
+            "ja": "混乱のブレス",
+            "en": "Breathe Confusion"
+          },
+          {
+            "token": "BR_CHAO",
+            "ja": "カオスのブレス",
+            "en": "Breathe Chaos"
+          },
+          {
+            "token": "BR_DISI",
+            "ja": "分解のブレス",
+            "en": "Breathe Disintegration"
+          },
+          {
+            "token": "BR_MANA",
+            "ja": "魔力のブレス",
+            "en": "Breathe Mana"
+          },
+          {
+            "token": "BA_FIRE",
+            "ja": "ファイアボール",
+            "en": "Fire Ball"
+          },
+          {
+            "token": "BA_COLD",
+            "ja": "アイスボール",
+            "en": "Cold Ball"
+          },
+          {
+            "token": "BA_MANA",
+            "ja": "魔力の嵐",
+            "en": "Mana Storm"
+          },
+          {
+            "token": "BA_CHAO",
+            "ja": "純ログルス",
+            "en": "Invoke Logrus"
+          },
+          {
+            "token": "BO_FIRE",
+            "ja": "ファイアボルト",
+            "en": "Fire Bolt"
+          },
+          {
+            "token": "MISSILE",
+            "ja": "マジックミサイル",
+            "en": "Magic Missile"
+          },
+          {
+            "token": "CAUSE_1",
+            "ja": "軽傷の呪い",
+            "en": "Cause Light Wounds"
+          },
+          {
+            "token": "CAUSE_4",
+            "ja": "致命傷の呪い",
+            "en": "Cause Mortal Wounds"
+          },
+          {
+            "token": "MIND_BLAST",
+            "ja": "精神攻撃",
+            "en": "Mind Blast"
+          },
+          {
+            "token": "BRAIN_SMASH",
+            "ja": "脳攻撃",
+            "en": "Brain Smash"
+          },
+          {
+            "token": "DRAIN_MANA",
+            "ja": "魔力吸収",
+            "en": "Drain Mana"
+          },
+          {
+            "token": "SCARE",
+            "ja": "恐怖",
+            "en": "Scare"
+          },
+          {
+            "token": "BLIND",
+            "ja": "盲目",
+            "en": "Blind"
+          },
+          {
+            "token": "CONF",
+            "ja": "混乱",
+            "en": "Confuse"
+          },
+          {
+            "token": "SLOW",
+            "ja": "減速",
+            "en": "Slow"
+          },
+          {
+            "token": "HOLD",
+            "ja": "麻痺",
+            "en": "Paralyze"
+          },
+          {
+            "token": "HASTE",
+            "ja": "加速",
+            "en": "Haste Self"
+          },
+          {
+            "token": "HEAL",
+            "ja": "治癒",
+            "en": "Heal Self"
+          },
+          {
+            "token": "INVULNER",
+            "ja": "無敵化",
+            "en": "Invulnerability"
+          },
+          {
+            "token": "BLINK",
+            "ja": "ショートテレポート",
+            "en": "Blink"
+          },
+          {
+            "token": "TPORT",
+            "ja": "テレポート",
+            "en": "Teleport"
+          },
+          {
+            "token": "TELE_TO",
+            "ja": "引き寄せ",
+            "en": "Teleport To"
+          },
+          {
+            "token": "TELE_AWAY",
+            "ja": "テレポートアウェイ",
+            "en": "Teleport Away"
+          },
+          {
+            "token": "TELE_LEVEL",
+            "ja": "テレポート・レベル",
+            "en": "Teleport Level"
+          },
+          {
+            "token": "HAND_DOOM",
+            "ja": "破滅の手",
+            "en": "Hand of Doom"
+          },
+          {
+            "token": "WORLD",
+            "ja": "時を止める",
+            "en": "Stop Time"
+          },
+          {
+            "token": "S_KIN",
+            "ja": "同族召喚",
+            "en": "Summon Kin"
+          },
+          {
+            "token": "S_MONSTERS",
+            "ja": "モンスター複数召喚",
+            "en": "Summon Monsters"
+          },
+          {
+            "token": "S_UNDEAD",
+            "ja": "アンデッド召喚",
+            "en": "Summon Undead"
+          },
+          {
+            "token": "S_DRAGON",
+            "ja": "ドラゴン召喚",
+            "en": "Summon Dragon"
+          },
+          {
+            "token": "S_HI_UNDEAD",
+            "ja": "強力なアンデッド召喚",
+            "en": "Summon Greater Undead"
+          },
+          {
+            "token": "S_HI_DRAGON",
+            "ja": "古代ドラゴン召喚",
+            "en": "Summon Ancient Dragons"
+          },
+          {
+            "token": "S_DEMON",
+            "ja": "デーモン召喚",
+            "en": "Summon Demon"
+          },
+          {
+            "token": "S_CYBER",
+            "ja": "サイバーデーモン召喚",
+            "en": "Summon Cyberdemon"
+          },
+          {
+            "token": "S_UNIQUE",
+            "ja": "ユニーク召喚",
+            "en": "Summon Unique"
+          },
+          {
+            "token": "S_AMBERITES",
+            "ja": "アンバーの王族召喚",
+            "en": "Summon Amberites"
+          }
+        ]
+      }
+    ],
+    "notes": "Flat (non-nested) category: root object has `versions` (number) and `monsters` (array); iterate `monsters[]`. Skip id 0 (\"Player\"/\"プレイヤー\") which is a placeholder pseudo-entry (rarity 255, no blows/flags), not a real dungeon monster; consider filtering it out or listing it separately.\n\nField notes for the generator:\n- REQUIRED per schema: id, name{ja,en}, symbol{character,color}, speed, hit_point, vision, armor_class, alertness, level, rarity, exp. All other fields are optional and frequently absent (sex, evolve, blows, flags, skill, flavor, artifacts, escorts, final_summon, message, odds_correction_ratio, start_hp_percentage). Guard every optional access.\n- @symbol: combine symbol.character with symbol.color. The color is one of 16 Angband terminal palette names (already English). Render the character in an approximate swatch color; e.g. Dark Gray ~ #555, Light Blue ~ #6cf, Violet ~ #a0f, Umber/Brown ~ #963.\n- @speed: schema `speed` is an offset from a base of 0, but in-game speed is conventionally shown as 110 + speed (110 = normal). Recommend displaying \"110\" for speed 0 and \"+N/-N\" or the 110-based value. Range -50..99.\n- hit_point / damage_dice / escort_num are XdY strings (render as-is). skill.probability is \"1_IN_N\".\n- @blows: blows[] has up to 4 objects, each {method (required), effect (required), damage_dice (optional)}. When effect is HURT or FLAVOR the effect adds nothing meaningful to a summary (HURT = plain damage, FLAVOR = no damage) — the generator may hide the effect label for those. damage_dice absent means a non-damaging touch/effect.\n- @flags: flags[] mixes many domains (race kind, resistance/immunity, aura, behavior, drop, wilderness spawn, speak). The suggested \"Key Flags\" column should whitelist the salient tokens (see column note) rather than dump all ~40; a full flag list is better shown in a per-monster detail view. The monsterFlag legend covers the highest-value subset, not all 200+ enum values (aura, drop, wilderness, speak, has-lite variants omitted for brevity — extend as needed).\n- @abilities: skill.list[] holds breaths/spells/summons; skill.shoot (XdY) exists only for ranged shooters; skill.probability applies to the whole set. The ability legend is a representative subset of ~100 enum values; unlisted tokens are readable from the prefix convention (BR_=breath of X, BA_=ball of X, BO_=bolt of X, S_=summon X, CAUSE_n=cause wounds).\n- evolve: object {need_exp, to}; present only for monsters that evolve. `to` is a monster id — ideally link it to that row.\n- Bilingual source provenance: blowMethod and blowEffect labels are the actual _() translation pairs from src/lore/combat-types-setter.cpp and src/view/display-lore-attacks.cpp. Race-kind flag labels (UNIQUE-adjacent kinds) are the _() pairs from src/view/display-lore.cpp. Colors, sex, resistance/behavior flags, and most abilities are conventional translations (marked accordingly in sourceHint).\n- name.ja frequently contains proper-noun uniques; flavor.ja/en can be long multi-sentence text — put flavor in an expandable/detail cell, not an inline column, to keep row height manageable."
+  },
+  {
+    "category": "Baseitem",
+    "sourceFile": "lib/edit/BaseitemDefinitions.jsonc",
+    "entriesPath": "baseitems[]",
+    "isNested": false,
+    "pageIntroJa": "**ベースアイテム定義**は、変愚蛮怒に登場するすべての「素の」アイテム種別（全643種）を定義します。武器・防具・薬・巻物・魔法棒・杖・ロッド・指輪・アミュレット・魔法書・食料など、ゲーム内のあらゆる物品の基礎データがここに含まれます。各エントリは表示記号と色、種別（tval/sval）、出現階層と重量・売値、武器のダメージダイスや防具のAC、命中・ダメージ補正、そして能力フラグや発動能力を持ちます。エゴアイテムやアーティファクトは、これらのベースアイテムを土台として生成されます。\n\n補足: 実データには全エントリに `symbol`（表示文字と色）フィールドが存在しますが、これはスキーマ (`BaseitemDefinitions.schema.json`) には未記載です。本表では `@symbol` 列として扱います。",
+    "pageIntroEn": "**Baseitem definitions** describe every \"plain\" item kind in Hengband (643 in total). This is the foundational data for all in-game objects — weapons, armor, potions, scrolls, wands, staves, rods, rings, amulets, spellbooks, food and more. Each entry carries a display symbol and color, its type/subtype (tval/sval), its native depth, weight and cost, damage dice for weapons or AC for armor, plus-to-hit / plus-to-dam / plus-to-ac bonuses, and any innate ability flags or activation power. Ego items and artifacts are generated on top of these base items.\n\nNote: every real entry contains a `symbol` field (display character + color) that is absent from the authoritative schema (`BaseitemDefinitions.schema.json`); it is surfaced here as the `@symbol` column.",
+    "columns": [
+      {
+        "field": "id",
+        "ja": "ID",
+        "en": "ID",
+        "render": "plain",
+        "note": ""
+      },
+      {
+        "field": "@symbol",
+        "ja": "記号",
+        "en": "Sym",
+        "render": "custom",
+        "note": "Compose from symbol.character + symbol.color: render the character glyph tinted with the color (see color legend for hex). symbol is not in schema but present in all data entries."
+      },
+      {
+        "field": "name",
+        "ja": "名前",
+        "en": "Name",
+        "render": "localized",
+        "note": "name.ja / name.en; en often contains Angband article/plural markers '&' and '~' — strip for display (e.g. '& No-dachi~' -> 'No-dachi')."
+      },
+      {
+        "field": "itemkind.type_value",
+        "ja": "種別",
+        "en": "Type",
+        "render": "custom",
+        "note": "Integer tval; map to bilingual label via the itemType legend and use as the primary grouping/sort key."
+      },
+      {
+        "field": "itemkind.subtype_value",
+        "ja": "副種別",
+        "en": "Sub",
+        "render": "plain",
+        "note": "sval subtype index within the type; no global label table — show the raw integer."
+      },
+      {
+        "field": "level",
+        "ja": "階層",
+        "en": "Lvl",
+        "render": "plain",
+        "note": "Native/generation depth."
+      },
+      {
+        "field": "@rarity",
+        "ja": "希少度",
+        "en": "Rarity",
+        "render": "custom",
+        "note": "From allocations[]: show each depth/rarity pair as 'depth:rarity', comma-joined (usually one pair)."
+      },
+      {
+        "field": "weight",
+        "ja": "重量",
+        "en": "Wt",
+        "render": "plain",
+        "note": "Weight in tenth-pounds (0.1 lb units)."
+      },
+      {
+        "field": "cost",
+        "ja": "価格",
+        "en": "Cost",
+        "render": "plain",
+        "note": "Base store value in gold."
+      },
+      {
+        "field": "base_dice",
+        "ja": "ダイス",
+        "en": "Dice",
+        "render": "dice",
+        "note": "XdY damage dice for weapons; '0d0' means no dice — display blank/— when 0d0."
+      },
+      {
+        "field": "base_ac",
+        "ja": "AC",
+        "en": "AC",
+        "render": "plain",
+        "note": "Base armor class; omit/blank when 0 for non-armor."
+      },
+      {
+        "field": "@bonuses",
+        "ja": "補正",
+        "en": "Bonuses",
+        "render": "custom",
+        "note": "Compose to-hit/to-dam/to-ac from hit_bonus/damage_bonus/ac_bonus as e.g. '(+h,+d) [+ac]'; hide zero components."
+      },
+      {
+        "field": "parameter_value",
+        "ja": "パラメータ",
+        "en": "Pval",
+        "render": "plain",
+        "note": "Magnitude of the item's stat/pval effect; blank when 0."
+      },
+      {
+        "field": "@flags",
+        "ja": "フラグ",
+        "en": "Flags",
+        "render": "joinArray",
+        "note": "flags[] array of trait tokens; comma-join, map common tokens via the itemFlag legend."
+      },
+      {
+        "field": "activate",
+        "ja": "発動",
+        "en": "Activate",
+        "render": "custom",
+        "note": "Single activation enum token; map via the activation legend."
+      },
+      {
+        "field": "flavor_name",
+        "ja": "未鑑定名",
+        "en": "Flavor",
+        "render": "localized",
+        "note": "flavor_name.ja / flavor_name.en — the unidentified appearance name (e.g. potion color, ring material); present only for flavored items."
+      }
+    ],
+    "pagination": {
+      "strategy": "byGroup",
+      "detail": "Group by itemkind.type_value (tval), rendering each item type as its own section with the bilingual type label from the itemType legend as the section header. Order groups following the tval_desc_list ordering (weapons, then armor, then jewelry/light, consumables, magic devices, spellbooks, misc). Within a group sort by itemkind.subtype_value then id. ~643 rows total fit comfortably on a single page when sectioned; no level-band split needed."
+    },
+    "enumLegends": [
+      {
+        "name": "itemType",
+        "titleJa": "アイテム種別 (tval)",
+        "titleEn": "Item Type (tval)",
+        "sourceHint": "src/object/tval-types.h (enum ItemKindType) + src/wizard/tval-descriptions-table.cpp (_() labels)",
+        "values": [
+          {
+            "token": "1",
+            "ja": "骨",
+            "en": "Skeleton"
+          },
+          {
+            "token": "2",
+            "ja": "空きビン",
+            "en": "Bottle"
+          },
+          {
+            "token": "3",
+            "ja": "がらくた",
+            "en": "Junk"
+          },
+          {
+            "token": "4",
+            "ja": "笛",
+            "en": "Whistle"
+          },
+          {
+            "token": "5",
+            "ja": "くさび",
+            "en": "Spike"
+          },
+          {
+            "token": "7",
+            "ja": "箱",
+            "en": "Chest"
+          },
+          {
+            "token": "8",
+            "ja": "人形",
+            "en": "Magical Figurine"
+          },
+          {
+            "token": "9",
+            "ja": "像",
+            "en": "Statue"
+          },
+          {
+            "token": "10",
+            "ja": "死体",
+            "en": "Corpse/Remains"
+          },
+          {
+            "token": "11",
+            "ja": "モンスター・ボール",
+            "en": "Capture Ball"
+          },
+          {
+            "token": "16",
+            "ja": "弾",
+            "en": "Shots"
+          },
+          {
+            "token": "17",
+            "ja": "矢",
+            "en": "Arrows"
+          },
+          {
+            "token": "18",
+            "ja": "クロスボウの矢",
+            "en": "Bolts"
+          },
+          {
+            "token": "19",
+            "ja": "弓",
+            "en": "Bow"
+          },
+          {
+            "token": "20",
+            "ja": "シャベル/つるはし",
+            "en": "Digger"
+          },
+          {
+            "token": "21",
+            "ja": "鈍器",
+            "en": "Hafted Weapon"
+          },
+          {
+            "token": "22",
+            "ja": "長柄/斧",
+            "en": "Polearm"
+          },
+          {
+            "token": "23",
+            "ja": "刀剣",
+            "en": "Sword"
+          },
+          {
+            "token": "30",
+            "ja": "靴",
+            "en": "Boots"
+          },
+          {
+            "token": "31",
+            "ja": "籠手",
+            "en": "Gloves"
+          },
+          {
+            "token": "32",
+            "ja": "兜",
+            "en": "Helm"
+          },
+          {
+            "token": "33",
+            "ja": "冠",
+            "en": "Crown"
+          },
+          {
+            "token": "34",
+            "ja": "盾",
+            "en": "Shield"
+          },
+          {
+            "token": "35",
+            "ja": "クローク",
+            "en": "Cloak"
+          },
+          {
+            "token": "36",
+            "ja": "軽鎧",
+            "en": "Soft Armor"
+          },
+          {
+            "token": "37",
+            "ja": "重鎧",
+            "en": "Hard Armor"
+          },
+          {
+            "token": "38",
+            "ja": "ドラゴン・スケイルメイル",
+            "en": "Dragon Scale Mail"
+          },
+          {
+            "token": "39",
+            "ja": "光源",
+            "en": "Lite"
+          },
+          {
+            "token": "40",
+            "ja": "アミュレット",
+            "en": "Amulet"
+          },
+          {
+            "token": "45",
+            "ja": "指輪",
+            "en": "Ring"
+          },
+          {
+            "token": "50",
+            "ja": "エクスプレスカード",
+            "en": "Express Card"
+          },
+          {
+            "token": "55",
+            "ja": "杖",
+            "en": "Staff"
+          },
+          {
+            "token": "65",
+            "ja": "魔法棒",
+            "en": "Wand"
+          },
+          {
+            "token": "66",
+            "ja": "ロッド",
+            "en": "Rod"
+          },
+          {
+            "token": "69",
+            "ja": "羊皮紙",
+            "en": "Parchment"
+          },
+          {
+            "token": "70",
+            "ja": "巻物",
+            "en": "Scroll"
+          },
+          {
+            "token": "75",
+            "ja": "薬",
+            "en": "Potion"
+          },
+          {
+            "token": "77",
+            "ja": "油つぼ",
+            "en": "Flask"
+          },
+          {
+            "token": "80",
+            "ja": "食料",
+            "en": "Food"
+          },
+          {
+            "token": "90",
+            "ja": "生命の魔法書",
+            "en": "Life Spellbook"
+          },
+          {
+            "token": "91",
+            "ja": "仙術の魔法書",
+            "en": "Sorcery Spellbook"
+          },
+          {
+            "token": "92",
+            "ja": "自然の魔法書",
+            "en": "Nature Spellbook"
+          },
+          {
+            "token": "93",
+            "ja": "カオスの魔法書",
+            "en": "Chaos Spellbook"
+          },
+          {
+            "token": "94",
+            "ja": "暗黒の魔法書",
+            "en": "Death Spellbook"
+          },
+          {
+            "token": "95",
+            "ja": "トランプの魔法書",
+            "en": "Trump Spellbook"
+          },
+          {
+            "token": "96",
+            "ja": "秘術の魔法書",
+            "en": "Arcane Spellbook"
+          },
+          {
+            "token": "97",
+            "ja": "匠の魔法書",
+            "en": "Craft Spellbook"
+          },
+          {
+            "token": "98",
+            "ja": "悪魔の魔法書",
+            "en": "Daemon Spellbook"
+          },
+          {
+            "token": "99",
+            "ja": "破邪の魔法書",
+            "en": "Crusade Spellbook"
+          },
+          {
+            "token": "105",
+            "ja": "歌集",
+            "en": "Music Spellbook"
+          },
+          {
+            "token": "106",
+            "ja": "武芸の書",
+            "en": "Book of Kendo"
+          },
+          {
+            "token": "107",
+            "ja": "呪術の魔法書",
+            "en": "Hex Spellbook"
+          },
+          {
+            "token": "127",
+            "ja": "金塊",
+            "en": "Gold"
+          }
+        ]
+      },
+      {
+        "name": "color",
+        "titleJa": "表示色",
+        "titleEn": "Display Color",
+        "sourceHint": "src/term/gameterm.cpp color_list (16-color terminal palette); ja translated",
+        "values": [
+          {
+            "token": "Black",
+            "ja": "黒",
+            "en": "Black"
+          },
+          {
+            "token": "White",
+            "ja": "白",
+            "en": "White"
+          },
+          {
+            "token": "Gray",
+            "ja": "灰",
+            "en": "Gray"
+          },
+          {
+            "token": "Orange",
+            "ja": "橙",
+            "en": "Orange"
+          },
+          {
+            "token": "Red",
+            "ja": "赤",
+            "en": "Red"
+          },
+          {
+            "token": "Green",
+            "ja": "緑",
+            "en": "Green"
+          },
+          {
+            "token": "Blue",
+            "ja": "青",
+            "en": "Blue"
+          },
+          {
+            "token": "Brown",
+            "ja": "茶",
+            "en": "Brown"
+          },
+          {
+            "token": "Dark Gray",
+            "ja": "暗い灰色",
+            "en": "Dark Gray"
+          },
+          {
+            "token": "Light Gray",
+            "ja": "明るい灰色",
+            "en": "Light Gray"
+          },
+          {
+            "token": "Violet",
+            "ja": "紫",
+            "en": "Violet"
+          },
+          {
+            "token": "Yellow",
+            "ja": "黄",
+            "en": "Yellow"
+          },
+          {
+            "token": "Light Red",
+            "ja": "明るい赤",
+            "en": "Light Red"
+          },
+          {
+            "token": "Light Green",
+            "ja": "明るい緑",
+            "en": "Light Green"
+          },
+          {
+            "token": "Light Blue",
+            "ja": "明るい青",
+            "en": "Light Blue"
+          },
+          {
+            "token": "Light Brown",
+            "ja": "明るい茶",
+            "en": "Light Brown"
+          }
+        ]
+      },
+      {
+        "name": "itemFlag",
+        "titleJa": "能力フラグ",
+        "titleEn": "Ability Flags",
+        "sourceHint": "src/object-enchant/tr-types.h enum (TR_*); ja translated from standard Angband trait meanings",
+        "values": [
+          {
+            "token": "SHOW_MODS",
+            "ja": "命中・ダメージ修正を表示",
+            "en": "Show to-hit/to-dam mods"
+          },
+          {
+            "token": "IGNORE_ACID",
+            "ja": "酸で劣化しない",
+            "en": "Ignore acid damage"
+          },
+          {
+            "token": "IGNORE_ELEC",
+            "ja": "電撃で劣化しない",
+            "en": "Ignore electricity"
+          },
+          {
+            "token": "IGNORE_FIRE",
+            "ja": "火炎で劣化しない",
+            "en": "Ignore fire"
+          },
+          {
+            "token": "IGNORE_COLD",
+            "ja": "冷気で劣化しない",
+            "en": "Ignore cold"
+          },
+          {
+            "token": "INSTA_ART",
+            "ja": "即アーティファクト化",
+            "en": "Instant artifact base"
+          },
+          {
+            "token": "RIDING",
+            "ja": "騎乗武器",
+            "en": "Suitable for riding"
+          },
+          {
+            "token": "HIDE_TYPE",
+            "ja": "種別を隠す",
+            "en": "Hide bonus type in name"
+          },
+          {
+            "token": "FIXED_FLAVOR",
+            "ja": "フレーバー固定",
+            "en": "Fixed flavor"
+          },
+          {
+            "token": "FULL_NAME",
+            "ja": "完全名表示",
+            "en": "Full name (no article)"
+          },
+          {
+            "token": "TUNNEL",
+            "ja": "採掘",
+            "en": "Digging"
+          },
+          {
+            "token": "CURSED",
+            "ja": "呪い",
+            "en": "Cursed"
+          },
+          {
+            "token": "STR",
+            "ja": "腕力",
+            "en": "Strength"
+          },
+          {
+            "token": "INT",
+            "ja": "知能",
+            "en": "Intelligence"
+          },
+          {
+            "token": "WIS",
+            "ja": "賢さ",
+            "en": "Wisdom"
+          },
+          {
+            "token": "DEX",
+            "ja": "器用さ",
+            "en": "Dexterity"
+          },
+          {
+            "token": "CON",
+            "ja": "耐久力",
+            "en": "Constitution"
+          },
+          {
+            "token": "CHR",
+            "ja": "魅力",
+            "en": "Charisma"
+          },
+          {
+            "token": "SEARCH",
+            "ja": "探索",
+            "en": "Searching"
+          },
+          {
+            "token": "FREE_ACT",
+            "ja": "麻痺知らず",
+            "en": "Free action"
+          },
+          {
+            "token": "SEE_INVIS",
+            "ja": "透明視認",
+            "en": "See invisible"
+          },
+          {
+            "token": "HOLD_EXP",
+            "ja": "経験値維持",
+            "en": "Hold experience"
+          },
+          {
+            "token": "REFLECT",
+            "ja": "反射",
+            "en": "Reflection"
+          },
+          {
+            "token": "RES_ACID",
+            "ja": "耐酸",
+            "en": "Resist acid"
+          },
+          {
+            "token": "RES_ELEC",
+            "ja": "耐電撃",
+            "en": "Resist electricity"
+          },
+          {
+            "token": "RES_FIRE",
+            "ja": "耐火炎",
+            "en": "Resist fire"
+          },
+          {
+            "token": "RES_COLD",
+            "ja": "耐冷気",
+            "en": "Resist cold"
+          },
+          {
+            "token": "RES_POIS",
+            "ja": "耐毒",
+            "en": "Resist poison"
+          },
+          {
+            "token": "RES_LITE",
+            "ja": "耐閃光",
+            "en": "Resist light"
+          },
+          {
+            "token": "RES_DARK",
+            "ja": "耐暗黒",
+            "en": "Resist darkness"
+          },
+          {
+            "token": "RES_CONF",
+            "ja": "耐混乱",
+            "en": "Resist confusion"
+          },
+          {
+            "token": "RES_SOUND",
+            "ja": "耐轟音",
+            "en": "Resist sound"
+          },
+          {
+            "token": "RES_SHARDS",
+            "ja": "耐破片",
+            "en": "Resist shards"
+          },
+          {
+            "token": "RES_NEXUS",
+            "ja": "耐因果混乱",
+            "en": "Resist nexus"
+          },
+          {
+            "token": "RES_CHAOS",
+            "ja": "耐カオス",
+            "en": "Resist chaos"
+          },
+          {
+            "token": "RES_DISEN",
+            "ja": "耐劣化",
+            "en": "Resist disenchantment"
+          },
+          {
+            "token": "SUST_STR",
+            "ja": "腕力維持",
+            "en": "Sustain STR"
+          },
+          {
+            "token": "SUST_INT",
+            "ja": "知能維持",
+            "en": "Sustain INT"
+          },
+          {
+            "token": "SUST_WIS",
+            "ja": "賢さ維持",
+            "en": "Sustain WIS"
+          },
+          {
+            "token": "SUST_CHR",
+            "ja": "魅力維持",
+            "en": "Sustain CHR"
+          },
+          {
+            "token": "VORPAL",
+            "ja": "切れ味",
+            "en": "Vorpal"
+          },
+          {
+            "token": "BR_DRAGON",
+            "ja": "ドラゴンブレス発動",
+            "en": "Dragon breath (activation flag)"
+          },
+          {
+            "token": "TELEPORT",
+            "ja": "テレポート",
+            "en": "Random teleport"
+          },
+          {
+            "token": "SLAY_EVIL",
+            "ja": "邪悪倍打",
+            "en": "Slay evil"
+          },
+          {
+            "token": "BLESSED",
+            "ja": "祝福",
+            "en": "Blessed"
+          }
+        ]
+      },
+      {
+        "name": "activation",
+        "titleJa": "発動能力",
+        "titleEn": "Activation Power",
+        "sourceHint": "src/object-enchant/activation-info-table.cpp (activation_info[].desc, _() labels); tokens without leading ACT_",
+        "values": [
+          {
+            "token": "ELEC_BALL_AND_RESISTANCE",
+            "ja": "電撃球+電撃耐性",
+            "en": "Ball of electricity & resist elec"
+          },
+          {
+            "token": "FIRE_BALL_AND_RESISTANCE",
+            "ja": "火炎球+火炎耐性",
+            "en": "Ball of fire & resist fire"
+          },
+          {
+            "token": "COLD_BALL_AND_RESISTANCE",
+            "ja": "冷気球+冷気耐性",
+            "en": "Ball of cold & resist cold"
+          },
+          {
+            "token": "ACID_BALL_AND_RESISTANCE",
+            "ja": "酸球+酸耐性",
+            "en": "Ball of acid & resist acid"
+          },
+          {
+            "token": "POIS_BALL_AND_RESISTANCE",
+            "ja": "毒球+毒耐性",
+            "en": "Ball of poison & resist poison"
+          },
+          {
+            "token": "BR_DRAGON",
+            "ja": "ドラゴンブレス",
+            "en": "Dragon breath"
+          },
+          {
+            "token": "BA_MISS_3",
+            "ja": "エレメントボール",
+            "en": "Elemental ball"
+          },
+          {
+            "token": "CAPTURE_MONSTER",
+            "ja": "モンスター捕獲",
+            "en": "Capture monster"
+          },
+          {
+            "token": "WHISTLE",
+            "ja": "ペット呼び寄せ",
+            "en": "Whistle (call pet)"
+          },
+          {
+            "token": "LIGHT",
+            "ja": "光の矢",
+            "en": "Line of light"
+          },
+          {
+            "token": "MAP_LIGHT",
+            "ja": "周辺照明",
+            "en": "Light area"
+          },
+          {
+            "token": "DETECT_ALL",
+            "ja": "全感知",
+            "en": "Detection"
+          },
+          {
+            "token": "IDENTIFY",
+            "ja": "鑑定",
+            "en": "Identify"
+          },
+          {
+            "token": "SPEED",
+            "ja": "加速",
+            "en": "Haste self"
+          },
+          {
+            "token": "HERO",
+            "ja": "ヒーロー気分",
+            "en": "Heroism"
+          },
+          {
+            "token": "BERSERK",
+            "ja": "狂戦士化",
+            "en": "Berserk strength"
+          },
+          {
+            "token": "CURE_LW",
+            "ja": "軽傷回復",
+            "en": "Cure light wounds"
+          },
+          {
+            "token": "CURE_MW",
+            "ja": "重傷回復",
+            "en": "Cure serious wounds"
+          },
+          {
+            "token": "RESIST_ALL",
+            "ja": "全耐性",
+            "en": "Resist all elements"
+          },
+          {
+            "token": "TELEPORT",
+            "ja": "テレポート",
+            "en": "Teleport"
+          },
+          {
+            "token": "RECALL",
+            "ja": "帰還",
+            "en": "Word of recall"
+          },
+          {
+            "token": "PROT_EVIL",
+            "ja": "対邪悪結界",
+            "en": "Protection from evil"
+          },
+          {
+            "token": "ESP",
+            "ja": "テレパシー",
+            "en": "Telepathy"
+          },
+          {
+            "token": "GENOCIDE",
+            "ja": "抹殺",
+            "en": "Genocide"
+          },
+          {
+            "token": "MASS_GENO",
+            "ja": "周辺抹殺",
+            "en": "Mass genocide"
+          },
+          {
+            "token": "BANISH_EVIL",
+            "ja": "邪悪消滅",
+            "en": "Banish evil"
+          },
+          {
+            "token": "DIM_DOOR",
+            "ja": "次元の扉",
+            "en": "Dimension door"
+          },
+          {
+            "token": "STONE_MUD",
+            "ja": "岩石溶解",
+            "en": "Stone to mud"
+          },
+          {
+            "token": "SUNLIGHT",
+            "ja": "太陽光線",
+            "en": "Ray of sunlight"
+          },
+          {
+            "token": "RESIST_ACID",
+            "ja": "一時酸耐性",
+            "en": "Temporary resist acid"
+          },
+          {
+            "token": "RESIST_FIRE",
+            "ja": "一時火炎耐性",
+            "en": "Temporary resist fire"
+          },
+          {
+            "token": "RESIST_COLD",
+            "ja": "一時冷気耐性",
+            "en": "Temporary resist cold"
+          },
+          {
+            "token": "RESIST_ELEC",
+            "ja": "一時電撃耐性",
+            "en": "Temporary resist elec"
+          },
+          {
+            "token": "RESIST_POIS",
+            "ja": "一時毒耐性",
+            "en": "Temporary resist poison"
+          }
+        ]
+      }
+    ],
+    "notes": "FLAT (non-nested) category: entries live at baseitems[] under the root object; root also has a scalar `version` field to skip.\n\nCRITICAL schema/data mismatch: the authoritative schema (BaseitemDefinitions.schema.json) does NOT list a `symbol` property, but EVERY entry in the data file has `symbol: { character: <string>, color: <string> }`. The @symbol computed column reads symbol.character and symbol.color from the data (not the schema). color enum values are the English 16-color palette tokens listed in the color legend. The generator must read symbol from the data directly.\n\nRequired fields per schema: id, name, itemkind, weight, cost. Optional fields present in data: flavor_name, parameter_value, level, base_ac, base_dice, hit_bonus, damage_bonus, ac_bonus, allocations, activate, flags, flavor (and the schema-undocumented symbol). Not every field appears in every entry — render blanks for missing fields.\n\nitemkind.type_value is the tval integer (0-127) and is the PRIMARY grouping/sort key; map it via the itemType legend. itemkind.subtype_value is the sval — an index within the type with no global label table, so it is shown as a raw integer.\n\nbase_dice uses XdY string form; \"0d0\" means the item has no damage dice (armor, consumables) and should render as blank/—. Similarly hide zero-valued base_ac, bonuses, and parameter_value.\n\nname.en frequently contains Angband object-name markup: leading \"& \" (article) and trailing \"~\" (pluralization marker); strip these for clean display. name.ja has no such markup.\n\nallocations[] is an array of {depth, rarity} pairs (almost always length 1); the @rarity computed column joins them as depth:rarity. The top-level `level` field usually equals allocations[0].depth.\n\n`activate` is a single string enum (not an array) — only ~19 entries have it (dragon scale mail, some rings, capture ball, whistle). `flags` is a string array. The activation and itemFlag legends cover the tokens actually occurring in this data plus common ones; full enum domains are in the schema (activate: 140+ tokens; flags: 190+ tokens) — legends intentionally cover the frequent subset. flavor (flavor text) is long prose and is NOT included as a column to keep the table compact; only flavor_name (short unidentified appearance) is shown.\n\nweight is in tenth-pounds (0.1 lb units) per the k_info.txt header comment. cost is base gold value. There are 643 entries total including id 0 (\"Invalid item\" placeholder) which may be filtered out."
+  },
+  {
+    "category": "Artifact",
+    "sourceFile": "lib/edit/ArtifactDefinitions.jsonc",
+    "entriesPath": "artifacts[]",
+    "isNested": false,
+    "pageIntroJa": "**固定アーティファクト**は、ゲーム世界に一つだけ存在する伝説の武具・装飾品です。この表は変愚蛮怒に登場する271種の固定アーティファクトを定義し、それぞれのベースアイテム種別、出現階層（level）、希少度（rarity。値が大きいほど出現しにくい）、重量、売値、命中・ダメージ・AC補正、能力フラグ、発動能力を管理します。多くはトールキンやゼラズニイのアンバー・シリーズなどに由来する名を持ち、`INSTA_ART`（瞬間生成）フラグや専用のフレーバーテキストを備えています。武器には打撃ダイス（base_dice）と命中/ダメージ補正が、防具にはベースAC（base_ac）とAC補正が設定されます。",
+    "pageIntroEn": "**Fixed artifacts** are the legendary, one-of-a-kind weapons and equipment of the game world. This table defines all 271 fixed artifacts in Hengband, governing each item's base-item type, native depth (level), rarity (higher = rarer), weight, value, to-hit/to-damage/AC bonuses, ability flags, and activation power. Many draw their names from Tolkien or Zelazny's Amber series, and carry the `INSTA_ART` (instant-generation) flag along with dedicated flavor text. Weapons carry damage dice (base_dice) plus to-hit/to-dam bonuses, while armor pieces carry a base AC (base_ac) and an AC bonus.",
+    "columns": [
+      {
+        "field": "id",
+        "ja": "ID",
+        "en": "ID",
+        "render": "plain",
+        "note": ""
+      },
+      {
+        "field": "name",
+        "ja": "名前",
+        "en": "Name",
+        "render": "localized",
+        "note": "pick name.ja and name.en"
+      },
+      {
+        "field": "base_item.type_value",
+        "ja": "種別",
+        "en": "Type",
+        "render": "custom",
+        "note": "map type_value to itemType legend label (tval enum). Show label, optionally with raw number in parentheses."
+      },
+      {
+        "field": "base_item.subtype_value",
+        "ja": "サブ種別",
+        "en": "Subtype",
+        "render": "plain",
+        "note": "raw sval integer; identifies the specific base item within the type"
+      },
+      {
+        "field": "level",
+        "ja": "階層",
+        "en": "Depth",
+        "render": "plain",
+        "note": ""
+      },
+      {
+        "field": "rarity",
+        "ja": "希少度",
+        "en": "Rarity",
+        "render": "plain",
+        "note": "higher = rarer"
+      },
+      {
+        "field": "weight",
+        "ja": "重量",
+        "en": "Weight",
+        "render": "plain",
+        "note": "in 0.1 lb units (game convention)"
+      },
+      {
+        "field": "cost",
+        "ja": "売値",
+        "en": "Cost",
+        "render": "plain",
+        "note": ""
+      },
+      {
+        "field": "parameter_value",
+        "ja": "pval",
+        "en": "pval",
+        "render": "plain",
+        "note": "parameter/magnitude bonus applied to pval-based flags (STR, SPEED, etc.); may be absent"
+      },
+      {
+        "field": "@dice",
+        "ja": "ダイス",
+        "en": "Dice",
+        "render": "custom",
+        "note": "weapon damage: combine base_dice (XdY) with hit_bonus/damage_bonus as (+h,+d); blank for non-weapons. e.g. '2d5 (+10,+15)'"
+      },
+      {
+        "field": "@ac",
+        "ja": "AC",
+        "en": "AC",
+        "render": "custom",
+        "note": "armor: combine base_ac and ac_bonus as 'base_ac [+ac_bonus]'; blank when neither present"
+      },
+      {
+        "field": "activate",
+        "ja": "発動",
+        "en": "Activation",
+        "render": "custom",
+        "note": "map activation token to activation legend bilingual label; blank if absent"
+      },
+      {
+        "field": "@flags",
+        "ja": "能力フラグ",
+        "en": "Flags",
+        "render": "joinArray",
+        "note": "join flags[] array; render each token via itemFlag legend where available, else raw token. This is the widest column."
+      },
+      {
+        "field": "flavor",
+        "ja": "フレーバー",
+        "en": "Flavor",
+        "render": "localized",
+        "note": "flavor.ja / flavor.en descriptive text; may be long, consider truncation/tooltip"
+      }
+    ],
+    "pagination": {
+      "strategy": "single",
+      "detail": "one page; 271 rows is fine on a single sortable/filterable table. Flavor column is long, so allow it to wrap or truncate. Optionally offer a client-side filter by Type."
+    },
+    "enumLegends": [
+      {
+        "name": "itemType",
+        "titleJa": "ベースアイテム種別 (type_value / tval)",
+        "titleEn": "Base Item Type (type_value / tval)",
+        "sourceHint": "src/object/tval-types.h (enum ItemKindType) + src/wizard/tval-descriptions-table.cpp (bilingual _() labels)",
+        "values": [
+          {
+            "token": "19",
+            "ja": "弓",
+            "en": "Bow"
+          },
+          {
+            "token": "20",
+            "ja": "シャベル/つるはし",
+            "en": "Digger"
+          },
+          {
+            "token": "21",
+            "ja": "鈍器",
+            "en": "Hafted Weapon"
+          },
+          {
+            "token": "22",
+            "ja": "長柄/斧",
+            "en": "Polearm"
+          },
+          {
+            "token": "23",
+            "ja": "刀剣",
+            "en": "Sword"
+          },
+          {
+            "token": "30",
+            "ja": "靴",
+            "en": "Boots"
+          },
+          {
+            "token": "31",
+            "ja": "籠手",
+            "en": "Gloves"
+          },
+          {
+            "token": "32",
+            "ja": "兜",
+            "en": "Helm"
+          },
+          {
+            "token": "33",
+            "ja": "冠",
+            "en": "Crown"
+          },
+          {
+            "token": "34",
+            "ja": "盾",
+            "en": "Shield"
+          },
+          {
+            "token": "35",
+            "ja": "クローク",
+            "en": "Cloak"
+          },
+          {
+            "token": "36",
+            "ja": "軽鎧",
+            "en": "Soft Armor"
+          },
+          {
+            "token": "37",
+            "ja": "重鎧",
+            "en": "Hard Armor"
+          },
+          {
+            "token": "38",
+            "ja": "ドラゴン・スケイルメイル",
+            "en": "Dragon Scale Mail"
+          },
+          {
+            "token": "39",
+            "ja": "光源",
+            "en": "Lite"
+          },
+          {
+            "token": "40",
+            "ja": "アミュレット",
+            "en": "Amulet"
+          },
+          {
+            "token": "45",
+            "ja": "指輪",
+            "en": "Ring"
+          },
+          {
+            "token": "50",
+            "ja": "エクスプレスカード",
+            "en": "Express Card"
+          },
+          {
+            "token": "17",
+            "ja": "矢",
+            "en": "Arrow"
+          },
+          {
+            "token": "18",
+            "ja": "クロスボウの矢",
+            "en": "Bolt"
+          }
+        ]
+      },
+      {
+        "name": "itemFlag",
+        "titleJa": "能力フラグ (flags)",
+        "titleEn": "Ability Flags (flags)",
+        "sourceHint": "src object trait flags (TR_*); labels translated from established game meanings, cross-checked against knowledge-inventory.cpp / self-knowledge display",
+        "values": [
+          {
+            "token": "STR",
+            "ja": "腕力+",
+            "en": "+STR"
+          },
+          {
+            "token": "INT",
+            "ja": "知能+",
+            "en": "+INT"
+          },
+          {
+            "token": "WIS",
+            "ja": "賢さ+",
+            "en": "+WIS"
+          },
+          {
+            "token": "DEX",
+            "ja": "器用+",
+            "en": "+DEX"
+          },
+          {
+            "token": "CON",
+            "ja": "耐久+",
+            "en": "+CON"
+          },
+          {
+            "token": "CHR",
+            "ja": "魅力+",
+            "en": "+CHR"
+          },
+          {
+            "token": "SPEED",
+            "ja": "加速",
+            "en": "+Speed"
+          },
+          {
+            "token": "BLOWS",
+            "ja": "追加打撃",
+            "en": "+Attacks"
+          },
+          {
+            "token": "STEALTH",
+            "ja": "隠密",
+            "en": "+Stealth"
+          },
+          {
+            "token": "SEARCH",
+            "ja": "探索",
+            "en": "+Searching"
+          },
+          {
+            "token": "INFRA",
+            "ja": "赤外線視力",
+            "en": "+Infravision"
+          },
+          {
+            "token": "TUNNEL",
+            "ja": "採掘",
+            "en": "+Digging"
+          },
+          {
+            "token": "MAGIC_MASTERY",
+            "ja": "魔道具支配",
+            "en": "+Magic Device"
+          },
+          {
+            "token": "SEE_INVIS",
+            "ja": "透明視認",
+            "en": "See Invisible"
+          },
+          {
+            "token": "FREE_ACT",
+            "ja": "麻痺知らず",
+            "en": "Free Action"
+          },
+          {
+            "token": "HOLD_EXP",
+            "ja": "経験値維持",
+            "en": "Hold Life"
+          },
+          {
+            "token": "SLOW_DIGEST",
+            "ja": "遅消化",
+            "en": "Slow Digestion"
+          },
+          {
+            "token": "REGEN",
+            "ja": "急回復",
+            "en": "Regeneration"
+          },
+          {
+            "token": "LEVITATION",
+            "ja": "浮遊",
+            "en": "Levitation"
+          },
+          {
+            "token": "LITE",
+            "ja": "永遠の光源",
+            "en": "Permanent Light"
+          },
+          {
+            "token": "TELEPATHY",
+            "ja": "テレパシー",
+            "en": "Telepathy"
+          },
+          {
+            "token": "WARNING",
+            "ja": "警告",
+            "en": "Warning"
+          },
+          {
+            "token": "BLESSED",
+            "ja": "祝福",
+            "en": "Blessed"
+          },
+          {
+            "token": "RIDING",
+            "ja": "乗馬適性",
+            "en": "Riding"
+          },
+          {
+            "token": "REFLECT",
+            "ja": "反射",
+            "en": "Reflection"
+          },
+          {
+            "token": "AGGRAVATE",
+            "ja": "反感",
+            "en": "Aggravate"
+          },
+          {
+            "token": "RES_ACID",
+            "ja": "耐酸",
+            "en": "Res Acid"
+          },
+          {
+            "token": "RES_ELEC",
+            "ja": "耐電",
+            "en": "Res Elec"
+          },
+          {
+            "token": "RES_FIRE",
+            "ja": "耐火",
+            "en": "Res Fire"
+          },
+          {
+            "token": "RES_COLD",
+            "ja": "耐冷",
+            "en": "Res Cold"
+          },
+          {
+            "token": "RES_POIS",
+            "ja": "耐毒",
+            "en": "Res Poison"
+          },
+          {
+            "token": "RES_FEAR",
+            "ja": "耐恐怖",
+            "en": "Res Fear"
+          },
+          {
+            "token": "RES_LITE",
+            "ja": "耐光",
+            "en": "Res Light"
+          },
+          {
+            "token": "RES_DARK",
+            "ja": "耐暗黒",
+            "en": "Res Dark"
+          },
+          {
+            "token": "RES_BLIND",
+            "ja": "耐盲目",
+            "en": "Res Blindness"
+          },
+          {
+            "token": "RES_CONF",
+            "ja": "耐混乱",
+            "en": "Res Confusion"
+          },
+          {
+            "token": "RES_SOUND",
+            "ja": "耐轟音",
+            "en": "Res Sound"
+          },
+          {
+            "token": "RES_SHARDS",
+            "ja": "耐破片",
+            "en": "Res Shards"
+          },
+          {
+            "token": "RES_NETHER",
+            "ja": "耐地獄",
+            "en": "Res Nether"
+          },
+          {
+            "token": "RES_NEXUS",
+            "ja": "耐因果混乱",
+            "en": "Res Nexus"
+          },
+          {
+            "token": "RES_CHAOS",
+            "ja": "耐カオス",
+            "en": "Res Chaos"
+          },
+          {
+            "token": "RES_DISEN",
+            "ja": "耐劣化",
+            "en": "Res Disenchant"
+          },
+          {
+            "token": "SUST_STR",
+            "ja": "腕力維持",
+            "en": "Sustain STR"
+          },
+          {
+            "token": "SUST_INT",
+            "ja": "知能維持",
+            "en": "Sustain INT"
+          },
+          {
+            "token": "SUST_WIS",
+            "ja": "賢さ維持",
+            "en": "Sustain WIS"
+          },
+          {
+            "token": "SUST_DEX",
+            "ja": "器用維持",
+            "en": "Sustain DEX"
+          },
+          {
+            "token": "SUST_CON",
+            "ja": "耐久維持",
+            "en": "Sustain CON"
+          },
+          {
+            "token": "SUST_CHR",
+            "ja": "魅力維持",
+            "en": "Sustain CHR"
+          },
+          {
+            "token": "SLAY_EVIL",
+            "ja": "邪悪倍打",
+            "en": "Slay Evil"
+          },
+          {
+            "token": "SLAY_ANIMAL",
+            "ja": "動物倍打",
+            "en": "Slay Animal"
+          },
+          {
+            "token": "SLAY_UNDEAD",
+            "ja": "不死倍打",
+            "en": "Slay Undead"
+          },
+          {
+            "token": "SLAY_DEMON",
+            "ja": "悪魔倍打",
+            "en": "Slay Demon"
+          },
+          {
+            "token": "SLAY_ORC",
+            "ja": "オーク倍打",
+            "en": "Slay Orc"
+          },
+          {
+            "token": "SLAY_TROLL",
+            "ja": "トロル倍打",
+            "en": "Slay Troll"
+          },
+          {
+            "token": "SLAY_GIANT",
+            "ja": "巨人倍打",
+            "en": "Slay Giant"
+          },
+          {
+            "token": "SLAY_DRAGON",
+            "ja": "竜倍打",
+            "en": "Slay Dragon"
+          },
+          {
+            "token": "SLAY_HUMAN",
+            "ja": "人間倍打",
+            "en": "Slay Human"
+          },
+          {
+            "token": "KILL_DRAGON",
+            "ja": "竜殺し",
+            "en": "Kill Dragon"
+          },
+          {
+            "token": "BRAND_FIRE",
+            "ja": "火炎属性",
+            "en": "Flame Brand"
+          },
+          {
+            "token": "BRAND_COLD",
+            "ja": "冷気属性",
+            "en": "Frost Brand"
+          },
+          {
+            "token": "BRAND_ELEC",
+            "ja": "電撃属性",
+            "en": "Shock Brand"
+          },
+          {
+            "token": "BRAND_ACID",
+            "ja": "溶解属性",
+            "en": "Acid Brand"
+          },
+          {
+            "token": "BRAND_POIS",
+            "ja": "毒殺属性",
+            "en": "Poison Brand"
+          },
+          {
+            "token": "VORPAL",
+            "ja": "切れ味",
+            "en": "Vorpal"
+          },
+          {
+            "token": "IMPACT",
+            "ja": "地震発動",
+            "en": "Impact/Earthquake"
+          },
+          {
+            "token": "CHAOTIC",
+            "ja": "混沌属性",
+            "en": "Chaotic"
+          },
+          {
+            "token": "VAMPIRIC",
+            "ja": "吸血",
+            "en": "Vampiric"
+          },
+          {
+            "token": "SH_FIRE",
+            "ja": "火炎オーラ",
+            "en": "Aura Fire"
+          },
+          {
+            "token": "SH_ELEC",
+            "ja": "電撃オーラ",
+            "en": "Aura Elec"
+          },
+          {
+            "token": "SH_COLD",
+            "ja": "冷気オーラ",
+            "en": "Aura Cold"
+          },
+          {
+            "token": "ESP_EVIL",
+            "ja": "邪悪感知",
+            "en": "ESP Evil"
+          },
+          {
+            "token": "ESP_ORC",
+            "ja": "オーク感知",
+            "en": "ESP Orc"
+          },
+          {
+            "token": "ESP_TROLL",
+            "ja": "トロル感知",
+            "en": "ESP Troll"
+          },
+          {
+            "token": "ESP_GIANT",
+            "ja": "巨人感知",
+            "en": "ESP Giant"
+          },
+          {
+            "token": "ESP_DRAGON",
+            "ja": "竜感知",
+            "en": "ESP Dragon"
+          },
+          {
+            "token": "IM_FIRE",
+            "ja": "火炎免疫",
+            "en": "Imm Fire"
+          },
+          {
+            "token": "IM_COLD",
+            "ja": "冷気免疫",
+            "en": "Imm Cold"
+          },
+          {
+            "token": "IM_ACID",
+            "ja": "酸免疫",
+            "en": "Imm Acid"
+          },
+          {
+            "token": "IM_ELEC",
+            "ja": "電撃免疫",
+            "en": "Imm Elec"
+          },
+          {
+            "token": "SHOW_MODS",
+            "ja": "命中/ダメージ表示",
+            "en": "Show To-hit/Dam"
+          },
+          {
+            "token": "HIDE_TYPE",
+            "ja": "種別非表示",
+            "en": "Hide Bonus Type"
+          },
+          {
+            "token": "INSTA_ART",
+            "ja": "瞬間生成",
+            "en": "Instant Artifact"
+          },
+          {
+            "token": "XTRA_H_RES",
+            "ja": "追加上位耐性",
+            "en": "Extra High Resist"
+          },
+          {
+            "token": "CURSED",
+            "ja": "呪い",
+            "en": "Cursed"
+          },
+          {
+            "token": "HEAVY_CURSE",
+            "ja": "強い呪い",
+            "en": "Heavy Curse"
+          },
+          {
+            "token": "PERMA_CURSE",
+            "ja": "永遠の呪い",
+            "en": "Permanent Curse"
+          },
+          {
+            "token": "TY_CURSE",
+            "ja": "太古の怨念",
+            "en": "Ancient Curse"
+          },
+          {
+            "token": "DRAIN_EXP",
+            "ja": "経験値吸収",
+            "en": "Drain Exp"
+          },
+          {
+            "token": "NO_MAGIC",
+            "ja": "反魔法",
+            "en": "Anti-Magic"
+          },
+          {
+            "token": "NO_TELE",
+            "ja": "反テレポート",
+            "en": "Anti-Teleport"
+          },
+          {
+            "token": "THROW",
+            "ja": "投擲適性",
+            "en": "Throwing"
+          },
+          {
+            "token": "LITE_3",
+            "ja": "光源半径+3",
+            "en": "Light Radius +3"
+          }
+        ]
+      },
+      {
+        "name": "activation",
+        "titleJa": "発動能力 (activate)",
+        "titleEn": "Activation Power (activate)",
+        "sourceHint": "src/object-enchant/activation-info-table.cpp (bilingual _() descriptions)",
+        "values": [
+          {
+            "token": "HERO",
+            "ja": "士気高揚",
+            "en": "Heroism"
+          },
+          {
+            "token": "BERSERK",
+            "ja": "狂戦士化 (25+d25ターン)",
+            "en": "Berserk (25+d25 turns)"
+          },
+          {
+            "token": "BA_FIRE_2",
+            "ja": "巨大ファイア・ボール (120)",
+            "en": "Large fire ball (120)"
+          },
+          {
+            "token": "BA_COLD_2",
+            "ja": "アイス・ボール (100)",
+            "en": "Ball of cold (100)"
+          },
+          {
+            "token": "BA_ELEC_2",
+            "ja": "サンダー・ボール (100)",
+            "en": "Ball of lightning (100)"
+          },
+          {
+            "token": "BA_ELEC_3",
+            "ja": "巨大サンダー・ボール (500)",
+            "en": "Ball of lightning (500)"
+          },
+          {
+            "token": "BA_DARK",
+            "ja": "暗黒の嵐 (250)",
+            "en": "Darkness storm (250)"
+          },
+          {
+            "token": "BO_MANA",
+            "ja": "魔法の矢 (150)",
+            "en": "Magic arrow (150)"
+          },
+          {
+            "token": "DRAIN_2",
+            "ja": "吸収の矢 (3*100)",
+            "en": "Drain bolt (3*100)"
+          },
+          {
+            "token": "DISP_EVIL",
+            "ja": "邪悪退散 (x5)",
+            "en": "Dispel evil (x5)"
+          },
+          {
+            "token": "TERROR",
+            "ja": "恐慌",
+            "en": "Terror"
+          },
+          {
+            "token": "GENOCIDE",
+            "ja": "抹殺",
+            "en": "Genocide"
+          },
+          {
+            "token": "MASS_GENO",
+            "ja": "周辺抹殺",
+            "en": "Mass genocide"
+          },
+          {
+            "token": "PROT_EVIL",
+            "ja": "対邪悪結界 (3*Lv+d25)",
+            "en": "Protection from evil (dur 3*level+d25)"
+          },
+          {
+            "token": "RESIST_ALL",
+            "ja": "全耐性 (20+d20)",
+            "en": "Resist elements (dur 20+d20)"
+          },
+          {
+            "token": "SPEED",
+            "ja": "加速 (20+d20)",
+            "en": "Speed (dur 20+d20)"
+          },
+          {
+            "token": "XTRA_SPEED",
+            "ja": "加速 (長時間)",
+            "en": "Speed (long duration)"
+          },
+          {
+            "token": "CURE_1000",
+            "ja": "体力回復 (1000)",
+            "en": "Heal 1000 HP"
+          },
+          {
+            "token": "LIGHT",
+            "ja": "イルミネーション",
+            "en": "Light area (dam 2d15)"
+          },
+          {
+            "token": "MAP_LIGHT",
+            "ja": "魔法の地図と光",
+            "en": "Map & light area"
+          },
+          {
+            "token": "BLINDING_LIGHT",
+            "ja": "眩しい光",
+            "en": "Blinding light"
+          },
+          {
+            "token": "BIZARRE",
+            "ja": "信じ難いこと",
+            "en": "Bizarre things"
+          },
+          {
+            "token": "ID_PLAIN",
+            "ja": "鑑定",
+            "en": "Identify"
+          },
+          {
+            "token": "STONE_MUD",
+            "ja": "岩石溶解",
+            "en": "Stone to mud"
+          },
+          {
+            "token": "DIM_DOOR",
+            "ja": "次元の扉",
+            "en": "Dimension door"
+          },
+          {
+            "token": "TELEPORT",
+            "ja": "テレポート",
+            "en": "Teleport"
+          },
+          {
+            "token": "PHASE_DOOR",
+            "ja": "ショート・テレポート",
+            "en": "Blink"
+          },
+          {
+            "token": "RECALL",
+            "ja": "帰還の詔",
+            "en": "Word of recall"
+          },
+          {
+            "token": "ESCAPE",
+            "ja": "逃走",
+            "en": "Getaway"
+          },
+          {
+            "token": "JUDGE",
+            "ja": "体力と引き替えに千里眼と帰還",
+            "en": "Clairvoyance & recall (draining)"
+          },
+          {
+            "token": "DETECT_UNIQUE",
+            "ja": "階のユニーク表示",
+            "en": "List uniques on level"
+          },
+          {
+            "token": "BRAND_FIRE_BOLTS",
+            "ja": "刃先のファイア・ボルト",
+            "en": "Fire branding of bolts"
+          },
+          {
+            "token": "RESIST_COLD",
+            "ja": "耐冷",
+            "en": "Resist cold"
+          }
+        ]
+      }
+    ],
+    "notes": "Flat (non-nested) category; entries live in the top-level `artifacts` array. 271 entries confirmed via `grep -c '\"id\":'`.\n\nFIELD POPULATION (out of 271): parameter_value 237, base_dice 161, hit_bonus/damage_bonus (weapons only, paired with base_dice), base_ac 68, ac_bonus 122, activate 127, flavor 257. So base_dice, activation, base_ac, and ac_bonus are all optional and frequently absent — the generator must render blanks gracefully. hit_bonus and damage_bonus are only meaningful on weapons (where base_dice is present).\n\nDOT-PATHS verified against schema property names exactly: id, name.ja, name.en, base_item.type_value, base_item.subtype_value, parameter_value, level, rarity, weight, cost, base_ac, base_dice, hit_bonus, damage_bonus, ac_bonus, activate (singular string, NOT an array), flags (array of strings), flavor.ja, flavor.en. NOTE the schema requires flavor.ja but flavor.en is optional (not in flavor's required list) — a few entries may lack English flavor.\n\nCOMPUTED @-COLUMNS the generator must synthesize:\n- @dice: for weapons, format as `base_dice (+hit_bonus,+damage_bonus)` e.g. \"2d5 (+10,+15)\"; show base_dice alone if bonuses absent; blank if no base_dice.\n- @ac: for armor, format as `base_ac` plus `[+ac_bonus]` e.g. \"0 [+15]\" or just the bonus; blank when neither base_ac nor ac_bonus present. Note base_ac can be 0 with only ac_bonus set.\n- @flags: join the flags[] array; map each token through the itemFlag legend for a readable label, fall back to raw token for uncommon flags (the schema defines ~180 flag enums; the legend covers the ~90 most common in this data). Most common: HIDE_TYPE(146), SHOW_MODS(134), SEE_INVIS(101), STR(87), FREE_ACT(83), DEX(83). HIDE_TYPE and SHOW_MODS are display-control flags (whether pval type / to-hit&dam are shown) rather than gameplay powers — you may choose to suppress them from the readable list to reduce noise.\n\nENUM DOMAINS: base_item.type_value is a tval (ItemKindType enum); only ~20 distinct values occur in artifacts, all mapped in the itemType legend (weapons 74 swords/36 hafted/32 polearm dominate, plus armor slots, lite 39, amulet 40, ring 45). base_item.subtype_value is an sval — a per-tval index with no global enum; left as a raw integer (no clean bilingual label exists without cross-referencing BaseitemDefinitions).\n\nThe `activate` enum has 143 possible values in the schema but only ~60 occur in the data; the activation legend covers the most frequent. Full descriptions live in src/object-enchant/activation-info-table.cpp if more coverage is wanted.\n\nparameter_value is the item's pval (magnitude applied to pval-scaling flags like STR/SPEED/STEALTH/BLOWS). weight is in tenths of a pound per game convention. rarity: higher = rarer (schema description \"高いほど出にくい\")."
+  },
+  {
+    "category": "Dungeon",
+    "sourceFile": "lib/edit/DungeonDefinitions.jsonc",
+    "entriesPath": "dungeons[]",
+    "isNested": false,
+    "pageIntroJa": "変愚蛮怒のダンジョン定義。プレイヤーが荒野（ワールドマップ）の各地点から潜れる21のダンジョンを規定します。各ダンジョンは深さの範囲（最浅・最深階、1階=50フィート）、入場に必要なプレイヤーレベル、出現モンスターの種別制限、生成される巣（nest）・落し穴部屋（pit）の種類、床・壁の地形、そして地形生成を制御するフラグを持ちます。「鉄獄（Angband）」が本編の主ダンジョンで、最深127階（6350フィート）まで続きます。`final_floor` を持つダンジョンは最深階に守護者（ボスモンスター）や固定アーティファクト・アイテムが配置されます。`wild_y`/`wild_x` は荒野マップ上の入口座標です。",
+    "pageIntroEn": "Dungeon definitions for Hengband. These govern the 21 dungeons the player can descend into from locations on the wilderness (overworld) map. Each dungeon specifies its depth range (min/max floor, where one floor = 50 feet), the minimum player level required to enter, restrictions on which monster kinds spawn, the kinds of monster nests and pits that can generate, floor and wall terrain, and flags controlling level generation. \"Angband\" (鉄獄) is the main dungeon of the game, running to a maximum of floor 127 (6350 feet). Dungeons with a `final_floor` place a guardian boss and/or fixed artifact/item on their deepest level. `wild_y`/`wild_x` are the entrance coordinates on the wilderness map.",
+    "columns": [
+      {
+        "field": "id",
+        "ja": "ID",
+        "en": "ID",
+        "render": "plain",
+        "note": ""
+      },
+      {
+        "field": "name",
+        "ja": "名前",
+        "en": "Name",
+        "render": "localized",
+        "note": ""
+      },
+      {
+        "field": "@depth",
+        "ja": "深さ (最浅〜最深)",
+        "en": "Depth (min–max)",
+        "render": "custom",
+        "note": "Combine generation.minDepth and generation.maxDepth as a range, e.g. \"1–127\". Each floor = 50 ft; optionally show feet. maxDepth 0 (Wilderness) means no descent."
+      },
+      {
+        "field": "generation.minPlayerLevel",
+        "ja": "必要Lv",
+        "en": "Min PL",
+        "render": "plain",
+        "note": "Minimum player level required to enter the dungeon."
+      },
+      {
+        "field": "@position",
+        "ja": "荒野座標 (y,x)",
+        "en": "Wild (y,x)",
+        "render": "custom",
+        "note": "Format position.wild_y and position.wild_x as \"y, x\"."
+      },
+      {
+        "field": "description",
+        "ja": "説明",
+        "en": "Description",
+        "render": "localized",
+        "note": ""
+      },
+      {
+        "field": "monsters.flagsMode",
+        "ja": "種別条件",
+        "en": "Filter mode",
+        "render": "plain",
+        "note": "How monster flags are combined: NONE=no restriction, AND/OR require match, NAND/NOR exclude. Enum legend: monsterFlagsMode."
+      },
+      {
+        "field": "monsters.flags",
+        "ja": "モンスター種別",
+        "en": "Monster kinds",
+        "render": "joinArray",
+        "note": "Restricts which monster kinds spawn; interpreted per flagsMode. Tokens use monsterFlag legend."
+      },
+      {
+        "field": "monsters.symbols",
+        "ja": "出現記号",
+        "en": "Symbols",
+        "render": "joinArray",
+        "note": "Map-glyph letters of monster races allowed to spawn (e.g. o=orc, d/D=dragon, y=yeek). Empty for most dungeons."
+      },
+      {
+        "field": "generation.pit",
+        "ja": "巣穴 (pit)",
+        "en": "Pits",
+        "render": "joinArray",
+        "note": "Pit room kinds that can generate. Tokens use pitKind legend."
+      },
+      {
+        "field": "generation.nest",
+        "ja": "巣 (nest)",
+        "en": "Nests",
+        "render": "joinArray",
+        "note": "Nest room kinds that can generate. Tokens use nestKind legend."
+      },
+      {
+        "field": "flags",
+        "ja": "生成フラグ",
+        "en": "Gen flags",
+        "render": "joinArray",
+        "note": "Level-generation flags controlling layout, lakes, rivers, size, etc. Tokens use dungeonFlag legend."
+      },
+      {
+        "field": "@finalFloor",
+        "ja": "最深階配置",
+        "en": "Final floor",
+        "render": "custom",
+        "note": "Summarize final_floor: guardian=<monster id>, object=<baseitem id>, artifact=<artifact id>. Omit absent keys; show \"—\" if final_floor is absent."
+      },
+      {
+        "field": "@objQuality",
+        "ja": "良/優品率",
+        "en": "Good/Great %",
+        "render": "custom",
+        "note": "Combine generation.objGood and generation.objGreat as \"good%/great%\" — the chance object drops are upgraded to good / great quality."
+      },
+      {
+        "field": "monsters.normalMonsterRate",
+        "ja": "通常モンスター率",
+        "en": "Normal rate %",
+        "render": "plain",
+        "note": "Percent of monsters drawn from the normal (unrestricted) pool vs the dungeon's themed pool; 0 = fully themed, 100 = unrestricted."
+      }
+    ],
+    "pagination": {
+      "strategy": "single",
+      "detail": "one page; only 21 dungeons — a single sorted-by-id table is ideal. No banding needed."
+    },
+    "enumLegends": [
+      {
+        "name": "monsterFlagsMode",
+        "titleJa": "モンスター種別フィルタモード",
+        "titleEn": "Monster filter mode",
+        "sourceHint": "schema enum monsters.flagsMode; translated",
+        "values": [
+          {
+            "token": "NONE",
+            "ja": "制限なし",
+            "en": "No restriction"
+          },
+          {
+            "token": "AND",
+            "ja": "全条件を満たす",
+            "en": "Match all flags"
+          },
+          {
+            "token": "NAND",
+            "ja": "全条件は満たさない",
+            "en": "Not all flags"
+          },
+          {
+            "token": "OR",
+            "ja": "いずれかを満たす",
+            "en": "Match any flag"
+          },
+          {
+            "token": "NOR",
+            "ja": "いずれも満たさない",
+            "en": "Match no flag"
+          }
+        ]
+      },
+      {
+        "name": "monsterFlag",
+        "titleJa": "モンスター種別フラグ",
+        "titleEn": "Monster kind flags",
+        "sourceHint": "src/knowledge/monster-group-table.cpp (kind names); src/view/display-lore*.cpp; some translated",
+        "values": [
+          {
+            "token": "ANIMAL",
+            "ja": "動物",
+            "en": "Animal"
+          },
+          {
+            "token": "AQUATIC",
+            "ja": "水棲生物",
+            "en": "Aquatic"
+          },
+          {
+            "token": "CAN_FLY",
+            "ja": "飛行可能",
+            "en": "Can fly"
+          },
+          {
+            "token": "CAN_SWIM",
+            "ja": "泳ぐことができる",
+            "en": "Can swim"
+          },
+          {
+            "token": "CHAMELEON",
+            "ja": "カメレオン",
+            "en": "Chameleon"
+          },
+          {
+            "token": "DEMON",
+            "ja": "デーモン",
+            "en": "Demon"
+          },
+          {
+            "token": "DRAGON",
+            "ja": "ドラゴン",
+            "en": "Dragon"
+          },
+          {
+            "token": "ELDRITCH_HORROR",
+            "ja": "狂気(正気を失わせる)",
+            "en": "Eldritch horror"
+          },
+          {
+            "token": "EVIL",
+            "ja": "邪悪",
+            "en": "Evil"
+          },
+          {
+            "token": "GIANT",
+            "ja": "巨人",
+            "en": "Giant"
+          },
+          {
+            "token": "GOOD",
+            "ja": "善良",
+            "en": "Good"
+          },
+          {
+            "token": "IM_FIRE",
+            "ja": "火炎耐性(免疫)",
+            "en": "Immune to fire"
+          },
+          {
+            "token": "INVISIBLE",
+            "ja": "透明",
+            "en": "Invisible"
+          },
+          {
+            "token": "NONLIVING",
+            "ja": "非生物",
+            "en": "Nonliving"
+          },
+          {
+            "token": "ORC",
+            "ja": "オーク",
+            "en": "Orc"
+          },
+          {
+            "token": "TROLL",
+            "ja": "トロル",
+            "en": "Troll"
+          },
+          {
+            "token": "UNDEAD",
+            "ja": "アンデッド",
+            "en": "Undead"
+          },
+          {
+            "token": "HAS_LITE_1",
+            "ja": "光源を持つ(弱)",
+            "en": "Has light 1"
+          },
+          {
+            "token": "HAS_LITE_2",
+            "ja": "光源を持つ(強)",
+            "en": "Has light 2"
+          },
+          {
+            "token": "HAS_DARK_1",
+            "ja": "暗黒を持つ(弱)",
+            "en": "Has dark 1"
+          },
+          {
+            "token": "HAS_DARK_2",
+            "ja": "暗黒を持つ(強)",
+            "en": "Has dark 2"
+          },
+          {
+            "token": "SELF_LITE_1",
+            "ja": "自身が発光(弱)",
+            "en": "Self light 1"
+          },
+          {
+            "token": "SELF_LITE_2",
+            "ja": "自身が発光(強)",
+            "en": "Self light 2"
+          },
+          {
+            "token": "SELF_DARK_1",
+            "ja": "自身が暗黒(弱)",
+            "en": "Self dark 1"
+          },
+          {
+            "token": "SELF_DARK_2",
+            "ja": "自身が暗黒(強)",
+            "en": "Self dark 2"
+          },
+          {
+            "token": "WILD_MOUNTAIN",
+            "ja": "山地に出現",
+            "en": "Wild: mountain"
+          },
+          {
+            "token": "WILD_OCEAN",
+            "ja": "海洋に出現",
+            "en": "Wild: ocean"
+          },
+          {
+            "token": "WILD_VOLCANO",
+            "ja": "火山に出現",
+            "en": "Wild: volcano"
+          },
+          {
+            "token": "WILD_WOOD",
+            "ja": "森林に出現",
+            "en": "Wild: wood"
+          }
+        ]
+      },
+      {
+        "name": "pitKind",
+        "titleJa": "落し穴部屋(pit)の種類",
+        "titleEn": "Pit kinds",
+        "sourceHint": "src/room/rooms-pit.cpp _(ja,en) labels",
+        "values": [
+          {
+            "token": "ORC",
+            "ja": "オーク",
+            "en": "Orc"
+          },
+          {
+            "token": "TROLL",
+            "ja": "トロル",
+            "en": "Troll"
+          },
+          {
+            "token": "GIANT",
+            "ja": "巨人",
+            "en": "Giant"
+          },
+          {
+            "token": "HORROR",
+            "ja": "狂気",
+            "en": "Lovecraftian"
+          },
+          {
+            "token": "SYMBOL_GOOD",
+            "ja": "シンボル(善)",
+            "en": "Symbol good"
+          },
+          {
+            "token": "SYMBOL_EVIL",
+            "ja": "シンボル(悪)",
+            "en": "Symbol evil"
+          },
+          {
+            "token": "CHAPEL",
+            "ja": "教会",
+            "en": "Chapel"
+          },
+          {
+            "token": "DRAGON",
+            "ja": "ドラゴン",
+            "en": "Dragon"
+          },
+          {
+            "token": "DEMON",
+            "ja": "デーモン",
+            "en": "Demon"
+          },
+          {
+            "token": "DARK_ELF",
+            "ja": "ダークエルフ",
+            "en": "Dark elf"
+          }
+        ]
+      },
+      {
+        "name": "nestKind",
+        "titleJa": "巣(nest)の種類",
+        "titleEn": "Nest kinds",
+        "sourceHint": "src/room/rooms-nest.cpp _(ja,en) labels",
+        "values": [
+          {
+            "token": "CLONE",
+            "ja": "クローン",
+            "en": "Clone"
+          },
+          {
+            "token": "JELLY",
+            "ja": "ゼリー",
+            "en": "Jelly"
+          },
+          {
+            "token": "SYMBOL_GOOD",
+            "ja": "シンボル(善)",
+            "en": "Symbol good"
+          },
+          {
+            "token": "SYMBOL_EVIL",
+            "ja": "シンボル(悪)",
+            "en": "Symbol evil"
+          },
+          {
+            "token": "MIMIC",
+            "ja": "ミミック",
+            "en": "Mimic"
+          },
+          {
+            "token": "HORROR",
+            "ja": "狂気",
+            "en": "Lovecraftian"
+          },
+          {
+            "token": "KENNEL",
+            "ja": "犬小屋",
+            "en": "Kennel"
+          },
+          {
+            "token": "ANIMAL",
+            "ja": "動物園",
+            "en": "Animal"
+          },
+          {
+            "token": "CHAPEL",
+            "ja": "教会",
+            "en": "Chapel"
+          },
+          {
+            "token": "UNDEAD",
+            "ja": "アンデッド",
+            "en": "Undead"
+          }
+        ]
+      },
+      {
+        "name": "dungeonFlag",
+        "titleJa": "ダンジョン生成フラグ",
+        "titleEn": "Dungeon generation flags",
+        "sourceHint": "schema enum dungeonFlag; internal generation flags — translated",
+        "values": [
+          {
+            "token": "ACID_RIVER",
+            "ja": "酸の川",
+            "en": "Acid river"
+          },
+          {
+            "token": "ARCADE",
+            "ja": "アーケード(店舗街)",
+            "en": "Arcade"
+          },
+          {
+            "token": "ARENA",
+            "ja": "闘技場(障害物なし広間)",
+            "en": "Arena"
+          },
+          {
+            "token": "BEGINNER",
+            "ja": "初心者向け",
+            "en": "Beginner"
+          },
+          {
+            "token": "CAVE",
+            "ja": "洞窟",
+            "en": "Cave"
+          },
+          {
+            "token": "CAVERN",
+            "ja": "洞穴(巨大空洞)",
+            "en": "Cavern"
+          },
+          {
+            "token": "CHAMELEON",
+            "ja": "カメレオン出現",
+            "en": "Chameleon"
+          },
+          {
+            "token": "CURTAIN",
+            "ja": "カーテン",
+            "en": "Curtain"
+          },
+          {
+            "token": "DARKNESS",
+            "ja": "暗黒(照明なし)",
+            "en": "Darkness"
+          },
+          {
+            "token": "DESTROY",
+            "ja": "破壊された領域",
+            "en": "Destroyed area"
+          },
+          {
+            "token": "FORGET",
+            "ja": "地図を忘れる",
+            "en": "Forget map"
+          },
+          {
+            "token": "GLASS_DOOR",
+            "ja": "ガラスの扉",
+            "en": "Glass door"
+          },
+          {
+            "token": "GLASS_ROOM",
+            "ja": "ガラスの部屋",
+            "en": "Glass room"
+          },
+          {
+            "token": "LAKE_ACID",
+            "ja": "酸の湖",
+            "en": "Acid lake"
+          },
+          {
+            "token": "LAKE_LAVA",
+            "ja": "溶岩の湖",
+            "en": "Lava lake"
+          },
+          {
+            "token": "LAKE_POISONOUS",
+            "ja": "毒の湖",
+            "en": "Poison lake"
+          },
+          {
+            "token": "LAKE_RUBBLE",
+            "ja": "瓦礫の湖",
+            "en": "Rubble lake"
+          },
+          {
+            "token": "LAKE_TREE",
+            "ja": "樹木の湖",
+            "en": "Tree lake"
+          },
+          {
+            "token": "LAKE_WATER",
+            "ja": "水の湖",
+            "en": "Water lake"
+          },
+          {
+            "token": "LARGE",
+            "ja": "大きい",
+            "en": "Large"
+          },
+          {
+            "token": "LARGEST",
+            "ja": "最大",
+            "en": "Largest"
+          },
+          {
+            "token": "LAVA_RIVER",
+            "ja": "溶岩の川",
+            "en": "Lava river"
+          },
+          {
+            "token": "MAZE",
+            "ja": "迷路",
+            "en": "Maze"
+          },
+          {
+            "token": "NO_CAVE",
+            "ja": "洞窟なし",
+            "en": "No cave"
+          },
+          {
+            "token": "NO_DOORS",
+            "ja": "扉なし",
+            "en": "No doors"
+          },
+          {
+            "token": "NO_MAGIC",
+            "ja": "魔法禁止(反魔法)",
+            "en": "No magic"
+          },
+          {
+            "token": "NO_MELEE",
+            "ja": "近接攻撃禁止",
+            "en": "No melee"
+          },
+          {
+            "token": "NO_VAULT",
+            "ja": "ヴォルトなし",
+            "en": "No vault"
+          },
+          {
+            "token": "POISONOUS_RIVER",
+            "ja": "毒の川",
+            "en": "Poison river"
+          },
+          {
+            "token": "SMALL",
+            "ja": "小さい",
+            "en": "Small"
+          },
+          {
+            "token": "SMALLEST",
+            "ja": "最小",
+            "en": "Smallest"
+          },
+          {
+            "token": "WATER_RIVER",
+            "ja": "水の川",
+            "en": "Water river"
+          },
+          {
+            "token": "WINNER",
+            "ja": "クリア対象(勝利)",
+            "en": "Winner dungeon"
+          }
+        ]
+      }
+    ],
+    "notes": "Flat (non-nested) category: 21 entries under dungeons[], sorted by id 0-20. id 0 is \"Wilderness\" (荒野) with minDepth=maxDepth=0 — a non-descendable placeholder; the generator should show its depth as \"—\" or \"0\" rather than \"0–0\". Every entry has id, name{ja,en}, description{ja,en}, position{wild_y,wild_x}, generation, monsters, floor, wall, flags. `final_floor` is OPTIONAL (present on ~7 dungeons e.g. ids 2,3,4,5,13...); its sub-keys guardian/object/artifact are each optional (minProperties:1). guardian=monster (monrace) id, object=baseitem id, artifact=fixed-artifact id — these are numeric cross-references into other data files (MonraceDefinitions / BaseitemDefinitions / ArtifactDefinitions); render as raw ids unless you resolve names. monsters.flags/spells/symbols are all optional and absent on unthemed dungeons (flagsMode NONE) — render empty/\"—\". generation.pit and generation.nest are arrays that are often empty []. Computed columns: @depth = minDepth–maxDepth; @position = \"y, x\"; @finalFloor = summary of final_floor keys; @objQuality = objGood/objGreat. I intentionally omitted the bulky floor/wall terrain tile tables (floor.tiles[], wall.tiles[], wall.streams[], outer/inner) from the main columns to keep the row compact and satisfy the \"show min/max depth prominently\" hint; if a terrain detail column is wanted later, add @floorTiles / @wallTiles rendering the type+rate pairs (floorTile/wallTile enums) — those enum domains are in the schema (floorTile.type, wallTile.type, wallTerrain). monsters.additionalSpawnProbability and floor.tunnelRate and generation.minCount were also omitted as low-value tuning knobs. dungeonFlag labels are best-effort translations (these are internal level-generation flags with no player-facing display strings in src). monsterFlag, pitKind, nestKind labels are grounded: pit/nest from src/room/rooms-pit.cpp & rooms-nest.cpp _(ja,en) literals; monster-kind names from src/knowledge/monster-group-table.cpp. NOTE the monsterFlag token HORROR does not exist for monsters — in monsters.flags the horror-type token is ELDRITCH_HORROR; HORROR appears only in pit/nest kinds."
+  },
+  {
+    "category": "Terrain",
+    "sourceFile": "lib/edit/TerrainDefinitions.jsonc",
+    "entriesPath": "terrains[]",
+    "isNested": false,
+    "pageIntroJa": "**地形定義 (Terrain)** は、ダンジョン・広域マップ・街を構成するすべてのマス目の種類を定義します。床・壁・鉱脈・扉・階段・トラップ・水/溶岩/毒沼などの液体、店舗・施設の入口、パターン、クエストの出入口といった全 190 種類の地形が含まれます。各地形は表示シンボル（文字・色・点灯状態）と、視界・射線の通し方、移動・飛行・水泳の可否、破壊・掘削・解除の対象になるか、といった多数の**特性フラグ**を持ちます。`interactions`（体当たり・解除・破壊などの行動後に変化する先の地形）や、トラップ種別・店舗/施設種別・扉/坑道の頑丈さ（power）などの付随情報も定義されます。",
+    "pageIntroEn": "**Terrain definitions** describe every kind of grid that makes up the dungeon, wilderness, and towns. All 190 features are listed here: floors, walls, mineral veins, doors, staircases, traps, liquids (water, lava, poison/acid/cold puddles), shop and building entrances, the Pattern, and quest entrances/exits. Each terrain carries a display **symbol** (character, color, lit state) plus a set of **characteristic flags** that govern line-of-sight, projection, whether you can walk/fly/swim over it, and whether it can be bashed, tunneled, disarmed, or disintegrated. Supporting data includes `interactions` (what a grid turns into after actions such as bashing, disarming, or being destroyed) and details like trap type, shop/building type, and the toughness (power) of doors and veins.",
+    "columns": [
+      {
+        "field": "id",
+        "ja": "ID",
+        "en": "ID",
+        "render": "plain",
+        "note": ""
+      },
+      {
+        "field": "@symbol",
+        "ja": "記号",
+        "en": "Sym",
+        "render": "symbol",
+        "note": "Render symbol.character in the color named by symbol.color (map via color legend). Dim/gray it when symbol.lit is false."
+      },
+      {
+        "field": "name",
+        "ja": "名称",
+        "en": "Name",
+        "render": "localized",
+        "note": ""
+      },
+      {
+        "field": "key",
+        "ja": "キー",
+        "en": "Key",
+        "render": "plain",
+        "note": ""
+      },
+      {
+        "field": "symbol.color",
+        "ja": "色",
+        "en": "Color",
+        "render": "custom",
+        "note": "Localize via the 'color' enum legend; may show as a small swatch."
+      },
+      {
+        "field": "symbol.lit",
+        "ja": "点灯",
+        "en": "Lit",
+        "render": "custom",
+        "note": "Boolean; render as a checkmark/○ when true, blank/— when false."
+      },
+      {
+        "field": "map_priority",
+        "ja": "表示優先",
+        "en": "Map Pri.",
+        "render": "plain",
+        "note": "Higher value wins when overlapping features share a grid on the reduced map."
+      },
+      {
+        "field": "mimic",
+        "ja": "擬態先",
+        "en": "Mimic",
+        "render": "plain",
+        "note": "Terrain key this grid is displayed as (e.g. a hidden trap shows as FLOOR); blank when null."
+      },
+      {
+        "field": "@flags",
+        "ja": "特性フラグ",
+        "en": "Flags",
+        "render": "joinArray",
+        "note": "Join the flags[] tokens; localize each via the 'terrainFlag' enum legend. This is the widest column."
+      },
+      {
+        "field": "@special",
+        "ja": "種別/威力",
+        "en": "Type / Power",
+        "render": "custom",
+        "note": "Computed roll-up of the sparse optional objects. Show whichever are present: trap.type (localize via 'trapType') with trap.power; store.type (via 'storeType'); building.type; pattern.type (via 'patternType'); convert.type (via 'convertType'); door.power; tunnel.power. Format e.g. 'trap: dart (pow 5)' or 'vein pow 20' or 'store: General'. Blank for ordinary floors/walls."
+      },
+      {
+        "field": "@interactions",
+        "ja": "行動後の変化",
+        "en": "Interactions",
+        "render": "custom",
+        "note": "Render the interactions{} object as 'ACTION → target' pairs (localize the action key via the 'interactionKey' legend), one per line. DROP_GOLD holds a dice string (e.g. 1d1); *FLOOR* is the wildcard destroyed-floor target. Blank when {}."
+      }
+    ],
+    "pagination": {
+      "strategy": "single",
+      "detail": "One page; 190 rows is comfortable. Optionally group visually by id ranges (0-72 dungeon grids/traps/veins, 73-113 town shops & buildings, 114+ wilderness/pattern/quest) but no true pagination needed."
+    },
+    "enumLegends": [
+      {
+        "name": "color",
+        "titleJa": "表示色",
+        "titleEn": "Display Colors",
+        "sourceHint": "src/term/gameterm.cpp color_list map (name -> TERM_* constant)",
+        "values": [
+          {
+            "token": "White",
+            "ja": "白",
+            "en": "White"
+          },
+          {
+            "token": "Light Brown",
+            "ja": "明るい茶",
+            "en": "Light Brown"
+          },
+          {
+            "token": "Light Blue",
+            "ja": "明るい青",
+            "en": "Light Blue"
+          },
+          {
+            "token": "Orange",
+            "ja": "オレンジ",
+            "en": "Orange"
+          },
+          {
+            "token": "Red",
+            "ja": "赤",
+            "en": "Red"
+          },
+          {
+            "token": "Green",
+            "ja": "緑",
+            "en": "Green"
+          },
+          {
+            "token": "Gray",
+            "ja": "灰色",
+            "en": "Gray (Slate)"
+          },
+          {
+            "token": "Violet",
+            "ja": "紫",
+            "en": "Violet"
+          },
+          {
+            "token": "Brown",
+            "ja": "茶",
+            "en": "Brown (Umber)"
+          },
+          {
+            "token": "Blue",
+            "ja": "青",
+            "en": "Blue"
+          },
+          {
+            "token": "Yellow",
+            "ja": "黄",
+            "en": "Yellow"
+          },
+          {
+            "token": "Light Green",
+            "ja": "明るい緑",
+            "en": "Light Green"
+          },
+          {
+            "token": "Dark Gray",
+            "ja": "暗い灰色",
+            "en": "Dark Gray"
+          },
+          {
+            "token": "Light Red",
+            "ja": "明るい赤",
+            "en": "Light Red"
+          },
+          {
+            "token": "Light Gray",
+            "ja": "明るい灰色",
+            "en": "Light Gray"
+          },
+          {
+            "token": "Black",
+            "ja": "黒",
+            "en": "Black"
+          }
+        ]
+      },
+      {
+        "name": "terrainFlag",
+        "titleJa": "地形特性フラグ",
+        "titleEn": "Terrain Characteristic Flags",
+        "sourceHint": "src/system/enums/terrain/terrain-characteristics.h (enum TerrainCharacteristics; ja from doc comments)",
+        "values": [
+          {
+            "token": "LOS",
+            "ja": "視界が通る",
+            "en": "Line of sight passes"
+          },
+          {
+            "token": "PROJECTION",
+            "ja": "飛び道具が通過できる",
+            "en": "Projectiles pass through"
+          },
+          {
+            "token": "MOVE",
+            "ja": "移動可能",
+            "en": "Can be walked on"
+          },
+          {
+            "token": "PLACE",
+            "ja": "モンスター配置可",
+            "en": "Monsters may be placed"
+          },
+          {
+            "token": "DROP",
+            "ja": "アイテムを落とせる",
+            "en": "Items may be dropped"
+          },
+          {
+            "token": "SECRET",
+            "ja": "隠し扉/罠が潜む",
+            "en": "May hide a secret door/trap"
+          },
+          {
+            "token": "NOTICE",
+            "ja": "走行時に足を止める対象",
+            "en": "Interesting; stops running"
+          },
+          {
+            "token": "REMEMBER",
+            "ja": "常に記憶される",
+            "en": "Always remembered"
+          },
+          {
+            "token": "OPEN",
+            "ja": "開けるコマンド対象",
+            "en": "Can be opened"
+          },
+          {
+            "token": "CLOSE",
+            "ja": "閉じるコマンド対象",
+            "en": "Can be closed"
+          },
+          {
+            "token": "BASH",
+            "ja": "体当たり対象",
+            "en": "Can be bashed"
+          },
+          {
+            "token": "SPIKE",
+            "ja": "くさびを打てる",
+            "en": "Can be spiked"
+          },
+          {
+            "token": "DISARM",
+            "ja": "解除コマンド対象",
+            "en": "Can be disarmed"
+          },
+          {
+            "token": "STORE",
+            "ja": "店舗の入口",
+            "en": "Shop entrance"
+          },
+          {
+            "token": "HAS_ITEM",
+            "ja": "アイテムを含む",
+            "en": "Contains an item"
+          },
+          {
+            "token": "TRAP",
+            "ja": "トラップがある",
+            "en": "Has a trap"
+          },
+          {
+            "token": "HIT_TRAP",
+            "ja": "踏むと罠が発動",
+            "en": "Triggers a trap when entered"
+          },
+          {
+            "token": "STAIRS",
+            "ja": "階段がある",
+            "en": "Has stairs"
+          },
+          {
+            "token": "UP_STAIRS",
+            "ja": "上りに通じる",
+            "en": "Leads upward"
+          },
+          {
+            "token": "DOWN_STAIRS",
+            "ja": "下りに通じる",
+            "en": "Leads downward"
+          },
+          {
+            "token": "SHAFT",
+            "ja": "坑道(2階層移動)",
+            "en": "Shaft (descends two levels)"
+          },
+          {
+            "token": "RUNE_PROTECTION",
+            "ja": "守りのルーン",
+            "en": "Rune of protection"
+          },
+          {
+            "token": "RUNE_EXPLOSION",
+            "ja": "爆発のルーン",
+            "en": "Explosive rune"
+          },
+          {
+            "token": "AVOID_RUN",
+            "ja": "自動移動で迂回",
+            "en": "Avoided when auto-running"
+          },
+          {
+            "token": "FLOOR",
+            "ja": "床である",
+            "en": "Is a floor"
+          },
+          {
+            "token": "WALL",
+            "ja": "壁である",
+            "en": "Is a wall"
+          },
+          {
+            "token": "PERMANENT",
+            "ja": "破壊不能の永久地形",
+            "en": "Indestructible / permanent"
+          },
+          {
+            "token": "GLOW",
+            "ja": "常に光っている",
+            "en": "Always glowing"
+          },
+          {
+            "token": "WATER",
+            "ja": "水がある",
+            "en": "Has water"
+          },
+          {
+            "token": "LAVA",
+            "ja": "溶岩がある",
+            "en": "Has lava"
+          },
+          {
+            "token": "SHALLOW",
+            "ja": "浅い",
+            "en": "Shallow"
+          },
+          {
+            "token": "DEEP",
+            "ja": "深い",
+            "en": "Deep"
+          },
+          {
+            "token": "POISON_PUDDLE",
+            "ja": "毒溜まりがある",
+            "en": "Poison puddle"
+          },
+          {
+            "token": "COLD_PUDDLE",
+            "ja": "冷気溜まりがある",
+            "en": "Cold puddle"
+          },
+          {
+            "token": "ACID_PUDDLE",
+            "ja": "酸溜まりがある",
+            "en": "Acid puddle"
+          },
+          {
+            "token": "ELEC_PUDDLE",
+            "ja": "帯電している",
+            "en": "Electrified puddle"
+          },
+          {
+            "token": "STONE",
+            "ja": "岩石溶解の対象",
+            "en": "Subject to stone-to-mud"
+          },
+          {
+            "token": "CAN_FLY",
+            "ja": "飛行で通過可",
+            "en": "Can be flown over"
+          },
+          {
+            "token": "CAN_SWIM",
+            "ja": "泳いで通過可",
+            "en": "Can be swum"
+          },
+          {
+            "token": "CAN_PASS",
+            "ja": "通過可能",
+            "en": "Can pass through"
+          },
+          {
+            "token": "CAN_DIG",
+            "ja": "掘削コマンド対象",
+            "en": "Can be dug"
+          },
+          {
+            "token": "CAN_DISINTEGRATE",
+            "ja": "分解属性の対象",
+            "en": "Can be disintegrated"
+          },
+          {
+            "token": "TREE",
+            "ja": "木が生えている",
+            "en": "Has a tree"
+          },
+          {
+            "token": "PLANT",
+            "ja": "植物が生えている",
+            "en": "Has a plant"
+          },
+          {
+            "token": "MOUNTAIN",
+            "ja": "山地形(広域)",
+            "en": "Mountain (wilderness)"
+          },
+          {
+            "token": "SPECIAL",
+            "ja": "特別な地形",
+            "en": "Special quest/dungeon grid"
+          },
+          {
+            "token": "QUEST",
+            "ja": "クエスト関連",
+            "en": "Quest-related"
+          },
+          {
+            "token": "QUEST_ENTER",
+            "ja": "クエストの入口",
+            "en": "Quest entrance"
+          },
+          {
+            "token": "QUEST_EXIT",
+            "ja": "クエストの出口",
+            "en": "Quest exit"
+          },
+          {
+            "token": "BLDG",
+            "ja": "施設の入口",
+            "en": "Building entrance"
+          },
+          {
+            "token": "PATTERN",
+            "ja": "パターンがある",
+            "en": "Is part of the Pattern"
+          },
+          {
+            "token": "TOWN",
+            "ja": "街がある(広域)",
+            "en": "Town (wilderness)"
+          },
+          {
+            "token": "ENTRANCE",
+            "ja": "ダンジョン入口(広域)",
+            "en": "Dungeon entrance (wilderness)"
+          },
+          {
+            "token": "MIRROR",
+            "ja": "鏡が張られている",
+            "en": "Has a mage's mirror"
+          },
+          {
+            "token": "TELEPORTABLE",
+            "ja": "テレポート先になれる",
+            "en": "Valid teleport destination"
+          },
+          {
+            "token": "GLASS",
+            "ja": "ガラス製",
+            "en": "Made of glass"
+          }
+        ]
+      },
+      {
+        "name": "trapType",
+        "titleJa": "トラップ種別",
+        "titleEn": "Trap Types",
+        "sourceHint": "schema enum + terrain name fields; translated",
+        "values": [
+          {
+            "token": "TRAPDOOR",
+            "ja": "落とし戸",
+            "en": "Trap door"
+          },
+          {
+            "token": "PIT",
+            "ja": "落とし穴",
+            "en": "Pit"
+          },
+          {
+            "token": "SPIKED_PIT",
+            "ja": "スパイクの落とし穴",
+            "en": "Spiked pit"
+          },
+          {
+            "token": "POISON_PIT",
+            "ja": "毒針の落とし穴",
+            "en": "Poison pit"
+          },
+          {
+            "token": "TY_CURSE",
+            "ja": "テレポート・レベルの呪い(TYの呪い)",
+            "en": "Ty curse"
+          },
+          {
+            "token": "TELEPORT",
+            "ja": "テレポート",
+            "en": "Teleport"
+          },
+          {
+            "token": "FIRE",
+            "ja": "火炎",
+            "en": "Fire"
+          },
+          {
+            "token": "ACID",
+            "ja": "酸",
+            "en": "Acid"
+          },
+          {
+            "token": "SLOW",
+            "ja": "減速(ダーツ)",
+            "en": "Slow (dart)"
+          },
+          {
+            "token": "LOSE_STR",
+            "ja": "腕力減少(ダーツ)",
+            "en": "Lose STR (dart)"
+          },
+          {
+            "token": "LOSE_DEX",
+            "ja": "器用さ減少(ダーツ)",
+            "en": "Lose DEX (dart)"
+          },
+          {
+            "token": "LOSE_CON",
+            "ja": "耐久力減少(ダーツ)",
+            "en": "Lose CON (dart)"
+          },
+          {
+            "token": "BLIND",
+            "ja": "盲目ガス",
+            "en": "Blind (gas)"
+          },
+          {
+            "token": "CONFUSE",
+            "ja": "混乱ガス",
+            "en": "Confuse (gas)"
+          },
+          {
+            "token": "POISON",
+            "ja": "毒ガス",
+            "en": "Poison (gas)"
+          },
+          {
+            "token": "SLEEP",
+            "ja": "睡眠ガス",
+            "en": "Sleep (gas)"
+          },
+          {
+            "token": "TRAPS",
+            "ja": "トラップ召喚",
+            "en": "Summon traps"
+          },
+          {
+            "token": "ALARM",
+            "ja": "警報",
+            "en": "Alarm"
+          },
+          {
+            "token": "OPEN",
+            "ja": "開放(周囲の壁破壊)",
+            "en": "Open (wall-breaker)"
+          },
+          {
+            "token": "ARMAGEDDON",
+            "ja": "ハルマゲドン召喚",
+            "en": "Armageddon summon"
+          },
+          {
+            "token": "PIRANHA",
+            "ja": "ピラニア(水路化)",
+            "en": "Piranha"
+          }
+        ]
+      },
+      {
+        "name": "storeType",
+        "titleJa": "店舗種別",
+        "titleEn": "Shop Types",
+        "sourceHint": "schema enum + terrain name fields (ja from in-game names)",
+        "values": [
+          {
+            "token": "GENERAL",
+            "ja": "雑貨屋",
+            "en": "General Store"
+          },
+          {
+            "token": "ARMOURY",
+            "ja": "防具屋",
+            "en": "Armoury"
+          },
+          {
+            "token": "WEAPON",
+            "ja": "武器専門店",
+            "en": "Weaponsmith"
+          },
+          {
+            "token": "TEMPLE",
+            "ja": "寺院",
+            "en": "Temple"
+          },
+          {
+            "token": "ALCHEMIST",
+            "ja": "錬金術の店",
+            "en": "Alchemist"
+          },
+          {
+            "token": "MAGIC",
+            "ja": "魔法の店",
+            "en": "Magic Shop"
+          },
+          {
+            "token": "BLACK",
+            "ja": "ブラックマーケット",
+            "en": "Black Market"
+          },
+          {
+            "token": "HOME",
+            "ja": "我が家",
+            "en": "Home"
+          },
+          {
+            "token": "BOOK",
+            "ja": "書店",
+            "en": "Bookstore"
+          },
+          {
+            "token": "MUSEUM",
+            "ja": "博物館",
+            "en": "Museum"
+          }
+        ]
+      },
+      {
+        "name": "patternType",
+        "titleJa": "パターン種別",
+        "titleEn": "Pattern Grid Types",
+        "sourceHint": "schema enum; translated",
+        "values": [
+          {
+            "token": "START",
+            "ja": "パターンの開始",
+            "en": "Pattern start"
+          },
+          {
+            "token": "TILE_1",
+            "ja": "パターン第1区画",
+            "en": "Pattern tile 1"
+          },
+          {
+            "token": "TILE_2",
+            "ja": "パターン第2区画",
+            "en": "Pattern tile 2"
+          },
+          {
+            "token": "TILE_3",
+            "ja": "パターン第3区画",
+            "en": "Pattern tile 3"
+          },
+          {
+            "token": "TILE_4",
+            "ja": "パターン第4区画",
+            "en": "Pattern tile 4"
+          },
+          {
+            "token": "END",
+            "ja": "パターンの終点",
+            "en": "Pattern end"
+          },
+          {
+            "token": "OLD",
+            "ja": "古いパターン",
+            "en": "Old pattern"
+          },
+          {
+            "token": "TELEPORT",
+            "ja": "パターン・テレポート",
+            "en": "Pattern teleport"
+          },
+          {
+            "token": "WRECKED",
+            "ja": "壊れたパターン",
+            "en": "Wrecked pattern"
+          }
+        ]
+      },
+      {
+        "name": "convertType",
+        "titleJa": "生成時の変換種別",
+        "titleEn": "Generation Convert Types",
+        "sourceHint": "schema enum; translated (dungeon-generation grid roles)",
+        "values": [
+          {
+            "token": "FLOOR",
+            "ja": "床に変換",
+            "en": "To floor"
+          },
+          {
+            "token": "WALL",
+            "ja": "壁に変換",
+            "en": "To wall"
+          },
+          {
+            "token": "INNER",
+            "ja": "内壁に変換",
+            "en": "To inner wall"
+          },
+          {
+            "token": "OUTER",
+            "ja": "外壁に変換",
+            "en": "To outer wall"
+          },
+          {
+            "token": "SOLID",
+            "ja": "固い壁に変換",
+            "en": "To solid wall"
+          },
+          {
+            "token": "STREAM",
+            "ja": "鉱脈/流れに変換",
+            "en": "To stream/vein"
+          }
+        ]
+      },
+      {
+        "name": "interactionKey",
+        "titleJa": "行動キー(変化条件)",
+        "titleEn": "Interaction Keys",
+        "sourceHint": "schema interactions properties + src/system/enums/terrain/terrain-characteristics.h; translated",
+        "values": [
+          {
+            "token": "BASH",
+            "ja": "体当たり後",
+            "en": "After bashing"
+          },
+          {
+            "token": "CLOSE",
+            "ja": "閉じた後",
+            "en": "After closing"
+          },
+          {
+            "token": "OPEN",
+            "ja": "開けた後",
+            "en": "After opening"
+          },
+          {
+            "token": "DISARM",
+            "ja": "解除後",
+            "en": "After disarming"
+          },
+          {
+            "token": "SPIKE",
+            "ja": "くさびを打った後",
+            "en": "After spiking"
+          },
+          {
+            "token": "DESTROYED",
+            "ja": "破壊された後",
+            "en": "When destroyed"
+          },
+          {
+            "token": "HIT_TRAP",
+            "ja": "罠発動後",
+            "en": "After trap triggers"
+          },
+          {
+            "token": "SECRET",
+            "ja": "隠し状態(擬態元)",
+            "en": "Secret (hidden form)"
+          },
+          {
+            "token": "ENSECRET",
+            "ja": "隠された時",
+            "en": "When re-hidden"
+          },
+          {
+            "token": "UNPERM",
+            "ja": "永久解除時",
+            "en": "When made non-permanent"
+          },
+          {
+            "token": "SHAFT",
+            "ja": "坑道化時",
+            "en": "As a shaft"
+          },
+          {
+            "token": "DROP_GOLD",
+            "ja": "落とす財宝(ダイス)",
+            "en": "Gold dropped (dice)"
+          },
+          {
+            "token": "MAY_HAVE_GOLD",
+            "ja": "財宝を含む可能性",
+            "en": "May contain gold"
+          }
+        ]
+      }
+    ],
+    "notes": "Flat (non-nested) category: iterate terrains[] to leaf rows; no grouping headers required. Required fields per schema: id, key, name{ja,en}, symbol{character,color,lit}, flags. All other objects (mimic, map_priority, trap, door, tunnel, pattern, store, building, convert, generation, interactions) are optional/nullable and sparsely populated — most ordinary floors/walls only carry name+symbol+flags.\n\nColumn dot-paths verified against schema property names: id, key, name (localized ja/en), symbol.character, symbol.color, symbol.lit, mimic, map_priority. The @-prefixed columns are computed:\n- @symbol: combine symbol.character + symbol.color (+ dim if !symbol.lit).\n- @flags: join flags[] and localize each token via the 'terrainFlag' legend (labels come straight from the enum doc-comments in src/system/enums/terrain/terrain-characteristics.h, so they are authoritative, not guesses).\n- @special: roll-up of the mutually-rare optional objects trap{type,power}, store.type, building.type, pattern.type, convert{type,stream_index}, door.power, tunnel.power. Keep it one column to avoid a table full of empty columns (each optional object appears on only a handful of the 190 rows).\n- @interactions: render the interactions{} map as ACTION→targetKey pairs. Targets are terrain KEY strings (e.g. \"CLOSED_DOOR\", \"*FLOOR*\" wildcard). DROP_GOLD's value is a dice string (regex ^\\\\d+d\\\\d+$), not a terrain key — handle it specially.\n\nThe 'generation.changes[]' array (random terrain mutation on level gen, e.g. treasure veins) is rare (only ~2 entries) and is intentionally omitted from the table to keep it compact; mention in a footnote if desired. building.type values are BUILDING_00..31 opaque indices with no display string in the data — leave the token as-is or map to the terrain's own name.\n\nData facts confirmed by inspection: 190 entries, ids 0-based contiguous. Colors actually used (16 of the 16 defined): White(56), Light Brown(31), Light Blue(24), Orange(11), Red(9), Green(9), Gray(8), Violet(7), Brown(6), Blue(6), Yellow(5), Light Green(5), Dark Gray(5), Light Red(4), Light Gray(4). All 'color' tokens map cleanly via src/term/gameterm.cpp color_list. Note 'Gray'=TERM_SLATE and 'Brown'=TERM_UMBER (the base umber), while 'Light Brown'=TERM_L_UMBER and 'Dark Gray'=TERM_L_DARK — reflected in the color legend en labels."
+  },
+  {
+    "category": "Spell",
+    "sourceFile": "lib/edit/SpellDefinitions.jsonc",
+    "entriesPath": "realms[] -> books[] -> spells[]",
+    "isNested": true,
+    "pageIntroJa": "このデータは、ヘンガバンド（変愚蛮怒）で魔法職が唱えられる全ての呪文（技）の名前と効果説明を定義します。呪文は13の「領域」(realm) に分かれ、各領域は4冊の「呪文書」(book) を持ち、各呪文書には最大8つの呪文が収録されています（全13領域 × 4冊 × 最大8呪文 = 416呪文）。各呪文は識別番号 `spell_id`（呪文書内での0〜31の位置）、読み込み用の `spell_tag`、そして日本語・英語の呪文名と効果説明を持ちます。実際の消費MP・失敗率・最低レベルなどの数値は職業や領域ごとにプログラム側で決まるため、このファイルには含まれません。ここにあるのは呪文の「名前」と「何をするか」のテキストのみです。「歌」(MUSIC)、「武芸」(HISSATSU)、「呪術」(HEX) の3領域はメイジ系の呪文ではなく、それぞれ吟遊詩人の歌・剣術の技・呪いの詠唱ですが、データ構造は完全に共通です。",
+    "pageIntroEn": "This data defines the name and effect description of every spell (or technique) that a spellcasting class can cast in Hengband. Spells are organized into 13 \"realms,\" each realm holds 4 \"spellbooks,\" and each book contains up to 8 spells (13 realms × 4 books × up to 8 spells = 416 spells total). Each spell carries an identifier `spell_id` (its 0–31 slot within the book), a load-time `spell_tag`, and Japanese/English name and effect description. The actual mana cost, fail rate, and minimum level are decided in code per class and realm, so they do not appear in this file — only the spell's name and a plain-text summary of what it does. Three realms — MUSIC (bard songs), HISSATSU (Kendo sword techniques), and HEX (curse chants) — are not mage-style spells, but they share exactly the same data structure.",
+    "columns": [
+      {
+        "field": "@book",
+        "ja": "呪文書",
+        "en": "Book",
+        "render": "custom",
+        "note": "Parent key: the book's name{ja,en}. In a per-realm table this is a grouping header (books listed in file order 0-3); if flattened into one table, render as a leading localized column joining the book name ja/en."
+      },
+      {
+        "field": "spell_id",
+        "ja": "番号",
+        "en": "ID",
+        "render": "plain",
+        "note": ""
+      },
+      {
+        "field": "name.ja",
+        "ja": "呪文名",
+        "en": "Spell (JA)",
+        "render": "plain",
+        "note": ""
+      },
+      {
+        "field": "name.en",
+        "ja": "Spell",
+        "en": "Spell (EN)",
+        "render": "plain",
+        "note": ""
+      },
+      {
+        "field": "description.ja",
+        "ja": "効果 (日本語)",
+        "en": "Description (JA)",
+        "render": "plain",
+        "note": ""
+      },
+      {
+        "field": "description.en",
+        "ja": "効果 (English)",
+        "en": "Description (EN)",
+        "render": "plain",
+        "note": ""
+      },
+      {
+        "field": "spell_tag",
+        "ja": "タグ",
+        "en": "Tag",
+        "render": "plain",
+        "note": "Internal load-time identifier; optional/low-priority column, useful for cross-referencing source code."
+      }
+    ],
+    "pagination": {
+      "strategy": "byGroup",
+      "detail": "One page (or one table section) per realm — 13 realms. Within each realm page, render 4 sub-tables, one per book, using the book name{ja,en} as the sub-heading (or a 'book' grouping column if a single flat table per realm is preferred). Each realm has ~32 spells, so a per-realm page is compact. Realm order follows the file / schema enum: LIFE, SORCERY, NATURE, CHAOS, DEATH, TRUMP, ARCANE, CRAFT, DEMON, CRUSADE, MUSIC, HISSATSU, HEX. Use the bilingual realm labels from the realmName legend as page titles."
+    },
+    "enumLegends": [
+      {
+        "name": "realmName",
+        "titleJa": "魔法領域",
+        "titleEn": "Magic Realm",
+        "sourceHint": "src/wizard/spoiler-table.cpp (ItemKindType *_BOOK display labels); realm enum tokens from schema/SpellDefinitions.schema.json",
+        "values": [
+          {
+            "token": "LIFE",
+            "ja": "生命",
+            "en": "Life"
+          },
+          {
+            "token": "SORCERY",
+            "ja": "仙術",
+            "en": "Sorcery"
+          },
+          {
+            "token": "NATURE",
+            "ja": "自然",
+            "en": "Nature"
+          },
+          {
+            "token": "CHAOS",
+            "ja": "カオス",
+            "en": "Chaos"
+          },
+          {
+            "token": "DEATH",
+            "ja": "暗黒",
+            "en": "Death"
+          },
+          {
+            "token": "TRUMP",
+            "ja": "トランプ",
+            "en": "Trump"
+          },
+          {
+            "token": "ARCANE",
+            "ja": "秘術",
+            "en": "Arcane"
+          },
+          {
+            "token": "CRAFT",
+            "ja": "匠",
+            "en": "Craft"
+          },
+          {
+            "token": "DEMON",
+            "ja": "悪魔",
+            "en": "Daemon"
+          },
+          {
+            "token": "CRUSADE",
+            "ja": "破邪",
+            "en": "Crusade"
+          },
+          {
+            "token": "MUSIC",
+            "ja": "歌",
+            "en": "Music"
+          },
+          {
+            "token": "HISSATSU",
+            "ja": "武芸",
+            "en": "Kendo (Hissatsu)"
+          },
+          {
+            "token": "HEX",
+            "ja": "呪術",
+            "en": "Hex"
+          }
+        ]
+      }
+    ],
+    "notes": "NESTING: The file is 3 levels deep — realms[] (13 entries) -> books[] (4 per realm, 52 total) -> spells[] (up to 8 per book, 416 leaf rows total). The generator must iterate realms, then books, then spells to reach leaf rows. Leaf rows are what the reference table renders.\n\nGROUPING HEADERS (parent keys, NOT leaf columns):\n- realms[].name : an enum token (LIFE/SORCERY/.../HEX). Use it as the PAGE title / top-level group. It is a bare string enum in the data, NOT a {ja,en} object — map it to bilingual labels via the `realmName` legend (source: src/wizard/spoiler-table.cpp). Do not try to read name.ja/name.en on a realm; realm name has no localized object.\n- books[].name : a {ja,en} object (e.g. {ja:\"[一般祈祷]\", en:\"[Book of Common Prayer]\"}). Use it as the sub-group heading within a realm, or as the leading @book column if you flatten a realm's 4 books into one table. The bracket characters [] are part of the actual data strings — keep them.\n\nLEAF FIELDS (exactly these, uniform everywhere — verified via key census: keys present are realms, name, books, spells, spell_id, spell_tag, name{ja,en}, description{ja,en}, version):\n- spell_id : integer 0-31 (slot index within the book).\n- spell_tag : string (internal identifier, e.g. \"Cure_Light_Wounds\", \"Tobi-Izuna\"). Low priority; include only if the wiki wants source cross-refs.\n- name : {ja, en} — the spell's display name.\n- description : {ja, en} — a one-line effect summary.\n\nNO ENUM/TOKEN LEAF COLUMNS EXIST. This category has NO colors, blow methods, blow effects, monster/terrain flags, item types, or activations at the leaf level — the only enum in the whole schema is the realm name (13 values), handled as a grouping header above. So there are no @symbol/@blows/@flags computed columns to build, and no C++ recall/description tokens to translate for leaf rows. The description fields are already free-text bilingual prose straight from the data. Do NOT invent numeric columns (mana/level/fail) — they are NOT in this file (they live in class/realm code elsewhere).\n\nCOLUMN CHOICE: The @book column is only needed if you flatten all 4 books of a realm into a single table; if you instead give each book its own sub-table with the book name as a heading, drop @book. spell_id is worth keeping because it reflects the in-game book ordering/slot. The two description columns are the payload — keep both languages.\n\nDATA QUIRKS: file is JSONC (// line comments and trailing commas after every object/array — strip before JSON.parse). version is 1.0 (number). Structure is rigidly uniform: every realm has exactly 4 books; most books have 8 spells (a few may have fewer). 416 leaf spells confirmed by counting spell_id occurrences."
+  },
+  {
+    "category": "ClassMagic",
+    "sourceFile": "lib/edit/ClassMagicDefinitions.jsonc",
+    "entriesPath": "classes[] -> realms[] -> spells_info[]",
+    "isNested": true,
+    "pageIntroJa": "このデータは各**職業(クラス)**の魔法能力を定義します。上位レベルでは、職業ごとに呪文書のタイプ(`spell_type`)、詠唱に使う能力値(`magic_status`)、籠手によるMPペナルティの有無、失敗率下限5%の有無、呪文の訓練可否、最初に呪文を使えるレベル、装備重量によるMP減少が始まる閾値を持ちます。下位レベルでは、その職業が扱える各**領域(realm)**ごとに、個々の呪文の習得可能レベル・消費MP・難易度(失敗率計算に使用)・初回詠唱成功時の経験値レートが並びます。戦士系など魔法を持たない職業は `spell_type` が `NONE` で `realms` が空です。習得可能な領域・呪文の実際のラインナップは職業選択時に決まる各領域の組み合わせに依存します。",
+    "pageIntroEn": "This data defines the **magic capabilities of each player class**. At the class level, every class carries its spell-book type (`spell_type`), the ability score used for casting (`magic_status`), whether gloves impose an MP penalty, whether the spell fail rate is capped at a 5% floor, whether spells are trainable, the level at which the class can first cast, and the equipment-weight threshold above which MP is reduced. At the leaf level, each **realm** the class can use lists its individual spells with the level at which each becomes learnable, its mana cost, its difficulty (used in fail-rate calculation), and the experience rate awarded on the first successful cast. Non-casting classes (most warrior types) have `spell_type` = `NONE` and an empty `realms` array. The exact realms and spells available depend on the realm combination chosen at character creation.",
+    "columns": [
+      {
+        "field": "name",
+        "ja": "職業",
+        "en": "Class",
+        "render": "custom",
+        "note": "Grouping header key from the parent classes[] entry. Render via @class-name token: map the class enum to its localized label (see classLabel legend). This is a PARENT grouping key, not a field on the leaf spell row."
+      },
+      {
+        "field": "realms.name",
+        "ja": "領域",
+        "en": "Realm",
+        "render": "custom",
+        "note": "Grouping header key from the parent realms[] entry. Map the realm enum to its localized label (see realmLabel legend). PARENT grouping key, not on the leaf row."
+      },
+      {
+        "field": "spell_tag",
+        "ja": "呪文タグ",
+        "en": "Spell",
+        "render": "plain",
+        "note": "Leaf field. Internal spell identifier, e.g. Cure_Light_Wounds. Underscores read as spaces when displayed."
+      },
+      {
+        "field": "learn_level",
+        "ja": "習得Lv",
+        "en": "Learn Lv",
+        "render": "plain",
+        "note": "Leaf field: character level at which the spell becomes learnable/castable (0-99)."
+      },
+      {
+        "field": "mana_cost",
+        "ja": "消費MP",
+        "en": "Mana",
+        "render": "plain",
+        "note": "Leaf field: MP cost to cast (0-999)."
+      },
+      {
+        "field": "difficulty",
+        "ja": "難易度",
+        "en": "Difficulty",
+        "render": "plain",
+        "note": "Leaf field: base difficulty feeding the fail-rate formula (0-999); higher = harder."
+      },
+      {
+        "field": "first_cast_exp_rate",
+        "ja": "初回EXP率",
+        "en": "1st-Cast EXP",
+        "render": "plain",
+        "note": "Leaf field: experience-rate multiplier granted on the first successful cast (0-999)."
+      }
+    ],
+    "pagination": {
+      "strategy": "byGroup",
+      "detail": "Group leaf spell rows by class (classes[].name), then by realm (realms[].name) as a sub-header within each class. There are 29 classes; ~16 are casters with 1-10 realms each, and ~2784 total leaf spell rows. Render one section per class (with class-level attribute summary from the overview table), and a labeled sub-table per realm. Precede everything with a single class-overview table listing the class-level attributes (spell_type, magic_status, has_glove_mp_penalty, has_magic_fail_rate_cap, is_spell_trainable, first_spell_level, armour_weight_limit) for all 29 classes. Non-casting classes (empty realms) appear only in the overview table."
+    },
+    "enumLegends": [
+      {
+        "name": "classLabel",
+        "titleJa": "職業名",
+        "titleEn": "Class name",
+        "sourceHint": "src/player-info/class-info.cpp (class_info map, LocalizedString labels)",
+        "values": [
+          {
+            "token": "WARRIOR",
+            "ja": "戦士",
+            "en": "Warrior"
+          },
+          {
+            "token": "MAGE",
+            "ja": "メイジ",
+            "en": "Mage"
+          },
+          {
+            "token": "PRIEST",
+            "ja": "プリースト",
+            "en": "Priest"
+          },
+          {
+            "token": "ROGUE",
+            "ja": "盗賊",
+            "en": "Rogue"
+          },
+          {
+            "token": "RANGER",
+            "ja": "レンジャー",
+            "en": "Ranger"
+          },
+          {
+            "token": "PALADIN",
+            "ja": "パラディン",
+            "en": "Paladin"
+          },
+          {
+            "token": "WARRIOR_MAGE",
+            "ja": "魔法戦士",
+            "en": "Warrior-Mage"
+          },
+          {
+            "token": "CHAOS_WARRIOR",
+            "ja": "混沌の戦士",
+            "en": "Chaos-Warrior"
+          },
+          {
+            "token": "MONK",
+            "ja": "修行僧",
+            "en": "Monk"
+          },
+          {
+            "token": "MINDCRAFTER",
+            "ja": "超能力者",
+            "en": "Mindcrafter"
+          },
+          {
+            "token": "HIGH_MAGE",
+            "ja": "ハイ=メイジ",
+            "en": "High-Mage"
+          },
+          {
+            "token": "TOURIST",
+            "ja": "観光客",
+            "en": "Tourist"
+          },
+          {
+            "token": "IMITATOR",
+            "ja": "ものまね師",
+            "en": "Imitator"
+          },
+          {
+            "token": "BEASTMASTER",
+            "ja": "魔獣使い",
+            "en": "BeastMaster"
+          },
+          {
+            "token": "SORCERER",
+            "ja": "スペルマスター",
+            "en": "Sorcerer"
+          },
+          {
+            "token": "ARCHER",
+            "ja": "アーチャー",
+            "en": "Archer"
+          },
+          {
+            "token": "MAGIC_EATER",
+            "ja": "魔道具術師",
+            "en": "Magic-Eater"
+          },
+          {
+            "token": "BARD",
+            "ja": "吟遊詩人",
+            "en": "Bard"
+          },
+          {
+            "token": "RED_MAGE",
+            "ja": "赤魔道師",
+            "en": "Red-Mage"
+          },
+          {
+            "token": "SAMURAI",
+            "ja": "剣術家",
+            "en": "Samurai"
+          },
+          {
+            "token": "FORCETRAINER",
+            "ja": "練気術師",
+            "en": "ForceTrainer"
+          },
+          {
+            "token": "BLUE_MAGE",
+            "ja": "青魔道師",
+            "en": "Blue-Mage"
+          },
+          {
+            "token": "CAVALRY",
+            "ja": "騎兵",
+            "en": "Cavalry"
+          },
+          {
+            "token": "BERSERKER",
+            "ja": "狂戦士",
+            "en": "Berserker"
+          },
+          {
+            "token": "SMITH",
+            "ja": "鍛冶師",
+            "en": "Weaponsmith"
+          },
+          {
+            "token": "MIRROR_MASTER",
+            "ja": "鏡使い",
+            "en": "Mirror-Master"
+          },
+          {
+            "token": "NINJA",
+            "ja": "忍者",
+            "en": "Ninja"
+          },
+          {
+            "token": "SNIPER",
+            "ja": "スナイパー",
+            "en": "Sniper"
+          },
+          {
+            "token": "ELEMENTALIST",
+            "ja": "元素使い",
+            "en": "Elementalist"
+          }
+        ]
+      },
+      {
+        "name": "realmLabel",
+        "titleJa": "魔法領域",
+        "titleEn": "Magic realm",
+        "sourceHint": "src/player/player-realm.cpp (realm_names map, LocalizedString labels)",
+        "values": [
+          {
+            "token": "LIFE",
+            "ja": "生命",
+            "en": "Life"
+          },
+          {
+            "token": "SORCERY",
+            "ja": "仙術",
+            "en": "Sorcery"
+          },
+          {
+            "token": "NATURE",
+            "ja": "自然",
+            "en": "Nature"
+          },
+          {
+            "token": "CHAOS",
+            "ja": "カオス",
+            "en": "Chaos"
+          },
+          {
+            "token": "DEATH",
+            "ja": "暗黒",
+            "en": "Death"
+          },
+          {
+            "token": "TRUMP",
+            "ja": "トランプ",
+            "en": "Trump"
+          },
+          {
+            "token": "ARCANE",
+            "ja": "秘術",
+            "en": "Arcane"
+          },
+          {
+            "token": "CRAFT",
+            "ja": "匠",
+            "en": "Craft"
+          },
+          {
+            "token": "DEMON",
+            "ja": "悪魔",
+            "en": "Daemon"
+          },
+          {
+            "token": "CRUSADE",
+            "ja": "破邪",
+            "en": "Crusade"
+          }
+        ]
+      },
+      {
+        "name": "spellType",
+        "titleJa": "呪文タイプ",
+        "titleEn": "Spell-book type",
+        "sourceHint": "src/player/player-realm.cpp realm_names for LIFE/SORCERY/MUSIC/HISSATSU labels; NONE = no magic",
+        "values": [
+          {
+            "token": "LIFE",
+            "ja": "生命",
+            "en": "Life"
+          },
+          {
+            "token": "SORCERY",
+            "ja": "仙術",
+            "en": "Sorcery"
+          },
+          {
+            "token": "MUSIC",
+            "ja": "歌",
+            "en": "Music"
+          },
+          {
+            "token": "HISSATSU",
+            "ja": "武芸(剣術)",
+            "en": "Kendo"
+          },
+          {
+            "token": "NONE",
+            "ja": "魔法なし",
+            "en": "None"
+          }
+        ]
+      },
+      {
+        "name": "magicStatus",
+        "titleJa": "詠唱能力値",
+        "titleEn": "Casting ability score",
+        "sourceHint": "translated (standard Angband/Hengband stat abbreviations)",
+        "values": [
+          {
+            "token": "STR",
+            "ja": "腕力",
+            "en": "Strength"
+          },
+          {
+            "token": "INT",
+            "ja": "知能",
+            "en": "Intelligence"
+          },
+          {
+            "token": "WIS",
+            "ja": "賢さ",
+            "en": "Wisdom"
+          },
+          {
+            "token": "DEX",
+            "ja": "器用さ",
+            "en": "Dexterity"
+          },
+          {
+            "token": "CON",
+            "ja": "耐久力",
+            "en": "Constitution"
+          },
+          {
+            "token": "CHR",
+            "ja": "魅力",
+            "en": "Charisma"
+          }
+        ]
+      },
+      {
+        "name": "boolAttr",
+        "titleJa": "真偽属性",
+        "titleEn": "Boolean attributes",
+        "sourceHint": "schema property descriptions (has_glove_mp_penalty, has_magic_fail_rate_cap, is_spell_trainable)",
+        "values": [
+          {
+            "token": "has_glove_mp_penalty",
+            "ja": "籠手装着でMP減少",
+            "en": "Gloves reduce MP"
+          },
+          {
+            "token": "has_magic_fail_rate_cap",
+            "ja": "失敗率下限5%",
+            "en": "5% fail-rate floor"
+          },
+          {
+            "token": "is_spell_trainable",
+            "ja": "呪文訓練可能",
+            "en": "Spells trainable"
+          },
+          {
+            "token": "true",
+            "ja": "はい",
+            "en": "Yes"
+          },
+          {
+            "token": "false",
+            "ja": "いいえ",
+            "en": "No"
+          }
+        ]
+      }
+    ],
+    "notes": "NESTING (three levels): root has `version` (number) and `classes[]`. Each `classes[]` entry is a PLAYER CLASS with class-level scalar attributes: name (enum, 29 values), spell_type (LIFE/SORCERY/MUSIC/HISSATSU/NONE), magic_status (STR/INT/WIS/DEX/CON/CHR), has_glove_mp_penalty (bool), has_magic_fail_rate_cap (bool), is_spell_trainable (bool), first_spell_level (int 0-99; 99 = effectively never casts), armour_weight_limit (int 0-999), and realms[]. Each realms[] entry has name (realm enum, 10 values) and spells_info[]. The LEAF rows are spells_info[] items with exactly 5 fields: spell_tag (string), learn_level (int 0-99), mana_cost (int 0-999), difficulty (int 0-999), first_cast_exp_rate (int 0-999). All 5 leaf fields are required and always populated; there are no optional/sparse fields anywhere in this schema (additionalProperties:false throughout).\n\nGENERATOR GUIDANCE: The two parent keys become grouping headers on the leaf table: classes[].name -> top-level section header (use classLabel legend for the bilingual label), realms[].name -> sub-section header within each class (use realmLabel legend). The leaf columns are spell_tag, learn_level, mana_cost, difficulty, first_cast_exp_rate.\n\nTWO TABLES RECOMMENDED: (1) a CLASS OVERVIEW table keyed by classes[].name showing the 7 class-level attributes (spell_type, magic_status, has_glove_mp_penalty, has_magic_fail_rate_cap, is_spell_trainable, first_spell_level, armour_weight_limit) for all 29 classes — this is the only place non-casting classes appear; (2) the PER-CLASS-REALM SPELL tables (the leaf rows) described by the columns array. The columns array I returned is for the leaf spell tables; the first two columns (name, realm) are the PARENT grouping keys and should render as section headers rather than repeated cells if the generator supports grouping.\n\nDATA STATS: 29 classes; ~16 are casters (non-empty realms). Realm counts per class vary (PALADIN=2, CHAOS_WARRIOR=2, SORCERER has all 9 non-Life-only combos, MAGE=9, etc.). ~2784 total leaf spell rows. Classes with empty realms (spell_type NONE, or MUSIC/HISSATSU which are handled by separate systems): WARRIOR, MINDCRAFTER, ARCHER, MAGIC_EATER, BARD(MUSIC), IMITATOR, SAMURAI(HISSATSU), BLUE_MAGE, CAVALRY, BERSERKER, SMITH, MIRROR_MASTER, NINJA, SNIPER, ELEMENTALIST — these have realms:[] and thus contribute no leaf rows. Note BARD spell_type=MUSIC and SAMURAI spell_type=HISSATSU still have empty realms[] here because their abilities are defined elsewhere, not in this file.\n\nENUM SOURCES: class labels are verified from src/player-info/class-info.cpp class_info map; realm labels from src/player/player-realm.cpp realm_names map. spell_type LIFE/SORCERY reuse realm labels; MUSIC/HISSATSU labels also from realm_names (MUSIC='歌'/Music, HISSATSU='武芸'/Kendo). magic_status stat abbreviations are translated (standard stat names). boolAttr descriptions come from the schema property descriptions.\n\nThe spell_tag values are internal identifiers referencing localized spell descriptions defined elsewhere (info-reader / spell tables); this file does not contain spell display names — display spell_tag with underscores replaced by spaces as a reasonable label."
+  }
+]
