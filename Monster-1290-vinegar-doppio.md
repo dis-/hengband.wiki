@@ -1,0 +1,39 @@
+# 『ヴィネガー・ドッピオ』 / Vinegar Doppio
+
+🟣 `` p `` · ID 1290 · [モンスター索引 / Index](Monsters) · [Lv50-69 一覧](Monsters-Lv50-69)
+
+| 項目 / Field | 値 / Value |
+| --- | --- |
+| 階層 / Level | 65 |
+| 希少度 / Rarity | 5 |
+| 速度 / Speed | 130 (+20) |
+| 体力 / HP | 10d100 |
+| AC / AC | 100 |
+| 経験値 / Exp | 5555 |
+| 性別 / Sex | 男性/Male |
+| 感知範囲 / Vision | 20 |
+| 警戒度 / Alertness | 10 |
+
+## 打撃 / Blows
+
+- 殴る/Hit · 痛恨の一撃/Super Hurt — 10d10
+
+## フラグ / Flags
+
+ユニーク/Unique, 最大体力固定/Force Max HP, 賢い/Smart, SPEAK_ALL, 扉を開ける/Open Door, FRIENDLY
+
+## 発動能力 / Abilities （使用確率 1/8）
+
+無敵化/Invulnerability
+
+## 解説 / Flavor
+
+> 臆病で鈍臭いがさっぱりした性格の少年。よく「電話」をしている。
+
+> He is a timid, dull and refreshing boy.  He often makes "phone calls".
+
+---
+
+> 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
+> This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
+> 生成 / Generated: 2026-07-03 22:49 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

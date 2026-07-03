@@ -11,8 +11,12 @@ so re-running after a data change refreshes every page.
 
 ## 生成されるページ / Generated pages
 
-`Home.md`, `_Sidebar.md`, `Monsters*.md`（階層帯別＋ユニーク＋索引）, `Items.md`,
-`Artifacts.md`, `Dungeons.md`, `Terrain.md`, `Spells.md`, `Class-Magic.md`
+`Home.md`, `_Sidebar.md`, `Items.md`, `Artifacts.md`, `Dungeons.md`, `Terrain.md`, `Spells.md`, `Class-Magic.md`
+
+モンスターは情報量が多いため2層構成です：
+Monsters use a two-tier structure because of their data volume:
+- **一覧 / Lists**: `Monsters.md`（索引/index）, `Monsters-Lv*.md`（階層帯別/by level band）, `Monsters-Uniques.md` — 主要ステータスのみ、名前から詳細へリンク / key stats only, name links to detail
+- **詳細 / Detail**: `Monster-<id>-<slug>.md` — 1体につき1ページ（全打撃・全フラグ・発動能力・進化・護衛・ドロップ・解説）/ one page per monster with full data (1407 pages)
 
 > ⚠️ これらのページは自動生成物です。**直接編集しないでください**（再生成で上書きされます）。
 > 表の内容を変えたい場合は本体の `lib/edit/*.jsonc` を、体裁を変えたい場合はこのスクリプトを編集してください。

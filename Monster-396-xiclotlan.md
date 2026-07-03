@@ -1,0 +1,36 @@
+# ザイクロトル族 / Xiclotlan
+
+⚫ `` # `` · ID 396 · [モンスター索引 / Index](Monsters) · [Lv20-29 一覧](Monsters-Lv20-29)
+
+| 項目 / Field | 値 / Value |
+| --- | --- |
+| 階層 / Level | 25 |
+| 希少度 / Rarity | 2 |
+| 速度 / Speed | 110 (+0) |
+| 体力 / HP | 25d25 |
+| AC / AC | 60 |
+| 経験値 / Exp | 60 |
+| 感知範囲 / Vision | 15 |
+| 警戒度 / Alertness | 10 |
+
+## 打撃 / Blows
+
+- 押し潰す/Crush — 6d4
+- 押し潰す/Crush — 6d4
+- 噛む/Bite — 3d2
+
+## フラグ / Flags
+
+RAND_25, EMPTY_MIND, 扉を打ち破る/Bash Door, 最大体力固定/Force Max HP, 毒免疫/Immune Poison, 電撃免疫/Immune Elec, 騎乗可能/Rideable
+
+## 解説 / Flavor
+
+> 「... 金属のような灰色をした木... ５メートルばかりの高さで、枝は非常に太い円筒形をしていた... その円筒の下端がさらに６つの平たい円盤になって伸びている... 幹だと思っていたものの天辺からは、ノッペラボーの卵みたいなものが現われ、私の方へ屈みこんできた。その頂点には、ぽっかりと大きな穴が口を開けている」(Ｊ・ラムゼイ・キャンベル、山中清子訳「妖虫」『真ク・リトル・リトル神話大系９』、国書刊行会、pp.146-147)
+
+> "...a metallically grey tree... about sixteen feet high with very thick cylindrical branches... cylinders further divided into six flat circular extensions... and from the top of what I had taken for a trunk rose a featureless oval... an orifice gaping at the top."
+
+---
+
+> 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
+> This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
+> 生成 / Generated: 2026-07-03 22:49 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

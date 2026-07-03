@@ -1,0 +1,40 @@
+# エルドラク / Eldrak
+
+🔴 `` T `` · ID 620 · [モンスター索引 / Index](Monsters) · [Lv30-39 一覧](Monsters-Lv30-39)
+
+| 項目 / Field | 値 / Value |
+| --- | --- |
+| 階層 / Level | 39 |
+| 希少度 / Rarity | 3 |
+| 速度 / Speed | 110 (+0) |
+| 体力 / HP | 75d10 |
+| AC / AC | 80 |
+| 経験値 / Exp | 800 |
+| 感知範囲 / Vision | 20 |
+| 警戒度 / Alertness | 50 |
+
+## 打撃 / Blows
+
+- 殴る/Hit — 3d4
+- 殴る/Hit — 3d4
+- 殴る/Hit — 3d4
+
+## フラグ / Flags
+
+最大体力固定/Force Max HP, DROP_60, アイテムを拾う/Take Item, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, WILD_SHORE, WILD_WOOD, 急速回復/Regenerate, 邪悪/Evil, トロル/Troll, 毒免疫/Immune Poison, 混乱しない/No Confuse, 眠らない/No Sleep, DROP_CORPSE
+
+## 進化 / Evolution
+
+3000 exp → [エティン / Ettin](Monster-621-ettin)
+
+## 解説 / Flavor
+
+> 何人の人間が束になってもかなわないほどの屈強なトロルだ。
+
+> A massive troll, larger and stronger than many men together.
+
+---
+
+> 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
+> This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
+> 生成 / Generated: 2026-07-03 22:49 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

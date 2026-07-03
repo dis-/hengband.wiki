@@ -1,0 +1,41 @@
+# 遅鈍ハウンド / Inertia hound
+
+⚪ `` Z `` · ID 542 · [モンスター索引 / Index](Monsters) · [Lv30-39 一覧](Monsters-Lv30-39)
+
+| 項目 / Field | 値 / Value |
+| --- | --- |
+| 階層 / Level | 35 |
+| 希少度 / Rarity | 2 |
+| 速度 / Speed | 110 (+0) |
+| 体力 / HP | 35d10 |
+| AC / AC | 30 |
+| 経験値 / Exp | 500 |
+| 感知範囲 / Vision | 30 |
+| 警戒度 / Alertness | 0 |
+
+## 打撃 / Blows
+
+- 噛む/Bite — 2d12
+- 噛む/Bite — 2d12
+- 噛む/Bite — 2d12
+- ひっかく/Claw — 3d3
+
+## フラグ / Flags
+
+群れで出現/Appears in Groups, 扉を打ち破る/Bash Door, 自然界の動物/Animal, RES_INER, 混乱しない/No Confuse, 眠らない/No Sleep
+
+## 発動能力 / Abilities （使用確率 1/5）
+
+BR_INER
+
+## 解説 / Flavor
+
+> 奇怪なことだが、この犬は全然動いていないように見えるにも関わらず、何故か恐ろしい勢いで近づいてくるのだ。それを見ているだけで疲労してくる。
+
+> Bizarrely, this hound seems to be hardly moving at all, yet it approaches you with deadly menace.  It makes you tired just looking at it.
+
+---
+
+> 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
+> This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
+> 生成 / Generated: 2026-07-03 22:49 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

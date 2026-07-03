@@ -1,0 +1,46 @@
+# バルログの長『ゴスモグ』 / Gothmog, the High Captain of Balrogs
+
+🔴 `` U `` · ID 856 · [モンスター索引 / Index](Monsters) · [Lv70-99 一覧](Monsters-Lv70-99)
+
+| 項目 / Field | 値 / Value |
+| --- | --- |
+| 階層 / Level | 95 |
+| 希少度 / Rarity | 1 |
+| 速度 / Speed | 130 (+20) |
+| 体力 / HP | 120d100 |
+| AC / AC | 140 |
+| 経験値 / Exp | 86000 |
+| 性別 / Sex | 男性/Male |
+| 感知範囲 / Vision | 100 |
+| 警戒度 / Alertness | 0 |
+
+## 打撃 / Blows
+
+- 殴る/Hit · 火炎/Fire — 30d12
+- 殴る/Hit · 痛恨の一撃/Super Hurt — 30d10
+- 殴る/Hit · 火炎/Fire — 30d12
+- 殴る/Hit · 痛恨の一撃/Super Hurt — 30d10
+
+## フラグ / Flags
+
+ユニーク/Unique, SPEAK_ALL, 飛行/Can Fly, 最大体力固定/Force Max HP, 護衛を伴う/Has Escort, ESCORTS, 壁破壊/Kill Wall, AURA_FIRE, 生きていない/Nonliving, ONLY_ITEM, DROP_2D2, DROP_3D2, DROP_4D2, DROP_GREAT, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, 強力/Powerful, MOVE_BODY, 邪悪/Evil, デーモン/Demon, 火炎免疫/Immune Fire, 電撃免疫/Immune Elec, 毒免疫/Immune Poison, RES_DARK, 恐怖しない/No Fear, 混乱しない/No Confuse, 眠らない/No Sleep, 朦朧しない/No Stun
+
+## 発動能力 / Abilities （使用確率 1/3）
+
+火炎のブレス/Breathe Fire, 地獄のブレス/Breathe Nether, 同族召喚/Summon Kin, デーモン召喚/Summon Demon
+
+## 固定アーティファクト / Fixed artifact drops
+
+- バルログの長ゴスモグの / of Gothmog — 50%
+
+## 解説 / Flavor
+
+> ゴスモグはモルゴスの私的守衛隊バルログの隊長だ。彼は門の番人であるエクセリオンを倒した功績があり、戦いに一度も負けたことがない。彼は炎のムチと凄まじい火炎のブレスで彼の主をウンゴリアントの怒りから守ったのだ。
+
+> Gothmog is the Chief Balrog in Morgoth's personal guard.  He is renowned for slaying Ecthelion the Warder of the Gates and he has never been defeated in combat.  With his whip of flame and awesome fiery breath he saved his master from Ungoliant's rage.
+
+---
+
+> 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
+> This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
+> 生成 / Generated: 2026-07-03 22:49 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

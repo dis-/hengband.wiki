@@ -1,0 +1,35 @@
+# 怪奇苔男 / Swamp thing
+
+🟢 `` H `` · ID 302 · [モンスター索引 / Index](Monsters) · [Lv10-19 一覧](Monsters-Lv10-19)
+
+| 項目 / Field | 値 / Value |
+| --- | --- |
+| 階層 / Level | 17 |
+| 希少度 / Rarity | 2 |
+| 速度 / Speed | 110 (+0) |
+| 体力 / HP | 10d20 |
+| AC / AC | 60 |
+| 経験値 / Exp | 80 |
+| 感知範囲 / Vision | 20 |
+| 警戒度 / Alertness | 30 |
+
+## 打撃 / Blows
+
+- ひっかく/Claw · 恐怖/Terrify — 2d5
+- ひっかく/Claw · 恐怖/Terrify — 5d2
+
+## フラグ / Flags
+
+泳ぐ/Can Swim, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, WILD_SWAMP
+
+## 解説 / Flavor
+
+> 昔は人間だったが、今は苔のように緑だ。事故にあって火ダルマになり沼に飛び込んだ科学者が、苔や藻と融合して生まれた。
+
+> A creature that was once human, but is now as green as moss.
+
+---
+
+> 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
+> This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
+> 生成 / Generated: 2026-07-03 22:49 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

@@ -1,0 +1,39 @@
+# 小汚いスナガ / Snotling
+
+🟢 `` o `` · ID 87 · [モンスター索引 / Index](Monsters) · [Lv00-04 一覧](Monsters-Lv00-04)
+
+| 項目 / Field | 値 / Value |
+| --- | --- |
+| 階層 / Level | 4 |
+| 希少度 / Rarity | 1 |
+| 速度 / Speed | 110 (+0) |
+| 体力 / HP | 5d5 |
+| AC / AC | 32 |
+| 経験値 / Exp | 15 |
+| 性別 / Sex | 男性/Male |
+| 感知範囲 / Vision | 20 |
+| 警戒度 / Alertness | 30 |
+
+## 打撃 / Blows
+
+- 殴る/Hit — 1d9
+
+## フラグ / Flags
+
+群れで出現/Appears in Groups, DROP_60, RAND_50, DROP_SKELETON, DROP_CORPSE, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, WILD_WOOD, RES_DARK, 邪悪/Evil, オーク/Orc, HURT_LITE
+
+## 進化 / Evolution
+
+30 exp → [スナガ / Snaga](Monster-118-snaga)
+
+## 解説 / Flavor
+
+> それは小さなスナガのような、哀れな品種の生物だ。彼等はいつも荒々しく叫びながら走り回っている！
+
+> A pathetic breed of tiny snaga-like creatures. They are running wild and screaming all the time!
+
+---
+
+> 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
+> This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
+> 生成 / Generated: 2026-07-03 22:49 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

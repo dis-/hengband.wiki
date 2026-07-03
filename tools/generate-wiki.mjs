@@ -336,19 +336,122 @@ const navBack = "[← モンスター一覧 / Back to index](Monsters)";
 
 // ---------- category builders ----------
 
+// Monsters carry far too much data for one wide table row, so the LIST pages
+// show only key stats (with the name linking to a per-monster DETAIL page), and
+// every monster gets its own detail page with the full information.
+
+const MON_BY_ID = new Map(D.Monster.map((m) => [m.id, m]));
+const ART_BY_ID = new Map(D.Artifact.map((a) => [a.id, a]));
+const MON_BANDS = [[0, 4], [5, 9], [10, 19], [20, 29], [30, 39], [40, 49], [50, 69], [70, 99], [100, 9999]];
+
+const slugify = (s) =>
+  String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 64) || "x";
+const bandLabel = (lo, hi) =>
+  hi >= 9999 ? `Lv${lo}up` : `Lv${String(lo).padStart(2, "0")}-${String(hi).padStart(2, "0")}`;
+function bandOf(level) {
+  const lv = level ?? 0;
+  for (const [lo, hi] of MON_BANDS) if (lv >= lo && lv <= hi) return bandLabel(lo, hi);
+  return null;
+}
+const monTarget = (m) => `Monster-${m.id}-${slugify(m.name && m.name.en)}`;
+const monNameJaEn = (m) => `${esc(m.name && m.name.ja)} / ${esc(m.name && m.name.en)}`;
+const monLink = (m) => `[${monNameJaEn(m)}](${monTarget(m)})`;
+
+function monListTable(list) {
+  const headers = ["ID", "記号 / Sym", "名前 / Name", "階層 / Lv", "希少度 / Rar", "速度 / Spd", "体力 / HP", "AC", "経験値 / Exp"];
+  const rows = list.map((m) => [
+    esc(m.id),
+    symbolCell(m),
+    `[${esc(m.name && m.name.ja)}](${monTarget(m)})<br>${esc(m.name && m.name.en)}`,
+    esc(m.level),
+    esc(m.rarity),
+    esc(String(110 + (m.speed || 0))),
+    esc(m.hit_point),
+    esc(m.armor_class),
+    esc(m.exp),
+  ]);
+  return mdTable(headers, rows);
+}
+
+function monDetail(m, L) {
+  const band = bandOf(m.level);
+  const nav =
+    `${symbolCell(m)} · ID ${m.id} · [モンスター索引 / Index](Monsters)` +
+    (band ? ` · [${band} 一覧](Monsters-${band})` : "");
+  const stat = [];
+  const add = (ja, en, v) => {
+    if (v !== "" && v != null) stat.push([`${ja} / ${en}`, v]);
+  };
+  add("階層", "Level", m.level);
+  add("希少度", "Rarity", m.rarity);
+  add("速度", "Speed", `${110 + (m.speed || 0)} (${sgn(m.speed || 0)})`);
+  add("体力", "HP", m.hit_point);
+  add("AC", "AC", m.armor_class);
+  add("経験値", "Exp", m.exp);
+  add("性別", "Sex", m.sex ? bothOf(L, "sex", m.sex) : "");
+  add("感知範囲", "Vision", m.vision);
+  add("警戒度", "Alertness", m.alertness);
+  if (m.start_hp_percentage != null) add("初期体力", "Start HP %", `${m.start_hp_percentage}%`);
+  if (m.odds_correction_ratio != null) add("闘技場オッズ補正", "Arena odds", m.odds_correction_ratio);
+
+  let body = `# ${monNameJaEn(m)}\n\n${nav}\n\n`;
+  body += mdTable(["項目 / Field", "値 / Value"], stat.map((r) => [esc(r[0]), esc(r[1])])) + "\n";
+
+  if (Array.isArray(m.blows) && m.blows.length) {
+    body += `\n## 打撃 / Blows\n\n`;
+    for (const b of m.blows) {
+      let s = bothOf(L, "blowMethod", b.method);
+      if (b.effect && b.effect !== "HURT" && b.effect !== "FLAVOR") s += ` · ${bothOf(L, "blowEffect", b.effect)}`;
+      if (b.damage_dice) s += ` — ${b.damage_dice}`;
+      body += `- ${esc(s)}\n`;
+    }
+  }
+  if (Array.isArray(m.flags) && m.flags.length) {
+    body += `\n## フラグ / Flags\n\n` + esc(m.flags.map((t) => bothOf(L, "monsterFlag", t)).join(", ")) + "\n";
+  }
+  const sk = m.skill;
+  if (sk && Array.isArray(sk.list) && sk.list.length) {
+    const p = sk.probability ? `（使用確率 ${String(sk.probability).replace("_IN_", "/")}）` : "";
+    body += `\n## 発動能力 / Abilities ${p}\n\n` + esc(sk.list.map((t) => bothOf(L, "ability", t)).join(", ")) + "\n";
+    if (sk.shoot) body += `\n射撃ダメージ / Shoot: ${esc(sk.shoot)}\n`;
+  }
+  if (m.evolve && m.evolve.to != null) {
+    const tgt = MON_BY_ID.get(m.evolve.to);
+    body += `\n## 進化 / Evolution\n\n${m.evolve.need_exp} exp → ${tgt ? monLink(tgt) : `#${m.evolve.to}`}\n`;
+  }
+  if (Array.isArray(m.escorts) && m.escorts.length) {
+    body += `\n## 護衛 / Escorts\n\n`;
+    for (const es of m.escorts) {
+      const tgt = MON_BY_ID.get(es.escorts_id);
+      body += `- ${tgt ? monLink(tgt) : `#${es.escorts_id}`} ×${esc(es.escort_num)}\n`;
+    }
+  }
+  if (Array.isArray(m.artifacts) && m.artifacts.length) {
+    body += `\n## 固定アーティファクト / Fixed artifact drops\n\n`;
+    for (const ad of m.artifacts) {
+      const art = ART_BY_ID.get(ad.drop_artifact_id);
+      const an = art ? `${esc(art.name && art.name.ja)} / ${esc(art.name && art.name.en)}` : `#${ad.drop_artifact_id}`;
+      body += `- ${an} — ${esc(ad.drop_probability)}%\n`;
+    }
+  }
+  if (m.flavor && (m.flavor.ja || m.flavor.en)) {
+    body += `\n## 解説 / Flavor\n\n`;
+    if (m.flavor.ja) body += `> ${esc(m.flavor.ja)}\n\n`;
+    if (m.flavor.en) body += `> ${esc(m.flavor.en)}\n`;
+  }
+  return body + footer("Monster");
+}
+
 function buildMonster() {
-  const L = legends("Monster");
-  const cols = colsFor("Monster");
   const all = D.Monster.filter((m) => m.id !== 0);
-  const bands = [[0, 4], [5, 9], [10, 19], [20, 29], [30, 39], [40, 49], [50, 69], [70, 99], [100, 9999]];
   const files = [];
   const links = [];
-  for (const [lo, hi] of bands) {
+  for (const [lo, hi] of MON_BANDS) {
     const list = all
       .filter((m) => (m.level ?? 0) >= lo && (m.level ?? 0) <= hi)
       .sort((a, b) => (a.level - b.level) || (a.id - b.id));
     if (!list.length) continue;
-    const label = hi >= 9999 ? `Lv${lo}up` : `Lv${String(lo).padStart(2, "0")}-${String(hi).padStart(2, "0")}`;
+    const label = bandLabel(lo, hi);
     const hiTxt = hi >= 9999 ? "∞" : hi;
     files.push({
       file: `Monsters-${label}.md`,
@@ -356,12 +459,11 @@ function buildMonster() {
         pageHead(
           `モンスター (${label})`,
           `Monsters (${label})`,
-          `出現階層 ${lo}〜${hiTxt} のモンスター（${list.length} 種）。`,
-          `Monsters native to dungeon level ${lo}–${hiTxt} (${list.length} entries).`
+          `出現階層 ${lo}〜${hiTxt} のモンスター（${list.length} 種）。名前をクリックすると個別の詳細ページが開きます。`,
+          `Monsters native to dungeon level ${lo}–${hiTxt} (${list.length}). Click a name for its detail page.`
         ) +
         `\n${navBack}\n\n` +
-        renderTable("Monster", cols, list, L) +
-        legendBlocks("Monster") +
+        monListTable(list) +
         footer("Monster"),
     });
     links.push({ label, count: list.length });
@@ -375,12 +477,11 @@ function buildMonster() {
       pageHead(
         "ユニークモンスター",
         "Unique Monsters",
-        `ゲーム内に1体のみ存在する固有モンスター（${uniques.length} 体）。`,
-        `One-of-a-kind boss monsters (${uniques.length}).`
+        `ゲーム内に1体のみ存在する固有モンスター（${uniques.length} 体）。名前をクリックで詳細ページ。`,
+        `One-of-a-kind boss monsters (${uniques.length}). Click a name for its detail page.`
       ) +
       `\n${navBack}\n\n` +
-      renderTable("Monster", cols, uniques, L) +
-      legendBlocks("Monster") +
+      monListTable(uniques) +
       footer("Monster"),
   });
   const idxRows = links.map((b) => `| [${b.label}](Monsters-${b.label}) | ${b.count} |`).join("\n");
@@ -388,11 +489,18 @@ function buildMonster() {
     file: "Monsters.md",
     content:
       pageHead("モンスター一覧", "Monster List", SPEC.Monster.pageIntroJa, SPEC.Monster.pageIntroEn) +
-      `\n全 ${all.length} 種。出現階層帯ごとに分割しています。 / ${all.length} entries, split by native-depth band.\n\n` +
+      `\n全 ${all.length} 種。一覧表は主要ステータスのみを表示します。各モンスター名から個別の詳細ページ（全打撃・全フラグ・発動能力・進化・護衛・ドロップ・解説）へリンクします。\n` +
+      `${all.length} entries. The list tables show key stats only — click a monster's name for its full detail page.\n\n` +
       `| 階層帯 / Level band | 種数 / Count |\n| --- | --- |\n${idxRows}\n| [ユニーク / Uniques](Monsters-Uniques) | ${uniques.length} |\n` +
+      legendBlocks("Monster") +
       footer("Monster"),
   });
   return files;
+}
+
+function buildMonsterDetails() {
+  const L = legends("Monster");
+  return D.Monster.filter((m) => m.id !== 0).map((m) => ({ file: `${monTarget(m)}.md`, content: monDetail(m, L) }));
 }
 
 function buildBaseitem() {
@@ -578,6 +686,7 @@ function buildSidebar() {
 
 const outputs = [
   ...buildMonster(),
+  ...buildMonsterDetails(),
   ...buildBaseitem(),
   ...buildFlatSingle("Artifact", "Artifacts.md", "アーティファクト一覧", "Artifact List"),
   ...buildFlatSingle("Dungeon", "Dungeons.md", "ダンジョン一覧", "Dungeon List"),

@@ -1,0 +1,39 @@
+# タイム・エレメンタル / Time elemental
+
+🟢 `` E `` · ID 579 · [モンスター索引 / Index](Monsters) · [Lv30-39 一覧](Monsters-Lv30-39)
+
+| 項目 / Field | 値 / Value |
+| --- | --- |
+| 階層 / Level | 37 |
+| 希少度 / Rarity | 2 |
+| 速度 / Speed | 120 (+10) |
+| 体力 / HP | 35d10 |
+| AC / AC | 70 |
+| 経験値 / Exp | 1000 |
+| 感知範囲 / Vision | 90 |
+| 警戒度 / Alertness | 10 |
+
+## 打撃 / Blows
+
+- 触る/Touch · 時間逆転/Time — 3d4
+- 触る/Touch · 時間逆転/Time — 3d4
+
+## フラグ / Flags
+
+壁抜け/Pass Wall, 毒免疫/Immune Poison, 火炎免疫/Immune Fire, 電撃免疫/Immune Elec, RES_TIME, 生きていない/Nonliving, 飛行/Can Fly, 混乱しない/No Confuse, 眠らない/No Sleep, 邪悪/Evil, EMPTY_MIND, KILL_ITEM, RAND_50
+
+## 発動能力 / Abilities （使用確率 1/7）
+
+減速/Slow, BR_TIME
+
+## 解説 / Flavor
+
+> あなたはまだそれを見たことがない。
+
+> You have not seen it yet.
+
+---
+
+> 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
+> This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
+> 生成 / Generated: 2026-07-03 22:49 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
