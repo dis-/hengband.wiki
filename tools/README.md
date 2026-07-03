@@ -56,7 +56,7 @@ Edit it to extend labels (e.g. add more monster flags or blow effects).
 
 ## 注記 / Notes
 
-- 表示シンボルの色は、GitHubがinline styleを除去するため、近似の絵文字（🔴🟢🔵…）で表現しています。正確な色名は各ページの「凡例 / Legend」を参照。
-- Symbol colors are shown with approximate emoji circles (GitHub strips inline styles); exact color names are in each page's Legend.
+- 表示シンボルは「黒背景＋実TERM_COLORのグリフ」を描いた小さなSVGタイル（`images/glyph-<色>-<文字コード>.svg`）で、ゲーム内表示に合わせています。色は `src/term/gameterm.cpp` の `angband_color_table` の実RGB。GitHubはinline CSS/SVG/`data:`を除去するため、Wiki内のSVGファイルを `<img>`（`raw.githubusercontent.com/wiki/<owner>/<repo>/images/...`）で参照します。owner/repoはWikiのoriginリモートから自動取得（フォールバック `dis-/hengband`）。
+- Symbols are tiny SVG "terminal tiles" (`images/glyph-<color>-<codepoint>.svg`) drawing the glyph in its exact in-game TERM_COLOR on black, matching the game. Colors come from `angband_color_table` in `src/term/gameterm.cpp`. Because GitHub strips inline CSS/SVG/`data:` URIs, pages reference the committed SVGs via `<img>` at `raw.githubusercontent.com/wiki/<owner>/<repo>/images/...` (owner/repo derived from the wiki's origin remote; fallback `dis-/hengband`).
 - 一部の巨大なenum領域（モンスターフラグ約200種、アイテム発動約140種等）は、実データで頻出する部分集合のみ日英ラベルを用意しています。未対応トークンは生の識別子で表示されます。
 - Some large enum domains only have bilingual labels for the frequently-used subset; unmapped tokens render as their raw identifier.
