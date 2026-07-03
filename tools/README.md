@@ -48,6 +48,20 @@ After generating, `git add -A && git commit && git push` publishes to the wiki.
 | `generate-wiki.mjs` | メインの生成スクリプト / main generator |
 | `jsonc.mjs` | 依存ゼロのJSONCパーサ（コメント・末尾カンマ対応） / zero-dep JSONC parser |
 | `specs.json` | 各カテゴリの表設計・列・enum値の日英対応・解説文 / per-category table design, columns, bilingual enum legends, intros |
+| `monster-readings.json` | モンスター名の読み（id→ひらがな）。五十音索引 `Monsters-by-Name` の並べ替えに使用 / kana readings for the gojūon name index |
+| `build-readings.mjs` | 上記の読みを生成するスクリプト（kuromoji形態素解析）。**通常の生成では不要**、読みを更新したい時だけ実行 / regenerates the readings (needs kuromoji); not part of normal generation |
+
+### 読み（五十音索引）の更新 / Refreshing readings
+
+`Monsters-by-Name`（五十音順）は `monster-readings.json` の読みで並びます。名前データを大きく変えて読みを作り直したい時のみ、kuromoji を入れて再生成します（本体 `generate-wiki.mjs` は読みファイルを読むだけで、kuromoji は不要）。
+
+```sh
+npm i kuromoji                                   # このディレクトリで一度だけ / once
+node tools/build-readings.mjs --src=/path/to/hengband/lib/edit --out=tools/monster-readings.json
+```
+
+読みは形態素解析（IPADIC）で自動生成のため一部不正確なことがあります。稀な漢字は `build-readings.mjs` の `OVERRIDE_CHAR` に追記して補正できます。
+Readings are auto-generated (IPADIC) and may be imperfect; add rare kanji to `OVERRIDE_CHAR` in `build-readings.mjs`.
 
 `specs.json` はカテゴリごとの「列の並び」「enumトークンの日英ラベル」「ページ解説」を保持します。
 モンスターフラグや打撃属性などの日本語ラベルを増やしたいときはここを編集します。

@@ -10,7 +10,7 @@ Definition data for every monster race in Hengband. Each entry describes one kin
 ### 探す / Find a monster
 
 - 🔤 **[記号から探す / Browse by symbol](Monsters-by-Symbol)** — 表示記号ごとにモンスターを一覧 / group monsters by their on-screen symbol
-- 🔎 **[名前で検索 / Search by name](Monsters-by-Name)** — 全モンスター名の索引（Ctrl+F で日英どちらも検索可）/ full name index, searchable with Ctrl+F in either language
+- 🔎 **[名前で検索（五十音）/ Search by name](Monsters-by-Name)** — 日本語名の読みで五十音順に整列。Ctrl+F で日英どちらも検索可 / gojūon-ordered index, searchable with Ctrl+F in either language
 
 ### 階層帯別 / By level band
 
@@ -260,4 +260,4 @@ Definition data for every monster race in Hengband. Each entry describes one kin
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:16 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-03 23:28 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
