@@ -17,6 +17,7 @@ so re-running after a data change refreshes every page.
 Monsters use a two-tier structure because of their data volume:
 - **一覧 / Lists**: `Monsters.md`（索引/index）, `Monsters-Lv*.md`（階層帯別/by level band）, `Monsters-Uniques.md` — 主要ステータスのみ、名前から詳細へリンク / key stats only, name links to detail
 - **詳細 / Detail**: `Monster-<id>-<slug>.md` — 1体につき1ページ（全打撃・全フラグ・発動能力・進化・護衛・ドロップ・解説）/ one page per monster with full data (1407 pages)
+- **探索 / Discovery**: `Monsters-by-Symbol.md`（記号ピッカー）＋ `Monsters-Symbol-<codepoint>.md`（記号別一覧）、`Monsters-by-Name.md`（英名A–Z索引・ページ内アンカー付き、Ctrl+Fで日英検索）/ a symbol picker + per-symbol list pages, and a searchable A–Z name index. ページ内ジャンプは `<a name="…">` アンカー＋`[…](#…)` リンク（GitHubは `user-content-` 接頭辞を付けるがフラグメントで解決する）。
 
 > ⚠️ これらのページは自動生成物です。**直接編集しないでください**（再生成で上書きされます）。
 > 表の内容を変えたい場合は本体の `lib/edit/*.jsonc` を、体裁を変えたい場合はこのスクリプトを編集してください。
