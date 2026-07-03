@@ -114,14 +114,21 @@ const xmlText = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>
 const attrEsc = (s) =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/\|/g, "&#124;");
 
+// Tile display size (px). Large enough that dark colors (Dark Gray, Brown…) stay
+// legible on black, roughly filling a table cell. Tweak here to resize everywhere.
+const TILE_W = 32;
+const TILE_H = 46;
+const GLYPH_FS = 36;
+
 function svgFor(color, ch) {
   const hex = COLOR_HEX[color] || "#FFFFFF";
   const glyph = ch === " " ? "" : xmlText(ch);
+  const y = Math.round(TILE_H * 0.72);
   return (
-    `<svg xmlns="http://www.w3.org/2000/svg" width="10" height="16" viewBox="0 0 10 16">` +
-    `<rect width="10" height="16" fill="#000000"/>` +
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${TILE_W}" height="${TILE_H}" viewBox="0 0 ${TILE_W} ${TILE_H}">` +
+    `<rect width="${TILE_W}" height="${TILE_H}" fill="#000000"/>` +
     (glyph
-      ? `<text x="5" y="12.5" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="14" fill="${hex}" text-anchor="middle">${glyph}</text>`
+      ? `<text x="${TILE_W / 2}" y="${y}" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="${GLYPH_FS}" fill="${hex}" text-anchor="middle">${glyph}</text>`
       : "") +
     `</svg>\n`
   );
@@ -135,7 +142,7 @@ function symbolCell(e) {
   const name = svgName(color, ch);
   if (!SYM_ASSETS.has(name)) SYM_ASSETS.set(name, svgFor(color, ch));
   const a = attrEsc(ch);
-  return `<img src="${RAW_WIKI}images/${name}" width="10" height="16" alt="${a}" title="${a} · ${attrEsc(color)}">`;
+  return `<img src="${RAW_WIKI}images/${name}" width="${TILE_W}" height="${TILE_H}" alt="${a}" title="${a} · ${attrEsc(color)}">`;
 }
 
 const stripEn = (s) => (s || "").replace(/[&~]/g, "").replace(/\s+/g, " ").trim();

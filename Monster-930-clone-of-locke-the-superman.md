@@ -1,6 +1,6 @@
 # 超人ロックのクローン / Clone of Locke the Superman
 
-<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-112.svg" width="10" height="16" alt="p" title="p · Light Green"> · ID 930 · [モンスター索引 / Index](Monsters) · [Lv50-69 一覧](Monsters-Lv50-69)
+<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-112.svg" width="32" height="46" alt="p" title="p · Light Green"> · ID 930 · [モンスター索引 / Index](Monsters) · [Lv50-69 一覧](Monsters-Lv50-69)
 
 | 項目 / Field | 値 / Value |
 | --- | --- |
@@ -38,4 +38,4 @@ DROP_CORPSE, 最大体力固定/Force Max HP, ONLY_ITEM, DROP_2D2, DROP_GOOD, �
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-03 23:09 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

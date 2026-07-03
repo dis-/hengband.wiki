@@ -1,6 +1,6 @@
 # ピチャウ / Pichau
 
-<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-114.svg" width="10" height="16" alt="r" title="r · Yellow"> · ID 922 · [モンスター索引 / Index](Monsters) · [Lv10-19 一覧](Monsters-Lv10-19)
+<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-114.svg" width="32" height="46" alt="r" title="r · Yellow"> · ID 922 · [モンスター索引 / Index](Monsters) · [Lv10-19 一覧](Monsters-Lv10-19)
 
 | 項目 / Field | 値 / Value |
 | --- | --- |
@@ -40,4 +40,4 @@ DROP_CORPSE, ONLY_GOLD, DROP_2D2, 電撃免疫/Immune Elec, 自然界の動物/A
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-03 23:09 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
