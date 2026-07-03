@@ -12,1488 +12,1488 @@ All monsters ordered by the reading of their Japanese name (gojūon / kana order
 
 ## あ行（212）
 
-| 記号 / Sym | 名前 / Name | よみ / Reading | 英名 / Name (EN) | Lv |
-| --- | --- | --- | --- | --- |
-| `Z` | [アース・ハウンド](Monster-337-earth-hound) | あーす・はうんど | [Earth hound](Monster-337-earth-hound) | 20 |
-| `u` | [アーチ=ヴァイル](Monster-357-arch-vile) | あーち=ゔぁいる | [Arch-vile](Monster-357-arch-vile) | 21 |
-| `p` | [アーチプリースト](Monster-637-archpriest) | あーちぷりーすと | [Archpriest](Monster-637-archpriest) | 40 |
-| `L` | [アーチリッチ](Monster-776-archlich) | あーちりっち | [Archlich](Monster-776-archlich) | 64 |
-| `p` | [アーデンの森の主『ジュリアン』](Monster-794-julian-master-of-arden-forest) | あーでんのもりのあるじ『じゅりあん』 | [Julian, Master of Arden Forest](Monster-794-julian-master-of-arden-forest) | 69 |
-| `e` | [アイ・ホーン](Monster-1246-eye-phorn) | あい・ほーん | [Eye phorn](Monster-1246-eye-phorn) | 50 |
-| `L` | [アイアン・リッチ](Monster-1181-iron-lich) | あいあん・りっち | [Iron lich](Monster-1181-iron-lich) | 52 |
-| `k` | [アイス・コボルド](Monster-1112-ice-kobold) | あいす・こぼるど | [Ice kobold](Monster-1112-ice-kobold) | 12 |
-| `s` | [アイス・スケルトン](Monster-379-ice-skeleton) | あいす・すけるとん | [Ice skeleton](Monster-379-ice-skeleton) | 23 |
-| `D` | [アイス・ワイアーム](Monster-1194-great-ice-wyrm) | あいす・わいあーむ | [Great Ice Wyrm](Monster-1194-great-ice-wyrm) | 54 |
-| `e` | [アイの暴君『オマラックス』](Monster-805-omarax-the-eye-tyrant) | あいのぼうくん『おまらっくす』 | [Omarax the Eye Tyrant](Monster-805-omarax-the-eye-tyrant) | 73 |
-| `w` | [アイル・オブ・ディープ](Monster-1086-isle-of-the-deep) | あいる・おぶ・でぃーぷ | [Isle of the Deep](Monster-1086-isle-of-the-deep) | 62 |
-| `p` | [アヴァロンの主『コーウィン』](Monster-820-corwin-lord-of-avalon) | あゔぁろんのあるじ『こーうぃん』 | [Corwin, Lord of Avalon](Monster-820-corwin-lord-of-avalon) | 78 |
-| `H` | [アウルベア](Monster-188-owlbear) | あうるべあ | [Owlbear](Monster-188-owlbear) | 10 |
-| `w` | [青イモムシの大群](Monster-89-blue-worm-mass) | あおいもむしのたいぐん | [Blue worm mass](Monster-89-blue-worm-mass) | 4 |
-| `O` | [青鬼](Monster-1126-blue-ogre) | あおおに | [Blue ogre](Monster-1126-blue-ogre) | 36 |
-| `h` | [青き衣の『フンディン』](Monster-762-fundin-bluecloak) | あおきころもの『ふんでぃん』 | [Fundin Bluecloak](Monster-762-fundin-bluecloak) | 56 |
-| `j` | [青ぷよ](Monster-959-blue-puyo) | あおぷよ | [Blue puyo](Monster-959-blue-puyo) | 25 |
-| `i` | [青ベトベト](Monster-252-blue-icky-thing) | あおべとべと | [Blue icky thing](Monster-252-blue-icky-thing) | 14 |
-| `C` | [赤顎狼『カルハロス』](Monster-850-carcharoth-the-jaws-of-thirst) | あかあごおおかみ『かるはろす』 | [Carcharoth, the Jaws of Thirst](Monster-850-carcharoth-the-jaws-of-thirst) | 92 |
-| `w` | [赤イモムシの大群](Monster-105-red-worm-mass) | あかいもむしのたいぐん | [Red worm mass](Monster-105-red-worm-mass) | 5 |
-| `O` | [赤鬼](Monster-1125-red-ogre) | あかおに | [Red ogre](Monster-1125-red-ogre) | 36 |
-| `B` | [赤チォコヴォ](Monster-1274-red-chiokovo) | あかちぉこゔぉ | [Red Chiokovo](Monster-1274-red-chiokovo) | 43 |
-| `B` | [赤チォコヴォLv99](Monster-1354-lv-99-red-chiokovo) | あかちぉこゔぉLv99 | [Lv.99 Red Chiokovo](Monster-1354-lv-99-red-chiokovo) | 99 |
-| `p` | [暁の戦士](Monster-693-warrior-of-the-dawn) | あかつきのせんし | [Warrior of the Dawn](Monster-693-warrior-of-the-dawn) | 45 |
-| `j` | [赤ぷよ](Monster-958-red-puyo) | あかぷよ | [Red puyo](Monster-958-red-puyo) | 25 |
-| `C` | [悪意の具現『ヘルハウンド』](Monster-1238-hellhound-the-beast) | あくいのぐげん『へるはうんど』 | [Hellhound, the Beast](Monster-1238-hellhound-the-beast) | 29 |
-| `p` | [悪の魔術師『クリングゾール』](Monster-819-klingsor-evil-master-of-magic) | あくのまじゅつし『くりんぐぞーる』 | [Klingsor, Evil Master of Magic](Monster-819-klingsor-evil-master-of-magic) | 78 |
-| `p` | [悪魔崇拝司祭](Monster-1179-high-demonologist) | あくますうはいしさい | [High demonologist](Monster-1179-high-demonologist) | 41 |
-| `p` | [悪魔崇拝者](Monster-1008-demonologist) | あくますうはいしゃ | [Demonologist](Monster-1008-demonologist) | 36 |
-| `T` | [アクラシュ](Monster-463-aklash) | あくらしゅ | [Aklash](Monster-463-aklash) | 29 |
-| `~` | [浅い水たまり](Monster-885-shallow-puddle) | あさいみずたまり | [Shallow puddle](Monster-885-shallow-puddle) | 11 |
-| `k` | [アシッド・コボルド](Monster-1114-acid-kobold) | あしっど・こぼるど | [Acid kobold](Monster-1114-acid-kobold) | 12 |
-| `p` | [足なんて飾り『サンダーズ大佐』](Monster-1309-colonel-thunders-the-legless-fryer) | あしなんてかざり『さんだーずたいさ』 | [Colonel Thunders, the Legless Fryer](Monster-1309-colonel-thunders-the-legless-fryer) | 36 |
-| `q` | [汗血馬](Monster-1105-ferghana-horse) | あせちば | [Ferghana horse](Monster-1105-ferghana-horse) | 20 |
-| `o` | [アゾグの息子『ボルグ』](Monster-330-bolg-son-of-azog) | あぞぐのむすこ『ぼるぐ』 | [Bolg, Son of Azog](Monster-330-bolg-son-of-azog) | 20 |
-| `$` | [アダマンタイトのクリーピングコイン](Monster-423-creeping-adamantite-coins) | あだまんたいとのくりーぴんぐこいん | [Creeping adamantite coins](Monster-423-creeping-adamantite-coins) | 50 |
-| `u` | [悪鬼の血脈『ティボルト』](Monster-1110-tibalt-the-fiend-blooded) | あっきのけちみゃく『てぃぼると』 | [Tibalt, the Fiend-Blooded](Monster-1110-tibalt-the-fiend-blooded) | 22 |
-| `~` | [あつくもえるてき](Monster-1295-soul-consuming-flame) | あつくもえるてき | [Soul Consuming Flame](Monster-1295-soul-consuming-flame) | 59 |
-| `t` | [あてどなくふらつく商人](Monster-16-aimless-looking-merchant) | あてどなくふらつくしょうにん | [Aimless looking merchant](Monster-16-aimless-looking-merchant) | 0 |
-| `s` | [窖に潜むもの](Monster-124-crypt-creep) | あなぐらにひそむもの | [Crypt Creep](Monster-124-crypt-creep) | 7 |
-| `L` | [窖の怪物](Monster-577-crypt-thing) | あなぐらのかいぶつ | [Crypt thing](Monster-577-crypt-thing) | 37 |
-| `q` | [あばれ馬](Monster-957-unruly-horse) | あばれば | [Unruly horse](Monster-957-unruly-horse) | 9 |
-| `v` | [アビス・ボルテックス](Monster-1352-abyss-vortex) | あびす・ぼるてっくす | [Abyss vortex](Monster-1352-abyss-vortex) | 55 |
-| `k` | [アポトキシン・コボルド](Monster-1120-apotoxin-kobold) | あぽときしん・こぼるど | [Apotoxin kobold](Monster-1120-apotoxin-kobold) | 24 |
-| `N` | [あやしい影](Monster-964-shadower) | あやしいかげ | [Shadower](Monster-964-shadower) | 1 |
-| `S` | [アラクノトロン](Monster-1350-arachnotron) | あらくのとろん | [Arachnotron](Monster-1350-arachnotron) | 45 |
-| `j` | [ありうべからざるもの『ニョグタ』](Monster-760-nyogtha-the-thing-that-should-not-be) | ありうべからざるもの『にょぐた』 | [Nyogtha, the Thing that Should not Be](Monster-760-nyogtha-the-thing-that-should-not-be) | 56 |
-| `T` | [アルグロス](Monster-424-algroth) | あるぐろす | [Algroth](Monster-424-algroth) | 27 |
-| `A` | [アルコン](Monster-661-archon) | あるこん | [Archon](Monster-661-archon) | 41 |
-| `r` | [アルチャウ](Monster-1319-alchau) | あるちゃう | [Alchau](Monster-1319-alchau) | 34 |
-| `d` | [アルドゥインの尖兵『ミルムルニル』](Monster-1203-mirmulnir-the-vanguard-of-alduin) | あるどぅいんのせんぺい『みるむるにる』 | [Mirmulnir, the vanguard of Alduin](Monster-1203-mirmulnir-the-vanguard-of-alduin) | 21 |
-| `h` | [アルベリヒの息子『ハーゲン』](Monster-383-hagen-son-of-alberich) | あるべりひのむすこ『はーげん』 | [Hagen, Son of Alberich](Monster-383-hagen-son-of-alberich) | 24 |
-| `t` | [哀れな身なりの乞食](Monster-12-pitiful-looking-beggar) | あわれなみなりのこじき | [Pitiful looking beggar](Monster-12-pitiful-looking-beggar) | 0 |
-| `W` | [『アングマールの魔王』](Monster-825-the-witch-king-of-angmar) | 『あんぐまーるのまおう』 | [The Witch-King of Angmar](Monster-825-the-witch-king-of-angmar) | 80 |
-| `p` | [暗黒城の魔術師『アンサロム』](Monster-1005-ansalom-the-dark-wizard) | あんこくじょうのまじゅつし『あんさろむ』 | [Ansalom, the Dark Wizard](Monster-1005-ansalom-the-dark-wizard) | 55 |
-| `R` | [暗黒トカゲ](Monster-134-night-lizard) | あんこくとかげ | [Night lizard](Monster-134-night-lizard) | 7 |
-| `p` | [暗黒の島マーモの皇帝『ベルド』](Monster-973-beld-ruler-of-marmo) | あんこくのしままーものこうてい『べるど』 | [Beld, Ruler of Marmo](Monster-973-beld-ruler-of-marmo) | 48 |
-| `l` | [アンデッド・チョウチンアンコウ](Monster-913-undead-devilfish) | あんでっど・ちょうちんあんこう | [Undead devilfish](Monster-913-undead-devilfish) | 15 |
-| `e` | [アンデッド・ビホルダー](Monster-781-undead-beholder) | あんでっど・びほるだー | [Undead beholder](Monster-781-undead-beholder) | 52 |
-| `p` | [アンバーの王『オベロン』](Monster-860-oberon-king-of-amber) | あんばーのおう『おべろん』 | [Oberon, King of Amber](Monster-860-oberon-king-of-amber) | 99 |
-| `p` | [アンバーの狂気の夢想家『ブランド』](Monster-773-brand-mad-visionary-of-amber) | あんばーのきょうきのむそうか『ぶらんど』 | [Brand, Mad Visionary of Amber](Monster-773-brand-mad-visionary-of-amber) | 60 |
-| `p` | [アンバーの強者『ジェラード』](Monster-807-gerard-strongman-of-amber) | あんばーのつわもの『じぇらーど』 | [Gerard, Strongman of Amber](Monster-807-gerard-strongman-of-amber) | 74 |
-| `X` | [アンバーハルク](Monster-283-umber-hulk) | あんばーはるく | [Umber hulk](Monster-283-umber-hulk) | 16 |
-| `y` | [イーク・キャプテン](Monster-1407-yeek-captain) | いーく・きゃぷてん | [Yeek captain](Monster-1407-yeek-captain) | 10 |
-| `y` | [イーク・ハイメイジ](Monster-1403-high-mage-yeek) | いーく・はいめいじ | [High mage yeek](Monster-1403-high-mage-yeek) | 9 |
-| `y` | [イーク・メイジ](Monster-1399-mage-yeek) | いーく・めいじ | [Mage yeek](Monster-1399-mage-yeek) | 5 |
-| `y` | [イークのスリ](Monster-1400-pickpocketor-yeek) | いーくのすり | [Pickpocketor yeek](Monster-1400-pickpocketor-yeek) | 9 |
-| `y` | [イークの大王『ボルドール』](Monster-237-boldor-king-of-the-yeeks) | いーくのだいおう『ぼるどーる』 | [Boldor, King of the Yeeks](Monster-237-boldor-king-of-the-yeeks) | 13 |
-| `y` | [イークの大統領『ノボータ・ケシータ』](Monster-1059-noborta-kesyta-the-yeek-president) | いーくのだいとうりょう『のぼーた・けしーた』 | [Noborta Kesyta, the Yeek President](Monster-1059-noborta-kesyta-the-yeek-president) | 0 |
-| `y` | [イークのひったくり](Monster-1401-snatcher-yeek) | いーくのひったくり | [Snatcher yeek](Monster-1401-snatcher-yeek) | 9 |
-| `y` | [イークの兵卒](Monster-1398-private-yeek) | いーくのへいそつ | [Private yeek](Monster-1398-private-yeek) | 9 |
-| `h` | [イウォーク](Monster-92-ewok) | いうぉーく | [Ewok](Monster-92-ewok) | 5 |
-| `Y` | [イエティ](Monster-154-yeti) | いえてぃ | [Yeti](Monster-154-yeti) | 9 |
-| `j` | [イエロー・ゼリー](Monster-66-yellow-jelly) | いえろー・ぜりー | [Yellow jelly](Monster-66-yellow-jelly) | 3 |
-| `m` | [イエロー・モルド](Monster-76-yellow-mold) | いえろー・もるど | [Yellow mold](Monster-76-yellow-mold) | 3 |
-| `p` | [『イェンダーの魔法使い』](Monster-1284-wizard-of-yendor) | 『いぇんだーのまほうつかい』 | [Wizard of Yendor](Monster-1284-wizard-of-yendor) | 80 |
-| `p` | [『イェンダーの魔法使い』](Monster-1285-wizard-of-yendor) | 『いぇんだーのまほうつかい』 | [Wizard of Yendor](Monster-1285-wizard-of-yendor) | 80 |
-| `U` | [怒りの魔王『炎のバイケタル』](Monster-945-biketal-of-fire) | いかりのまおう『ほのおのばいけたる』 | [Biketal of Fire](Monster-945-biketal-of-fire) | 73 |
-| `/` | [生きたポール・アックス](Monster-908-pole-axe-of-animated-attack) | いきたぽーる・あっくす | [Pole axe of animated attack](Monster-908-pole-axe-of-animated-attack) | 21 |
-| `l` | [イクシツザチトル](Monster-220-ixitxachitl) | いくしつざちとる | [Ixitxachitl](Monster-220-ixitxachitl) | 12 |
-| `l` | [イクシツザチトル・プリースト](Monster-328-ixitxachitl-priest) | いくしつざちとる・ぷりーすと | [Ixitxachitl priest](Monster-328-ixitxachitl-priest) | 19 |
-| `.` | [生ける虚無『ヌル』](Monster-803-null-the-living-void) | いけるきょむ『ぬる』 | [Null the Living Void](Monster-803-null-the-living-void) | 72 |
-| `E` | [生ける炎『クトゥグァ』](Monster-823-cthugha-the-living-flame) | いけるほのお『くとぅぐぁ』 | [Cthugha, the Living Flame](Monster-823-cthugha-the-living-flame) | 78 |
-| `p` | [『石川五右衛門』](Monster-505-ishikawa-goemon) | 『いしかわごえもん』 | [Ishikawa Goemon](Monster-505-ishikawa-goemon) | 36 |
-| `.` | [異次元の色彩](Monster-678-colour-out-of-space) | いじげんのしきさい | [Colour out of space](Monster-678-colour-out-of-space) | 43 |
-| `g` | [石ゴーレム](Monster-323-stone-golem) | いしごーれむ | [Stone golem](Monster-323-stone-golem) | 19 |
-| `D` | [石ドラゴン](Monster-1048-stone-dragon) | いしどらごん | [Stone dragon](Monster-1048-stone-dragon) | 45 |
-| `&` | [石の宝箱](Monster-1368-stone-loot-box-mimic) | いしのたからばこ | [Stone loot box mimic](Monster-1368-stone-loot-box-mimic) | 55 |
-| `p` | [異世界からの勇者『ピップ』](Monster-1004-pip-the-adventurer-from-another-world) | いせかいからのゆうしゃ『ぴっぷ』 | [Pip, the Adventurer from Another World](Monster-1004-pip-the-adventurer-from-another-world) | 35 |
-| `U` | [『偉大なるクトゥルフ』](Monster-857-great-cthulhu) | 『いだいなるくとぅるふ』 | [Great Cthulhu](Monster-857-great-cthulhu) | 96 |
-| `C` | [偉大なる祖国の『ライカ』](Monster-1320-laika-the-greatest-beast-of-ussr) | いだいなるそこくの『らいか』 | [Laika, the greatest beast of USSR](Monster-1320-laika-the-greatest-beast-of-ussr) | 0 |
-| `U` | [偉大なる不浄](Monster-736-great-unclean-one) | いだいなるふじょう | [Great unclean one](Monster-736-great-unclean-one) | 63 |
-| `P` | [いたずら者『ロキ』](Monster-835-loki-the-trickster) | いたずらしゃ『ろき』 | [Loki the Trickster](Monster-835-loki-the-trickster) | 85 |
-| `v` | [『いなずま・あらし』](Monster-1294-thunder-and-storm) | 『いなずま・あらし』 | [Thunder and Storm](Monster-1294-thunder-and-storm) | 56 |
-| `u` | [古のもの](Monster-569-elder-thing) | いにしえのもの | [Elder thing](Monster-569-elder-thing) | 36 |
-| `B` | [イヌワシ](Monster-1312-golden-eagle) | いぬわし | [Golden eagle](Monster-1312-golden-eagle) | 35 |
-| `p` | [イプシシマス](Monster-571-ipsissimus) | いぷしします | [Ipsissimus](Monster-571-ipsissimus) | 36 |
-| `P` | [イフリート](Monster-893-efreeti) | いふりーと | [Efreeti](Monster-893-efreeti) | 40 |
-| `U` | [忌まわしき狩人](Monster-663-hunting-horror) | いまわしきかりゅうど | [Hunting horror](Monster-663-hunting-horror) | 42 |
-| `R` | [イモリ](Monster-23-newt) | いもり | [Newt](Monster-23-newt) | 1 |
-| `R` | [岩トカゲ](Monster-33-rock-lizard) | いわとかげ | [Rock lizard](Monster-33-rock-lizard) | 1 |
-| `T` | [岩トロル](Monster-401-stone-troll) | いわとろる | [Stone troll](Monster-401-stone-troll) | 25 |
-| `T` | [岩トロル『トム』](Monster-495-tom-the-stone-troll) | いわとろる『とむ』 | [Tom the Stone Troll](Monster-495-tom-the-stone-troll) | 33 |
-| `T` | [岩トロル『バート』](Monster-493-bert-the-stone-troll) | いわとろる『ばーと』 | [Bert the Stone Troll](Monster-493-bert-the-stone-troll) | 33 |
-| `T` | [岩トロル『ビル』](Monster-494-bill-the-stone-troll) | いわとろる『びる』 | [Bill the Stone Troll](Monster-494-bill-the-stone-troll) | 33 |
-| `r` | [岩もぐら](Monster-161-rock-mole) | いわもぐら | [Rock mole](Monster-161-rock-mole) | 9 |
-| `h` | [陰気なレプラコーン](Monster-529-malicious-leprechaun) | いんきなれぷらこーん | [Malicious leprechaun](Monster-529-malicious-leprechaun) | 35 |
-| `e` | [インターネット・エクスプローダー](Monster-921-internet-exploder) | いんたーねっと・えくすぷろーだー | [Internet Exploder](Monster-921-internet-exploder) | 30 |
-| `Z` | [インパクト・ハウンド](Monster-543-impact-hound) | いんぱくと・はうんど | [Impact hound](Monster-543-impact-hound) | 35 |
-| `u` | [インプ](Monster-296-imp) | いんぷ | [Imp](Monster-296-imp) | 17 |
-| `p` | [陰謀家『ケイン』](Monster-799-caine-the-conspirator) | いんぼうか『けいん』 | [Caine, the Conspirator](Monster-799-caine-the-conspirator) | 71 |
-| `C` | [ヴァリノールの猟犬『フアン』](Monster-992-huan-the-hound-of-valinor) | ゔぁりのーるのりょうけん『ふあん』 | [Huan, the Hound of Valinor](Monster-992-huan-the-hound-of-valinor) | 72 |
-| `p` | [『ヴィネガー・ドッピオ』](Monster-1290-vinegar-doppio) | 『ゔぃねがー・どっぴお』 | [Vinegar Doppio](Monster-1290-vinegar-doppio) | 65 |
-| `E` | [ウィル・オー・ウィスプ](Monster-582-will-o-the-wisp) | うぃる・おー・うぃすぷ | [Will o' the wisp](Monster-582-will-o-the-wisp) | 37 |
-| `P` | [『ウートガルザ・ロキ』](Monster-683-utgard-loke) | 『うーとがるざ・ろき』 | [Utgard-Loke](Monster-683-utgard-loke) | 44 |
-| `U` | [ヴェールを与えるもの『ダオロス』](Monster-767-daoloth-the-render-of-the-veils) | ゔぇーるをあたえるもの『だおろす』 | [Daoloth, the Render of the Veils](Monster-767-daoloth-the-render-of-the-veils) | 58 |
-| `D` | [ヴェノム・ワイアーム](Monster-1196-venom-wyrm) | ゔぇのむ・わいあーむ | [Venom Wyrm](Monster-1196-venom-wyrm) | 54 |
-| `Y` | [ウェンディゴ](Monster-1140-wendigo) | うぇんでぃご | [Wendigo](Monster-1140-wendigo) | 30 |
-| `S` | [ヴォア](Monster-888-vore) | ゔぉあ | [Vore](Monster-888-vore) | 44 |
-| `v` | [ヴォイド・ボルテックス](Monster-1351-void-vortex) | ゔぉいど・ぼるてっくす | [Void vortex](Monster-1351-void-vortex) | 55 |
-| `W` | [ウォウズの犬王『ドワール』](Monster-1009-dwar-dog-lord-of-waw) | うぉうずのいぬおう『どわーる』 | [Dwar, Dog Lord of Waw](Monster-1009-dwar-dog-lord-of-waw) | 44 |
-| `Z` | [ウォーター・ハウンド](Monster-340-water-hound) | うぉーたー・はうんど | [Water hound](Monster-340-water-hound) | 20 |
-| `v` | [ウォーター・ボルテックス](Monster-355-water-vortex) | うぉーたー・ぼるてっくす | [Water vortex](Monster-355-water-vortex) | 21 |
-| `r` | [ヴォーパル・バニー](Monster-205-vorpal-bunny) | ゔぉーぱる・ばにー | [Vorpal bunny](Monster-205-vorpal-bunny) | 11 |
-| `V` | [ヴォルキハル城の主『ハルコン』](Monster-1213-harkon-the-patriarch-of-volkihar-castle) | ゔぉるきはるじょうのあるじ『はるこん』 | [Harkon, the patriarch of Volkihar castle](Monster-1213-harkon-the-patriarch-of-volkihar-castle) | 61 |
-| `#` | [動く岩](Monster-336-livingstone) | うごくいわ | [Livingstone](Monster-336-livingstone) | 20 |
-| `*` | [ウサウサストライカー](Monster-1357-bunbun-striker) | うさうさすとらいかー | [Bunbun Striker](Monster-1357-bunbun-striker) | 63 |
-| `t` | [歌を口ずさむ幸せな酔っぱらい](Monster-15-singing-happy-drunk) | うたをくちずさむしあわせなよっぱらい | [Singing, happy drunk](Monster-15-singing-happy-drunk) | 0 |
-| `G` | [唸るスピリット](Monster-231-moaning-spirit) | うなるすぴりっと | [Moaning spirit](Monster-231-moaning-spirit) | 12 |
-| `j` | [ウボ=サスラの落とし子](Monster-626-spawn-of-ubbo-sathla) | うぼ=さすらのおとしこ | [Spawn of Ubbo-Sathla](Monster-626-spawn-of-ubbo-sathla) | 40 |
-| `q` | [馬](Monster-956-horse) | うま | [Horse](Monster-956-horse) | 5 |
-| `T` | [海トロル](Monster-544-sea-troll) | うみとろる | [Sea troll](Monster-544-sea-troll) | 35 |
-| `P` | [海坊主](Monster-1390-umibozu) | うみぼうず | [Umibozu](Monster-1390-umibozu) | 35 |
-| `R` | [ヴラスタ](Monster-249-vlasta) | ゔらすた | [Vlasta](Monster-249-vlasta) | 14 |
-| `o` | [ウルク](Monster-313-uruk) | うるく | [Uruk](Monster-313-uruk) | 18 |
-| `o` | [ウルク『ウグルク』](Monster-350-ugluk-the-uruk) | うるく『うぐるく』 | [Ugluk, the Uruk](Monster-350-ugluk-the-uruk) | 20 |
-| `o` | [ウルク『ルグドゥシュ』](Monster-356-lugdush-the-uruk) | うるく『るぐどぅしゅ』 | [Lugdush, the Uruk](Monster-356-lugdush-the-uruk) | 21 |
-| `o` | [ウルク=ハイの大王『アゾグ』](Monster-373-azog-king-of-the-uruk-hai) | うるく=はいのだいおう『あぞぐ』 | [Azog, King of the Uruk-Hai](Monster-373-azog-king-of-the-uruk-hai) | 23 |
-| `p` | [ウルファングの息子『ウルファスト』](Monster-291-ulfast-son-of-ulfang) | うるふぁんぐのむすこ『うるふぁすと』 | [Ulfast, Son of Ulfang](Monster-291-ulfast-son-of-ulfang) | 16 |
-| `p` | [ウルファングの息子『ウルワルス』](Monster-413-ulwarth-son-of-ulfang) | うるふぁんぐのむすこ『うるわるす』 | [Ulwarth, Son of Ulfang](Monster-413-ulwarth-son-of-ulfang) | 26 |
-| `U` | [虚界の魔獣『ジェノサイバー』](Monster-1171-genocyber-the-vajura-beast) | うろかいのまじゅう『じぇのさいばー』 | [Genocyber, the Vajura Beast](Monster-1171-genocyber-the-vajura-beast) | 72 |
-| `p` | [ウンバールの『アンガマイテ』](Monster-380-angamaite-of-umbar) | うんばーるの『あんがまいて』 | [Angamaite of Umbar](Monster-380-angamaite-of-umbar) | 24 |
-| `p` | [ウンバールの『サンガハイアンド』](Monster-392-sangahyando-of-umbar) | うんばーるの『さんがはいあんど』 | [Sangahyando of Umbar](Monster-392-sangahyando-of-umbar) | 24 |
-| `p` | [運命の魔女](Monster-647-wyrd-sister) | うんめいのまじょ | [Wyrd sister](Monster-647-wyrd-sister) | 40 |
-| `Z` | [エア・ハウンド](Monster-338-air-hound) | えあ・はうんど | [Air hound](Monster-338-air-hound) | 20 |
-| `Z` | [エーテル・ハウンド](Monster-811-aether-hound) | えーてる・はうんど | [Aether hound](Monster-811-aether-hound) | 75 |
-| `v` | [エーテル・ボルテックス](Monster-752-aether-vortex) | えーてる・ぼるてっくす | [Aether vortex](Monster-752-aether-vortex) | 55 |
-| `g` | [エオグ・ゴーレム](Monster-530-eog-golem) | えおぐ・ごーれむ | [Eog golem](Monster-530-eog-golem) | 35 |
-| `C` | [エキドナの長子『オルトロス』](Monster-1248-orthus-firstborn-of-echidna) | えきどなのちょうし『おるとろす』 | [Orthus, Firstborn of Echidna](Monster-1248-orthus-firstborn-of-echidna) | 85 |
-| `e` | [エッヂ](Monster-1245-chronium-edge) | えっぢ | [Chronium edge](Monster-1245-chronium-edge) | 50 |
-| `T` | [エティン](Monster-621-ettin) | えてぃん | [Ettin](Monster-621-ettin) | 39 |
-| `Z` | [エナジー・ハウンド](Monster-309-energy-hound) | えなじー・はうんど | [Energy hound](Monster-309-energy-hound) | 18 |
-| `v` | [エナジー・ボルテックス](Monster-359-energy-vortex) | えなじー・ぼるてっくす | [Energy vortex](Monster-359-energy-vortex) | 21 |
-| `g` | [エメラルド・ゴーレム](Monster-1372-emerald-golem) | えめらるど・ごーれむ | [Emerald golem](Monster-1372-emerald-golem) | 24 |
-| `V` | [エルダー・バンパイア](Monster-1058-elder-vampire) | えるだー・ばんぱいあ | [Elder vampire](Monster-1058-elder-vampire) | 54 |
-| `T` | [エルドラク](Monster-620-eldrak) | えるどらく | [Eldrak](Monster-620-eldrak) | 39 |
-| `h` | [エルフ・ロード](Monster-900-elf-lord) | えるふ・ろーど | [Elf lord](Monster-900-elf-lord) | 25 |
-| `p` | [エンチャントレス](Monster-636-enchantress) | えんちゃんとれす | [Enchantress](Monster-636-enchantress) | 40 |
-| `#` | [エント](Monster-708-ent) | えんと | [Ent](Monster-708-ent) | 46 |
-| `Q` | [『エンペラー・クイルスルグ』](Monster-821-the-emperor-quylthulg) | 『えんぺらー・くいるするぐ』 | [The Emperor Quylthulg](Monster-821-the-emperor-quylthulg) | 78 |
-| `L` | [エンペラー・リッチ『ベクナ』](Monster-804-vecna-the-emperor-lich) | えんぺらー・りっち『べくな』 | [Vecna, the Emperor Lich](Monster-804-vecna-the-emperor-lich) | 72 |
-| `W` | [エンペラー・ワイト](Monster-1183-emperor-wight) | えんぺらー・わいと | [Emperor wight](Monster-1183-emperor-wight) | 43 |
-| `p` | [追い剥ぎ](Monster-150-bandit) | おいはぎ | [Bandit](Monster-150-bandit) | 8 |
-| `p` | [王位簒奪者『エリック』](Monster-813-eric-the-usurper) | おういさんだつしゃ『えりっく』 | [Eric the Usurper](Monster-813-eric-the-usurper) | 76 |
-| `p` | [黄金王『アル=ファラゾン』](Monster-978-ar-pharazon-the-golden) | おうごんおう『ある=ふぁらぞん』 | [Ar-Pharazon the Golden](Monster-978-ar-pharazon-the-golden) | 38 |
-| `D` | [黄金竜『スマウグ』](Monster-697-smaug-the-golden) | おうごんりゅう『すまうぐ』 | [Smaug the Golden](Monster-697-smaug-the-golden) | 45 |
-| `z` | [王のミイラ](Monster-522-greater-mummy) | おうのみいら | [Greater mummy](Monster-522-greater-mummy) | 34 |
-| `w` | [王蟲](Monster-879-ohmu) | おうむ | [Ohmu](Monster-879-ohmu) | 60 |
-| `P` | [大いなる深淵の主『ノーデンス』](Monster-849-nodens-lord-of-the-great-abyss) | おおいなるしんえんのあるじ『のーでんす』 | [Nodens, Lord of the Great Abyss](Monster-849-nodens-lord-of-the-great-abyss) | 92 |
-| `O` | [大江山の鬼の王『酒呑童子』](Monster-979-shuten-douji-the-king-ogre-of-ooe-mountain) | おおえやまのおにのおう『さけ呑どうじ』 | [Shuten-douji, the King Ogre of Ooe-Mountain](Monster-979-shuten-douji-the-king-ogre-of-ooe-mountain) | 47 |
-| `O` | [オーガ](Monster-238-ogre) | おーが | [Ogre](Monster-238-ogre) | 13 |
-| `O` | [オーガ・シャーマン](Monster-479-ogre-shaman) | おーが・しゃーまん | [Ogre shaman](Monster-479-ogre-shaman) | 32 |
-| `O` | [オーガ・メイジ](Monster-430-ogre-mage) | おーが・めいじ | [Ogre mage](Monster-430-ogre-mage) | 27 |
-| `j` | [オーカー・ゼリー](Monster-245-ochre-jelly) | おーかー・ぜりー | [Ochre jelly](Monster-245-ochre-jelly) | 13 |
-| `O` | [オーガ戦士](Monster-907-ogre-warrior) | おーがせんし | [Ogre warrior](Monster-907-ogre-warrior) | 21 |
-| `C` | [狼](Monster-196-wolf) | おおかみ | [Wolf](Monster-196-wolf) | 10 |
-| `C` | [狼『血塗られし牙』](Monster-170-bloodfang-the-wolf) | おおかみ『ちぬられしきば』 | [Bloodfang the Wolf](Monster-170-bloodfang-the-wolf) | 9 |
-| `C` | [狼『フェンリル』](Monster-846-fenris-wolf) | おおかみ『ふぇんりる』 | [Fenris Wolf](Monster-846-fenris-wolf) | 90 |
-| `C` | [狼<ウィア>人](Monster-344-weir) | おおかみ<うぃあ>じん | [Weir](Monster-344-weir) | 20 |
-| `C` | [狼の族長](Monster-995-wolf-chieftain) | おおかみのぞくちょう | [Wolf Chieftain](Monster-995-wolf-chieftain) | 22 |
-| `j` | [大きな泡](Monster-1153-large-aqua-illusion) | おおきなあわ | [Large aqua illusion](Monster-1153-large-aqua-illusion) | 21 |
-| `o` | [オーク・キャプテン](Monster-285-orc-captain) | おーく・きゃぷてん | [Orc captain](Monster-285-orc-captain) | 16 |
-| `o` | [オーク・シャーマン](Monster-162-orc-shaman) | おーく・しゃーまん | [Orc shaman](Monster-162-orc-shaman) | 9 |
-| `o` | [オークの弩弓隊](Monster-954-orcish-artillery) | おーくのいしゆみゆみたい | [Orcish Artillery](Monster-954-orcish-artillery) | 14 |
-| `o` | [オークの隊長『ゴルバグ』](Monster-315-gorbag-the-orc-captain) | おーくのたいちょう『ごるばぐ』 | [Gorbag, the Orc Captain](Monster-315-gorbag-the-orc-captain) | 18 |
-| `o` | [オークの隊長『シャグラト』](Monster-314-shagrat-the-orc-captain) | おーくのたいちょう『しゃぐらと』 | [Shagrat, the Orc Captain](Monster-314-shagrat-the-orc-captain) | 18 |
-| `o` | [オークの隊長『マウフル』](Monster-1072-mauhur-the-orc-captain) | おーくのたいちょう『まうふる』 | [Mauhur, the Orc Captain](Monster-1072-mauhur-the-orc-captain) | 12 |
-| `l` | [大白鮫](Monster-386-great-white-shark) | おおしろさめ | [Great white shark](Monster-386-great-white-shark) | 24 |
-| `J` | [大白ヘビ](Monster-21-large-white-snake) | おおしろへび | [Large white snake](Monster-21-large-white-snake) | 1 |
-| `q` | [オーディンの乗馬『スレイプニル』](Monster-991-sleipnir-odin-s-steed) | おーでぃんのじょうば『すれいぷにる』 | [Sleipnir, Odin's Steed](Monster-991-sleipnir-odin-s-steed) | 51 |
-| `g` | [オート・ローラー](Monster-368-auto-roller) | おーと・ろーらー | [Auto-roller](Monster-368-auto-roller) | 22 |
-| `p` | [オーラントの公使](Monster-1092-fat-official-of-allant) | おーらんとのこうし | [Fat official of Allant](Monster-1092-fat-official-of-allant) | 34 |
-| `B` | [大鷲](Monster-335-great-eagle) | おおわし | [Great eagle](Monster-335-great-eagle) | 35 |
-| `B` | [大鷲王『ソロンドール』](Monster-468-thorondor) | おおわしおう『そろんどーる』 | [Thorondor](Monster-468-thorondor) | 55 |
-| `o` | [丘オーク](Monster-149-hill-orc) | おかおーく | [Hill orc](Monster-149-hill-orc) | 8 |
-| `o` | [丘オーク『グリシュナッハ』](Monster-186-grishnakh-the-hill-orc) | おかおーく『ぐりしゅなっは』 | [Grishnakh, the Hill Orc](Monster-186-grishnakh-the-hill-orc) | 10 |
-| `o` | [丘オークの隊長『ゴルフィンブール』](Monster-215-golfimbul-the-hill-orc-chief) | おかおーくのたいちょう『ごるふぃんぶーる』 | [Golfimbul, the Hill Orc Chief](Monster-215-golfimbul-the-hill-orc-chief) | 12 |
-| `q` | [丘からの恐怖『チャウグナール・ファウグン』](Monster-681-chaugnar-faugn-horror-from-the-hills) | おかからのきょうふ『ちゃうぐなーる・ふぁうぐん』 | [Chaugnar Faugn, Horror from the Hills](Monster-681-chaugnar-faugn-horror-from-the-hills) | 44 |
-| `P` | [丘ジャイアント](Monster-255-hill-giant) | おかじゃいあんと | [Hill giant](Monster-255-hill-giant) | 14 |
-| `A` | [熾天使](Monster-605-seraph) | おきてんし | [Seraph](Monster-605-seraph) | 38 |
-| `O` | [オグリロン](Monster-1057-ogrillon) | おぐりろん | [Ogrillon](Monster-1057-ogrillon) | 16 |
-| `j` | [おじゃまぷよ](Monster-1104-hindrance-puyo) | おじゃまぷよ | [Hindrance puyo](Monster-1104-hindrance-puyo) | 30 |
-| `w` | [おたずねものムシ](Monster-1359-criminal-caterpillar) | おたずねものむし | [Criminal Caterpillar](Monster-1359-criminal-caterpillar) | 23 |
-| `S` | [踊る道化師『ペニーワイズ』](Monster-1254-pennywise-the-dancing-clown) | おどるどうけし『ぺにーわいず』 | [Pennywise, the dancing clown](Monster-1254-pennywise-the-dancing-clown) | 32 |
-| `c` | [おどろしきバンダースナッチ](Monster-232-frumious-bandersnatch) | おどろしきばんだーすなっち | [Frumious bandersnatch](Monster-232-frumious-bandersnatch) | 12 |
-| `p` | [鬼殺隊の『先輩』](Monster-1164-senior-the-nameless-member-of-demon-slayer-corps) | おにやたいの『せんぱい』 | [Senior, the nameless member of Demon Slayer Corps](Monster-1164-senior-the-nameless-member-of-demon-slayer-corps) | 14 |
-| `p` | [鬼殺隊の隊士](Monster-1165-member-of-demon-slayer-corps) | おにやたいのたいし | [Member of Demon Slayer Corps](Monster-1165-member-of-demon-slayer-corps) | 11 |
-| `g` | [オブシディアン・ゴーレム](Monster-1371-obsidian-golem) | おぶしでぃあん・ごーれむ | [Obsidian golem](Monster-1371-obsidian-golem) | 14 |
-| `E` | [汚物エレメンタル](Monster-545-ooze-elemental) | おぶつえれめんたる | [Ooze elemental](Monster-545-ooze-elemental) | 35 |
-| `\|` | [折れたデスソード](Monster-953-broken-death-sword) | おれたですそーど | [Broken death sword](Monster-953-broken-death-sword) | 4 |
-| `T` | [オログ](Monster-538-olog) | おろぐ | [Olog](Monster-538-olog) | 35 |
+| ID | 記号 / Sym | 名前 / Name | 階層 / Lv | 希少度 / Rar | 速度 / Spd | 体力 / HP | AC | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 337 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-90.svg" width="32" height="46" alt="Z" title="Z · Brown"> | [アース・ハウンド](Monster-337-earth-hound)<br>Earth hound | 20 | 1 | 110 | 15d8 | 30 | 200 |
+| 357 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-117.svg" width="32" height="46" alt="u" title="u · Light Gray"> | [アーチ=ヴァイル](Monster-357-arch-vile)<br>Arch-vile | 21 | 1 | 125 | 11d11 | 30 | 300 |
+| 637 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-112.svg" width="32" height="46" alt="p" title="p · Blue"> | [アーチプリースト](Monster-637-archpriest)<br>Archpriest | 40 | 2 | 120 | 52d10 | 60 | 1800 |
+| 776 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-76.svg" width="32" height="46" alt="L" title="L · Light Blue"> | [アーチリッチ](Monster-776-archlich)<br>Archlich | 64 | 2 | 120 | 35d100 | 120 | 20000 |
+| 794 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-112.svg" width="32" height="46" alt="p" title="p · Green"> | [アーデンの森の主『ジュリアン』](Monster-794-julian-master-of-arden-forest)<br>Julian, Master of Arden Forest | 69 | 1 | 130 | 55d100 | 100 | 36000 |
+| 1246 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-101.svg" width="32" height="46" alt="e" title="e · Orange"> | [アイ・ホーン](Monster-1246-eye-phorn)<br>Eye phorn | 50 | 2 | 110 | 20d20 | 0 | 500 |
+| 1181 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-76.svg" width="32" height="46" alt="L" title="L · Gray"> | [アイアン・リッチ](Monster-1181-iron-lich)<br>Iron lich | 52 | 3 | 120 | 28d100 | 100 | 19000 |
+| 1112 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-107.svg" width="32" height="46" alt="k" title="k · Light Gray"> | [アイス・コボルド](Monster-1112-ice-kobold)<br>Ice kobold | 12 | 1 | 110 | 12d10 | 35 | 42 |
+| 379 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-115.svg" width="32" height="46" alt="s" title="s · White"> | [アイス・スケルトン](Monster-379-ice-skeleton)<br>Ice skeleton | 23 | 1 | 110 | 19d9 | 34 | 70 |
+| 1194 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-68.svg" width="32" height="46" alt="D" title="D · White"> | [アイス・ワイアーム](Monster-1194-great-ice-wyrm)<br>Great Ice Wyrm | 54 | 1 | 120 | 66d50 | 125 | 14000 |
+| 805 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-101.svg" width="32" height="46" alt="e" title="e · Yellow"> | [アイの暴君『オマラックス』](Monster-805-omarax-the-eye-tyrant)<br>Omarax the Eye Tyrant | 73 | 4 | 130 | 65d100 | 80 | 16000 |
+| 1086 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-119.svg" width="32" height="46" alt="w" title="w · Light Brown"> | [アイル・オブ・ディープ](Monster-1086-isle-of-the-deep)<br>Isle of the Deep | 62 | 3 | 125 | 200d20 | 100 | 10000 |
+| 820 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-112.svg" width="32" height="46" alt="p" title="p · Red"> | [アヴァロンの主『コーウィン』](Monster-820-corwin-lord-of-avalon)<br>Corwin, Lord of Avalon | 78 | 1 | 130 | 59d100 | 100 | 35500 |
+| 188 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-72.svg" width="32" height="46" alt="H" title="H · Orange"> | [アウルベア](Monster-188-owlbear)<br>Owlbear | 10 | 1 | 110 | 15d8 | 20 | 35 |
+| 89 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-119.svg" width="32" height="46" alt="w" title="w · Blue"> | [青イモムシの大群](Monster-89-blue-worm-mass)<br>Blue worm mass | 4 | 1 | 100 | 5d8 | 12 | 5 |
+| 1126 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-79.svg" width="32" height="46" alt="O" title="O · Blue"> | [青鬼](Monster-1126-blue-ogre)<br>Blue ogre | 36 | 1 | 110 | 20d18 | 65 | 800 |
+| 762 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-104.svg" width="32" height="46" alt="h" title="h · Light Green"> | [青き衣の『フンディン』](Monster-762-fundin-bluecloak)<br>Fundin Bluecloak | 56 | 2 | 130 | 50d100 | 195 | 20000 |
+| 959 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-106.svg" width="32" height="46" alt="j" title="j · Blue"> | [青ぷよ](Monster-959-blue-puyo)<br>Blue puyo | 25 | 8 | 120 | 3d1 | 20 | 50 |
+| 252 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-105.svg" width="32" height="46" alt="i" title="i · Blue"> | [青ベトベト](Monster-252-blue-icky-thing)<br>Blue icky thing | 14 | 4 | 100 | 10d6 | 20 | 20 |
+| 850 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-67.svg" width="32" height="46" alt="C" title="C · Dark Gray"> | [赤顎狼『カルハロス』](Monster-850-carcharoth-the-jaws-of-thirst)<br>Carcharoth, the Jaws of Thirst | 92 | 2 | 135 | 75d200 | 110 | 80000 |
+| 105 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-119.svg" width="32" height="46" alt="w" title="w · Red"> | [赤イモムシの大群](Monster-105-red-worm-mass)<br>Red worm mass | 5 | 1 | 100 | 5d8 | 12 | 6 |
+| 1125 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-79.svg" width="32" height="46" alt="O" title="O · Light Red"> | [赤鬼](Monster-1125-red-ogre)<br>Red ogre | 36 | 1 | 110 | 20d18 | 65 | 800 |
+| 1274 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-66.svg" width="32" height="46" alt="B" title="B · Red"> | [赤チォコヴォ](Monster-1274-red-chiokovo)<br>Red Chiokovo | 43 | 10 | 120 | 20d55 | 100 | 3000 |
+| 1354 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-66.svg" width="32" height="46" alt="B" title="B · Light Red"> | [赤チォコヴォLv99](Monster-1354-lv-99-red-chiokovo)<br>Lv.99 Red Chiokovo | 99 | 6 | 135 | 80d100 | 150 | 80000 |
+| 693 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-112.svg" width="32" height="46" alt="p" title="p · Light Red"> | [暁の戦士](Monster-693-warrior-of-the-dawn)<br>Warrior of the Dawn | 45 | 2 | 120 | 25d25 | 70 | 500 |
+| 958 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-106.svg" width="32" height="46" alt="j" title="j · Red"> | [赤ぷよ](Monster-958-red-puyo)<br>Red puyo | 25 | 8 | 120 | 3d1 | 20 | 50 |
+| 1238 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-67.svg" width="32" height="46" alt="C" title="C · Light Red"> | [悪意の具現『ヘルハウンド』](Monster-1238-hellhound-the-beast)<br>Hellhound, the Beast | 29 | 2 | 120 | 30d30 | 70 | 1200 |
+| 819 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-112.svg" width="32" height="46" alt="p" title="p · Yellow"> | [悪の魔術師『クリングゾール』](Monster-819-klingsor-evil-master-of-magic)<br>Klingsor, Evil Master of Magic | 78 | 3 | 130 | 70d100 | 100 | 40000 |
+| 1179 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-112.svg" width="32" height="46" alt="p" title="p · Red"> | [悪魔崇拝司祭](Monster-1179-high-demonologist)<br>High demonologist | 41 | 2 | 120 | 28d10 | 50 | 700 |
+| 1008 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-112.svg" width="32" height="46" alt="p" title="p · Light Red"> | [悪魔崇拝者](Monster-1008-demonologist)<br>Demonologist | 36 | 2 | 115 | 28d10 | 50 | 700 |
+| 463 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-84.svg" width="32" height="46" alt="T" title="T · Light Gray"> | [アクラシュ](Monster-463-aklash)<br>Aklash | 29 | 4 | 110 | 30d9 | 64 | 300 |
+| 885 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-126.svg" width="32" height="46" alt="~" title="~ · Light Blue"> | [浅い水たまり](Monster-885-shallow-puddle)<br>Shallow puddle | 11 | 6 | 115 | 9d6 | 17 | 70 |
+| 1114 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-107.svg" width="32" height="46" alt="k" title="k · Gray"> | [アシッド・コボルド](Monster-1114-acid-kobold)<br>Acid kobold | 12 | 1 | 110 | 12d10 | 35 | 42 |
+| 1309 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-112.svg" width="32" height="46" alt="p" title="p · Yellow"> | [足なんて飾り『サンダーズ大佐』](Monster-1309-colonel-thunders-the-legless-fryer)<br>Colonel Thunders, the Legless Fryer | 36 | 3 | 120 | 50d30 | 80 | 3000 |
+| 1105 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-113.svg" width="32" height="46" alt="q" title="q · Light Red"> | [汗血馬](Monster-1105-ferghana-horse)<br>Ferghana horse | 20 | 2 | 115 | 20d15 | 70 | 240 |
+| 330 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-111.svg" width="32" height="46" alt="o" title="o · Light Red"> | [アゾグの息子『ボルグ』](Monster-330-bolg-son-of-azog)<br>Bolg, Son of Azog | 20 | 4 | 115 | 50d10 | 50 | 800 |
+| 423 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-36.svg" width="32" height="46" alt="$" title="$ · Light Green"> | [アダマンタイトのクリーピングコイン](Monster-423-creeping-adamantite-coins)<br>Creeping adamantite coins | 50 | 6 | 130 | 60d25 | 100 | 1000 |
+| 1110 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-117.svg" width="32" height="46" alt="u" title="u · Light Red"> | [悪鬼の血脈『ティボルト』](Monster-1110-tibalt-the-fiend-blooded)<br>Tibalt, the Fiend-Blooded | 22 | 4 | 115 | 40d10 | 70 | 1000 |
+| 1295 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-126.svg" width="32" height="46" alt="~" title="~ · Red"> | [あつくもえるてき](Monster-1295-soul-consuming-flame)<br>Soul Consuming Flame | 59 | 6 | 130 | 60d30 | 6 | 12000 |
+| 16 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-116.svg" width="32" height="46" alt="t" title="t · Orange"> | [あてどなくふらつく商人](Monster-16-aimless-looking-merchant)<br>Aimless looking merchant | 0 | 1 | 110 | 3d3 | 1 | 0 |
+| 124 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-115.svg" width="32" height="46" alt="s" title="s · Dark Gray"> | [窖に潜むもの](Monster-124-crypt-creep)<br>Crypt Creep | 7 | 2 | 110 | 6d8 | 12 | 25 |
+| 577 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-76.svg" width="32" height="46" alt="L" title="L · Light Blue"> | [窖の怪物](Monster-577-crypt-thing)<br>Crypt thing | 37 | 3 | 120 | 160d5 | 60 | 2000 |
+| 957 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-113.svg" width="32" height="46" alt="q" title="q · Light Green"> | [あばれ馬](Monster-957-unruly-horse)<br>Unruly horse | 9 | 2 | 110 | 12d10 | 30 | 35 |
+| 1352 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-118.svg" width="32" height="46" alt="v" title="v · Violet"> | [アビス・ボルテックス](Monster-1352-abyss-vortex)<br>Abyss vortex | 55 | 2 | 140 | 32d20 | 80 | 4000 |
+| 1120 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-107.svg" width="32" height="46" alt="k" title="k · Green"> | [アポトキシン・コボルド](Monster-1120-apotoxin-kobold)<br>Apotoxin kobold | 24 | 1 | 115 | 21d11 | 45 | 333 |
+| 964 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-78.svg" width="32" height="46" alt="N" title="N · Dark Gray"> | [あやしい影](Monster-964-shadower)<br>Shadower | 1 | 255 | 110 | 1d1 | 0 | 0 |
+| 1350 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-83.svg" width="32" height="46" alt="S" title="S · Light Brown"> | [アラクノトロン](Monster-1350-arachnotron)<br>Arachnotron | 45 | 3 | 115 | 40d30 | 100 | 10000 |
+| 760 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-106.svg" width="32" height="46" alt="j" title="j · Dark Gray"> | [ありうべからざるもの『ニョグタ』](Monster-760-nyogtha-the-thing-that-should-not-be)<br>Nyogtha, the Thing that Should not Be | 56 | 2 | 130 | 55d99 | 120 | 20000 |
+| 424 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-84.svg" width="32" height="46" alt="T" title="T · Gray"> | [アルグロス](Monster-424-algroth)<br>Algroth | 27 | 1 | 110 | 21d12 | 60 | 150 |
+| 661 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-65.svg" width="32" height="46" alt="A" title="A · Violet"> | [アルコン](Monster-661-archon)<br>Archon | 41 | 5 | 130 | 100d35 | 140 | 8000 |
+| 1319 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-114.svg" width="32" height="46" alt="r" title="r · Yellow"> | [アルチャウ](Monster-1319-alchau)<br>Alchau | 34 | 3 | 120 | 28d20 | 10 | 200 |
+| 1203 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-100.svg" width="32" height="46" alt="d" title="d · Orange"> | [アルドゥインの尖兵『ミルムルニル』](Monster-1203-mirmulnir-the-vanguard-of-alduin)<br>Mirmulnir, the vanguard of Alduin | 21 | 3 | 115 | 30d17 | 80 | 850 |
+| 383 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-104.svg" width="32" height="46" alt="h" title="h · Orange"> | [アルベリヒの息子『ハーゲン』](Monster-383-hagen-son-of-alberich)<br>Hagen, Son of Alberich | 24 | 2 | 110 | 82d10 | 80 | 300 |
+| 12 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-116.svg" width="32" height="46" alt="t" title="t · Light Brown"> | [哀れな身なりの乞食](Monster-12-pitiful-looking-beggar)<br>Pitiful looking beggar | 0 | 1 | 110 | 1d4 | 1 | 0 |
+| 825 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-87.svg" width="32" height="46" alt="W" title="W · Dark Gray"> | [『アングマールの魔王』](Monster-825-the-witch-king-of-angmar)<br>The Witch-King of Angmar | 80 | 3 | 130 | 60d100 | 120 | 84000 |
+| 1005 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> | [暗黒城の魔術師『アンサロム』](Monster-1005-ansalom-the-dark-wizard)<br>Ansalom, the Dark Wizard | 55 | 10 | 120 | 22d150 | 100 | 20000 |
+| 134 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-82.svg" width="32" height="46" alt="R" title="R · Blue"> | [暗黒トカゲ](Monster-134-night-lizard)<br>Night lizard | 7 | 2 | 110 | 4d8 | 16 | 35 |
+| 973 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-112.svg" width="32" height="46" alt="p" title="p · Red"> | [暗黒の島マーモの皇帝『ベルド』](Monster-973-beld-ruler-of-marmo)<br>Beld, Ruler of Marmo | 48 | 4 | 125 | 77d30 | 160 | 18500 |
+| 913 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-108.svg" width="32" height="46" alt="l" title="l · Violet"> | [アンデッド・チョウチンアンコウ](Monster-913-undead-devilfish)<br>Undead devilfish | 15 | 4 | 105 | 15d5 | 20 | 75 |
+| 781 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-101.svg" width="32" height="46" alt="e" title="e · Gray"> | [アンデッド・ビホルダー](Monster-781-undead-beholder)<br>Undead beholder | 52 | 4 | 120 | 37d99 | 80 | 6000 |
+| 860 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [アンバーの王『オベロン』](Monster-860-oberon-king-of-amber)<br>Oberon, King of Amber | 99 | 1 | 145 | 99d111 | 165 | 130000 |
+| 773 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [アンバーの狂気の夢想家『ブランド』](Monster-773-brand-mad-visionary-of-amber)<br>Brand, Mad Visionary of Amber | 60 | 1 | 120 | 50d100 | 100 | 35000 |
+| 807 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-112.svg" width="32" height="46" alt="p" title="p · Brown"> | [アンバーの強者『ジェラード』](Monster-807-gerard-strongman-of-amber)<br>Gerard, Strongman of Amber | 74 | 1 | 130 | 66d101 | 150 | 36500 |
+| 283 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-88.svg" width="32" height="46" alt="X" title="X · Brown"> | [アンバーハルク](Monster-283-umber-hulk)<br>Umber hulk | 16 | 1 | 110 | 20d10 | 50 | 75 |
+| 1407 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-121.svg" width="32" height="46" alt="y" title="y · Yellow"> | [イーク・キャプテン](Monster-1407-yeek-captain)<br>Yeek captain | 10 | 1 | 110 | 5d8 | 22 | 50 |
+| 1403 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-121.svg" width="32" height="46" alt="y" title="y · Red"> | [イーク・ハイメイジ](Monster-1403-high-mage-yeek)<br>High mage yeek | 9 | 1 | 110 | 2d5 | 6 | 22 |
+| 1399 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-121.svg" width="32" height="46" alt="y" title="y · Orange"> | [イーク・メイジ](Monster-1399-mage-yeek)<br>Mage yeek | 5 | 1 | 110 | 2d4 | 5 | 16 |
+| 1400 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-121.svg" width="32" height="46" alt="y" title="y · Dark Gray"> | [イークのスリ](Monster-1400-pickpocketor-yeek)<br>Pickpocketor yeek | 9 | 1 | 115 | 3d4 | 10 | 16 |
+| 237 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-121.svg" width="32" height="46" alt="y" title="y · Violet"> | [イークの大王『ボルドール』](Monster-237-boldor-king-of-the-yeeks)<br>Boldor, King of the Yeeks | 13 | 3 | 120 | 18d10 | 24 | 200 |
+| 1059 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-121.svg" width="32" height="46" alt="y" title="y · White"> | [イークの大統領『ノボータ・ケシータ』](Monster-1059-noborta-kesyta-the-yeek-president)<br>Noborta Kesyta, the Yeek President | 0 | 255 | 109 | 10d20 | 15 | 0 |
+| 1401 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-121.svg" width="32" height="46" alt="y" title="y · Dark Gray"> | [イークのひったくり](Monster-1401-snatcher-yeek)<br>Snatcher yeek | 9 | 1 | 115 | 3d4 | 10 | 16 |
+| 1398 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-121.svg" width="32" height="46" alt="y" title="y · Green"> | [イークの兵卒](Monster-1398-private-yeek)<br>Private yeek | 9 | 1 | 110 | 4d7 | 20 | 20 |
+| 92 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-104.svg" width="32" height="46" alt="h" title="h · Light Green"> | [イウォーク](Monster-92-ewok)<br>Ewok | 5 | 2 | 110 | 3d5 | 10 | 20 |
+| 154 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-89.svg" width="32" height="46" alt="Y" title="Y · White"> | [イエティ](Monster-154-yeti)<br>Yeti | 9 | 3 | 110 | 11d9 | 24 | 30 |
+| 66 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-106.svg" width="32" height="46" alt="j" title="j · Yellow"> | [イエロー・ゼリー](Monster-66-yellow-jelly)<br>Yellow jelly | 3 | 1 | 120 | 10d8 | 1 | 13 |
+| 76 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-109.svg" width="32" height="46" alt="m" title="m · Yellow"> | [イエロー・モルド](Monster-76-yellow-mold)<br>Yellow mold | 3 | 1 | 110 | 8d8 | 10 | 11 |
+| 1284 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [『イェンダーの魔法使い』](Monster-1284-wizard-of-yendor)<br>Wizard of Yendor | 80 | 16 | 130 | 70d100 | 100 | 60000 |
+| 1285 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [『イェンダーの魔法使い』](Monster-1285-wizard-of-yendor)<br>Wizard of Yendor | 80 | 255 | 125 | 30d100 | 100 | 10000 |
+| 945 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-85.svg" width="32" height="46" alt="U" title="U · Red"> | [怒りの魔王『炎のバイケタル』](Monster-945-biketal-of-fire)<br>Biketal of Fire | 73 | 2 | 125 | 70d100 | 160 | 32000 |
+| 908 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-47.svg" width="32" height="46" alt="/" title="/ · White"> | [生きたポール・アックス](Monster-908-pole-axe-of-animated-attack)<br>Pole axe of animated attack | 21 | 2 | 120 | 10d14 | 40 | 60 |
+| 220 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-108.svg" width="32" height="46" alt="l" title="l · Gray"> | [イクシツザチトル](Monster-220-ixitxachitl)<br>Ixitxachitl | 12 | 1 | 110 | 12d8 | 30 | 40 |
+| 328 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-108.svg" width="32" height="46" alt="l" title="l · Gray"> | [イクシツザチトル・プリースト](Monster-328-ixitxachitl-priest)<br>Ixitxachitl priest | 19 | 1 | 110 | 10d10 | 40 | 80 |
+| 803 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-black-46.svg" width="32" height="46" alt="." title=". · Black"> | [生ける虚無『ヌル』](Monster-803-null-the-living-void)<br>Null the Living Void | 72 | 2 | 125 | 65d100 | 100 | 32500 |
+| 823 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-69.svg" width="32" height="46" alt="E" title="E · Light Red"> | [生ける炎『クトゥグァ』](Monster-823-cthugha-the-living-flame)<br>Cthugha, the Living Flame | 78 | 3 | 133 | 50d100 | 100 | 17500 |
+| 505 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-112.svg" width="32" height="46" alt="p" title="p · Light Gray"> | [『石川五右衛門』](Monster-505-ishikawa-goemon)<br>Ishikawa Goemon | 36 | 7 | 120 | 13d113 | 70 | 2000 |
+| 678 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-46.svg" width="32" height="46" alt="." title=". · Violet"> | [異次元の色彩](Monster-678-colour-out-of-space)<br>Colour out of space | 43 | 2 | 120 | 12d100 | 100 | 8000 |
+| 323 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-103.svg" width="32" height="46" alt="g" title="g · Gray"> | [石ゴーレム](Monster-323-stone-golem)<br>Stone golem | 19 | 2 | 100 | 28d8 | 75 | 100 |
+| 1048 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-68.svg" width="32" height="46" alt="D" title="D · Dark Gray"> | [石ドラゴン](Monster-1048-stone-dragon)<br>Stone dragon | 45 | 3 | 110 | 100d25 | 170 | 4000 |
+| 1368 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Light Gray"> | [石の宝箱](Monster-1368-stone-loot-box-mimic)<br>Stone loot box mimic | 55 | 1 | 115 | 200d25 | 160 | 1000 |
+| 1004 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-112.svg" width="32" height="46" alt="p" title="p · Brown"> | [異世界からの勇者『ピップ』](Monster-1004-pip-the-adventurer-from-another-world)<br>Pip, the Adventurer from Another World | 35 | 3 | 110 | 20d48 | 80 | 1800 |
+| 857 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-85.svg" width="32" height="46" alt="U" title="U · Green"> | [『偉大なるクトゥルフ』](Monster-857-great-cthulhu)<br>Great Cthulhu | 96 | 2 | 135 | 130d100 | 140 | 125000 |
+| 1320 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-67.svg" width="32" height="46" alt="C" title="C · Light Red"> | [偉大なる祖国の『ライカ』](Monster-1320-laika-the-greatest-beast-of-ussr)<br>Laika, the greatest beast of USSR | 0 | 3 | 115 | 4d5 | 5 | 20 |
+| 736 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-85.svg" width="32" height="46" alt="U" title="U · Green"> | [偉大なる不浄](Monster-736-great-unclean-one)<br>Great unclean one | 63 | 3 | 120 | 165d40 | 150 | 24000 |
+| 835 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-80.svg" width="32" height="46" alt="P" title="P · Green"> | [いたずら者『ロキ』](Monster-835-loki-the-trickster)<br>Loki the Trickster | 85 | 2 | 130 | 85d110 | 160 | 100000 |
+| 1294 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-118.svg" width="32" height="46" alt="v" title="v · Light Gray"> | [『いなずま・あらし』](Monster-1294-thunder-and-storm)<br>Thunder and Storm | 56 | 3 | 125 | 40d100 | 120 | 15000 |
+| 569 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-117.svg" width="32" height="46" alt="u" title="u · Light Green"> | [古のもの](Monster-569-elder-thing)<br>Elder thing | 36 | 3 | 110 | 35d13 | 70 | 800 |
+| 1312 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-66.svg" width="32" height="46" alt="B" title="B · Light Brown"> | [イヌワシ](Monster-1312-golden-eagle)<br>Golden eagle | 35 | 2 | 120 | 7d100 | 65 | 350 |
+| 571 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> | [イプシシマス](Monster-571-ipsissimus)<br>Ipsissimus | 36 | 2 | 110 | 28d13 | 50 | 666 |
+| 893 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-80.svg" width="32" height="46" alt="P" title="P · Red"> | [イフリート](Monster-893-efreeti)<br>Efreeti | 40 | 3 | 120 | 70d10 | 70 | 900 |
+| 663 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-85.svg" width="32" height="46" alt="U" title="U · Dark Gray"> | [忌まわしき狩人](Monster-663-hunting-horror)<br>Hunting horror | 42 | 2 | 110 | 30d17 | 90 | 2300 |
+| 23 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-82.svg" width="32" height="46" alt="R" title="R · Yellow"> | [イモリ](Monster-23-newt)<br>Newt | 1 | 1 | 110 | 2d6 | 12 | 4 |
+| 33 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-82.svg" width="32" height="46" alt="R" title="R · Light Brown"> | [岩トカゲ](Monster-33-rock-lizard)<br>Rock lizard | 1 | 1 | 110 | 3d4 | 4 | 4 |
+| 401 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-84.svg" width="32" height="46" alt="T" title="T · Dark Gray"> | [岩トロル](Monster-401-stone-troll)<br>Stone troll | 25 | 1 | 110 | 23d10 | 40 | 85 |
+| 495 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-84.svg" width="32" height="46" alt="T" title="T · Light Gray"> | [岩トロル『トム』](Monster-495-tom-the-stone-troll)<br>Tom the Stone Troll | 33 | 3 | 115 | 11d100 | 70 | 2000 |
+| 493 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-84.svg" width="32" height="46" alt="T" title="T · Light Gray"> | [岩トロル『バート』](Monster-493-bert-the-stone-troll)<br>Bert the Stone Troll | 33 | 3 | 115 | 11d100 | 70 | 2000 |
+| 494 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-84.svg" width="32" height="46" alt="T" title="T · Light Gray"> | [岩トロル『ビル』](Monster-494-bill-the-stone-troll)<br>Bill the Stone Troll | 33 | 3 | 115 | 11d100 | 70 | 2000 |
+| 161 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-114.svg" width="32" height="46" alt="r" title="r · Gray"> | [岩もぐら](Monster-161-rock-mole)<br>Rock mole | 9 | 2 | 110 | 11d11 | 30 | 25 |
+| 529 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-104.svg" width="32" height="46" alt="h" title="h · Violet"> | [陰気なレプラコーン](Monster-529-malicious-leprechaun)<br>Malicious leprechaun | 35 | 4 | 120 | 4d5 | 13 | 85 |
+| 921 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-101.svg" width="32" height="46" alt="e" title="e · Light Blue"> | [インターネット・エクスプローダー](Monster-921-internet-exploder)<br>Internet Exploder | 30 | 1 | 80 | 20d20 | 0 | 200 |
+| 543 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-90.svg" width="32" height="46" alt="Z" title="Z · Brown"> | [インパクト・ハウンド](Monster-543-impact-hound)<br>Impact hound | 35 | 2 | 110 | 35d10 | 30 | 500 |
+| 296 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-117.svg" width="32" height="46" alt="u" title="u · Red"> | [インプ](Monster-296-imp)<br>Imp | 17 | 2 | 110 | 6d8 | 30 | 55 |
+| 799 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> | [陰謀家『ケイン』](Monster-799-caine-the-conspirator)<br>Caine, the Conspirator | 71 | 1 | 130 | 56d100 | 100 | 36500 |
+| 992 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-67.svg" width="32" height="46" alt="C" title="C · Dark Gray"> | [ヴァリノールの猟犬『フアン』](Monster-992-huan-the-hound-of-valinor)<br>Huan, the Hound of Valinor | 72 | 5 | 130 | 75d100 | 110 | 30000 |
+| 1290 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [『ヴィネガー・ドッピオ』](Monster-1290-vinegar-doppio)<br>Vinegar Doppio | 65 | 5 | 130 | 10d100 | 100 | 5555 |
+| 582 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-69.svg" width="32" height="46" alt="E" title="E · Yellow"> | [ウィル・オー・ウィスプ](Monster-582-will-o-the-wisp)<br>Will o' the wisp | 37 | 4 | 130 | 20d10 | 150 | 500 |
+| 683 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-80.svg" width="32" height="46" alt="P" title="P · White"> | [『ウートガルザ・ロキ』](Monster-683-utgard-loke)<br>Utgard-Loke | 44 | 3 | 120 | 40d100 | 125 | 13500 |
+| 767 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-85.svg" width="32" height="46" alt="U" title="U · Gray"> | [ヴェールを与えるもの『ダオロス』](Monster-767-daoloth-the-render-of-the-veils)<br>Daoloth, the Render of the Veils | 58 | 3 | 120 | 72d100 | 125 | 27500 |
+| 1196 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-68.svg" width="32" height="46" alt="D" title="D · Light Green"> | [ヴェノム・ワイアーム](Monster-1196-venom-wyrm)<br>Venom Wyrm | 54 | 1 | 120 | 66d50 | 125 | 14000 |
+| 1140 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-89.svg" width="32" height="46" alt="Y" title="Y · Violet"> | [ウェンディゴ](Monster-1140-wendigo)<br>Wendigo | 30 | 3 | 120 | 30d19 | 55 | 500 |
+| 888 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-83.svg" width="32" height="46" alt="S" title="S · Violet"> | [ヴォア](Monster-888-vore)<br>Vore | 44 | 2 | 125 | 35d10 | 30 | 850 |
+| 1351 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-118.svg" width="32" height="46" alt="v" title="v · Violet"> | [ヴォイド・ボルテックス](Monster-1351-void-vortex)<br>Void vortex | 55 | 2 | 140 | 32d20 | 80 | 4000 |
+| 1009 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-87.svg" width="32" height="46" alt="W" title="W · Dark Gray"> | [ウォウズの犬王『ドワール』](Monster-1009-dwar-dog-lord-of-waw)<br>Dwar, Dog Lord of Waw | 44 | 3 | 120 | 20d100 | 90 | 13000 |
+| 340 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-90.svg" width="32" height="46" alt="Z" title="Z · Blue"> | [ウォーター・ハウンド](Monster-340-water-hound)<br>Water hound | 20 | 2 | 110 | 15d8 | 30 | 200 |
+| 355 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-118.svg" width="32" height="46" alt="v" title="v · Blue"> | [ウォーター・ボルテックス](Monster-355-water-vortex)<br>Water vortex | 21 | 1 | 110 | 9d9 | 30 | 100 |
+| 205 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-114.svg" width="32" height="46" alt="r" title="r · White"> | [ヴォーパル・バニー](Monster-205-vorpal-bunny)<br>Vorpal bunny | 11 | 3 | 120 | 10d10 | 40 | 40 |
+| 1213 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-86.svg" width="32" height="46" alt="V" title="V · Gray"> | [ヴォルキハル城の主『ハルコン』](Monster-1213-harkon-the-patriarch-of-volkihar-castle)<br>Harkon, the patriarch of Volkihar castle | 61 | 2 | 120 | 70d80 | 120 | 29000 |
+| 336 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-35.svg" width="32" height="46" alt="#" title="# · Light Gray"> | [動く岩](Monster-336-livingstone)<br>Livingstone | 20 | 4 | 110 | 6d8 | 28 | 30 |
+| 1357 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-42.svg" width="32" height="46" alt="*" title="* · White"> | [ウサウサストライカー](Monster-1357-bunbun-striker)<br>Bunbun Striker | 63 | 255 | 112 | 25d40 | 90 | 5000 |
+| 15 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-116.svg" width="32" height="46" alt="t" title="t · Yellow"> | [歌を口ずさむ幸せな酔っぱらい](Monster-15-singing-happy-drunk)<br>Singing, happy drunk | 0 | 1 | 110 | 2d3 | 1 | 0 |
+| 231 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-71.svg" width="32" height="46" alt="G" title="G · Light Brown"> | [唸るスピリット](Monster-231-moaning-spirit)<br>Moaning spirit | 12 | 2 | 120 | 5d8 | 20 | 44 |
+| 626 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-106.svg" width="32" height="46" alt="j" title="j · Violet"> | [ウボ=サスラの落とし子](Monster-626-spawn-of-ubbo-sathla)<br>Spawn of Ubbo-Sathla | 40 | 5 | 115 | 30d10 | 40 | 150 |
+| 956 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-113.svg" width="32" height="46" alt="q" title="q · Orange"> | [馬](Monster-956-horse)<br>Horse | 5 | 1 | 110 | 11d8 | 30 | 25 |
+| 544 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-84.svg" width="32" height="46" alt="T" title="T · Light Blue"> | [海トロル](Monster-544-sea-troll)<br>Sea troll | 35 | 1 | 110 | 41d10 | 50 | 440 |
+| 1390 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-80.svg" width="32" height="46" alt="P" title="P · Dark Gray"> | [海坊主](Monster-1390-umibozu)<br>Umibozu | 35 | 4 | 120 | 100d10 | 100 | 2000 |
+| 249 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-82.svg" width="32" height="46" alt="R" title="R · Blue"> | [ヴラスタ](Monster-249-vlasta)<br>Vlasta | 14 | 3 | 120 | 12d6 | 20 | 40 |
+| 313 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-111.svg" width="32" height="46" alt="o" title="o · White"> | [ウルク](Monster-313-uruk)<br>Uruk | 18 | 1 | 110 | 8d10 | 50 | 68 |
+| 350 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-111.svg" width="32" height="46" alt="o" title="o · Brown"> | [ウルク『ウグルク』](Monster-350-ugluk-the-uruk)<br>Ugluk, the Uruk | 20 | 4 | 110 | 64d10 | 90 | 550 |
+| 356 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-111.svg" width="32" height="46" alt="o" title="o · Blue"> | [ウルク『ルグドゥシュ』](Monster-356-lugdush-the-uruk)<br>Lugdush, the Uruk | 21 | 3 | 110 | 72d10 | 95 | 550 |
+| 373 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-111.svg" width="32" height="46" alt="o" title="o · Red"> | [ウルク=ハイの大王『アゾグ』](Monster-373-azog-king-of-the-uruk-hai)<br>Azog, King of the Uruk-Hai | 23 | 5 | 125 | 117d10 | 80 | 1111 |
+| 291 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-112.svg" width="32" height="46" alt="p" title="p · Orange"> | [ウルファングの息子『ウルファスト』](Monster-291-ulfast-son-of-ulfang)<br>Ulfast, Son of Ulfang | 16 | 3 | 110 | 34d10 | 40 | 200 |
+| 413 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-112.svg" width="32" height="46" alt="p" title="p · Light Brown"> | [ウルファングの息子『ウルワルス』](Monster-413-ulwarth-son-of-ulfang)<br>Ulwarth, Son of Ulfang | 26 | 4 | 110 | 85d10 | 40 | 500 |
+| 1171 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-85.svg" width="32" height="46" alt="U" title="U · White"> | [虚界の魔獣『ジェノサイバー』](Monster-1171-genocyber-the-vajura-beast)<br>Genocyber, the Vajura Beast | 72 | 3 | 132 | 70d100 | 160 | 27500 |
+| 380 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-112.svg" width="32" height="46" alt="p" title="p · Brown"> | [ウンバールの『アンガマイテ』](Monster-380-angamaite-of-umbar)<br>Angamaite of Umbar | 24 | 2 | 110 | 80d10 | 80 | 400 |
+| 392 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-112.svg" width="32" height="46" alt="p" title="p · Orange"> | [ウンバールの『サンガハイアンド』](Monster-392-sangahyando-of-umbar)<br>Sangahyando of Umbar | 24 | 2 | 110 | 80d10 | 80 | 400 |
+| 647 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-112.svg" width="32" height="46" alt="p" title="p · Yellow"> | [運命の魔女](Monster-647-wyrd-sister)<br>Wyrd sister | 40 | 4 | 125 | 50d11 | 60 | 1900 |
+| 338 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-90.svg" width="32" height="46" alt="Z" title="Z · Light Blue"> | [エア・ハウンド](Monster-338-air-hound)<br>Air hound | 20 | 1 | 110 | 15d8 | 30 | 200 |
+| 811 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-90.svg" width="32" height="46" alt="Z" title="Z · Light Blue"> | [エーテル・ハウンド](Monster-811-aether-hound)<br>Aether hound | 75 | 2 | 120 | 60d30 | 100 | 8000 |
+| 752 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-118.svg" width="32" height="46" alt="v" title="v · Light Blue"> | [エーテル・ボルテックス](Monster-752-aether-vortex)<br>Aether vortex | 55 | 2 | 130 | 32d20 | 40 | 4500 |
+| 530 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-103.svg" width="32" height="46" alt="g" title="g · Dark Gray"> | [エオグ・ゴーレム](Monster-530-eog-golem)<br>Eog golem | 35 | 4 | 100 | 100d20 | 125 | 1200 |
+| 1248 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-67.svg" width="32" height="46" alt="C" title="C · Dark Gray"> | [エキドナの長子『オルトロス』](Monster-1248-orthus-firstborn-of-echidna)<br>Orthus, Firstborn of Echidna | 85 | 1 | 130 | 100d101 | 165 | 82000 |
+| 1245 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-101.svg" width="32" height="46" alt="e" title="e · Blue"> | [エッヂ](Monster-1245-chronium-edge)<br>Chronium edge | 50 | 2 | 140 | 20d20 | 0 | 1500 |
+| 621 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-84.svg" width="32" height="46" alt="T" title="T · Yellow"> | [エティン](Monster-621-ettin)<br>Ettin | 39 | 3 | 110 | 10d100 | 80 | 800 |
+| 309 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-90.svg" width="32" height="46" alt="Z" title="Z · Yellow"> | [エナジー・ハウンド](Monster-309-energy-hound)<br>Energy hound | 18 | 1 | 110 | 10d6 | 30 | 70 |
+| 359 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-118.svg" width="32" height="46" alt="v" title="v · Yellow"> | [エナジー・ボルテックス](Monster-359-energy-vortex)<br>Energy vortex | 21 | 1 | 110 | 12d12 | 30 | 130 |
+| 1372 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-103.svg" width="32" height="46" alt="g" title="g · Light Green"> | [エメラルド・ゴーレム](Monster-1372-emerald-golem)<br>Emerald golem | 24 | 4 | 110 | 80d10 | 80 | 400 |
+| 1058 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-86.svg" width="32" height="46" alt="V" title="V · Light Blue"> | [エルダー・バンパイア](Monster-1058-elder-vampire)<br>Elder vampire | 54 | 3 | 120 | 34d100 | 90 | 7500 |
+| 620 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-84.svg" width="32" height="46" alt="T" title="T · Red"> | [エルドラク](Monster-620-eldrak)<br>Eldrak | 39 | 3 | 110 | 75d10 | 80 | 800 |
+| 900 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-104.svg" width="32" height="46" alt="h" title="h · Green"> | [エルフ・ロード](Monster-900-elf-lord)<br>Elf lord | 25 | 2 | 121 | 15d15 | 50 | 555 |
+| 636 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-112.svg" width="32" height="46" alt="p" title="p · Yellow"> | [エンチャントレス](Monster-636-enchantress)<br>Enchantress | 40 | 4 | 130 | 52d10 | 60 | 2100 |
+| 708 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-35.svg" width="32" height="46" alt="#" title="# · Light Green"> | [エント](Monster-708-ent)<br>Ent | 46 | 3 | 120 | 40d100 | 120 | 12500 |
+| 821 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-81.svg" width="32" height="46" alt="Q" title="Q · Yellow"> | [『エンペラー・クイルスルグ』](Monster-821-the-emperor-quylthulg)<br>The Emperor Quylthulg | 78 | 3 | 130 | 50d100 | 1 | 20000 |
+| 804 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-76.svg" width="32" height="46" alt="L" title="L · Yellow"> | [エンペラー・リッチ『ベクナ』](Monster-804-vecna-the-emperor-lich)<br>Vecna, the Emperor Lich | 72 | 2 | 135 | 65d100 | 85 | 30000 |
+| 1183 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-87.svg" width="32" height="46" alt="W" title="W · Yellow"> | [エンペラー・ワイト](Monster-1183-emperor-wight)<br>Emperor wight | 43 | 2 | 120 | 38d13 | 40 | 2400 |
+| 150 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> | [追い剥ぎ](Monster-150-bandit)<br>Bandit | 8 | 2 | 110 | 8d8 | 24 | 26 |
+| 813 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-112.svg" width="32" height="46" alt="p" title="p · Light Red"> | [王位簒奪者『エリック』](Monster-813-eric-the-usurper)<br>Eric the Usurper | 76 | 1 | 130 | 58d100 | 100 | 35500 |
+| 978 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-112.svg" width="32" height="46" alt="p" title="p · Yellow"> | [黄金王『アル=ファラゾン』](Monster-978-ar-pharazon-the-golden)<br>Ar-Pharazon the Golden | 38 | 6 | 120 | 180d10 | 90 | 2500 |
+| 697 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-68.svg" width="32" height="46" alt="D" title="D · Light Red"> | [黄金竜『スマウグ』](Monster-697-smaug-the-golden)<br>Smaug the Golden | 45 | 2 | 120 | 20d100 | 100 | 19000 |
+| 522 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-122.svg" width="32" height="46" alt="z" title="z · Light Gray"> | [王のミイラ](Monster-522-greater-mummy)<br>Greater mummy | 34 | 3 | 110 | 54d13 | 68 | 800 |
+| 879 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-119.svg" width="32" height="46" alt="w" title="w · Green"> | [王蟲](Monster-879-ohmu)<br>Ohmu | 60 | 20 | 110 | 100d10 | 90 | 2300 |
+| 849 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-80.svg" width="32" height="46" alt="P" title="P · White"> | [大いなる深淵の主『ノーデンス』](Monster-849-nodens-lord-of-the-great-abyss)<br>Nodens, Lord of the Great Abyss | 92 | 3 | 130 | 75d99 | 100 | 96000 |
+| 979 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-79.svg" width="32" height="46" alt="O" title="O · Orange"> | [大江山の鬼の王『酒呑童子』](Monster-979-shuten-douji-the-king-ogre-of-ooe-mountain)<br>Shuten-douji, the King Ogre of Ooe-Mountain | 47 | 3 | 125 | 30d100 | 120 | 15000 |
+| 238 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-79.svg" width="32" height="46" alt="O" title="O · Light Brown"> | [オーガ](Monster-238-ogre)<br>Ogre | 13 | 2 | 110 | 13d9 | 33 | 50 |
+| 479 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-79.svg" width="32" height="46" alt="O" title="O · Blue"> | [オーガ・シャーマン](Monster-479-ogre-shaman)<br>Ogre shaman | 32 | 2 | 110 | 14d10 | 55 | 250 |
+| 430 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-79.svg" width="32" height="46" alt="O" title="O · Orange"> | [オーガ・メイジ](Monster-430-ogre-mage)<br>Ogre mage | 27 | 2 | 110 | 30d12 | 40 | 300 |
+| 245 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-106.svg" width="32" height="46" alt="j" title="j · Yellow"> | [オーカー・ゼリー](Monster-245-ochre-jelly)<br>Ochre jelly | 13 | 3 | 120 | 13d8 | 18 | 40 |
+| 907 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-79.svg" width="32" height="46" alt="O" title="O · Light Blue"> | [オーガ戦士](Monster-907-ogre-warrior)<br>Ogre warrior | 21 | 2 | 110 | 10d15 | 34 | 100 |
+| 196 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-67.svg" width="32" height="46" alt="C" title="C · Brown"> | [狼](Monster-196-wolf)<br>Wolf | 10 | 1 | 120 | 6d6 | 30 | 30 |
+| 170 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-67.svg" width="32" height="46" alt="C" title="C · Light Red"> | [狼『血塗られし牙』](Monster-170-bloodfang-the-wolf)<br>Bloodfang the Wolf | 9 | 1 | 120 | 6d6 | 30 | 30 |
+| 846 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-67.svg" width="32" height="46" alt="C" title="C · Dark Gray"> | [狼『フェンリル』](Monster-846-fenris-wolf)<br>Fenris Wolf | 90 | 2 | 134 | 120d100 | 90 | 70000 |
+| 344 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-67.svg" width="32" height="46" alt="C" title="C · Light Gray"> | [狼<ウィア>人](Monster-344-weir)<br>Weir | 20 | 2 | 110 | 10d12 | 30 | 150 |
+| 995 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-67.svg" width="32" height="46" alt="C" title="C · Dark Gray"> | [狼の族長](Monster-995-wolf-chieftain)<br>Wolf Chieftain | 22 | 6 | 120 | 8d15 | 50 | 120 |
+| 1153 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-106.svg" width="32" height="46" alt="j" title="j · Light Blue"> | [大きな泡](Monster-1153-large-aqua-illusion)<br>Large aqua illusion | 21 | 2 | 110 | 18d18 | 30 | 200 |
+| 285 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-111.svg" width="32" height="46" alt="o" title="o · Green"> | [オーク・キャプテン](Monster-285-orc-captain)<br>Orc captain | 16 | 3 | 110 | 20d10 | 59 | 40 |
+| 162 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-111.svg" width="32" height="46" alt="o" title="o · Blue"> | [オーク・シャーマン](Monster-162-orc-shaman)<br>Orc shaman | 9 | 1 | 110 | 9d8 | 15 | 30 |
+| 954 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-111.svg" width="32" height="46" alt="o" title="o · Light Blue"> | [オークの弩弓隊](Monster-954-orcish-artillery)<br>Orcish Artillery | 14 | 3 | 110 | 10d10 | 20 | 40 |
+| 315 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-111.svg" width="32" height="46" alt="o" title="o · Brown"> | [オークの隊長『ゴルバグ』](Monster-315-gorbag-the-orc-captain)<br>Gorbag, the Orc Captain | 18 | 3 | 110 | 40d10 | 60 | 400 |
+| 314 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-111.svg" width="32" height="46" alt="o" title="o · Brown"> | [オークの隊長『シャグラト』](Monster-314-shagrat-the-orc-captain)<br>Shagrat, the Orc Captain | 18 | 2 | 110 | 40d10 | 60 | 400 |
+| 1072 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-111.svg" width="32" height="46" alt="o" title="o · Brown"> | [オークの隊長『マウフル』](Monster-1072-mauhur-the-orc-captain)<br>Mauhur, the Orc Captain | 12 | 3 | 110 | 24d10 | 60 | 160 |
+| 386 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-108.svg" width="32" height="46" alt="l" title="l · White"> | [大白鮫](Monster-386-great-white-shark)<br>Great white shark | 24 | 2 | 120 | 100d6 | 70 | 250 |
+| 21 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-74.svg" width="32" height="46" alt="J" title="J · White"> | [大白ヘビ](Monster-21-large-white-snake)<br>Large white snake | 1 | 1 | 100 | 3d6 | 30 | 4 |
+| 991 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-113.svg" width="32" height="46" alt="q" title="q · Orange"> | [オーディンの乗馬『スレイプニル』](Monster-991-sleipnir-odin-s-steed)<br>Sleipnir, Odin's Steed | 51 | 3 | 130 | 40d100 | 140 | 17000 |
+| 368 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-103.svg" width="32" height="46" alt="g" title="g · Gray"> | [オート・ローラー](Monster-368-auto-roller)<br>Auto-roller | 22 | 2 | 120 | 70d12 | 80 | 230 |
+| 1092 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> | [オーラントの公使](Monster-1092-fat-official-of-allant)<br>Fat official of Allant | 34 | 4 | 108 | 80d12 | 110 | 2000 |
+| 335 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-66.svg" width="32" height="46" alt="B" title="B · Brown"> | [大鷲](Monster-335-great-eagle)<br>Great eagle | 35 | 2 | 135 | 5d100 | 65 | 450 |
+| 468 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-66.svg" width="32" height="46" alt="B" title="B · Brown"> | [大鷲王『ソロンドール』](Monster-468-thorondor)<br>Thorondor | 55 | 1 | 145 | 39d100 | 65 | 22222 |
+| 149 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-111.svg" width="32" height="46" alt="o" title="o · Gray"> | [丘オーク](Monster-149-hill-orc)<br>Hill orc | 8 | 1 | 110 | 13d9 | 32 | 25 |
+| 186 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-111.svg" width="32" height="46" alt="o" title="o · Brown"> | [丘オーク『グリシュナッハ』](Monster-186-grishnakh-the-hill-orc)<br>Grishnakh, the Hill Orc | 10 | 3 | 110 | 23d10 | 20 | 160 |
+| 215 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-111.svg" width="32" height="46" alt="o" title="o · Brown"> | [丘オークの隊長『ゴルフィンブール』](Monster-215-golfimbul-the-hill-orc-chief)<br>Golfimbul, the Hill Orc Chief | 12 | 3 | 110 | 24d10 | 60 | 230 |
+| 681 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-113.svg" width="32" height="46" alt="q" title="q · Dark Gray"> | [丘からの恐怖『チャウグナール・ファウグン』](Monster-681-chaugnar-faugn-horror-from-the-hills)<br>Chaugnar Faugn, Horror from the Hills | 44 | 4 | 110 | 30d100 | 125 | 6250 |
+| 255 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-80.svg" width="32" height="46" alt="P" title="P · Light Brown"> | [丘ジャイアント](Monster-255-hill-giant)<br>Hill giant | 14 | 1 | 110 | 16d10 | 45 | 60 |
+| 605 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-65.svg" width="32" height="46" alt="A" title="A · White"> | [熾天使](Monster-605-seraph)<br>Seraph | 38 | 4 | 120 | 50d10 | 68 | 1800 |
+| 1057 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-79.svg" width="32" height="46" alt="O" title="O · Light Gray"> | [オグリロン](Monster-1057-ogrillon)<br>Ogrillon | 16 | 2 | 110 | 22d9 | 33 | 75 |
+| 1104 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-106.svg" width="32" height="46" alt="j" title="j · Light Blue"> | [おじゃまぷよ](Monster-1104-hindrance-puyo)<br>Hindrance puyo | 30 | 10 | 108 | 30d6 | 60 | 50 |
+| 1359 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-119.svg" width="32" height="46" alt="w" title="w · Green"> | [おたずねものムシ](Monster-1359-criminal-caterpillar)<br>Criminal Caterpillar | 23 | 15 | 120 | 25d10 | 50 | 10000 |
+| 1254 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-83.svg" width="32" height="46" alt="S" title="S · Orange"> | [踊る道化師『ペニーワイズ』](Monster-1254-pennywise-the-dancing-clown)<br>Pennywise, the dancing clown | 32 | 3 | 120 | 100d12 | 70 | 1500 |
+| 232 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-99.svg" width="32" height="46" alt="c" title="c · Blue"> | [おどろしきバンダースナッチ](Monster-232-frumious-bandersnatch)<br>Frumious bandersnatch | 12 | 2 | 120 | 13d8 | 30 | 40 |
+| 1164 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-112.svg" width="32" height="46" alt="p" title="p · Green"> | [鬼殺隊の『先輩』](Monster-1164-senior-the-nameless-member-of-demon-slayer-corps)<br>Senior, the nameless member of Demon Slayer Corps | 14 | 1 | 110 | 25d10 | 35 | 300 |
+| 1165 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-112.svg" width="32" height="46" alt="p" title="p · Light Brown"> | [鬼殺隊の隊士](Monster-1165-member-of-demon-slayer-corps)<br>Member of Demon Slayer Corps | 11 | 2 | 110 | 5d25 | 30 | 200 |
+| 1371 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-103.svg" width="32" height="46" alt="g" title="g · Dark Gray"> | [オブシディアン・ゴーレム](Monster-1371-obsidian-golem)<br>Obsidian golem | 14 | 4 | 110 | 14d8 | 50 | 70 |
+| 545 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-69.svg" width="32" height="46" alt="E" title="E · Light Brown"> | [汚物エレメンタル](Monster-545-ooze-elemental)<br>Ooze elemental | 35 | 3 | 110 | 13d10 | 80 | 300 |
+| 953 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-124.svg" width="32" height="46" alt="&#124;" title="&#124; · Dark Gray"> | [折れたデスソード](Monster-953-broken-death-sword)<br>Broken death sword | 4 | 5 | 120 | 6d3 | 20 | 15 |
+| 538 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-84.svg" width="32" height="46" alt="T" title="T · Green"> | [オログ](Monster-538-olog)<br>Olog | 35 | 1 | 110 | 42d10 | 50 | 450 |
 
 <a name="name-ka"></a>
 
 ## か行（306）
 
-| 記号 / Sym | 名前 / Name | よみ / Reading | 英名 / Name (EN) | Lv |
-| --- | --- | --- | --- | --- |
-| `E` | [カァウ](Monster-866-caaws) | かぁう | [Caaws](Monster-866-caaws) | 90 |
-| `u` | [ガーゴイル](Monster-528-gargoyle) | がーごいる | [Gargoyle](Monster-528-gargoyle) | 34 |
-| `z` | [ガースト](Monster-327-ghast) | がーすと | [Ghast](Monster-327-ghast) | 19 |
-| `n` | [ガーディアン・ナーガ](Monster-269-guardian-naga) | がーでぃあん・なーが | [Guardian naga](Monster-269-guardian-naga) | 15 |
-| `H` | [怪奇苔男](Monster-302-swamp-thing) | かいきこけおとこ | [Swamp thing](Monster-302-swamp-thing) | 17 |
-| `y` | [骸骨イーク](Monster-1406-skeleton-yeek) | がいこついーく | [Skeleton yeek](Monster-1406-skeleton-yeek) | 7 |
-| `R` | [骸骨ティラノサウルス](Monster-466-skeletal-tyrannosaurus) | がいこつてぃらのさうるす | [Skeletal tyrannosaurus](Monster-466-skeletal-tyrannosaurus) | 30 |
-| `D` | [骸骨ドラゴン](Monster-941-bone-dragon) | がいこつどらごん | [Bone dragon](Monster-941-bone-dragon) | 37 |
-| `s` | [骸骨の帝王『カントラス』](Monster-830-cantoras-the-skeletal-lord) | がいこつのていおう『かんとらす』 | [Cantoras, the Skeletal Lord](Monster-830-cantoras-the-skeletal-lord) | 84 |
-| `n` | [怪物の太母『エキドナ』](Monster-1169-echidna-great-mother-of-monsters) | かいぶつのふとしはは『えきどな』 | [Echidna, Great mother of monsters](Monster-1169-echidna-great-mother-of-monsters) | 75 |
-| `H` | [カオス・シェイプチェンジャー](Monster-203-chaos-shapechanger) | かおす・しぇいぷちぇんじゃー | [Chaos shapechanger](Monster-203-chaos-shapechanger) | 11 |
-| `.` | [カオス・タイル](Monster-458-chaos-tile) | かおす・たいる | [Chaos tile](Monster-458-chaos-tile) | 29 |
-| `d` | [カオス・ドレイク](Monster-501-chaos-drake) | かおす・どれいく | [Chaos drake](Monster-501-chaos-drake) | 33 |
-| `Z` | [カオス・ハウンド](Monster-779-chaos-hound) | かおす・はうんど | [Chaos hound](Monster-779-chaos-hound) | 65 |
-| `v` | [カオス・ボルテックス](Monster-751-chaos-vortex) | かおす・ぼるてっくす | [Chaos vortex](Monster-751-chaos-vortex) | 55 |
-| `D` | [カオス・ワイアーム](Monster-783-great-wyrm-of-chaos) | かおす・わいあーむ | [Great Wyrm of Chaos](Monster-783-great-wyrm-of-chaos) | 67 |
-| `p` | [ガキ大将『ジャイアン』](Monster-967-jaian-the-boss-of-the-kids) | がきたいしょう『じゃいあん』 | [Jaian, the Boss of the Kids](Monster-967-jaian-the-boss-of-the-kids) | 29 |
-| `P` | [ガグ](Monster-476-gug) | がぐ | [Gug](Monster-476-gug) | 31 |
-| `p` | [『格さん』](Monster-1002-kaku-san-the-mitsukuni-s-warder) | 『かくさん』 | [Kaku-san, the Mitsukuni's Warder](Monster-1002-kaku-san-the-mitsukuni-s-warder) | 30 |
-| `U` | [拡散の尖兵](Monster-1103-vanguard-of-diffusion) | かくさんのせんぺい | [Vanguard of diffusion](Monster-1103-vanguard-of-diffusion) | 45 |
-| `y` | [格闘家イーク](Monster-1402-fighter-yeek) | かくとうかいーく | [Fighter yeek](Monster-1402-fighter-yeek) | 10 |
-| `p` | [『影のジャック』](Monster-670-jack-of-shadows) | 『かげのじゃっく』 | [Jack of Shadows](Monster-670-jack-of-shadows) | 42 |
-| `#` | [花崗岩の壁](Monster-898-granite-wall) | かこうがんのかべ | [Granite wall](Monster-898-granite-wall) | 30 |
-| `u` | [カコデーモン](Monster-1348-cacodemon) | かこでーもん | [Cacodemon](Monster-1348-cacodemon) | 30 |
-| `B` | [風早彦『グワイヒア』](Monster-410-gwaihir-the-windlord) | かざはや彦『ぐわいひあ』 | [Gwaihir the Windlord](Monster-410-gwaihir-the-windlord) | 40 |
-| `e` | [ガス・スポア](Monster-519-gas-spore) | がす・すぽあ | [Gas spore](Monster-519-gas-spore) | 34 |
-| `Y` | [風に乗りて歩むもの『イタカ』](Monster-828-ithaqua-the-windwalker) | かぜにのりてあゆむもの『いたか』 | [Ithaqua the Windwalker](Monster-828-ithaqua-the-windwalker) | 82 |
-| `E` | [風のエレメンタル](Monster-526-air-elemental) | かぜのえれめんたる | [Air elemental](Monster-526-air-elemental) | 34 |
-| `E` | [風の女王『アリエル』](Monster-687-ariel-queen-of-air) | かぜのじょおう『ありえる』 | [Ariel, Queen of Air](Monster-687-ariel-queen-of-air) | 44 |
-| `E` | [風のスピリット](Monster-227-air-spirit) | かぜのすぴりっと | [Air spirit](Monster-227-air-spirit) | 12 |
-| `B` | [風の帝王『パズズ』](Monster-827-pazuzu-lord-of-air) | かぜのていおう『ぱずず』 | [Pazuzu, Lord of Air](Monster-827-pazuzu-lord-of-air) | 82 |
-| `l` | [幽体グレーター・クラーケン](Monster-1391-spectral-greater-kraken) | かそけたいぐれーたー・くらーけん | [Spectral Greater kraken](Monster-1391-spectral-greater-kraken) | 79 |
-| `G` | [幽体獣](Monster-385-phantom-beast) | かそけたいじゅう | [Phantom beast](Monster-385-phantom-beast) | 24 |
-| `G` | [幽体戦士](Monster-152-phantom-warrior) | かそけたいせんし | [Phantom warrior](Monster-152-phantom-warrior) | 8 |
-| `R` | [幽体ティラノサウルス](Monster-705-spectral-tyrannosaurus) | かそけたいてぃらのさうるす | [Spectral tyrannosaurus](Monster-705-spectral-tyrannosaurus) | 46 |
-| `D` | [幽体ワイアーム](Monster-1200-spectral-wyrm) | かそけたいわいあーむ | [Spectral Wyrm](Monster-1200-spectral-wyrm) | 77 |
-| `H` | [『ガタノソア』](Monster-707-ghatanothoa) | 『がたのそあ』 | [Ghatanothoa](Monster-707-ghatanothoa) | 46 |
-| `R` | [『ガチャピン』](Monster-441-gachapin) | 『がちゃぴん』 | [Gachapin](Monster-441-gachapin) | 29 |
-| `j` | [カツオノエボシ](Monster-160-portuguese-man-o-war) | かつおのえぼし | [Portuguese man-o-war](Monster-160-portuguese-man-o-war) | 9 |
-| `h` | [河童](Monster-1388-kappa) | かっぱ | [Kappa](Monster-1388-kappa) | 5 |
-| `.` | [活発な機雷](Monster-889-bouncing-mine) | かっぱつなきらい | [Bouncing mine](Monster-889-bouncing-mine) | 70 |
-| `q` | [カトブレパス](Monster-447-catoblepas) | かとぶれぱす | [Catoblepas](Monster-447-catoblepas) | 29 |
-| `#` | [可燃性ガス](Monster-1250-flammable-gas) | かねんせいがす | [Flammable gas](Monster-1250-flammable-gas) | 30 |
-| `y` | [カミカゼ・イーク](Monster-179-kamikaze-yeek) | かみかぜ・いーく | [Kamikaze yeek](Monster-179-kamikaze-yeek) | 12 |
-| `Z` | [カミカゼ・ハウンド](Monster-952-kamikaze-hound) | かみかぜ・はうんど | [Kamikaze hound](Monster-952-kamikaze-hound) | 44 |
-| `p` | [禿竜洞主『朶思大王』](Monster-1076-king-duosi-the-chief-of-the-southerners) | かむろりゅうほらぬし『朶思だいおう』 | [King Duosi, the Chief of the Southerners](Monster-1076-king-duosi-the-chief-of-the-southerners) | 11 |
-| `R` | [カメレオン](Monster-1040-chameleon) | かめれおん | [Chameleon](Monster-1040-chameleon) | 20 |
-| `R` | [カメレオンの王](Monster-1041-chameleon-lord) | かめれおんのおう | [Chameleon Lord](Monster-1041-chameleon-lord) | 45 |
-| `J` | [ガラガラヘビ](Monster-119-rattlesnake) | がらがらへび | [Rattlesnake](Monster-119-rattlesnake) | 6 |
-| `B` | [カラス](Monster-61-crow) | からす | [Crow](Monster-61-crow) | 2 |
-| `P` | [烏戈国王『兀突骨』](Monster-1078-wutugu-the-chief-of-the-southerners) | からすほここくおう『兀突ぼね』 | [Wutugu, the Chief of the Southerners](Monster-1078-wutugu-the-chief-of-the-southerners) | 17 |
-| `l` | [『カリブディス』](Monster-669-charybdis) | 『かりぶでぃす』 | [Charybdis](Monster-669-charybdis) | 49 |
-| `I` | [カルヴァリン](Monster-867-culverin) | かるゔぁりん | [Culverin](Monster-867-culverin) | 8 |
-| `r` | [『カルバノグの殺人兎』](Monster-1347-the-killer-rabbit-of-caerbannog) | 『かるばのぐのさつじんうさぎ』 | [The Killer Rabbit of Caerbannog](Monster-1347-the-killer-rabbit-of-caerbannog) | 40 |
-| `k` | [カルボラン・コボルド](Monster-1119-carborane-kobold) | かるぼらん・こぼるど | [Carborane kobold](Monster-1119-carborane-kobold) | 23 |
-| `w` | [黄イモムシの大群](Monster-78-yellow-worm-mass) | きいもむしのたいぐん | [Yellow worm mass](Monster-78-yellow-worm-mass) | 3 |
-| `*` | [黄色い光](Monster-81-yellow-light) | きいろいひかり | [Yellow light](Monster-81-yellow-light) | 4 |
-| `,` | [記憶苔](Monster-486-memory-moss) | きおくこけ | [Memory moss](Monster-486-memory-moss) | 32 |
-| `,` | [黄おばけキノコ](Monster-47-yellow-mushroom-patch) | きおばけきのこ | [Yellow mushroom patch](Monster-47-yellow-mushroom-patch) | 2 |
-| `E` | [奇怪な原子核の混沌『アザトート』](Monster-852-azathoth-seething-nuclear-chaos) | きかいなげんしかくのこんとん『あざとーと』 | [Azathoth, Seething Nuclear Chaos](Monster-852-azathoth-seething-nuclear-chaos) | 93 |
-| `p` | [きこり](Monster-6-woodsman) | きこり | [Woodsman](Monster-6-woodsman) | 0 |
-| `L` | [『黄衣の王』](Monster-735-the-king-in-yellow) | 『きころものおう』 | [The King in Yellow](Monster-735-the-king-in-yellow) | 53 |
-| `p` | [黄衣の高位修行僧](Monster-1174-high-topaz-monk) | きころものこういしゅぎょうそう | [High topaz monk](Monster-1174-high-topaz-monk) | 40 |
-| `p` | [黄衣の修行僧](Monster-1047-topaz-monk) | きころものしゅぎょうそう | [Topaz monk](Monster-1047-topaz-monk) | 35 |
-| `t` | [汚いイタズラ小僧](Monster-1-filthy-street-urchin) | きたないいたずらこぞう | [Filthy street urchin](Monster-1-filthy-street-urchin) | 0 |
-| `h` | [気狂いピエロ『ドネルド・マクドネルド』](Monster-1308-roneld-mcdoneld-the-mad-pierrot) | きちがいぴえろ『どねるど・まくどねるど』 | [Roneld McDoneld, the Mad Pierrot](Monster-1308-roneld-mcdoneld-the-mad-pierrot) | 36 |
-| `w` | [甲鱗のワーム](Monster-1100-scaled-wurm) | きのえうろこのわーむ | [Scaled wurm](Monster-1100-scaled-wurm) | 88 |
-| `#` | [木の鬚『ファンゴルン』](Monster-713-fangorn) | きのひげ『ふぁんごるん』 | [Fangorn](Monster-713-fangorn) | 47 |
-| `j` | [黄ぷよ](Monster-960-yellow-puyo) | きぷよ | [Yellow puyo](Monster-960-yellow-puyo) | 25 |
-| `D` | [金鱗の竜王『マイセン』](Monster-971-mycen-the-gold-dragon) | きむうろこのりゅうおう『まいせん』 | [Mycen the Gold Dragon](Monster-971-mycen-the-gold-dragon) | 60 |
-| `H` | [キメラ](Monster-341-chimera) | きめら | [Chimera](Monster-341-chimera) | 20 |
-| `B` | [キャリオン](Monster-361-carrion) | きゃりおん | [Carrion](Monster-361-carrion) | 15 |
-| `c` | [キャリオン・クローラー](Monster-395-carrion-crawler) | きゃりおん・くろーらー | [Carrion crawler](Monster-395-carrion-crawler) | 25 |
-| `c` | [キャリオン・クローラー](Monster-515-carrion-crawler) | きゃりおん・くろーらー | [Carrion crawler](Monster-515-carrion-crawler) | 34 |
-| `g` | [『究極ダンジョン=クリーナー』](Monster-451-the-ultimate-dungeon-cleaner) | 『きゅうきょくだんじょん=くりーなー』 | [The Ultimate Dungeon Cleaner](Monster-451-the-ultimate-dungeon-cleaner) | 28 |
-| `e` | [究極ビホルダー](Monster-1185-ultimate-beholder) | きゅうきょくびほるだー | [Ultimate beholder](Monster-1185-ultimate-beholder) | 73 |
-| `l` | [吸血イクシツザチトル](Monster-406-vampiric-ixitxachitl) | きゅうけついくしつざちとる | [Vampiric ixitxachitl](Monster-406-vampiric-ixitxachitl) | 26 |
-| `V` | [吸血鬼の使者『スリングウェシル』](Monster-755-thuringwethil-the-vampire-messenger) | きゅうけつきのししゃ『すりんぐうぇしる』 | [Thuringwethil, the Vampire Messenger](Monster-755-thuringwethil-the-vampire-messenger) | 55 |
-| `#` | [吸血霧](Monster-365-vampiric-mist) | きゅうけつきり | [Vampiric mist](Monster-365-vampiric-mist) | 22 |
-| `M` | [九首ヒドラ](Monster-635-9-headed-hydra) | きゅうしゅひどら | [9-headed hydra](Monster-635-9-headed-hydra) | 40 |
-| `G` | [吸魂鬼](Monster-1271-dementor) | きゅうたましいおに | [Dementor](Monster-1271-dementor) | 60 |
-| `B` | [キューちゃん](Monster-1267-raven) | きゅーちゃん | [Raven](Monster-1267-raven) | 33 |
-| `f` | [九尾の狐](Monster-987-nine-tailed-fox) | きゅうびのきつね | [Nine-tailed fox](Monster-987-nine-tailed-fox) | 49 |
-| `p` | [狂気を紡ぎしもの『アブドゥル・アルハザード』](Monster-1135-abdul-alhazred-the-mad-arab) | きょうきをつむぎしもの『あぶどぅる・あるはざーど』 | [Abdul Alhazred, the Mad Arab](Monster-1135-abdul-alhazred-the-mad-arab) | 60 |
-| `q` | [凶熊](Monster-1028-mad-bear) | きょうくま | [Mad bear](Monster-1028-mad-bear) | 15 |
-| `p` | [狂戦士『バストラル』](Monster-1323-bastral-the-berserker) | きょうせんし『ばすとらる』 | [Bastral, the berserker](Monster-1323-bastral-the-berserker) | 37 |
-| `R` | [『恐竜バーニーちゃん』](Monster-1061-barney-the-dinosaur) | 『きょうりゅうばーにーちゃん』 | [Barney the Dinosaur](Monster-1061-barney-the-dinosaur) | 29 |
-| `C` | [巨狼の帝王『ドラウグルイン』](Monster-840-draugluin-sire-of-all-werewolves) | きょおおかみのていおう『どらうぐるいん』 | [Draugluin, Sire of All Werewolves](Monster-840-draugluin-sire-of-all-werewolves) | 87 |
-| `y` | [虚弱なイーク](Monster-1395-frail-yeek) | きょじゃくないーく | [Frail yeek](Monster-1395-frail-yeek) | 1 |
-| `H` | [巨獣『ヅガッダグドマネング』](Monster-1332-the-zguddagdmanaing-gigantic-beast) | きょじゅう『づがっだぐどまねんぐ』 | [The Zguddagdmanaing Gigantic-Beast](Monster-1332-the-zguddagdmanaing-gigantic-beast) | 67 |
-| `P` | [『巨人ファゾルト』](Monster-506-fasolt-the-giant) | 『きょじんふぁぞると』 | [Fasolt the Giant](Monster-506-fasolt-the-giant) | 33 |
-| `g` | [巨像](Monster-558-colossus) | きょぞう | [Colossus](Monster-558-colossus) | 36 |
-| `a` | [巨大青アリ](Monster-469-giant-blue-ant) | きょだいあおあり | [Giant blue ant](Monster-469-giant-blue-ant) | 30 |
-| `a` | [巨大赤アリ](Monster-168-giant-red-ant) | きょだいあかあり | [Giant red ant](Monster-168-giant-red-ant) | 9 |
-| `S` | [巨大赤サソリ](Monster-304-giant-red-scorpion) | きょだいあかさそり | [Giant red scorpion](Monster-304-giant-red-scorpion) | 17 |
-| `S` | [巨大赤ダニ](Monster-411-giant-red-tick) | きょだいあかだに | [Giant red tick](Monster-411-giant-red-tick) | 26 |
-| `R` | [巨大アマガエル](Monster-56-giant-green-frog) | きょだいあまがえる | [Giant green frog](Monster-56-giant-green-frog) | 2 |
-| `l` | [巨大イカ](Monster-482-giant-squid) | きょだいいか | [Giant squid](Monster-482-giant-squid) | 32 |
-| `S` | [巨大黄サソリ](Monster-369-giant-yellow-scorpion) | きょだいきさそり | [Giant yellow scorpion](Monster-369-giant-yellow-scorpion) | 22 |
-| `H` | [巨大首なし](Monster-653-giant-headless) | きょだいくびなし | [Giant headless](Monster-653-giant-headless) | 41 |
-| `a` | [巨大黒アリ](Monster-49-giant-black-ant) | きょだいくろあり | [Giant black ant](Monster-49-giant-black-ant) | 2 |
-| `F` | [巨大黒トンボ](Monster-322-giant-black-dragon-fly) | きょだいくろとんぼ | [Giant black dragon fly](Monster-322-giant-black-dragon-fly) | 18 |
-| `a` | [巨大軍隊アリ](Monster-473-giant-army-ant) | きょだいぐんたいあり | [Giant army ant](Monster-473-giant-army-ant) | 30 |
-| `F` | [巨大ゴールド・トンボ](Monster-325-giant-gold-dragon-fly) | きょだいごーるど・とんぼ | [Giant gold dragon fly](Monster-325-giant-gold-dragon-fly) | 18 |
-| `I` | [巨大ゴキブリ](Monster-1007-giant-cockroach) | きょだいごきぶり | [Giant cockroach](Monster-1007-giant-cockroach) | 14 |
-| `N` | [巨大サイバーワイアーム天使悪魔リッチ](Monster-929-greater-cyber-wyrm-angel-daemon-lich) | きょだいさいばーわいあーむてんしあくまりっち | [Greater Cyber Wyrm Angel Daemon Lich](Monster-929-greater-cyber-wyrm-angel-daemon-lich) | 99 |
-| `a` | [巨大シロアリ](Monster-75-giant-white-ant) | きょだいしろあり | [Giant white ant](Monster-75-giant-white-ant) | 3 |
-| `I` | [巨大白シラミ](Monster-69-giant-white-louse) | きょだいしろしらみ | [Giant white louse](Monster-69-giant-white-louse) | 3 |
-| `I` | [巨大白シラミの王『lousy』](Monster-1063-lousy-the-king-of-lice) | きょだいしろしらみのおう『lousy』 | [Lousy, the King of Lice](Monster-1063-lousy-the-king-of-lice) | 9 |
-| `S` | [巨大白ダニ](Monster-176-giant-white-tick) | きょだいしろだに | [Giant white tick](Monster-176-giant-white-tick) | 10 |
-| `F` | [巨大白トンボ](Monster-250-giant-white-dragon-fly) | きょだいしろとんぼ | [Giant white dragon fly](Monster-250-giant-white-dragon-fly) | 14 |
-| `r` | [巨大白ネズミ](Monster-86-giant-white-rat) | きょだいしろねずみ | [Giant white rat](Monster-86-giant-white-rat) | 4 |
-| `c` | [巨大白ムカデ](Monster-24-giant-white-centipede) | きょだいしろむかで | [Giant white centipede](Monster-24-giant-white-centipede) | 1 |
-| `l` | [巨大戦艦『グレート・シング』](Monster-1345-great-thing-the-huge-battle-ship) | きょだいせんかん『ぐれーと・しんぐ』 | [GREAT THING, the Huge Battle Ship](Monster-1345-great-thing-the-huge-battle-ship) | 70 |
-| `l` | [巨大タコ](Monster-266-giant-octopus) | きょだいたこ | [Giant octopus](Monster-266-giant-octopus) | 15 |
-| `S` | [巨大タランチュラ](Monster-275-giant-tarantula) | きょだいたらんちゅら | [Giant tarantula](Monster-275-giant-tarantula) | 15 |
-| `b` | [巨大茶コウモリ](Monster-114-giant-brown-bat) | きょだいちゃこうもり | [Giant brown bat](Monster-114-giant-brown-bat) | 6 |
-| `c` | [巨大透明ムカデ](Monster-276-giant-clear-centipede) | きょだいとうめいむかで | [Giant clear centipede](Monster-276-giant-clear-centipede) | 15 |
-| `r` | [巨大ドブネズミ](Monster-156-giant-grey-rat) | きょだいどぶねずみ | [Giant grey rat](Monster-156-giant-grey-rat) | 9 |
-| `w` | [巨大ナメクジ](Monster-120-giant-slug) | きょだいなめくじ | [Giant slug](Monster-120-giant-slug) | 6 |
-| `I` | [巨大ノミ](Monster-259-giant-flea) | きょだいのみ | [Giant flea](Monster-259-giant-flea) | 14 |
-| `a` | [巨大灰色アリ](Monster-408-giant-grey-ant) | きょだいはいいろあり | [Giant grey ant](Monster-408-giant-grey-ant) | 26 |
-| `S` | [巨大灰色サソリ](Monster-524-giant-grey-scorpion) | きょだいはいいろさそり | [Giant grey scorpion](Monster-524-giant-grey-scorpion) | 34 |
-| `R` | [巨大バシリスク](Monster-1243-greater-basilisk) | きょだいばしりすく | [Greater basilisk](Monster-1243-greater-basilisk) | 50 |
-| `r` | [巨大ハツカネズミ](Monster-27-giant-white-mouse) | きょだいはつかねずみ | [Giant white mouse](Monster-27-giant-white-mouse) | 1 |
-| `a` | [巨大火アリ](Monster-548-giant-fire-ant) | きょだいひあり | [Giant fire ant](Monster-548-giant-fire-ant) | 35 |
-| `w` | [巨大ヒル](Monster-95-giant-leech) | きょだいひる | [Giant leech](Monster-95-giant-leech) | 5 |
-| `R` | [巨大ピンク・ガエル](Monster-121-giant-pink-frog) | きょだいぴんく・がえる | [Giant pink frog](Monster-121-giant-pink-frog) | 7 |
-| `I` | [巨大フルーツ・バエ](Monster-197-giant-fruit-fly) | きょだいふるーつ・ばえ | [Giant fruit fly](Monster-197-giant-fruit-fly) | 10 |
-| `F` | [巨大ブロンズ・トンボ](Monster-320-giant-bronze-dragon-fly) | きょだいぶろんず・とんぼ | [Giant bronze dragon fly](Monster-320-giant-bronze-dragon-fly) | 18 |
-| `F` | [巨大緑トンボ](Monster-287-giant-green-dragon-fly) | きょだいみどりとんぼ | [Giant green dragon fly](Monster-287-giant-green-dragon-fly) | 16 |
-| `w` | [巨大紫イモムシ](Monster-446-giant-purple-worm) | きょだいむらさきいもむし | [Giant purple worm](Monster-446-giant-purple-worm) | 29 |
-| `D` | [巨龍『ベルフレイム』](Monster-1324-belflame-the-queen-dragon) | きょりゅう『べるふれいむ』 | [Belflame, the queen dragon](Monster-1324-belflame-the-queen-dragon) | 41 |
-| `K` | [キラー・クリムゾンビートル](Monster-405-killer-crimson-beetle) | きらー・くりむぞんびーとる | [Killer crimson beetle](Monster-405-killer-crimson-beetle) | 25 |
-| `K` | [キラー・スライス・ビートル](Monster-474-killer-slicer-beetle) | きらー・すらいす・びーとる | [Killer slicer beetle](Monster-474-killer-slicer-beetle) | 30 |
-| `o` | [キリス・ウンゴルの『ウフサク』](Monster-260-ufthak-of-cirith-ungol) | きりす・うんごるの『うふさく』 | [Ufthak of Cirith Ungol](Monster-260-ufthak-of-cirith-ungol) | 14 |
-| `g` | [キリス・ウンゴルの番人](Monster-397-silent-watcher) | きりす・うんごるのばんにん | [Silent watcher](Monster-397-silent-watcher) | 25 |
-| `#` | [霧の巨人](Monster-552-mist-giant) | きりのきょじん | [Mist giant](Monster-552-mist-giant) | 36 |
-| `q` | [麒麟](Monster-989-kirin) | きりん | [Kirin](Monster-989-kirin) | 76 |
-| `c` | [銀青ムカデ](Monster-67-metallic-blue-centipede) | ぎんあおむかで | [Metallic blue centipede](Monster-67-metallic-blue-centipede) | 3 |
-| `c` | [銀赤ムカデ](Monster-77-metallic-red-centipede) | ぎんあかむかで | [Metallic red centipede](Monster-77-metallic-red-centipede) | 3 |
-| `g` | [金色の怪人『ワッハマン』](Monster-1031-wahha-man-the-golden) | きんいろのかいじん『わっはまん』 | [Wahha-Man the Golden](Monster-1031-wahha-man-the-golden) | 85 |
-| `&` | [金色の宝箱](Monster-1367-golden-loot-box-mimic) | きんいろのたからばこ | [Golden loot box mimic](Monster-1367-golden-loot-box-mimic) | 60 |
-| `p` | [銀河皇帝『カル・ダームIII世』](Monster-931-caldarm-the-third) | ぎんがこうてい『かる・だーむIIIよ』 | [Caldarm the Third](Monster-931-caldarm-the-third) | 79 |
-| `O` | [金銀パールプレゼントの鬼](Monster-1129-ogre-gifting-gold-silver-and-pearl) | きんぎんぱーるぷれぜんとのおに | [Ogre gifting gold, silver and pearl](Monster-1129-ogre-gifting-gold-silver-and-pearl) | 40 |
-| `J` | [キング・コブラ](Monster-171-king-cobra) | きんぐ・こぶら | [King cobra](Monster-171-king-cobra) | 9 |
-| `l` | [ギンザメ](Monster-1251-chimaera) | ぎんざめ | [Chimaera](Monster-1251-chimaera) | 5 |
-| `H` | [禁断の護り手](Monster-746-keeper-of-secrets) | きんだんのまもりしゅ | [Keeper of Secrets](Monster-746-keeper-of-secrets) | 61 |
-| `A` | [金のエンゼル](Monster-1010-golden-angel) | きんのえんぜる | [Golden Angel](Monster-1010-golden-angel) | 50 |
-| `A` | [銀のエンゼル](Monster-1011-silver-angel) | ぎんのえんぜる | [Silver Angel](Monster-1011-silver-angel) | 30 |
-| `$` | [金のクリーピングコイン](Monster-195-creeping-gold-coins) | きんのくりーぴんぐこいん | [Creeping gold coins](Monster-195-creeping-gold-coins) | 20 |
-| `$` | [銀のクリーピングコイン](Monster-117-creeping-silver-coins) | ぎんのくりーぴんぐこいん | [Creeping silver coins](Monster-117-creeping-silver-coins) | 10 |
-| `*` | [『金のスニッチ』](Monster-1329-golden-snitch) | 『きんのすにっち』 | [Golden Snitch](Monster-1329-golden-snitch) | 29 |
-| `c` | [銀緑ムカデ](Monster-42-metallic-green-centipede) | ぎんみどりむかで | [Metallic green centipede](Monster-42-metallic-green-centipede) | 2 |
-| `=` | [金無垢の指輪](Monster-864-a-plain-gold-ring) | きんむくのゆびわ | [a Plain Gold Ring](Monster-864-a-plain-gold-ring) | 110 |
-| `u` | [クアシト](Monster-294-quasit) | くあしと | [Quasit](Monster-294-quasit) | 16 |
-| `d` | [クイックシルバー・ドラゴン](Monster-1098-mature-quicksilver-dragon) | くいっくしるばー・どらごん | [Mature quicksilver dragon](Monster-1098-mature-quicksilver-dragon) | 39 |
-| `Q` | [クイルスルグ](Monster-342-quylthulg) | くいるするぐ | [Quylthulg](Monster-342-quylthulg) | 20 |
-| `p` | [グウィンの黒騎士](Monster-1091-black-knight-of-gwyn) | ぐうぃんのくろきし | [Black knight of Gwyn](Monster-1091-black-knight-of-gwyn) | 43 |
-| `z` | [腐った死体](Monster-125-rotting-corpse) | くさったしたい | [Rotting corpse](Monster-125-rotting-corpse) | 7 |
-| `l` | [鯨](Monster-345-whale) | くじら | [Whale](Monster-345-whale) | 20 |
-| `h` | [クター](Monster-1020-kutar) | くたー | [Kutar](Monster-1020-kutar) | 5 |
-| `D` | [『クッパ大王』](Monster-928-king-koopa) | 『くっぱだいおう』 | [King Koopa](Monster-928-king-koopa) | 34 |
-| `U` | [クトゥルフの落とし子](Monster-836-star-spawn-of-cthulhu) | くとぅるふのおとしこ | [Star-spawn of Cthulhu](Monster-836-star-spawn-of-cthulhu) | 86 |
-| `w` | [クトーニアン](Monster-619-chthonian) | くとーにあん | [Chthonian](Monster-619-chthonian) | 39 |
-| `q` | [グノフ＝ケー](Monster-407-gnoph-keh) | ぐのふ＝けー | [Gnoph-Keh](Monster-407-gnoph-keh) | 26 |
-| `H` | [首なし](Monster-427-headless) | くびなし | [Headless](Monster-427-headless) | 27 |
-| `O` | [首なし鬼](Monster-1128-headless-ogre) | くびなしおに | [Headless ogre](Monster-1128-headless-ogre) | 38 |
-| `G` | [首なし幽霊](Monster-533-headless-ghost) | くびなしゆうれい | [Headless ghost](Monster-533-headless-ghost) | 35 |
-| `g` | [雲ゴーレム](Monster-905-cloud-golem) | くもごーれむ | [Cloud golem](Monster-905-cloud-golem) | 22 |
-| `S` | [蜘蛛地獄『ゴライアス』](Monster-1150-goliath-the-king-of-ant-lion) | くもじごく『ごらいあす』 | [Goliath, the king of ant-lion](Monster-1150-goliath-the-king-of-ant-lion) | 10 |
-| `S` | [蜘蛛の神『アトラク・ナクア』](Monster-809-atlach-nacha-the-spider-god) | くものかみ『あとらく・なくあ』 | [Atlach-Nacha, the Spider God](Monster-809-atlach-nacha-the-spider-god) | 75 |
-| `l` | [『グラーキ』](Monster-788-glaaki) | 『ぐらーき』 | [Glaaki](Monster-788-glaaki) | 67 |
-| `z` | [グラーキの奴隷](Monster-181-servant-of-glaaki) | ぐらーきのどれい | [Servant of Glaaki](Monster-181-servant-of-glaaki) | 10 |
-| `l` | [クラーケンの子](Monster-903-small-kraken) | くらーけんのこ | [Small kraken](Monster-903-small-kraken) | 25 |
-| `P` | [クラウド・ジャイアント](Monster-349-cloud-giant) | くらうど・じゃいあんと | [Cloud giant](Monster-349-cloud-giant) | 20 |
-| `Z` | [クリア・ハウンド](Monster-282-clear-hound) | くりあ・はうんど | [Clear hound](Monster-282-clear-hound) | 15 |
-| `$` | [クリーピング・エメラルド](Monster-1381-creeping-emeralds) | くりーぴんぐ・えめらるど | [Creeping emeralds](Monster-1381-creeping-emeralds) | 24 |
-| `$` | [クリーピング・オパール](Monster-1380-creeping-opals) | くりーぴんぐ・おぱーる | [Creeping opals](Monster-1380-creeping-opals) | 22 |
-| `$` | [クリーピング・オブシディアン](Monster-1378-creeping-obsidians) | くりーぴんぐ・おぶしでぃあん | [Creeping obsidians](Monster-1378-creeping-obsidians) | 12 |
-| `$` | [クリーピング・ガーネット](Monster-1379-creeping-garnets) | くりーぴんぐ・がーねっと | [Creeping garnets](Monster-1379-creeping-garnets) | 14 |
-| `$` | [クリーピング・サファイア](Monster-1382-creeping-saphires) | くりーぴんぐ・さふぁいあ | [Creeping saphires](Monster-1382-creeping-saphires) | 26 |
-| `$` | [クリーピング・ダイヤモンド](Monster-1384-creeping-diamonds) | くりーぴんぐ・だいやもんど | [Creeping diamonds](Monster-1384-creeping-diamonds) | 32 |
-| `$` | [クリーピング・ルビー](Monster-1383-creeping-rubies) | くりーぴんぐ・るびー | [Creeping rubies](Monster-1383-creeping-rubies) | 28 |
-| `j` | [グリーン・ウーズ](Monster-64-green-ooze) | ぐりーん・うーず | [Green ooze](Monster-64-green-ooze) | 3 |
-| `j` | [グリーン・ゼリー](Monster-101-green-jelly) | ぐりーん・ぜりー | [Green jelly](Monster-101-green-jelly) | 5 |
-| `d` | [グリーン・ドラゴン](Monster-561-mature-green-dragon) | ぐりーん・どらごん | [Mature green dragon](Monster-561-mature-green-dragon) | 33 |
-| `n` | [グリーン・ナーガ](Monster-94-green-naga) | ぐりーん・なーが | [Green naga](Monster-94-green-naga) | 5 |
-| `m` | [グリーン・モルド](Monster-146-green-mold) | ぐりーん・もるど | [Green mold](Monster-146-green-mold) | 8 |
-| `g` | [クリスタル・キューブ](Monster-1163-crystal-cube) | くりすたる・きゅーぶ | [Crystal cube](Monster-1163-crystal-cube) | 50 |
-| `d` | [クリスタル・ドレイク](Monster-591-crystal-drake) | くりすたる・どれいく | [Crystal drake](Monster-591-crystal-drake) | 37 |
-| `q` | [グリズリー](Monster-191-grizzly-bear) | ぐりずりー | [Grizzly bear](Monster-191-grizzly-bear) | 10 |
-| `I` | [グリッドバグ](Monster-34-grid-bug) | ぐりっどばぐ | [Grid bug](Monster-34-grid-bug) | 1 |
-| `H` | [グリフォン](Monster-279-griffon) | ぐりふぉん | [Griffon](Monster-279-griffon) | 15 |
-| `,` | [クリボー](Monster-924-goomba) | くりぼー | [Goomba](Monster-924-goomba) | 2 |
-| `i` | [グレイ・ベトベト](Monster-103-grey-icky-thing) | ぐれい・べとべと | [Grey icky thing](Monster-103-grey-icky-thing) | 5 |
-| `m` | [グレイ・モルド](Monster-20-grey-mold) | ぐれい・もるど | [Grey mold](Monster-20-grey-mold) | 1 |
-| `W` | [グレイ・レイス](Monster-554-grey-wraith) | ぐれい・れいす | [Grey wraith](Monster-554-grey-wraith) | 36 |
-| `Q` | [グレーター・クイルスルグ](Monster-1261-greater-quylthulg) | ぐれーたー・くいるするぐ | [Greater quylthulg](Monster-1261-greater-quylthulg) | 71 |
-| `l` | [グレーター・クラーケン](Monster-775-greater-kraken) | ぐれーたー・くらーけん | [Greater kraken](Monster-775-greater-kraken) | 63 |
-| `P` | [グレーター・タイタン](Monster-1187-greater-titan) | ぐれーたー・たいたん | [Greater titan](Monster-1187-greater-titan) | 52 |
-| `Q` | [グレーター・ドラゴン・クイルスルグ](Monster-801-greater-draconic-quylthulg) | ぐれーたー・どらごん・くいるするぐ | [Greater draconic quylthulg](Monster-801-greater-draconic-quylthulg) | 71 |
-| `U` | [グレーター・バルログ](Monster-720-greater-balrog) | ぐれーたー・ばるろぐ | [Greater Balrog](Monster-720-greater-balrog) | 50 |
-| `h` | [グレーター・ファルメル・ウォーモンガー](Monster-1232-greater-falmer-warmonger) | ぐれーたー・ふぁるめる・うぉーもんがー | [Greater falmer warmonger](Monster-1232-greater-falmer-warmonger) | 68 |
-| `h` | [グレーター・ファルメル・グルームルーカー](Monster-1229-greater-falmer-gloomlurker) | ぐれーたー・ふぁるめる・ぐるーむるーかー | [Greater falmer gloomlurker](Monster-1229-greater-falmer-gloomlurker) | 41 |
-| `h` | [グレーター・ファルメル・シャドウマスター](Monster-1231-greater-falmer-shadowmaster) | ぐれーたー・ふぁるめる・しゃどうますたー | [Greater falmer shadowmaster](Monster-1231-greater-falmer-shadowmaster) | 59 |
-| `h` | [グレーター・ファルメル・スクルカー](Monster-1228-greater-falmer-skulker) | ぐれーたー・ふぁるめる・すくるかー | [Greater falmer skulker](Monster-1228-greater-falmer-skulker) | 33 |
-| `h` | [グレーター・ファルメル・ナイトプロウラー](Monster-1230-greater-falmer-nightprowler) | ぐれーたー・ふぁるめる・ないとぷろうらー | [Greater falmer nightprowler](Monster-1230-greater-falmer-nightprowler) | 51 |
-| `U` | [『グレーター・ヘル=ビースト』](Monster-39-greater-hell-beast) | 『ぐれーたー・へる=びーすと』 | [Greater Hell-Beast](Monster-39-greater-hell-beast) | 1 |
-| `Q` | [『グレーター地獄魔法おばけキノコ=クイルスルグ人間』](Monster-572-the-greater-hell-magic-mushroom-were-quylthulg) | 『ぐれーたーじごくまほうおばけきのこ=くいるするぐにんげん』 | [The Greater Hell Magic Mushroom Were-Quylthulg](Monster-572-the-greater-hell-magic-mushroom-were-quylthulg) | 36 |
-| `D` | [グレート・アイス・ワイアーム](Monster-1195-great-ice-wyrm) | ぐれーと・あいす・わいあーむ | [Great Ice Wyrm](Monster-1195-great-ice-wyrm) | 64 |
-| `D` | [グレート・イクリプス・ドレイク](Monster-1281-great-eclipse-drake) | ぐれーと・いくりぷす・どれいく | [Great Eclipse Drake](Monster-1281-great-eclipse-drake) | 54 |
-| `D` | [グレート・インフェルノ・ドレイク](Monster-874-great-inferno-drake) | ぐれーと・いんふぇるの・どれいく | [Great Inferno Drake](Monster-874-great-inferno-drake) | 54 |
-| `D` | [グレート・ヴェノム・ワイアーム](Monster-1197-great-venom-wyrm) | ぐれーと・ゔぇのむ・わいあーむ | [Great Venom Wyrm](Monster-1197-great-venom-wyrm) | 64 |
-| `D` | [グレート・クリスタル・ドレイク](Monster-1201-great-crystal-drake) | ぐれーと・くりすたる・どれいく | [Great Crystal Drake](Monster-1201-great-crystal-drake) | 54 |
-| `D` | [グレート・ストーム・ワイアーム](Monster-1191-great-storm-wyrm) | ぐれーと・すとーむ・わいあーむ | [Great Storm Wyrm](Monster-1191-great-storm-wyrm) | 64 |
-| `D` | [グレート・ドラコリスク](Monster-1242-greater-dracolisk) | ぐれーと・どらこりすく | [Greater Dracolisk](Monster-1242-greater-dracolisk) | 52 |
-| `D` | [グレート・ドラコリッチ](Monster-1241-greater-dracolich) | ぐれーと・どらこりっち | [Greater Dracolich](Monster-1241-greater-dracolich) | 52 |
-| `D` | [グレート・バイル・ワイアーム](Monster-1189-great-bile-wyrm) | ぐれーと・ばいる・わいあーむ | [Great Bile Wyrm](Monster-1189-great-bile-wyrm) | 64 |
-| `D` | [グレート・ヘル・ワイアーム](Monster-1193-great-hell-wyrm) | ぐれーと・へる・わいあーむ | [Great Hell Wyrm](Monster-1193-great-hell-wyrm) | 66 |
-| `D` | [グレート・万色ワイアーム](Monster-1199-great-wyrm-of-many-colours) | ぐれーと・まんしょくわいあーむ | [Great Wyrm of Many Colours](Monster-1199-great-wyrm-of-many-colours) | 72 |
-| `D` | [グレート・ロア・ドレイク](Monster-1202-great-roar-drake) | ぐれーと・ろあ・どれいく | [Great Roar Drake](Monster-1202-great-roar-drake) | 54 |
-| `j` | [グレープ・ゼリー](Monster-212-grape-jelly) | ぐれーぷ・ぜりー | [Grape jelly](Monster-212-grape-jelly) | 12 |
-| `u` | [グレムリン](Monster-153-gremlin) | ぐれむりん | [Gremlin](Monster-153-gremlin) | 8 |
-| `O` | [『グレンデル』](Monster-431-grendel) | 『ぐれんでる』 | [Grendel](Monster-431-grendel) | 27 |
-| `j` | [黒](Monster-402-black) | くろ | [Black](Monster-402-black) | 25 |
-| `(` | [クローカー](Monster-243-cloaker) | くろーかー | [Cloaker](Monster-243-cloaker) | 13 |
-| `p` | [黒騎士](Monster-442-black-knight) | くろきし | [Black knight](Monster-442-black-knight) | 28 |
-| `L` | [黒き掠奪者](Monster-798-black-reaver) | くろきりゃくだつしゃ | [Black reaver](Monster-798-black-reaver) | 71 |
-| `B` | [黒チォコヴォ](Monster-998-black-chiokovo) | くろちぉこゔぉ | [Black Chiokovo](Monster-998-black-chiokovo) | 25 |
-| `f` | [黒豹](Monster-198-panther) | くろひょう | [Panther](Monster-198-panther) | 10 |
-| `D` | [黒竜『アンカラゴン』](Monster-766-ancalagon-the-black) | くろりゅう『あんからごん』 | [Ancalagon the Black](Monster-766-ancalagon-the-black) | 58 |
-| `e` | [ゲイザー](Monster-218-gazer) | げいざー | [Gazer](Monster-218-gazer) | 12 |
-| `p` | [ゲイツの宿敵『スティーヴン・ジョーブツ』](Monster-1247-steven-jobz-the-rival-of-gates) | げいつのしゅくてき『すてぃーゔん・じょーぶつ』 | [Steven Jobz, the rival of Gates](Monster-1247-steven-jobz-the-rival-of-gates) | 52 |
-| `I` | [月光蝶](Monster-1093-moonlight-butterfly) | げっこうちょう | [Moonlight butterfly](Monster-1093-moonlight-butterfly) | 48 |
-| `f` | [ケット・シー](Monster-1262-cait-sith) | けっと・しー | [Cait Sith](Monster-1262-cait-sith) | 49 |
-| `m` | [毛むくじゃらモルド](Monster-190-hairy-mold) | けむくじゃらもるど | [Hairy mold](Monster-190-hairy-mold) | 10 |
-| `E` | [煙のエレメンタル](Monster-537-smoke-elemental) | けむりのえれめんたる | [Smoke elemental](Monster-537-smoke-elemental) | 35 |
-| `d` | [幻影の狩人『サーロクニル』](Monster-1204-sahloknir-the-hunter-of-illusion) | げんえいのかりゅうど『さーろくにる』 | [Sahloknir, the hunter of illusion](Monster-1204-sahloknir-the-hunter-of-illusion) | 21 |
-| `p` | [幻術師](Monster-240-illusionist) | げんじゅつし | [Illusionist](Monster-240-illusionist) | 13 |
-| `d` | [原初への裏切り『オダハヴィーング』](Monster-1205-odahviing-the-betrayer-of-alduin) | げんしょへのうらぎり『おだはゔぃーんぐ』 | [Odahviing, the betrayer of Alduin](Monster-1205-odahviing-the-betrayer-of-alduin) | 35 |
-| `J` | [コアトル](Monster-980-coatl) | こあとる | [Coatl](Monster-980-coatl) | 29 |
-| `W` | [豪雨の死神『ドラウナー』](Monster-1358-drowner-the-reaper-of-heavy-rains) | ごううのしにがみ『どらうなー』 | [Drowner, the reaper of heavy rains](Monster-1358-drowner-the-reaper-of-heavy-rains) | 49 |
-| `p` | [航海士『ナミ』](Monster-1021-nami-the-mate) | こうかいし『なみ』 | [Nami, the Mate](Monster-1021-nami-the-mate) | 30 |
-| `i` | [号泣ベトベト](Monster-41-blubbering-icky-thing) | ごうきゅうべとべと | [Blubbering icky thing](Monster-41-blubbering-icky-thing) | 2 |
-| `W` | [コウコ](Monster-381-kouko) | こうこ | [Kouko](Monster-381-kouko) | 24 |
-| `p` | [皇帝『レイザーク』](Monster-882-layzark-the-emperor) | こうてい『れいざーく』 | [Layzark, the Emperor](Monster-882-layzark-the-emperor) | 65 |
-| `D` | [鋼鉄ドラゴン](Monster-1049-steel-dragon) | こうてつどらごん | [Steel dragon](Monster-1049-steel-dragon) | 55 |
-| `p` | [声の道に仇なすもの『デルフィン』](Monster-1206-delphine-the-mortal-enemy-for-the-way-of-the-voice) | こえのみちにきゅうなすもの『でるふぃん』 | [Delphine, the mortal enemy for the way of the voice](Monster-1206-delphine-the-mortal-enemy-for-the-way-of-the-voice) | 35 |
-| `D` | [声の道を導きしもの『パーサーナックス』](Monster-1207-paarthurnax-the-guru-of-the-way-of-the-voice) | こえのみちをみちびきしもの『ぱーさーなっくす』 | [Paarthurnax, the guru of the way of the voice](Monster-1207-paarthurnax-the-guru-of-the-way-of-the-voice) | 55 |
-| `h` | [コーウィンの銃士](Monster-1094-gunner-of-corwin) | こーうぃんのじゅうし | [Gunner of Corwin](Monster-1094-gunner-of-corwin) | 54 |
-| `H` | [ゴーゴン](Monster-475-gorgon) | ごーごん | [Gorgon](Monster-475-gorgon) | 31 |
-| `H` | [ゴーゴンキメラ](Monster-433-gorgimera) | ごーごんきめら | [Gorgimera](Monster-433-gorgimera) | 27 |
-| `G` | [ゴースト](Monster-477-ghost) | ごーすと | [Ghost](Monster-477-ghost) | 31 |
-| `y` | [ゴースト・イーク](Monster-1404-ghost-yeek) | ごーすと・いーく | [Ghost yeek](Monster-1404-ghost-yeek) | 7 |
-| `G` | [ゴースト『Ｑ』](Monster-1003-the-ghost-q) | ごーすと『きゅー』 | [The Ghost 'Q'](Monster-1003-the-ghost-q) | 15 |
-| `*` | [凍った球体](Monster-298-freezing-sphere) | こおったきゅうたい | [Freezing sphere](Monster-298-freezing-sphere) | 17 |
-| `,` | [コープサー](Monster-437-corpser) | こーぷさー | [Corpser](Monster-437-corpser) | 28 |
-| `p` | [濃尾無双『岩本虎眼』](Monster-1096-kogan-iwamoto-the-peerless-swordsman-of-nobi) | こおむそう『いわもととらめ』 | [Kogan Iwamoto, the peerless swordsman of Nobi](Monster-1096-kogan-iwamoto-the-peerless-swordsman-of-nobi) | 42 |
-| `E` | [氷のエレメンタル](Monster-570-ice-elemental) | こおりのえれめんたる | [Ice elemental](Monster-570-ice-elemental) | 36 |
-| `P` | [氷の巨人『イミル』](Monster-834-ymir-the-ice-giant) | こおりのきょじん『いみる』 | [Ymir the Ice Giant](Monster-834-ymir-the-ice-giant) | 85 |
-| `D` | [氷竜『ブラムド』](Monster-968-bramd-the-ice-dragon) | こおりりゅう『ぶらむど』 | [Bramd the Ice Dragon](Monster-968-bramd-the-ice-dragon) | 60 |
-| `d` | [ゴールド・ドラゴン](Monster-590-mature-gold-dragon) | ごーるど・どらごん | [Mature gold dragon](Monster-590-mature-gold-dragon) | 37 |
-| `Z` | [コールド・ハウンド](Monster-308-cold-hound) | こーるど・はうんど | [Cold hound](Monster-308-cold-hound) | 18 |
-| `v` | [コールド・ボルテックス](Monster-358-cold-vortex) | こーるど・ぼるてっくす | [Cold vortex](Monster-358-cold-vortex) | 21 |
-| `g` | [<コーン>のジャガーノート](Monster-672-juggernaut-of-khorne) | <こーん>のじゃがーのーと | [Juggernaut of Khorne](Monster-672-juggernaut-of-khorne) | 43 |
-| `U` | [<コーン>の血戮悪魔](Monster-523-bloodletter-of-khorne) | <こーん>のちりくあくま | [Bloodletter of Khorne](Monster-523-bloodletter-of-khorne) | 34 |
-| `C` | [<コーン>の腐肉犬](Monster-374-fleshhound-of-khorne) | <こーん>のふにくいぬ | [Fleshhound of Khorne](Monster-374-fleshhound-of-khorne) | 23 |
-| `U` | [<コーン>の渇血悪魔](Monster-758-bloodthirster) | <こーん>の渇ちあくま | [Bloodthirster](Monster-758-bloodthirster) | 55 |
-| `c` | [『コカトリス』](Monster-1084-cockatrice) | 『こかとりす』 | [Cockatrice](Monster-1084-cockatrice) | 50 |
-| `o` | [小汚いスナガ](Monster-87-snotling) | こぎたないすなが | [Snotling](Monster-87-snotling) | 4 |
-| `p` | [黒衣の騎士『アシュラム』](Monster-974-ashram-the-ebony-knight) | こくいのきし『あしゅらむ』 | [Ashram, the Ebony Knight](Monster-974-ashram-the-ebony-knight) | 40 |
-| `p` | [黒衣の高位修行僧](Monster-1175-high-ebony-monk) | こくいのこういしゅぎょうそう | [High ebony monk](Monster-1175-high-ebony-monk) | 41 |
-| `p` | [黒衣の修行僧](Monster-870-ebony-monk) | こくいのしゅぎょうそう | [Ebony monk](Monster-870-ebony-monk) | 36 |
-| `D` | [極楽界ドラゴン『バハムート』](Monster-1000-bahamut-celestial-dragon-of-good) | ごくがっかいどらごん『ばはむーと』 | [Bahamut, Celestial Dragon of Good](Monster-1000-bahamut-celestial-dragon-of-good) | 86 |
-| `p` | [黒色王『ウルファング』](Monster-1046-ulfang-the-black) | こくしょくおう『うるふぁんぐ』 | [Ulfang the Black](Monster-1046-ulfang-the-black) | 34 |
-| `A` | [告知者『ラファエル』](Monster-769-raphael-the-messenger) | こくちしゃ『らふぁえる』 | [Raphael, the Messenger](Monster-769-raphael-the-messenger) | 89 |
-| `M` | [五首ヒドラ](Monster-440-5-headed-hydra) | ごしゅひどら | [5-headed hydra](Monster-440-5-headed-hydra) | 28 |
-| `D` | [古代クイックシルバー・ドラゴン](Monster-1099-ancient-quicksilver-dragon) | こだいくいっくしるばー・どらごん | [Ancient quicksilver dragon](Monster-1099-ancient-quicksilver-dragon) | 49 |
-| `D` | [古代グリーン・ドラゴン](Monster-618-ancient-green-dragon) | こだいぐりーん・どらごん | [Ancient green dragon](Monster-618-ancient-green-dragon) | 39 |
-| `D` | [古代クリスタル・ドラゴン](Monster-646-ancient-crystal-dragon) | こだいくりすたる・どらごん | [Ancient Crystal Dragon](Monster-646-ancient-crystal-dragon) | 41 |
-| `D` | [古代ゴールド・ドラゴン](Monster-645-ancient-gold-dragon) | こだいごーるど・どらごん | [Ancient gold dragon](Monster-645-ancient-gold-dragon) | 41 |
-| `u` | [古代の死霊](Monster-128-manes) | こだいのしりょう | [Manes](Monster-128-manes) | 7 |
-| `D` | [古代ブラック・ドラゴン](Monster-624-ancient-black-dragon) | こだいぶらっく・どらごん | [Ancient black dragon](Monster-624-ancient-black-dragon) | 39 |
-| `D` | [古代ブルー・ドラゴン](Monster-601-ancient-blue-dragon) | こだいぶるー・どらごん | [Ancient blue dragon](Monster-601-ancient-blue-dragon) | 39 |
-| `D` | [古代ブロンズ・ドラゴン](Monster-602-ancient-bronze-dragon) | こだいぶろんず・どらごん | [Ancient bronze dragon](Monster-602-ancient-bronze-dragon) | 38 |
-| `D` | [古代ホワイト・ドラゴン](Monster-617-ancient-white-dragon) | こだいほわいと・どらごん | [Ancient white dragon](Monster-617-ancient-white-dragon) | 39 |
-| `D` | [古代万色ドラゴン](Monster-675-ancient-multi-hued-dragon) | こだいまんしょくどらごん | [Ancient multi-hued dragon](Monster-675-ancient-multi-hued-dragon) | 42 |
-| `D` | [古代レッド・ドラゴン](Monster-644-ancient-red-dragon) | こだいれっど・どらごん | [Ancient red dragon](Monster-644-ancient-red-dragon) | 40 |
-| `R` | [『ゴヂラ』](Monster-832-godzilla) | 『ごぢら』 | [Godzilla](Monster-832-godzilla) | 84 |
-| `I` | [コティングリーの妖精](Monster-1275-cottingley-fairy) | こてぃんぐりーのようせい | [Cottingley Fairy](Monster-1275-cottingley-fairy) | 12 |
-| `f` | [好まざる猫『フリージア』](Monster-57-freesia) | このまざるねこ『ふりーじあ』 | [Freesia](Monster-57-freesia) | 2 |
-| `k` | [コボルド](Monster-30-kobold) | こぼるど | [Kobold](Monster-30-kobold) | 3 |
-| `k` | [コボルド・ロード『ムガッシュ』](Monster-135-mughash-the-kobold-lord) | こぼるど・ろーど『むがっしゅ』 | [Mughash the Kobold Lord](Monster-135-mughash-the-kobold-lord) | 7 |
-| `p` | [ごまかしの名手『ブレイズ』](Monster-789-bleys-master-of-manipulation) | ごまかしのめいしゅ『ぶれいず』 | [Bleys, Master of Manipulation](Monster-789-bleys-master-of-manipulation) | 67 |
-| `b` | [ゴルゴロスの蝙蝠](Monster-877-bat-of-gorgoroth) | ごるごろすのこうもり | [Bat of Gorgoroth](Monster-877-bat-of-gorgoroth) | 28 |
-| `g` | [コルブラン](Monster-435-colbran) | こるぶらん | [Colbran](Monster-435-colbran) | 27 |
-| `h` | [ゴンドリンを裏切りし『マイグリン』](Monster-977-maeglin-betrayer-of-gondolin) | ごんどりんをうらぎりし『まいぐりん』 | [Maeglin, Betrayer of Gondolin](Monster-977-maeglin-betrayer-of-gondolin) | 56 |
-| `E` | [混沌](Monster-815-unmaker) | こんとん | [Unmaker](Monster-815-unmaker) | 77 |
-| `,` | [混沌おばけキノコ](Monster-904-chaos-mushroom) | こんとんおばけきのこ | [Chaos mushroom](Monster-904-chaos-mushroom) | 23 |
-| `p` | [混沌の王族](Monster-737-lord-of-chaos) | こんとんのおうぞく | [Lord of Chaos](Monster-737-lord-of-chaos) | 60 |
-| `e` | [混沌の落とし子](Monster-574-chaos-spawn) | こんとんのおとしこ | [Chaos spawn](Monster-574-chaos-spawn) | 36 |
-| `J` | [『混沌のサーペント』](Monster-862-the-serpent-of-chaos) | 『こんとんのさーぺんと』 | [The Serpent of Chaos](Monster-862-the-serpent-of-chaos) | 100 |
-| `G` | [混沌のサマ師『ディオニソス』](Monster-1068-dionysus-the-munchkin-of-chaos) | こんとんのさまし『でぃおにそす』 | [Dionysus, the Munchkin of Chaos](Monster-1068-dionysus-the-munchkin-of-chaos) | 55 |
-| `H` | [混沌の獣人](Monster-318-chaos-beastman) | こんとんのししじん | [Chaos beastman](Monster-318-chaos-beastman) | 18 |
-| `h` | [混沌の覇者『はぶ』](Monster-770-habu-the-champion-of-chaos) | こんとんのはしゃ『はぶ』 | [Habu the Champion of Chaos](Monster-770-habu-the-champion-of-chaos) | 61 |
+| ID | 記号 / Sym | 名前 / Name | 階層 / Lv | 希少度 / Rar | 速度 / Spd | 体力 / HP | AC | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 866 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-69.svg" width="32" height="46" alt="E" title="E · Dark Gray"> | [カァウ](Monster-866-caaws)<br>Caaws | 90 | 8 | 120 | 15d231 | 176 | 70000 |
+| 528 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-117.svg" width="32" height="46" alt="u" title="u · Gray"> | [ガーゴイル](Monster-528-gargoyle)<br>Gargoyle | 34 | 2 | 110 | 18d12 | 50 | 110 |
+| 327 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-122.svg" width="32" height="46" alt="z" title="z · Light Brown"> | [ガースト](Monster-327-ghast)<br>Ghast | 19 | 1 | 110 | 12d10 | 40 | 75 |
+| 269 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-110.svg" width="32" height="46" alt="n" title="n · Yellow"> | [ガーディアン・ナーガ](Monster-269-guardian-naga)<br>Guardian naga | 15 | 2 | 110 | 24d11 | 65 | 80 |
+| 302 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-72.svg" width="32" height="46" alt="H" title="H · Green"> | [怪奇苔男](Monster-302-swamp-thing)<br>Swamp thing | 17 | 2 | 110 | 10d20 | 60 | 80 |
+| 1406 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-121.svg" width="32" height="46" alt="y" title="y · Gray"> | [骸骨イーク](Monster-1406-skeleton-yeek)<br>Skeleton yeek | 7 | 1 | 110 | 3d6 | 8 | 18 |
+| 466 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-82.svg" width="32" height="46" alt="R" title="R · White"> | [骸骨ティラノサウルス](Monster-466-skeletal-tyrannosaurus)<br>Skeletal tyrannosaurus | 30 | 2 | 120 | 50d10 | 55 | 225 |
+| 941 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-68.svg" width="32" height="46" alt="D" title="D · Light Gray"> | [骸骨ドラゴン](Monster-941-bone-dragon)<br>Bone dragon | 37 | 3 | 110 | 120d10 | 55 | 1700 |
+| 830 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-115.svg" width="32" height="46" alt="s" title="s · Light Blue"> | [骸骨の帝王『カントラス』](Monster-830-cantoras-the-skeletal-lord)<br>Cantoras, the Skeletal Lord | 84 | 2 | 140 | 75d100 | 120 | 90000 |
+| 1169 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-110.svg" width="32" height="46" alt="n" title="n · Brown"> | [怪物の太母『エキドナ』](Monster-1169-echidna-great-mother-of-monsters)<br>Echidna, Great mother of monsters | 75 | 3 | 130 | 60d100 | 125 | 23500 |
+| 203 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-72.svg" width="32" height="46" alt="H" title="H · Violet"> | [カオス・シェイプチェンジャー](Monster-203-chaos-shapechanger)<br>Chaos shapechanger | 11 | 2 | 110 | 20d9 | 14 | 38 |
+| 458 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-46.svg" width="32" height="46" alt="." title=". · Violet"> | [カオス・タイル](Monster-458-chaos-tile)<br>Chaos tile | 29 | 6 | 120 | 3d5 | 60 | 120 |
+| 501 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-100.svg" width="32" height="46" alt="d" title="d · Violet"> | [カオス・ドレイク](Monster-501-chaos-drake)<br>Chaos drake | 33 | 3 | 110 | 50d10 | 80 | 850 |
+| 779 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-90.svg" width="32" height="46" alt="Z" title="Z · Violet"> | [カオス・ハウンド](Monster-779-chaos-hound)<br>Chaos hound | 65 | 1 | 120 | 60d30 | 100 | 6000 |
+| 751 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-118.svg" width="32" height="46" alt="v" title="v · Violet"> | [カオス・ボルテックス](Monster-751-chaos-vortex)<br>Chaos vortex | 55 | 2 | 140 | 32d20 | 80 | 4000 |
+| 783 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-68.svg" width="32" height="46" alt="D" title="D · Violet"> | [カオス・ワイアーム](Monster-783-great-wyrm-of-chaos)<br>Great Wyrm of Chaos | 67 | 2 | 120 | 45d100 | 170 | 25000 |
+| 967 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-112.svg" width="32" height="46" alt="p" title="p · Orange"> | [ガキ大将『ジャイアン』](Monster-967-jaian-the-boss-of-the-kids)<br>Jaian, the Boss of the Kids | 29 | 3 | 110 | 100d10 | 100 | 500 |
+| 476 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-80.svg" width="32" height="46" alt="P" title="P · Dark Gray"> | [ガグ](Monster-476-gug)<br>Gug | 31 | 2 | 110 | 22d15 | 60 | 210 |
+| 1002 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-112.svg" width="32" height="46" alt="p" title="p · Gray"> | [『格さん』](Monster-1002-kaku-san-the-mitsukuni-s-warder)<br>Kaku-san, the Mitsukuni's Warder | 30 | 255 | 115 | 40d15 | 80 | 500 |
+| 1103 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-85.svg" width="32" height="46" alt="U" title="U · Gray"> | [拡散の尖兵](Monster-1103-vanguard-of-diffusion)<br>Vanguard of diffusion | 45 | 4 | 110 | 32d100 | 90 | 5000 |
+| 1402 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-121.svg" width="32" height="46" alt="y" title="y · White"> | [格闘家イーク](Monster-1402-fighter-yeek)<br>Fighter yeek | 10 | 1 | 110 | 4d8 | 15 | 22 |
+| 670 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-112.svg" width="32" height="46" alt="p" title="p · Gray"> | [『影のジャック』](Monster-670-jack-of-shadows)<br>Jack of Shadows | 42 | 4 | 150 | 30d100 | 150 | 10000 |
+| 898 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-35.svg" width="32" height="46" alt="#" title="# · White"> | [花崗岩の壁](Monster-898-granite-wall)<br>Granite wall | 30 | 2 | 100 | 15d15 | 120 | 350 |
+| 1348 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-117.svg" width="32" height="46" alt="u" title="u · Light Red"> | [カコデーモン](Monster-1348-cacodemon)<br>Cacodemon | 30 | 1 | 110 | 27d19 | 70 | 250 |
+| 410 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-66.svg" width="32" height="46" alt="B" title="B · Brown"> | [風早彦『グワイヒア』](Monster-410-gwaihir-the-windlord)<br>Gwaihir the Windlord | 40 | 1 | 142 | 15d100 | 65 | 8000 |
+| 519 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-101.svg" width="32" height="46" alt="e" title="e · Green"> | [ガス・スポア](Monster-519-gas-spore)<br>Gas spore | 34 | 4 | 110 | 25d10 | 1 | 100 |
+| 828 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-89.svg" width="32" height="46" alt="Y" title="Y · Light Blue"> | [風に乗りて歩むもの『イタカ』](Monster-828-ithaqua-the-windwalker)<br>Ithaqua the Windwalker | 82 | 2 | 140 | 55d100 | 125 | 65000 |
+| 526 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-69.svg" width="32" height="46" alt="E" title="E · Light Blue"> | [風のエレメンタル](Monster-526-air-elemental)<br>Air elemental | 34 | 2 | 120 | 30d5 | 50 | 390 |
+| 687 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-69.svg" width="32" height="46" alt="E" title="E · Light Blue"> | [風の女王『アリエル』](Monster-687-ariel-queen-of-air)<br>Ariel, Queen of Air | 44 | 4 | 130 | 27d100 | 50 | 8000 |
+| 227 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-69.svg" width="32" height="46" alt="E" title="E · Light Blue"> | [風のスピリット](Monster-227-air-spirit)<br>Air spirit | 12 | 2 | 130 | 8d8 | 40 | 40 |
+| 827 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-66.svg" width="32" height="46" alt="B" title="B · White"> | [風の帝王『パズズ』](Monster-827-pazuzu-lord-of-air)<br>Pazuzu, Lord of Air | 82 | 2 | 140 | 55d100 | 125 | 60000 |
+| 1391 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-108.svg" width="32" height="46" alt="l" title="l · White"> | [幽体グレーター・クラーケン](Monster-1391-spectral-greater-kraken)<br>Spectral Greater kraken | 79 | 4 | 125 | 60d100 | 200 | 35000 |
+| 385 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-71.svg" width="32" height="46" alt="G" title="G · Light Blue"> | [幽体獣](Monster-385-phantom-beast)<br>Phantom beast | 24 | 1 | 110 | 12d12 | 40 | 100 |
+| 152 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-71.svg" width="32" height="46" alt="G" title="G · Light Blue"> | [幽体戦士](Monster-152-phantom-warrior)<br>Phantom warrior | 8 | 1 | 110 | 5d5 | 10 | 15 |
+| 705 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-82.svg" width="32" height="46" alt="R" title="R · Light Green"> | [幽体ティラノサウルス](Monster-705-spectral-tyrannosaurus)<br>Spectral tyrannosaurus | 46 | 3 | 120 | 60d50 | 120 | 15000 |
+| 1200 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-68.svg" width="32" height="46" alt="D" title="D · White"> | [幽体ワイアーム](Monster-1200-spectral-wyrm)<br>Spectral Wyrm | 77 | 4 | 130 | 60d100 | 200 | 35000 |
+| 707 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-72.svg" width="32" height="46" alt="H" title="H · Dark Gray"> | [『ガタノソア』](Monster-707-ghatanothoa)<br>Ghatanothoa | 46 | 2 | 120 | 100d30 | 100 | 16000 |
+| 441 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-82.svg" width="32" height="46" alt="R" title="R · Light Green"> | [『ガチャピン』](Monster-441-gachapin)<br>Gachapin | 29 | 2 | 120 | 110d9 | 90 | 1500 |
+| 160 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-106.svg" width="32" height="46" alt="j" title="j · Violet"> | [カツオノエボシ](Monster-160-portuguese-man-o-war)<br>Portuguese man-o-war | 9 | 2 | 110 | 10d10 | 30 | 25 |
+| 1388 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-104.svg" width="32" height="46" alt="h" title="h · Green"> | [河童](Monster-1388-kappa)<br>Kappa | 5 | 2 | 120 | 5d10 | 10 | 30 |
+| 889 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-46.svg" width="32" height="46" alt="." title=". · Light Blue"> | [活発な機雷](Monster-889-bouncing-mine)<br>Bouncing mine | 70 | 6 | 120 | 40d15 | 10 | 2000 |
+| 447 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-113.svg" width="32" height="46" alt="q" title="q · Green"> | [カトブレパス](Monster-447-catoblepas)<br>Catoblepas | 29 | 2 | 110 | 30d10 | 55 | 400 |
+| 1250 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-35.svg" width="32" height="46" alt="#" title="# · Orange"> | [可燃性ガス](Monster-1250-flammable-gas)<br>Flammable gas | 30 | 4 | 90 | 3d3 | 37 | 15 |
+| 179 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-121.svg" width="32" height="46" alt="y" title="y · Brown"> | [カミカゼ・イーク](Monster-179-kamikaze-yeek)<br>Kamikaze yeek | 12 | 1 | 113 | 5d8 | 18 | 15 |
+| 952 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-90.svg" width="32" height="46" alt="Z" title="Z · Orange"> | [カミカゼ・ハウンド](Monster-952-kamikaze-hound)<br>Kamikaze hound | 44 | 4 | 130 | 30d10 | 50 | 500 |
+| 1076 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [禿竜洞主『朶思大王』](Monster-1076-king-duosi-the-chief-of-the-southerners)<br>King Duosi, the Chief of the Southerners | 11 | 2 | 110 | 25d10 | 45 | 150 |
+| 1040 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-82.svg" width="32" height="46" alt="R" title="R · Violet"> | [カメレオン](Monster-1040-chameleon)<br>Chameleon | 20 | 1 | 110 | 10d100 | 0 | 0 |
+| 1041 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-82.svg" width="32" height="46" alt="R" title="R · Violet"> | [カメレオンの王](Monster-1041-chameleon-lord)<br>Chameleon Lord | 45 | 1 | 110 | 33d100 | 0 | 0 |
+| 119 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-74.svg" width="32" height="46" alt="J" title="J · Red"> | [ガラガラヘビ](Monster-119-rattlesnake)<br>Rattlesnake | 6 | 1 | 110 | 6d7 | 24 | 20 |
+| 61 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-66.svg" width="32" height="46" alt="B" title="B · Gray"> | [カラス](Monster-61-crow)<br>Crow | 2 | 2 | 120 | 3d5 | 12 | 10 |
+| 1078 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-80.svg" width="32" height="46" alt="P" title="P · Brown"> | [烏戈国王『兀突骨』](Monster-1078-wutugu-the-chief-of-the-southerners)<br>Wutugu, the Chief of the Southerners | 17 | 2 | 110 | 35d10 | 60 | 250 |
+| 669 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-108.svg" width="32" height="46" alt="l" title="l · Red"> | [『カリブディス』](Monster-669-charybdis)<br>Charybdis | 49 | 1 | 120 | 40d100 | 100 | 13000 |
+| 867 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-73.svg" width="32" height="46" alt="I" title="I · Light Brown"> | [カルヴァリン](Monster-867-culverin)<br>Culverin | 8 | 2 | 110 | 8d5 | 13 | 25 |
+| 1347 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-114.svg" width="32" height="46" alt="r" title="r · White"> | [『カルバノグの殺人兎』](Monster-1347-the-killer-rabbit-of-caerbannog)<br>The Killer Rabbit of Caerbannog | 40 | 4 | 135 | 20d100 | 220 | 10000 |
+| 1119 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-107.svg" width="32" height="46" alt="k" title="k · Dark Gray"> | [カルボラン・コボルド](Monster-1119-carborane-kobold)<br>Carborane kobold | 23 | 1 | 110 | 20d10 | 40 | 240 |
+| 78 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-119.svg" width="32" height="46" alt="w" title="w · Yellow"> | [黄イモムシの大群](Monster-78-yellow-worm-mass)<br>Yellow worm mass | 3 | 2 | 100 | 4d8 | 4 | 5 |
+| 81 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-42.svg" width="32" height="46" alt="*" title="* · Yellow"> | [黄色い光](Monster-81-yellow-light)<br>Yellow light | 4 | 1 | 120 | 2d6 | 12 | 5 |
+| 486 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-44.svg" width="32" height="46" alt="," title=", · Blue"> | [記憶苔](Monster-486-memory-moss)<br>Memory moss | 32 | 3 | 110 | 1d2 | 1 | 150 |
+| 47 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-44.svg" width="32" height="46" alt="," title=", · Yellow"> | [黄おばけキノコ](Monster-47-yellow-mushroom-patch)<br>Yellow mushroom patch | 2 | 1 | 110 | 1d1 | 1 | 3 |
+| 852 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-69.svg" width="32" height="46" alt="E" title="E · Light Blue"> | [奇怪な原子核の混沌『アザトート』](Monster-852-azathoth-seething-nuclear-chaos)<br>Azathoth, Seething Nuclear Chaos | 93 | 3 | 130 | 99d99 | 150 | 100000 |
+| 6 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-112.svg" width="32" height="46" alt="p" title="p · Green"> | [きこり](Monster-6-woodsman)<br>Woodsman | 0 | 1 | 110 | 3d3 | 1 | 0 |
+| 735 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-76.svg" width="32" height="46" alt="L" title="L · Yellow"> | [『黄衣の王』](Monster-735-the-king-in-yellow)<br>The King in Yellow | 53 | 3 | 120 | 32d100 | 100 | 30000 |
+| 1174 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-112.svg" width="32" height="46" alt="p" title="p · Orange"> | [黄衣の高位修行僧](Monster-1174-high-topaz-monk)<br>High topaz monk | 40 | 2 | 120 | 55d15 | 46 | 800 |
+| 1047 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-112.svg" width="32" height="46" alt="p" title="p · Yellow"> | [黄衣の修行僧](Monster-1047-topaz-monk)<br>Topaz monk | 35 | 2 | 115 | 59d11 | 46 | 800 |
+| 1 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-116.svg" width="32" height="46" alt="t" title="t · Dark Gray"> | [汚いイタズラ小僧](Monster-1-filthy-street-urchin)<br>Filthy street urchin | 0 | 2 | 110 | 1d4 | 1 | 0 |
+| 1308 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-104.svg" width="32" height="46" alt="h" title="h · Violet"> | [気狂いピエロ『ドネルド・マクドネルド』](Monster-1308-roneld-mcdoneld-the-mad-pierrot)<br>Roneld McDoneld, the Mad Pierrot | 36 | 3 | 120 | 50d30 | 80 | 3000 |
+| 1100 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-119.svg" width="32" height="46" alt="w" title="w · Light Green"> | [甲鱗のワーム](Monster-1100-scaled-wurm)<br>Scaled wurm | 88 | 2 | 110 | 66d101 | 66 | 30000 |
+| 713 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-35.svg" width="32" height="46" alt="#" title="# · Light Green"> | [木の鬚『ファンゴルン』](Monster-713-fangorn)<br>Fangorn | 47 | 3 | 120 | 50d100 | 120 | 13500 |
+| 960 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-106.svg" width="32" height="46" alt="j" title="j · Yellow"> | [黄ぷよ](Monster-960-yellow-puyo)<br>Yellow puyo | 25 | 8 | 120 | 3d1 | 20 | 50 |
+| 971 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-68.svg" width="32" height="46" alt="D" title="D · Yellow"> | [金鱗の竜王『マイセン』](Monster-971-mycen-the-gold-dragon)<br>Mycen the Gold Dragon | 60 | 7 | 125 | 50d101 | 150 | 22500 |
+| 341 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-72.svg" width="32" height="46" alt="H" title="H · Yellow"> | [キメラ](Monster-341-chimera)<br>Chimera | 20 | 1 | 110 | 13d8 | 15 | 100 |
+| 361 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-66.svg" width="32" height="46" alt="B" title="B · Light Gray"> | [キャリオン](Monster-361-carrion)<br>Carrion | 15 | 1 | 115 | 30d10 | 50 | 50 |
+| 395 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-99.svg" width="32" height="46" alt="c" title="c · Green"> | [キャリオン・クローラー](Monster-395-carrion-crawler)<br>Carrion crawler | 25 | 2 | 110 | 20d12 | 40 | 60 |
+| 515 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-99.svg" width="32" height="46" alt="c" title="c · Green"> | [キャリオン・クローラー](Monster-515-carrion-crawler)<br>Carrion crawler | 34 | 2 | 110 | 20d12 | 40 | 100 |
+| 451 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-103.svg" width="32" height="46" alt="g" title="g · Dark Gray"> | [『究極ダンジョン=クリーナー』](Monster-451-the-ultimate-dungeon-cleaner)<br>The Ultimate Dungeon Cleaner | 28 | 2 | 120 | 70d12 | 80 | 555 |
+| 1185 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-101.svg" width="32" height="46" alt="e" title="e · Orange"> | [究極ビホルダー](Monster-1185-ultimate-beholder)<br>Ultimate beholder | 73 | 4 | 120 | 40d100 | 80 | 18000 |
+| 406 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-108.svg" width="32" height="46" alt="l" title="l · Dark Gray"> | [吸血イクシツザチトル](Monster-406-vampiric-ixitxachitl)<br>Vampiric ixitxachitl | 26 | 1 | 110 | 22d22 | 50 | 120 |
+| 755 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-86.svg" width="32" height="46" alt="V" title="V · Dark Gray"> | [吸血鬼の使者『スリングウェシル』](Monster-755-thuringwethil-the-vampire-messenger)<br>Thuringwethil, the Vampire Messenger | 55 | 4 | 130 | 40d100 | 145 | 23000 |
+| 365 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-35.svg" width="32" height="46" alt="#" title="# · Dark Gray"> | [吸血霧](Monster-365-vampiric-mist)<br>Vampiric mist | 22 | 1 | 110 | 10d8 | 55 | 40 |
+| 635 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-77.svg" width="32" height="46" alt="M" title="M · Orange"> | [九首ヒドラ](Monster-635-9-headed-hydra)<br>9-headed hydra | 40 | 2 | 120 | 100d12 | 95 | 3000 |
+| 1271 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-71.svg" width="32" height="46" alt="G" title="G · Dark Gray"> | [吸魂鬼](Monster-1271-dementor)<br>Dementor | 60 | 4 | 120 | 10d100 | 100 | 5000 |
+| 1267 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-66.svg" width="32" height="46" alt="B" title="B · Dark Gray"> | [キューちゃん](Monster-1267-raven)<br>Raven | 33 | 3 | 120 | 24d23 | 60 | 350 |
+| 987 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-102.svg" width="32" height="46" alt="f" title="f · White"> | [九尾の狐](Monster-987-nine-tailed-fox)<br>Nine-tailed fox | 49 | 7 | 120 | 30d60 | 140 | 10000 |
+| 1135 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-112.svg" width="32" height="46" alt="p" title="p · Green"> | [狂気を紡ぎしもの『アブドゥル・アルハザード』](Monster-1135-abdul-alhazred-the-mad-arab)<br>Abdul Alhazred, the Mad Arab | 60 | 2 | 120 | 50d100 | 100 | 35000 |
+| 1028 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-113.svg" width="32" height="46" alt="q" title="q · Dark Gray"> | [凶熊](Monster-1028-mad-bear)<br>Mad bear | 15 | 1 | 110 | 18d10 | 35 | 70 |
+| 1323 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-112.svg" width="32" height="46" alt="p" title="p · Light Brown"> | [狂戦士『バストラル』](Monster-1323-bastral-the-berserker)<br>Bastral, the berserker | 37 | 4 | 121 | 19d100 | 90 | 2500 |
+| 1061 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-82.svg" width="32" height="46" alt="R" title="R · Violet"> | [『恐竜バーニーちゃん』](Monster-1061-barney-the-dinosaur)<br>Barney the Dinosaur | 29 | 255 | 120 | 110d9 | 90 | 1500 |
+| 840 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-67.svg" width="32" height="46" alt="C" title="C · Brown"> | [巨狼の帝王『ドラウグルイン』](Monster-840-draugluin-sire-of-all-werewolves)<br>Draugluin, Sire of All Werewolves | 87 | 2 | 130 | 90d100 | 90 | 60000 |
+| 1395 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-121.svg" width="32" height="46" alt="y" title="y · Light Green"> | [虚弱なイーク](Monster-1395-frail-yeek)<br>Frail yeek | 1 | 1 | 110 | 1d6 | 10 | 3 |
+| 1332 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-72.svg" width="32" height="46" alt="H" title="H · Gray"> | [巨獣『ヅガッダグドマネング』](Monster-1332-the-zguddagdmanaing-gigantic-beast)<br>The Zguddagdmanaing Gigantic-Beast | 67 | 3 | 100 | 111d111 | 111 | 25000 |
+| 506 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-80.svg" width="32" height="46" alt="P" title="P · Brown"> | [『巨人ファゾルト』](Monster-506-fasolt-the-giant)<br>Fasolt the Giant | 33 | 7 | 110 | 11d111 | 70 | 2000 |
+| 558 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-103.svg" width="32" height="46" alt="g" title="g · Yellow"> | [巨像](Monster-558-colossus)<br>Colossus | 36 | 4 | 105 | 30d100 | 150 | 900 |
+| 469 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-97.svg" width="32" height="46" alt="a" title="a · Blue"> | [巨大青アリ](Monster-469-giant-blue-ant)<br>Giant blue ant | 30 | 2 | 110 | 8d8 | 50 | 80 |
+| 168 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-97.svg" width="32" height="46" alt="a" title="a · Light Red"> | [巨大赤アリ](Monster-168-giant-red-ant)<br>Giant red ant | 9 | 2 | 110 | 4d8 | 34 | 22 |
+| 304 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-83.svg" width="32" height="46" alt="S" title="S · Light Red"> | [巨大赤サソリ](Monster-304-giant-red-scorpion)<br>Giant red scorpion | 17 | 1 | 110 | 11d8 | 44 | 62 |
+| 411 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-83.svg" width="32" height="46" alt="S" title="S · Red"> | [巨大赤ダニ](Monster-411-giant-red-tick)<br>Giant red tick | 26 | 1 | 110 | 16d8 | 54 | 90 |
+| 56 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-82.svg" width="32" height="46" alt="R" title="R · Green"> | [巨大アマガエル](Monster-56-giant-green-frog)<br>Giant green frog | 2 | 1 | 110 | 2d8 | 8 | 8 |
+| 482 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-108.svg" width="32" height="46" alt="l" title="l · Green"> | [巨大イカ](Monster-482-giant-squid)<br>Giant squid | 32 | 3 | 110 | 80d10 | 80 | 600 |
+| 369 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-83.svg" width="32" height="46" alt="S" title="S · Yellow"> | [巨大黄サソリ](Monster-369-giant-yellow-scorpion)<br>Giant yellow scorpion | 22 | 1 | 110 | 12d8 | 38 | 60 |
+| 653 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-72.svg" width="32" height="46" alt="H" title="H · Brown"> | [巨大首なし](Monster-653-giant-headless)<br>Giant headless | 41 | 2 | 110 | 30d25 | 50 | 900 |
+| 49 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-97.svg" width="32" height="46" alt="a" title="a · Dark Gray"> | [巨大黒アリ](Monster-49-giant-black-ant)<br>Giant black ant | 2 | 1 | 110 | 3d6 | 20 | 10 |
+| 322 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-70.svg" width="32" height="46" alt="F" title="F · Dark Gray"> | [巨大黒トンボ](Monster-322-giant-black-dragon-fly)<br>Giant black dragon fly | 18 | 2 | 120 | 3d8 | 20 | 68 |
+| 473 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-97.svg" width="32" height="46" alt="a" title="a · Orange"> | [巨大軍隊アリ](Monster-473-giant-army-ant)<br>Giant army ant | 30 | 3 | 120 | 19d6 | 40 | 90 |
+| 325 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-70.svg" width="32" height="46" alt="F" title="F · Yellow"> | [巨大ゴールド・トンボ](Monster-325-giant-gold-dragon-fly)<br>Giant gold dragon fly | 18 | 2 | 120 | 3d8 | 20 | 78 |
+| 1007 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-73.svg" width="32" height="46" alt="I" title="I · Dark Gray"> | [巨大ゴキブリ](Monster-1007-giant-cockroach)<br>Giant cockroach | 14 | 2 | 120 | 2d2 | 25 | 4 |
+| 929 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-78.svg" width="32" height="46" alt="N" title="N · Light Gray"> | [巨大サイバーワイアーム天使悪魔リッチ](Monster-929-greater-cyber-wyrm-angel-daemon-lich)<br>Greater Cyber Wyrm Angel Daemon Lich | 99 | 50 | 150 | 99d99 | 200 | 30000 |
+| 75 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-97.svg" width="32" height="46" alt="a" title="a · White"> | [巨大シロアリ](Monster-75-giant-white-ant)<br>Giant white ant | 3 | 1 | 110 | 3d6 | 16 | 9 |
+| 69 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-73.svg" width="32" height="46" alt="I" title="I · White"> | [巨大白シラミ](Monster-69-giant-white-louse)<br>Giant white louse | 3 | 1 | 120 | 1d1 | 5 | 1 |
+| 1063 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-73.svg" width="32" height="46" alt="I" title="I · Light Gray"> | [巨大白シラミの王『lousy』](Monster-1063-lousy-the-king-of-lice)<br>Lousy, the King of Lice | 9 | 3 | 130 | 11d11 | 10 | 100 |
+| 176 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-83.svg" width="32" height="46" alt="S" title="S · White"> | [巨大白ダニ](Monster-176-giant-white-tick)<br>Giant white tick | 10 | 2 | 100 | 12d8 | 40 | 27 |
+| 250 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-70.svg" width="32" height="46" alt="F" title="F · White"> | [巨大白トンボ](Monster-250-giant-white-dragon-fly)<br>Giant white dragon fly | 14 | 3 | 110 | 5d8 | 20 | 60 |
+| 86 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-114.svg" width="32" height="46" alt="r" title="r · Light Gray"> | [巨大白ネズミ](Monster-86-giant-white-rat)<br>Giant white rat | 4 | 1 | 110 | 2d2 | 7 | 2 |
+| 24 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-99.svg" width="32" height="46" alt="c" title="c · White"> | [巨大白ムカデ](Monster-24-giant-white-centipede)<br>Giant white centipede | 1 | 1 | 110 | 3d5 | 10 | 4 |
+| 1345 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-108.svg" width="32" height="46" alt="l" title="l · Blue"> | [巨大戦艦『グレート・シング』](Monster-1345-great-thing-the-huge-battle-ship)<br>GREAT THING, the Huge Battle Ship | 70 | 3 | 130 | 110d100 | 120 | 42000 |
+| 266 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-108.svg" width="32" height="46" alt="l" title="l · Violet"> | [巨大タコ](Monster-266-giant-octopus)<br>Giant octopus | 15 | 2 | 105 | 30d11 | 60 | 60 |
+| 275 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-83.svg" width="32" height="46" alt="S" title="S · Light Green"> | [巨大タランチュラ](Monster-275-giant-tarantula)<br>Giant tarantula | 15 | 3 | 120 | 10d15 | 32 | 70 |
+| 114 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-98.svg" width="32" height="46" alt="b" title="b · Brown"> | [巨大茶コウモリ](Monster-114-giant-brown-bat)<br>Giant brown bat | 6 | 1 | 130 | 3d8 | 15 | 10 |
+| 276 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-99.svg" width="32" height="46" alt="c" title="c · White"> | [巨大透明ムカデ](Monster-276-giant-clear-centipede)<br>Giant clear centipede | 15 | 2 | 110 | 5d8 | 30 | 30 |
+| 156 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-114.svg" width="32" height="46" alt="r" title="r · Gray"> | [巨大ドブネズミ](Monster-156-giant-grey-rat)<br>Giant grey rat | 9 | 1 | 110 | 2d3 | 12 | 2 |
+| 120 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-119.svg" width="32" height="46" alt="w" title="w · Light Brown"> | [巨大ナメクジ](Monster-120-giant-slug)<br>Giant slug | 6 | 1 | 100 | 12d9 | 25 | 25 |
+| 259 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-73.svg" width="32" height="46" alt="I" title="I · Gray"> | [巨大ノミ](Monster-259-giant-flea)<br>Giant flea | 14 | 1 | 120 | 1d2 | 7 | 3 |
+| 408 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-97.svg" width="32" height="46" alt="a" title="a · Gray"> | [巨大灰色アリ](Monster-408-giant-grey-ant)<br>Giant grey ant | 26 | 1 | 110 | 19d8 | 40 | 90 |
+| 524 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-83.svg" width="32" height="46" alt="S" title="S · Gray"> | [巨大灰色サソリ](Monster-524-giant-grey-scorpion)<br>Giant grey scorpion | 34 | 4 | 120 | 18d20 | 50 | 275 |
+| 1243 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-82.svg" width="32" height="46" alt="R" title="R · Dark Gray"> | [巨大バシリスク](Monster-1243-greater-basilisk)<br>Greater basilisk | 50 | 2 | 120 | 75d30 | 100 | 11000 |
+| 27 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-114.svg" width="32" height="46" alt="r" title="r · White"> | [巨大ハツカネズミ](Monster-27-giant-white-mouse)<br>Giant white mouse | 1 | 1 | 110 | 1d3 | 4 | 3 |
+| 548 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-97.svg" width="32" height="46" alt="a" title="a · Red"> | [巨大火アリ](Monster-548-giant-fire-ant)<br>Giant fire ant | 35 | 1 | 110 | 20d10 | 49 | 350 |
+| 95 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-119.svg" width="32" height="46" alt="w" title="w · Violet"> | [巨大ヒル](Monster-95-giant-leech)<br>Giant leech | 5 | 1 | 120 | 6d8 | 20 | 20 |
+| 121 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-82.svg" width="32" height="46" alt="R" title="R · Light Red"> | [巨大ピンク・ガエル](Monster-121-giant-pink-frog)<br>Giant pink frog | 7 | 1 | 110 | 5d8 | 16 | 16 |
+| 197 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-73.svg" width="32" height="46" alt="I" title="I · Light Brown"> | [巨大フルーツ・バエ](Monster-197-giant-fruit-fly)<br>Giant fruit fly | 10 | 6 | 120 | 2d2 | 14 | 4 |
+| 320 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-70.svg" width="32" height="46" alt="F" title="F · Light Brown"> | [巨大ブロンズ・トンボ](Monster-320-giant-bronze-dragon-fly)<br>Giant bronze dragon fly | 18 | 1 | 120 | 3d8 | 20 | 70 |
+| 287 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-70.svg" width="32" height="46" alt="F" title="F · Light Green"> | [巨大緑トンボ](Monster-287-giant-green-dragon-fly)<br>Giant green dragon fly | 16 | 2 | 110 | 3d8 | 20 | 70 |
+| 446 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-119.svg" width="32" height="46" alt="w" title="w · Violet"> | [巨大紫イモムシ](Monster-446-giant-purple-worm)<br>Giant purple worm | 29 | 4 | 110 | 65d8 | 65 | 400 |
+| 1324 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-68.svg" width="32" height="46" alt="D" title="D · Light Red"> | [巨龍『ベルフレイム』](Monster-1324-belflame-the-queen-dragon)<br>Belflame, the queen dragon | 41 | 2 | 116 | 18d100 | 100 | 7000 |
+| 405 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-75.svg" width="32" height="46" alt="K" title="K · Light Red"> | [キラー・クリムゾンビートル](Monster-405-killer-crimson-beetle)<br>Killer crimson beetle | 25 | 2 | 110 | 20d8 | 50 | 85 |
+| 474 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-75.svg" width="32" height="46" alt="K" title="K · Orange"> | [キラー・スライス・ビートル](Monster-474-killer-slicer-beetle)<br>Killer slicer beetle | 30 | 2 | 110 | 22d10 | 60 | 200 |
+| 260 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-111.svg" width="32" height="46" alt="o" title="o · Green"> | [キリス・ウンゴルの『ウフサク』](Monster-260-ufthak-of-cirith-ungol)<br>Ufthak of Cirith Ungol | 14 | 3 | 110 | 32d10 | 50 | 200 |
+| 397 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-103.svg" width="32" height="46" alt="g" title="g · Gray"> | [キリス・ウンゴルの番人](Monster-397-silent-watcher)<br>Silent watcher | 25 | 5 | 110 | 80d20 | 80 | 590 |
+| 552 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-35.svg" width="32" height="46" alt="#" title="# · Light Blue"> | [霧の巨人](Monster-552-mist-giant)<br>Mist giant | 36 | 2 | 120 | 35d20 | 50 | 450 |
+| 989 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-113.svg" width="32" height="46" alt="q" title="q · Yellow"> | [麒麟](Monster-989-kirin)<br>Kirin | 76 | 5 | 130 | 50d80 | 230 | 30000 |
+| 67 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-99.svg" width="32" height="46" alt="c" title="c · Light Blue"> | [銀青ムカデ](Monster-67-metallic-blue-centipede)<br>Metallic blue centipede | 3 | 1 | 120 | 4d5 | 6 | 8 |
+| 77 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-99.svg" width="32" height="46" alt="c" title="c · Light Red"> | [銀赤ムカデ](Monster-77-metallic-red-centipede)<br>Metallic red centipede | 3 | 1 | 120 | 4d8 | 9 | 14 |
+| 1031 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-103.svg" width="32" height="46" alt="g" title="g · Yellow"> | [金色の怪人『ワッハマン』](Monster-1031-wahha-man-the-golden)<br>Wahha-Man the Golden | 85 | 2 | 130 | 100d100 | 200 | 105000 |
+| 1367 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Yellow"> | [金色の宝箱](Monster-1367-golden-loot-box-mimic)<br>Golden loot box mimic | 60 | 4 | 117 | 20d51 | 80 | 3000 |
+| 931 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> | [銀河皇帝『カル・ダームIII世』](Monster-931-caldarm-the-third)<br>Caldarm the Third | 79 | 5 | 130 | 60d100 | 200 | 32000 |
+| 1129 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-79.svg" width="32" height="46" alt="O" title="O · Yellow"> | [金銀パールプレゼントの鬼](Monster-1129-ogre-gifting-gold-silver-and-pearl)<br>Ogre gifting gold, silver and pearl | 40 | 77 | 120 | 37d21 | 177 | 7777 |
+| 171 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-74.svg" width="32" height="46" alt="J" title="J · Green"> | [キング・コブラ](Monster-171-king-cobra)<br>King cobra | 9 | 2 | 110 | 8d10 | 30 | 28 |
+| 1251 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-108.svg" width="32" height="46" alt="l" title="l · Light Gray"> | [ギンザメ](Monster-1251-chimaera)<br>Chimaera | 5 | 2 | 120 | 6d10 | 45 | 30 |
+| 746 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-72.svg" width="32" height="46" alt="H" title="H · Violet"> | [禁断の護り手](Monster-746-keeper-of-secrets)<br>Keeper of Secrets | 61 | 3 | 130 | 60d70 | 150 | 17000 |
+| 1010 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-65.svg" width="32" height="46" alt="A" title="A · Yellow"> | [金のエンゼル](Monster-1010-golden-angel)<br>Golden Angel | 50 | 100 | 160 | 150d10 | 120 | 1 |
+| 1011 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-65.svg" width="32" height="46" alt="A" title="A · White"> | [銀のエンゼル](Monster-1011-silver-angel)<br>Silver Angel | 30 | 30 | 130 | 30d10 | 50 | 1 |
+| 195 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-36.svg" width="32" height="46" alt="$" title="$ · Yellow"> | [金のクリーピングコイン](Monster-195-creeping-gold-coins)<br>Creeping gold coins | 20 | 3 | 110 | 30d8 | 36 | 80 |
+| 117 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-36.svg" width="32" height="46" alt="$" title="$ · Gray"> | [銀のクリーピングコイン](Monster-117-creeping-silver-coins)<br>Creeping silver coins | 10 | 2 | 100 | 14d8 | 30 | 24 |
+| 1329 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-42.svg" width="32" height="46" alt="*" title="* · Yellow"> | [『金のスニッチ』](Monster-1329-golden-snitch)<br>Golden Snitch | 29 | 6 | 135 | 50d10 | 80 | 500 |
+| 42 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-99.svg" width="32" height="46" alt="c" title="c · Light Green"> | [銀緑ムカデ](Monster-42-metallic-green-centipede)<br>Metallic green centipede | 2 | 1 | 120 | 4d4 | 4 | 4 |
+| 864 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-61.svg" width="32" height="46" alt="=" title="= · Yellow"> | [金無垢の指輪](Monster-864-a-plain-gold-ring)<br>a Plain Gold Ring | 110 | 3 | 140 | 160d100 | 200 | 5000000 |
+| 294 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-117.svg" width="32" height="46" alt="u" title="u · Light Gray"> | [クアシト](Monster-294-quasit)<br>Quasit | 16 | 2 | 110 | 6d8 | 30 | 50 |
+| 1098 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-100.svg" width="32" height="46" alt="d" title="d · Gray"> | [クイックシルバー・ドラゴン](Monster-1098-mature-quicksilver-dragon)<br>Mature quicksilver dragon | 39 | 3 | 120 | 54d10 | 110 | 1500 |
+| 342 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-81.svg" width="32" height="46" alt="Q" title="Q · Light Gray"> | [クイルスルグ](Monster-342-quylthulg)<br>Quylthulg | 20 | 1 | 110 | 6d8 | 1 | 250 |
+| 1091 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-112.svg" width="32" height="46" alt="p" title="p · Gray"> | [グウィンの黒騎士](Monster-1091-black-knight-of-gwyn)<br>Black knight of Gwyn | 43 | 3 | 125 | 60d30 | 130 | 3400 |
+| 125 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-122.svg" width="32" height="46" alt="z" title="z · Light Red"> | [腐った死体](Monster-125-rotting-corpse)<br>Rotting corpse | 7 | 1 | 110 | 8d8 | 20 | 15 |
+| 345 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-108.svg" width="32" height="46" alt="l" title="l · Light Green"> | [鯨](Monster-345-whale)<br>Whale | 20 | 4 | 110 | 30d22 | 50 | 175 |
+| 1020 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-104.svg" width="32" height="46" alt="h" title="h · Brown"> | [クター](Monster-1020-kutar)<br>Kutar | 5 | 4 | 110 | 3d5 | 10 | 20 |
+| 928 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-68.svg" width="32" height="46" alt="D" title="D · Green"> | [『クッパ大王』](Monster-928-king-koopa)<br>King Koopa | 34 | 4 | 110 | 100d15 | 120 | 3000 |
+| 836 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-85.svg" width="32" height="46" alt="U" title="U · Light Green"> | [クトゥルフの落とし子](Monster-836-star-spawn-of-cthulhu)<br>Star-spawn of Cthulhu | 86 | 2 | 130 | 75d100 | 90 | 34000 |
+| 619 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-119.svg" width="32" height="46" alt="w" title="w · Dark Gray"> | [クトーニアン](Monster-619-chthonian)<br>Chthonian | 39 | 2 | 120 | 100d10 | 90 | 2300 |
+| 407 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-113.svg" width="32" height="46" alt="q" title="q · Gray"> | [グノフ＝ケー](Monster-407-gnoph-keh)<br>Gnoph-Keh | 26 | 2 | 110 | 20d15 | 50 | 95 |
+| 427 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-72.svg" width="32" height="46" alt="H" title="H · Brown"> | [首なし](Monster-427-headless)<br>Headless | 27 | 1 | 110 | 25d17 | 50 | 175 |
+| 1128 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-79.svg" width="32" height="46" alt="O" title="O · Light Brown"> | [首なし鬼](Monster-1128-headless-ogre)<br>Headless ogre | 38 | 1 | 115 | 21d19 | 70 | 900 |
+| 533 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-71.svg" width="32" height="46" alt="G" title="G · Brown"> | [首なし幽霊](Monster-533-headless-ghost)<br>Headless ghost | 35 | 3 | 120 | 20d25 | 30 | 550 |
+| 905 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-103.svg" width="32" height="46" alt="g" title="g · Blue"> | [雲ゴーレム](Monster-905-cloud-golem)<br>Cloud golem | 22 | 2 | 110 | 20d15 | 30 | 120 |
+| 1150 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-83.svg" width="32" height="46" alt="S" title="S · Red"> | [蜘蛛地獄『ゴライアス』](Monster-1150-goliath-the-king-of-ant-lion)<br>Goliath, the king of ant-lion | 10 | 2 | 110 | 20d10 | 30 | 180 |
+| 809 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-83.svg" width="32" height="46" alt="S" title="S · Dark Gray"> | [蜘蛛の神『アトラク・ナクア』](Monster-809-atlach-nacha-the-spider-god)<br>Atlach-Nacha, the Spider God | 75 | 1 | 120 | 130d100 | 160 | 30000 |
+| 788 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-108.svg" width="32" height="46" alt="l" title="l · Green"> | [『グラーキ』](Monster-788-glaaki)<br>Glaaki | 67 | 2 | 130 | 52d99 | 150 | 36000 |
+| 181 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-122.svg" width="32" height="46" alt="z" title="z · Light Green"> | [グラーキの奴隷](Monster-181-servant-of-glaaki)<br>Servant of Glaaki | 10 | 1 | 110 | 9d11 | 20 | 25 |
+| 903 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-108.svg" width="32" height="46" alt="l" title="l · Green"> | [クラーケンの子](Monster-903-small-kraken)<br>Small kraken | 25 | 1 | 110 | 20d10 | 50 | 500 |
+| 349 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-80.svg" width="32" height="46" alt="P" title="P · Light Blue"> | [クラウド・ジャイアント](Monster-349-cloud-giant)<br>Cloud giant | 20 | 1 | 110 | 24d10 | 60 | 125 |
+| 282 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-90.svg" width="32" height="46" alt="Z" title="Z · Light Blue"> | [クリア・ハウンド](Monster-282-clear-hound)<br>Clear hound | 15 | 2 | 110 | 10d6 | 30 | 50 |
+| 1381 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-36.svg" width="32" height="46" alt="$" title="$ · Green"> | [クリーピング・エメラルド](Monster-1381-creeping-emeralds)<br>Creeping emeralds | 24 | 6 | 115 | 34d8 | 80 | 150 |
+| 1380 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-36.svg" width="32" height="46" alt="$" title="$ · Light Gray"> | [クリーピング・オパール](Monster-1380-creeping-opals)<br>Creeping opals | 22 | 6 | 115 | 32d8 | 60 | 100 |
+| 1378 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-36.svg" width="32" height="46" alt="$" title="$ · Dark Gray"> | [クリーピング・オブシディアン](Monster-1378-creeping-obsidians)<br>Creeping obsidians | 12 | 6 | 115 | 14d11 | 50 | 50 |
+| 1379 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-36.svg" width="32" height="46" alt="$" title="$ · Red"> | [クリーピング・ガーネット](Monster-1379-creeping-garnets)<br>Creeping garnets | 14 | 6 | 115 | 16d8 | 70 | 70 |
+| 1382 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-36.svg" width="32" height="46" alt="$" title="$ · Blue"> | [クリーピング・サファイア](Monster-1382-creeping-saphires)<br>Creeping saphires | 26 | 6 | 115 | 34d8 | 90 | 150 |
+| 1384 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-36.svg" width="32" height="46" alt="$" title="$ · White"> | [クリーピング・ダイヤモンド](Monster-1384-creeping-diamonds)<br>Creeping diamonds | 32 | 6 | 120 | 40d8 | 100 | 200 |
+| 1383 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-36.svg" width="32" height="46" alt="$" title="$ · Red"> | [クリーピング・ルビー](Monster-1383-creeping-rubies)<br>Creeping rubies | 28 | 6 | 115 | 34d8 | 90 | 150 |
+| 64 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-106.svg" width="32" height="46" alt="j" title="j · Green"> | [グリーン・ウーズ](Monster-64-green-ooze)<br>Green ooze | 3 | 2 | 120 | 3d4 | 16 | 5 |
+| 101 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-106.svg" width="32" height="46" alt="j" title="j · Green"> | [グリーン・ゼリー](Monster-101-green-jelly)<br>Green jelly | 5 | 1 | 120 | 22d8 | 1 | 18 |
+| 561 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-100.svg" width="32" height="46" alt="d" title="d · Green"> | [グリーン・ドラゴン](Monster-561-mature-green-dragon)<br>Mature green dragon | 33 | 1 | 115 | 40d10 | 70 | 1200 |
+| 94 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-110.svg" width="32" height="46" alt="n" title="n · Green"> | [グリーン・ナーガ](Monster-94-green-naga)<br>Green naga | 5 | 1 | 110 | 9d8 | 40 | 30 |
+| 146 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-109.svg" width="32" height="46" alt="m" title="m · Green"> | [グリーン・モルド](Monster-146-green-mold)<br>Green mold | 8 | 2 | 110 | 21d8 | 14 | 28 |
+| 1163 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-103.svg" width="32" height="46" alt="g" title="g · Light Blue"> | [クリスタル・キューブ](Monster-1163-crystal-cube)<br>Crystal cube | 50 | 4 | 125 | 1d3 | 200 | 2500 |
+| 591 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-100.svg" width="32" height="46" alt="d" title="d · Light Blue"> | [クリスタル・ドレイク](Monster-591-crystal-drake)<br>Crystal drake | 37 | 2 | 115 | 50d10 | 100 | 1500 |
+| 191 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-113.svg" width="32" height="46" alt="q" title="q · Brown"> | [グリズリー](Monster-191-grizzly-bear)<br>Grizzly bear | 10 | 1 | 110 | 12d12 | 35 | 25 |
+| 34 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-73.svg" width="32" height="46" alt="I" title="I · Violet"> | [グリッドバグ](Monster-34-grid-bug)<br>Grid bug | 1 | 3 | 110 | 2d4 | 2 | 4 |
+| 279 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-72.svg" width="32" height="46" alt="H" title="H · Brown"> | [グリフォン](Monster-279-griffon)<br>Griffon | 15 | 1 | 115 | 30d10 | 50 | 50 |
+| 924 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-44.svg" width="32" height="46" alt="," title=", · Light Brown"> | [クリボー](Monster-924-goomba)<br>Goomba | 2 | 1 | 110 | 4d4 | 20 | 5 |
+| 103 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-105.svg" width="32" height="46" alt="i" title="i · Gray"> | [グレイ・ベトベト](Monster-103-grey-icky-thing)<br>Grey icky thing | 5 | 1 | 110 | 4d8 | 12 | 10 |
+| 20 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-109.svg" width="32" height="46" alt="m" title="m · Gray"> | [グレイ・モルド](Monster-20-grey-mold)<br>Grey mold | 1 | 1 | 110 | 1d2 | 1 | 6 |
+| 554 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-87.svg" width="32" height="46" alt="W" title="W · Gray"> | [グレイ・レイス](Monster-554-grey-wraith)<br>Grey wraith | 36 | 1 | 110 | 19d10 | 50 | 700 |
+| 1261 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-81.svg" width="32" height="46" alt="Q" title="Q · Gray"> | [グレーター・クイルスルグ](Monster-1261-greater-quylthulg)<br>Greater quylthulg | 71 | 3 | 120 | 15d100 | 1 | 10500 |
+| 775 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-108.svg" width="32" height="46" alt="l" title="l · Light Green"> | [グレーター・クラーケン](Monster-775-greater-kraken)<br>Greater kraken | 63 | 2 | 120 | 40d100 | 175 | 25000 |
+| 1187 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-80.svg" width="32" height="46" alt="P" title="P · Violet"> | [グレーター・タイタン](Monster-1187-greater-titan)<br>Greater titan | 52 | 1 | 120 | 70d50 | 125 | 18000 |
+| 801 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-81.svg" width="32" height="46" alt="Q" title="Q · Green"> | [グレーター・ドラゴン・クイルスルグ](Monster-801-greater-draconic-quylthulg)<br>Greater draconic quylthulg | 71 | 3 | 120 | 15d100 | 1 | 10500 |
+| 720 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-85.svg" width="32" height="46" alt="U" title="U · Light Red"> | [グレーター・バルログ](Monster-720-greater-balrog)<br>Greater Balrog | 50 | 3 | 120 | 30d100 | 80 | 13000 |
+| 1232 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-104.svg" width="32" height="46" alt="h" title="h · Violet"> | [グレーター・ファルメル・ウォーモンガー](Monster-1232-greater-falmer-warmonger)<br>Greater falmer warmonger | 68 | 4 | 125 | 70d55 | 150 | 27000 |
+| 1229 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-104.svg" width="32" height="46" alt="h" title="h · Blue"> | [グレーター・ファルメル・グルームルーカー](Monster-1229-greater-falmer-gloomlurker)<br>Greater falmer gloomlurker | 41 | 3 | 120 | 31d28 | 95 | 1700 |
+| 1231 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-104.svg" width="32" height="46" alt="h" title="h · Red"> | [グレーター・ファルメル・シャドウマスター](Monster-1231-greater-falmer-shadowmaster)<br>Greater falmer shadowmaster | 59 | 4 | 120 | 70d40 | 130 | 18000 |
+| 1228 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-104.svg" width="32" height="46" alt="h" title="h · Light Gray"> | [グレーター・ファルメル・スクルカー](Monster-1228-greater-falmer-skulker)<br>Greater falmer skulker | 33 | 3 | 115 | 22d22 | 70 | 700 |
+| 1230 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-104.svg" width="32" height="46" alt="h" title="h · Light Gray"> | [グレーター・ファルメル・ナイトプロウラー](Monster-1230-greater-falmer-nightprowler)<br>Greater falmer nightprowler | 51 | 3 | 120 | 55d40 | 120 | 10000 |
+| 39 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-85.svg" width="32" height="46" alt="U" title="U · Gray"> | [『グレーター・ヘル=ビースト』](Monster-39-greater-hell-beast)<br>Greater Hell-Beast | 1 | 6 | 115 | 15d100 | 100 | 250 |
+| 572 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-81.svg" width="32" height="46" alt="Q" title="Q · Gray"> | [『グレーター地獄魔法おばけキノコ=クイルスルグ人間』](Monster-572-the-greater-hell-magic-mushroom-were-quylthulg)<br>The Greater Hell Magic Mushroom Were-Quylthulg | 36 | 3 | 120 | 19d99 | 80 | 2500 |
+| 1195 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-68.svg" width="32" height="46" alt="D" title="D · Light Gray"> | [グレート・アイス・ワイアーム](Monster-1195-great-ice-wyrm)<br>Great Ice Wyrm | 64 | 2 | 125 | 50d100 | 150 | 30000 |
+| 1281 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-68.svg" width="32" height="46" alt="D" title="D · Light Brown"> | [グレート・イクリプス・ドレイク](Monster-1281-great-eclipse-drake)<br>Great Eclipse Drake | 54 | 2 | 120 | 80d30 | 110 | 18000 |
+| 874 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-68.svg" width="32" height="46" alt="D" title="D · Dark Gray"> | [グレート・インフェルノ・ドレイク](Monster-874-great-inferno-drake)<br>Great Inferno Drake | 54 | 2 | 120 | 30d80 | 110 | 18000 |
+| 1197 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-68.svg" width="32" height="46" alt="D" title="D · Green"> | [グレート・ヴェノム・ワイアーム](Monster-1197-great-venom-wyrm)<br>Great Venom Wyrm | 64 | 2 | 125 | 50d100 | 150 | 30000 |
+| 1201 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-68.svg" width="32" height="46" alt="D" title="D · Light Blue"> | [グレート・クリスタル・ドレイク](Monster-1201-great-crystal-drake)<br>Great Crystal Drake | 54 | 2 | 120 | 80d30 | 110 | 18000 |
+| 1191 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-68.svg" width="32" height="46" alt="D" title="D · Blue"> | [グレート・ストーム・ワイアーム](Monster-1191-great-storm-wyrm)<br>Great Storm Wyrm | 64 | 2 | 125 | 50d100 | 150 | 30000 |
+| 1242 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-68.svg" width="32" height="46" alt="D" title="D · Red"> | [グレート・ドラコリスク](Monster-1242-greater-dracolisk)<br>Greater Dracolisk | 52 | 3 | 120 | 28d100 | 120 | 23000 |
+| 1241 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-68.svg" width="32" height="46" alt="D" title="D · Blue"> | [グレート・ドラコリッチ](Monster-1241-greater-dracolich)<br>Greater Dracolich | 52 | 3 | 120 | 28d100 | 120 | 23000 |
+| 1189 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-68.svg" width="32" height="46" alt="D" title="D · Dark Gray"> | [グレート・バイル・ワイアーム](Monster-1189-great-bile-wyrm)<br>Great Bile Wyrm | 64 | 2 | 125 | 50d100 | 150 | 30000 |
+| 1193 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-68.svg" width="32" height="46" alt="D" title="D · Red"> | [グレート・ヘル・ワイアーム](Monster-1193-great-hell-wyrm)<br>Great Hell Wyrm | 66 | 2 | 125 | 115d50 | 155 | 35000 |
+| 1199 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-68.svg" width="32" height="46" alt="D" title="D · Violet"> | [グレート・万色ワイアーム](Monster-1199-great-wyrm-of-many-colours)<br>Great Wyrm of Many Colours | 72 | 3 | 125 | 100d70 | 170 | 38000 |
+| 1202 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-68.svg" width="32" height="46" alt="D" title="D · Orange"> | [グレート・ロア・ドレイク](Monster-1202-great-roar-drake)<br>Great Roar Drake | 54 | 2 | 120 | 80d30 | 110 | 18000 |
+| 212 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-106.svg" width="32" height="46" alt="j" title="j · Violet"> | [グレープ・ゼリー](Monster-212-grape-jelly)<br>Grape jelly | 12 | 3 | 110 | 52d8 | 1 | 60 |
+| 153 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-117.svg" width="32" height="46" alt="u" title="u · Brown"> | [グレムリン](Monster-153-gremlin)<br>Gremlin | 8 | 3 | 110 | 5d5 | 30 | 6 |
+| 431 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-79.svg" width="32" height="46" alt="O" title="O · Green"> | [『グレンデル』](Monster-431-grendel)<br>Grendel | 27 | 2 | 120 | 15d100 | 100 | 1500 |
+| 402 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-black-106.svg" width="32" height="46" alt="j" title="j · Black"> | [黒](Monster-402-black)<br>Black | 25 | 3 | 111 | 14d14 | 65 | 50 |
+| 243 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-40.svg" width="32" height="46" alt="(" title="( · Green"> | [クローカー](Monster-243-cloaker)<br>Cloaker | 13 | 5 | 130 | 7d7 | 40 | 30 |
+| 442 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> | [黒騎士](Monster-442-black-knight)<br>Black knight | 28 | 1 | 120 | 30d10 | 70 | 240 |
+| 798 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-76.svg" width="32" height="46" alt="L" title="L · Dark Gray"> | [黒き掠奪者](Monster-798-black-reaver)<br>Black reaver | 71 | 3 | 120 | 35d100 | 170 | 23000 |
+| 998 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-66.svg" width="32" height="46" alt="B" title="B · Dark Gray"> | [黒チォコヴォ](Monster-998-black-chiokovo)<br>Black Chiokovo | 25 | 7 | 115 | 25d20 | 45 | 250 |
+| 198 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-102.svg" width="32" height="46" alt="f" title="f · Dark Gray"> | [黒豹](Monster-198-panther)<br>Panther | 10 | 2 | 120 | 10d8 | 30 | 25 |
+| 766 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-68.svg" width="32" height="46" alt="D" title="D · Dark Gray"> | [黒竜『アンカラゴン』](Monster-766-ancalagon-the-black)<br>Ancalagon the Black | 58 | 3 | 120 | 75d100 | 125 | 30000 |
+| 218 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-101.svg" width="32" height="46" alt="e" title="e · Blue"> | [ゲイザー](Monster-218-gazer)<br>Gazer | 12 | 1 | 110 | 9d9 | 18 | 40 |
+| 1247 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-112.svg" width="32" height="46" alt="p" title="p · Gray"> | [ゲイツの宿敵『スティーヴン・ジョーブツ』](Monster-1247-steven-jobz-the-rival-of-gates)<br>Steven Jobz, the rival of Gates | 52 | 5 | 140 | 25d100 | 90 | 20000 |
+| 1093 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-73.svg" width="32" height="46" alt="I" title="I · Blue"> | [月光蝶](Monster-1093-moonlight-butterfly)<br>Moonlight butterfly | 48 | 6 | 120 | 70d50 | 64 | 5000 |
+| 1262 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-102.svg" width="32" height="46" alt="f" title="f · Light Blue"> | [ケット・シー](Monster-1262-cait-sith)<br>Cait Sith | 49 | 3 | 120 | 40d50 | 80 | 6000 |
+| 190 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-109.svg" width="32" height="46" alt="m" title="m · Light Brown"> | [毛むくじゃらモルド](Monster-190-hairy-mold)<br>Hairy mold | 10 | 2 | 110 | 15d8 | 15 | 32 |
+| 537 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-69.svg" width="32" height="46" alt="E" title="E · Dark Gray"> | [煙のエレメンタル](Monster-537-smoke-elemental)<br>Smoke elemental | 35 | 3 | 120 | 15d10 | 80 | 375 |
+| 1204 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-100.svg" width="32" height="46" alt="d" title="d · Light Blue"> | [幻影の狩人『サーロクニル』](Monster-1204-sahloknir-the-hunter-of-illusion)<br>Sahloknir, the hunter of illusion | 21 | 3 | 115 | 30d17 | 80 | 850 |
+| 240 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [幻術師](Monster-240-illusionist)<br>Illusionist | 13 | 2 | 110 | 12d8 | 10 | 50 |
+| 1205 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-100.svg" width="32" height="46" alt="d" title="d · Gray"> | [原初への裏切り『オダハヴィーング』](Monster-1205-odahviing-the-betrayer-of-alduin)<br>Odahviing, the betrayer of Alduin | 35 | 3 | 120 | 30d40 | 95 | 3500 |
+| 980 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-74.svg" width="32" height="46" alt="J" title="J · Light Blue"> | [コアトル](Monster-980-coatl)<br>Coatl | 29 | 4 | 115 | 30d20 | 80 | 330 |
+| 1358 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-87.svg" width="32" height="46" alt="W" title="W · Blue"> | [豪雨の死神『ドラウナー』](Monster-1358-drowner-the-reaper-of-heavy-rains)<br>Drowner, the reaper of heavy rains | 49 | 3 | 115 | 3d800 | 100 | 28000 |
+| 1021 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-112.svg" width="32" height="46" alt="p" title="p · Orange"> | [航海士『ナミ』](Monster-1021-nami-the-mate)<br>Nami, the Mate | 30 | 2 | 125 | 40d10 | 60 | 1300 |
+| 41 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-105.svg" width="32" height="46" alt="i" title="i · Green"> | [号泣ベトベト](Monster-41-blubbering-icky-thing)<br>Blubbering icky thing | 2 | 1 | 110 | 5d6 | 4 | 8 |
+| 381 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-87.svg" width="32" height="46" alt="W" title="W · Light Green"> | [コウコ](Monster-381-kouko)<br>Kouko | 24 | 1 | 110 | 12d8 | 30 | 140 |
+| 882 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-112.svg" width="32" height="46" alt="p" title="p · Yellow"> | [皇帝『レイザーク』](Monster-882-layzark-the-emperor)<br>Layzark, the Emperor | 65 | 3 | 135 | 72d100 | 140 | 32000 |
+| 1049 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-68.svg" width="32" height="46" alt="D" title="D · Dark Gray"> | [鋼鉄ドラゴン](Monster-1049-steel-dragon)<br>Steel dragon | 55 | 3 | 120 | 100d50 | 200 | 10000 |
+| 1206 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-112.svg" width="32" height="46" alt="p" title="p · Brown"> | [声の道に仇なすもの『デルフィン』](Monster-1206-delphine-the-mortal-enemy-for-the-way-of-the-voice)<br>Delphine, the mortal enemy for the way of the voice | 35 | 1 | 115 | 55d20 | 90 | 3500 |
+| 1207 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-68.svg" width="32" height="46" alt="D" title="D · Yellow"> | [声の道を導きしもの『パーサーナックス』](Monster-1207-paarthurnax-the-guru-of-the-way-of-the-voice)<br>Paarthurnax, the guru of the way of the voice | 55 | 3 | 120 | 50d75 | 120 | 25000 |
+| 1094 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-104.svg" width="32" height="46" alt="h" title="h · Red"> | [コーウィンの銃士](Monster-1094-gunner-of-corwin)<br>Gunner of Corwin | 54 | 3 | 115 | 50d10 | 80 | 3200 |
+| 475 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-72.svg" width="32" height="46" alt="H" title="H · Blue"> | [ゴーゴン](Monster-475-gorgon)<br>Gorgon | 31 | 2 | 110 | 30d20 | 88 | 275 |
+| 433 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-72.svg" width="32" height="46" alt="H" title="H · Dark Gray"> | [ゴーゴンキメラ](Monster-433-gorgimera)<br>Gorgimera | 27 | 2 | 110 | 25d20 | 55 | 200 |
+| 477 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-71.svg" width="32" height="46" alt="G" title="G · White"> | [ゴースト](Monster-477-ghost)<br>Ghost | 31 | 1 | 120 | 13d8 | 30 | 350 |
+| 1404 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-121.svg" width="32" height="46" alt="y" title="y · Light Blue"> | [ゴースト・イーク](Monster-1404-ghost-yeek)<br>Ghost yeek | 7 | 1 | 115 | 3d6 | 8 | 18 |
+| 1003 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-71.svg" width="32" height="46" alt="G" title="G · White"> | [ゴースト『Ｑ』](Monster-1003-the-ghost-q)<br>The Ghost 'Q' | 15 | 3 | 140 | 10d20 | 30 | 150 |
+| 298 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-42.svg" width="32" height="46" alt="*" title="* · White"> | [凍った球体](Monster-298-freezing-sphere)<br>Freezing sphere | 17 | 1 | 120 | 6d6 | 30 | 50 |
+| 437 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-44.svg" width="32" height="46" alt="," title=", · Green"> | [コープサー](Monster-437-corpser)<br>Corpser | 28 | 2 | 112 | 30d15 | 75 | 65 |
+| 1096 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-112.svg" width="32" height="46" alt="p" title="p · Orange"> | [濃尾無双『岩本虎眼』](Monster-1096-kogan-iwamoto-the-peerless-swordsman-of-nobi)<br>Kogan Iwamoto, the peerless swordsman of Nobi | 42 | 5 | 122 | 165d11 | 75 | 10000 |
+| 570 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-69.svg" width="32" height="46" alt="E" title="E · White"> | [氷のエレメンタル](Monster-570-ice-elemental)<br>Ice elemental | 36 | 2 | 110 | 35d10 | 60 | 650 |
+| 834 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-80.svg" width="32" height="46" alt="P" title="P · White"> | [氷の巨人『イミル』](Monster-834-ymir-the-ice-giant)<br>Ymir the Ice Giant | 85 | 2 | 130 | 86d99 | 160 | 65000 |
+| 968 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-68.svg" width="32" height="46" alt="D" title="D · White"> | [氷竜『ブラムド』](Monster-968-bramd-the-ice-dragon)<br>Bramd the Ice Dragon | 60 | 7 | 125 | 50d101 | 150 | 22500 |
+| 590 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-100.svg" width="32" height="46" alt="d" title="d · Yellow"> | [ゴールド・ドラゴン](Monster-590-mature-gold-dragon)<br>Mature gold dragon | 37 | 2 | 110 | 56d10 | 80 | 1500 |
+| 308 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-90.svg" width="32" height="46" alt="Z" title="Z · Light Gray"> | [コールド・ハウンド](Monster-308-cold-hound)<br>Cold hound | 18 | 1 | 110 | 10d6 | 30 | 70 |
+| 358 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-118.svg" width="32" height="46" alt="v" title="v · Light Gray"> | [コールド・ボルテックス](Monster-358-cold-vortex)<br>Cold vortex | 21 | 1 | 110 | 9d9 | 30 | 100 |
+| 672 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-103.svg" width="32" height="46" alt="g" title="g · Dark Gray"> | [<コーン>のジャガーノート](Monster-672-juggernaut-of-khorne)<br>Juggernaut of Khorne | 43 | 3 | 120 | 90d19 | 90 | 2500 |
+| 523 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-85.svg" width="32" height="46" alt="U" title="U · Red"> | [<コーン>の血戮悪魔](Monster-523-bloodletter-of-khorne)<br>Bloodletter of Khorne | 34 | 1 | 110 | 30d8 | 40 | 450 |
+| 374 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-67.svg" width="32" height="46" alt="C" title="C · Light Red"> | [<コーン>の腐肉犬](Monster-374-fleshhound-of-khorne)<br>Fleshhound of Khorne | 23 | 3 | 120 | 20d20 | 30 | 150 |
+| 758 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-85.svg" width="32" height="46" alt="U" title="U · Red"> | [<コーン>の渇血悪魔](Monster-758-bloodthirster)<br>Bloodthirster | 55 | 3 | 144 | 60d70 | 180 | 19500 |
+| 1084 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-99.svg" width="32" height="46" alt="c" title="c · Yellow"> | [『コカトリス』](Monster-1084-cockatrice)<br>Cockatrice | 50 | 3 | 115 | 60d60 | 100 | 33333 |
+| 87 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-111.svg" width="32" height="46" alt="o" title="o · Light Green"> | [小汚いスナガ](Monster-87-snotling)<br>Snotling | 4 | 1 | 110 | 5d5 | 32 | 15 |
+| 974 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> | [黒衣の騎士『アシュラム』](Monster-974-ashram-the-ebony-knight)<br>Ashram, the Ebony Knight | 40 | 4 | 120 | 77d20 | 120 | 5000 |
+| 1175 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-112.svg" width="32" height="46" alt="p" title="p · Gray"> | [黒衣の高位修行僧](Monster-1175-high-ebony-monk)<br>High ebony monk | 41 | 3 | 120 | 63d11 | 57 | 1100 |
+| 870 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> | [黒衣の修行僧](Monster-870-ebony-monk)<br>Ebony monk | 36 | 3 | 115 | 57d11 | 57 | 1000 |
+| 1000 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-68.svg" width="32" height="46" alt="D" title="D · White"> | [極楽界ドラゴン『バハムート』](Monster-1000-bahamut-celestial-dragon-of-good)<br>Bahamut, Celestial Dragon of Good | 86 | 4 | 130 | 100d100 | 125 | 90000 |
+| 1046 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-112.svg" width="32" height="46" alt="p" title="p · Light Brown"> | [黒色王『ウルファング』](Monster-1046-ulfang-the-black)<br>Ulfang the Black | 34 | 5 | 120 | 10d100 | 90 | 1200 |
+| 769 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-65.svg" width="32" height="46" alt="A" title="A · White"> | [告知者『ラファエル』](Monster-769-raphael-the-messenger)<br>Raphael, the Messenger | 89 | 3 | 130 | 75d100 | 200 | 96000 |
+| 440 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-77.svg" width="32" height="46" alt="M" title="M · Green"> | [五首ヒドラ](Monster-440-5-headed-hydra)<br>5-headed hydra | 28 | 2 | 120 | 100d8 | 80 | 350 |
+| 1099 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-68.svg" width="32" height="46" alt="D" title="D · Gray"> | [古代クイックシルバー・ドラゴン](Monster-1099-ancient-quicksilver-dragon)<br>Ancient quicksilver dragon | 49 | 4 | 125 | 14d150 | 130 | 6500 |
+| 618 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-68.svg" width="32" height="46" alt="D" title="D · Light Green"> | [古代グリーン・ドラゴン](Monster-618-ancient-green-dragon)<br>Ancient green dragon | 39 | 1 | 120 | 72d10 | 85 | 2400 |
+| 646 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-68.svg" width="32" height="46" alt="D" title="D · Light Gray"> | [古代クリスタル・ドラゴン](Monster-646-ancient-crystal-dragon)<br>Ancient Crystal Dragon | 41 | 2 | 120 | 12d100 | 90 | 3500 |
+| 645 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-68.svg" width="32" height="46" alt="D" title="D · Yellow"> | [古代ゴールド・ドラゴン](Monster-645-ancient-gold-dragon)<br>Ancient gold dragon | 41 | 2 | 120 | 12d100 | 100 | 3500 |
+| 128 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-117.svg" width="32" height="46" alt="u" title="u · Light Red"> | [古代の死霊](Monster-128-manes)<br>Manes | 7 | 2 | 110 | 8d8 | 32 | 16 |
+| 624 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-68.svg" width="32" height="46" alt="D" title="D · Gray"> | [古代ブラック・ドラゴン](Monster-624-ancient-black-dragon)<br>Ancient black dragon | 39 | 1 | 120 | 60d12 | 85 | 2500 |
+| 601 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-68.svg" width="32" height="46" alt="D" title="D · Light Blue"> | [古代ブルー・ドラゴン](Monster-601-ancient-blue-dragon)<br>Ancient blue dragon | 39 | 1 | 120 | 60d12 | 85 | 2500 |
+| 602 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-68.svg" width="32" height="46" alt="D" title="D · Light Brown"> | [古代ブロンズ・ドラゴン](Monster-602-ancient-bronze-dragon)<br>Ancient bronze dragon | 38 | 2 | 120 | 73d10 | 100 | 1700 |
+| 617 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-68.svg" width="32" height="46" alt="D" title="D · White"> | [古代ホワイト・ドラゴン](Monster-617-ancient-white-dragon)<br>Ancient white dragon | 39 | 1 | 120 | 60d12 | 85 | 2500 |
+| 675 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-68.svg" width="32" height="46" alt="D" title="D · Violet"> | [古代万色ドラゴン](Monster-675-ancient-multi-hued-dragon)<br>Ancient multi-hued dragon | 42 | 1 | 120 | 40d45 | 95 | 10000 |
+| 644 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-68.svg" width="32" height="46" alt="D" title="D · Red"> | [古代レッド・ドラゴン](Monster-644-ancient-red-dragon)<br>Ancient red dragon | 40 | 1 | 120 | 69d12 | 90 | 2750 |
+| 832 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-82.svg" width="32" height="46" alt="R" title="R · Green"> | [『ゴヂラ』](Monster-832-godzilla)<br>Godzilla | 84 | 2 | 130 | 85d100 | 185 | 70000 |
+| 1275 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-73.svg" width="32" height="46" alt="I" title="I · Light Green"> | [コティングリーの妖精](Monster-1275-cottingley-fairy)<br>Cottingley Fairy | 12 | 3 | 115 | 3d11 | 30 | 20 |
+| 57 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-102.svg" width="32" height="46" alt="f" title="f · Brown"> | [好まざる猫『フリージア』](Monster-57-freesia)<br>Freesia | 2 | 1 | 120 | 5d5 | 30 | 45 |
+| 30 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-107.svg" width="32" height="46" alt="k" title="k · Green"> | [コボルド](Monster-30-kobold)<br>Kobold | 3 | 1 | 110 | 5d5 | 16 | 5 |
+| 135 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-107.svg" width="32" height="46" alt="k" title="k · Blue"> | [コボルド・ロード『ムガッシュ』](Monster-135-mughash-the-kobold-lord)<br>Mughash the Kobold Lord | 7 | 3 | 110 | 15d10 | 20 | 100 |
+| 789 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-112.svg" width="32" height="46" alt="p" title="p · Light Brown"> | [ごまかしの名手『ブレイズ』](Monster-789-bleys-master-of-manipulation)<br>Bleys, Master of Manipulation | 67 | 1 | 130 | 50d100 | 100 | 35000 |
+| 877 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-98.svg" width="32" height="46" alt="b" title="b · Green"> | [ゴルゴロスの蝙蝠](Monster-877-bat-of-gorgoroth)<br>Bat of Gorgoroth | 28 | 3 | 120 | 30d10 | 60 | 200 |
+| 435 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-103.svg" width="32" height="46" alt="g" title="g · Blue"> | [コルブラン](Monster-435-colbran)<br>Colbran | 27 | 2 | 120 | 80d12 | 80 | 900 |
+| 977 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-104.svg" width="32" height="46" alt="h" title="h · Red"> | [ゴンドリンを裏切りし『マイグリン』](Monster-977-maeglin-betrayer-of-gondolin)<br>Maeglin, Betrayer of Gondolin | 56 | 5 | 120 | 32d100 | 50 | 20000 |
+| 815 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-69.svg" width="32" height="46" alt="E" title="E · Violet"> | [混沌](Monster-815-unmaker)<br>Unmaker | 77 | 4 | 120 | 6d66 | 50 | 3000 |
+| 904 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-44.svg" width="32" height="46" alt="," title=", · Green"> | [混沌おばけキノコ](Monster-904-chaos-mushroom)<br>Chaos mushroom | 23 | 3 | 120 | 16d6 | 4 | 360 |
+| 737 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [混沌の王族](Monster-737-lord-of-chaos)<br>Lord of Chaos | 60 | 3 | 130 | 45d55 | 80 | 17500 |
+| 574 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-101.svg" width="32" height="46" alt="e" title="e · Brown"> | [混沌の落とし子](Monster-574-chaos-spawn)<br>Chaos spawn | 36 | 2 | 110 | 26d26 | 50 | 600 |
+| 862 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-74.svg" width="32" height="46" alt="J" title="J · Dark Gray"> | [『混沌のサーペント』](Monster-862-the-serpent-of-chaos)<br>The Serpent of Chaos | 100 | 1 | 155 | 200d150 | 175 | 666666 |
+| 1068 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-71.svg" width="32" height="46" alt="G" title="G · Green"> | [混沌のサマ師『ディオニソス』](Monster-1068-dionysus-the-munchkin-of-chaos)<br>Dionysus, the Munchkin of Chaos | 55 | 7 | 154 | 10d100 | 162 | 10000 |
+| 318 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-72.svg" width="32" height="46" alt="H" title="H · Brown"> | [混沌の獣人](Monster-318-chaos-beastman)<br>Chaos beastman | 18 | 2 | 110 | 20d8 | 50 | 75 |
+| 770 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-104.svg" width="32" height="46" alt="h" title="h · Light Green"> | [混沌の覇者『はぶ』](Monster-770-habu-the-champion-of-chaos)<br>Habu the Champion of Chaos | 61 | 2 | 130 | 111d66 | 175 | 22000 |
 
 <a name="name-sa"></a>
 
 ## さ行（199）
 
-| 記号 / Sym | 名前 / Name | よみ / Reading | 英名 / Name (EN) | Lv |
-| --- | --- | --- | --- | --- |
-| `f` | [サーベル・タイガー](Monster-339-sabre-tooth-tiger) | さーべる・たいがー | [Sabre-tooth tiger](Monster-339-sabre-tooth-tiger) | 20 |
-| `J` | [サーペント・ゾンビ](Monster-883-zombified-serpent-of-chaos) | さーぺんと・ぞんび | [Zombified Serpent of Chaos](Monster-883-zombified-serpent-of-chaos) | 127 |
-| `#` | [ザイクロトル族](Monster-396-xiclotlan) | ざいくろとるぞく | [Xiclotlan](Monster-396-xiclotlan) | 25 |
-| `P` | [サイクロプス](Monster-444-cyclops) | さいくろぷす | [Cyclops](Monster-444-cyclops) | 30 |
-| `g` | [サイバー『レムス』](Monster-937-lems-the-cyborg) | さいばー『れむす』 | [Lems the Cyborg](Monster-937-lems-the-cyborg) | 61 |
-| `U` | [サイバーデーモン](Monster-816-cyberdemon) | さいばーでーもん | [Cyberdemon](Monster-816-cyberdemon) | 77 |
-| `U` | [サイバーデーモンの王『Oremorj』](Monster-843-oremorj-the-cyberdemon-lord) | さいばーでーもんのおう『Oremorj』 | [Oremorj the Cyberdemon Lord](Monster-843-oremorj-the-cyberdemon-lord) | 89 |
-| `p` | [サイヤ人『ナッパ』](Monster-1022-nappa-the-saiyan) | さいやじん『なっぱ』 | [Nappa the Saiyan](Monster-1022-nappa-the-saiyan) | 50 |
-| `p` | [『サウロンの口』](Monster-818-the-mouth-of-sauron) | 『さうろんのくち』 | [The Mouth of Sauron](Monster-818-the-mouth-of-sauron) | 78 |
-| `p` | [『サウロンのロ』](Monster-1286-the-ro-of-sauron) | 『さうろんのろ』 | [The Ro of Sauron](Monster-1286-the-ro-of-sauron) | 58 |
-| `Y` | [サスカッチ](Monster-343-sasquatch) | さすかっち | [Sasquatch](Monster-343-sasquatch) | 20 |
-| `r` | [殺人イタチ](Monster-1137-killer-weasel) | さつじんいたち | [Killer weasel](Monster-1137-killer-weasel) | 15 |
-| `K` | [殺人クワガタ](Monster-366-killer-stag-beetle) | さつじんくわがた | [Killer stag beetle](Monster-366-killer-stag-beetle) | 22 |
-| `K` | [殺人スカラベ](Monster-1220-killer-scarab) | さつじんすからべ | [Killer scarab](Monster-1220-killer-scarab) | 40 |
-| `K` | [殺人タマムシ](Monster-586-killer-iridescent-beetle) | さつじんたまむし | [Killer iridescent beetle](Monster-586-killer-iridescent-beetle) | 37 |
-| `I` | [殺人蜂](Monster-174-killer-bee) | さつじんはち | [Killer bee](Monster-174-killer-bee) | 9 |
-| `R` | [殺戮の暴君](Monster-1321-carnage-tyrant) | さつりくのぼうくん | [Carnage Tyrant](Monster-1321-carnage-tyrant) | 45 |
-| `A` | [智天使](Monster-511-cherub) | さとしてんし | [Cherub](Monster-511-cherub) | 33 |
-| `q` | [錆の怪物](Monster-284-rust-monster) | さびのかいぶつ | [Rust monster](Monster-284-rust-monster) | 16 |
-| `g` | [サファイア・ゴーレム](Monster-1373-sapphire-golem) | さふぁいあ・ごーれむ | [Sapphire golem](Monster-1373-sapphire-golem) | 26 |
-| `G` | [さまようもの](Monster-1107-wandering-one) | さまようもの | [Wandering one](Monster-1107-wandering-one) | 0 |
-| `p` | [サムライ](Monster-901-samurai) | さむらい | [Samurai](Monster-901-samurai) | 25 |
-| `R` | [サラマンダー](Monster-50-salamander) | さらまんだー | [Salamander](Monster-50-salamander) | 2 |
-| `p` | [サルマンの間者『ヘビの舌』](Monster-137-wormtongue-agent-of-saruman) | さるまんのかんじゃ『へびのした』 | [Wormtongue, Agent of Saruman](Monster-137-wormtongue-agent-of-saruman) | 8 |
-| `X` | [ザレン](Monster-639-xaren) | ざれん | [Xaren](Monster-639-xaren) | 40 |
-| `w` | [塹壕ワーム](Monster-1070-trench-wurm) | ざんごうわーむ | [Trench Wurm](Monster-1070-trench-wurm) | 15 |
-| `W` | [三途の川の渡し守『カロン』](Monster-1025-charon-boatman-of-the-styx) | さんずのかわのわたしもり『かろん』 | [Charon, Boatman of the Styx](Monster-1025-charon-boatman-of-the-styx) | 47 |
-| `j` | [酸性細胞](Monster-541-acidic-cytoplasm) | さんせいさいぼう | [Acidic cytoplasm](Monster-541-acidic-cytoplasm) | 35 |
-| `k` | [サンダー・コボルド](Monster-1113-electric-kobold) | さんだー・こぼるど | [Electric kobold](Monster-1113-electric-kobold) | 12 |
-| `B` | [サンダーバード](Monster-981-thunder-bird) | さんだーばーど | [Thunder bird](Monster-981-thunder-bird) | 32 |
-| `h` | [『サンタクロース』](Monster-733-santa-claus) | 『さんたくろーす』 | [Santa Claus](Monster-733-santa-claus) | 57 |
-| `e` | [『シアエガ』](Monster-826-cyaegha) | 『しあえが』 | [Cyaegha](Monster-826-cyaegha) | 80 |
-| `]` | [★シヴァの化身の軟革ブーツ (+5,+5) [4,16] (+4加速) {+速器r因;麻浮(器}](Monster-1264-the-pair-of-soft-leather-boots-of-shiva-s-avatar-5-5-4-16-4-to-s) | ★しゔぁのけしんのやわかわぶーつ (+5,+5) [4,16] (+4かそく) {+そくきrいん;あさ浮(き} | [The Pair of Soft Leather Boots of Shiva's Avatar (+5,+5) [4,+16] (+4 to speed) {SpDx;Nx;FaLv(Dx}](Monster-1264-the-pair-of-soft-leather-boots-of-shiva-s-avatar-5-5-4-16-4-to-s) | 45 |
-| `Y` | [閾に棲む者](Monster-263-dweller-on-the-threshold) | しきいにすむもの | [Dweller on the threshold](Monster-263-dweller-on-the-threshold) | 15 |
-| `D` | [時空ワイアーム](Monster-1064-great-wyrm-of-space-time) | じくうわいあーむ | [Great Wyrm of Space-Time](Monster-1064-great-wyrm-of-space-time) | 72 |
-| `.` | [時限爆弾](Monster-567-time-bomb) | じげんばくだん | [Time bomb](Monster-567-time-bomb) | 36 |
-| `D` | [地獄界ドラゴン『ティアマット』](Monster-795-tiamat-celestial-dragon-of-evil) | じごくかいどらごん『てぃあまっと』 | [Tiamat, Celestial Dragon of Evil](Monster-795-tiamat-celestial-dragon-of-evil) | 80 |
-| `U` | [地獄の王『メフィストフェレス』](Monster-831-mephistopheles-lord-of-hell) | じごくのおう『めふぃすとふぇれす』 | [Mephistopheles, Lord of Hell](Monster-831-mephistopheles-lord-of-hell) | 84 |
-| `p` | [地獄の騎士](Monster-731-hell-knight) | じごくのきし | [Hell knight](Monster-731-hell-knight) | 52 |
-| `U` | [地獄の公爵](Monster-1244-duke-of-hell) | じごくのこうしゃく | [Duke of hell](Monster-1244-duke-of-hell) | 43 |
-| `7` | [地獄の出店](Monster-1363-hell-s-market-stall) | じごくのしゅってん | [Hell's market stall](Monster-1363-hell-s-market-stall) | 30 |
-| `U` | [地獄の男爵](Monster-609-baron-of-hell) | じごくのだんしゃく | [Baron of hell](Monster-609-baron-of-hell) | 38 |
-| `\` | [地獄の鉄槌](Monster-627-hammer-of-hell) | じごくのてっつい | [Hammer of hell](Monster-627-hammer-of-hell) | 24 |
-| `C` | [地獄の番犬『ガルム』](Monster-717-garm-guardian-of-hel) | じごくのばんけん『がるむ』 | [Garm, Guardian of Hel](Monster-717-garm-guardian-of-hel) | 54 |
-| `C` | [地獄の番犬『ケルベロス』](Monster-853-cerberus-guardian-of-hades) | じごくのばんけん『けるべろす』 | [Cerberus, Guardian of Hades](Monster-853-cerberus-guardian-of-hades) | 94 |
-| `B` | [地獄の論客『カイム』](Monster-1346-caim-the-disputant-of-hell) | じごくのろんかく『かいむ』 | [Caim, the disputant of hell](Monster-1346-caim-the-disputant-of-hell) | 48 |
-| `>` | [地獄への階段](Monster-439-stairway-to-hell) | じごくへのかいだん | [Stairway to hell](Monster-439-stairway-to-hell) | 28 |
-| `l` | [地蔵尊の蛸](Monster-1065-octopus-of-kshitigarbha) | じぞうみことのたこ | [Octopus of Kshitigarbha](Monster-1065-octopus-of-kshitigarbha) | 30 |
-| `j` | [自存する源『ウボ=サスラ』](Monster-655-ubbo-sathla-the-unbegotten-source) | じそんするみなもと『うぼ=さすら』 | [Ubbo-Sathla, the Unbegotten Source](Monster-655-ubbo-sathla-the-unbegotten-source) | 41 |
-| `j` | [死体の塊](Monster-202-undead-mass) | したいのかたまり | [Undead mass](Monster-202-undead-mass) | 10 |
-| `B` | [疾翼『メネルドール』](Monster-384-meneldor-the-swift) | しつつばさ『めねるどーる』 | [Meneldor the Swift](Monster-384-meneldor-the-swift) | 38 |
-| `A` | [死天使『アズリエル』](Monster-765-azriel-angel-of-death) | してんし『あずりえる』 | [Azriel, Angel of Death](Monster-765-azriel-angel-of-death) | 80 |
-| `p` | [『死神ももえ』 ](Monster-1336-momoe-shinigami) | 『しにがみももえ』  | [Momoe Shinigami](Monster-1336-momoe-shinigami) | 78 |
-| `L` | [死の『バルマー卿』](Monster-1325-lord-ballmer-the-undead) | しの『ばるまーきょう』 | [Lord Ballmer, the undead](Monster-1325-lord-ballmer-the-undead) | 43 |
-| `p` | [死の騎士](Monster-597-death-knight) | しのきし | [Death knight](Monster-597-death-knight) | 38 |
-| `p` | [死の女王『ヘラ』](Monster-817-hela-queen-of-the-dead) | しのじょおう『へら』 | [Hela, Queen of the Dead](Monster-817-hela-queen-of-the-dead) | 78 |
-| `g` | [忍び寄る人形『メリー』](Monster-1385-mary-the-creeping-doll) | しのびよるにんぎょう『めりー』 | [Mary, the creeping doll](Monster-1385-mary-the-creeping-doll) | 0 |
-| `h` | [死のレプラコーン](Monster-680-death-leprechaun) | しのれぷらこーん | [Death leprechaun](Monster-680-death-leprechaun) | 44 |
-| `G` | [自縛霊](Monster-1012-jibaku-ghost) | じばくれい | [Jibaku ghost](Monster-1012-jibaku-ghost) | 8 |
-| `K` | [死番虫](Monster-478-death-watch-beetle) | しばんちゅう | [Death watch beetle](Monster-478-death-watch-beetle) | 31 |
-| `p` | [地味な脇役『ルイージ』](Monster-966-luigi) | じみなわきやく『るいーじ』 | [Luigi](Monster-966-luigi) | 31 |
-| `R` | [ジャイアント・サラマンダー](Monster-143-giant-salamander) | じゃいあんと・さらまんだー | [Giant salamander](Monster-143-giant-salamander) | 8 |
-| `s` | [ジャイアント・スケルトン・トロル](Monster-500-giant-skeleton-troll) | じゃいあんと・すけるとん・とろる | [Giant skeleton troll](Monster-500-giant-skeleton-troll) | 33 |
-| `l` | [ジャイアント・ピラニア](Monster-187-giant-piranha) | じゃいあんと・ぴらにあ | [Giant piranha](Monster-187-giant-piranha) | 10 |
-| `k` | [ジャイアンの腰巾着『スネヲ』](Monster-1121-suneo-the-follower-of-jaian) | じゃいあんのこしぎんちゃく『すねを』 | [Suneo, the Follower of Jaian](Monster-1121-suneo-the-follower-of-jaian) | 25 |
-| `c` | [シャウラス](Monster-1233-chaurus) | しゃうらす | [Chaurus](Monster-1233-chaurus) | 18 |
-| `F` | [シャウラス・ハンター](Monster-1236-chaurus-hunter) | しゃうらす・はんたー | [Chaurus hunter](Monster-1236-chaurus-hunter) | 37 |
-| `F` | [シャウラス・ハンターの幼体](Monster-1235-chaurus-hunter-fledgling) | しゃうらす・はんたーのようたい | [Chaurus hunter fledgling](Monster-1235-chaurus-hunter-fledgling) | 23 |
-| `c` | [シャウラス・リーパー](Monster-1234-chaurus-reaper) | しゃうらす・りーぱー | [Chaurus reaper](Monster-1234-chaurus-reaper) | 33 |
-| `l` | [シャチ](Monster-363-killer-whale) | しゃち | [Killer whale](Monster-363-killer-whale) | 22 |
-| `C` | [ジャッカル](Monster-35-jackal) | じゃっかる | [Jackal](Monster-35-jackal) | 1 |
-| `G` | [シャドウ・デーモン](Monster-665-shadow-demon) | しゃどう・でーもん | [Shadow demon](Monster-665-shadow-demon) | 42 |
-| `d` | [シャドウ・ドレイク](Monster-471-shadow-drake) | しゃどう・どれいく | [Shadow drake](Monster-471-shadow-drake) | 30 |
-| `Z` | [シャドウ・ハウンド](Monster-272-shadow-hound) | しゃどう・はうんど | [Shadow hound](Monster-272-shadow-hound) | 15 |
-| `v` | [シャドウ・ボルテックス](Monster-1377-shadow-vortex) | しゃどう・ぼるてっくす | [Shadow vortex](Monster-1377-shadow-vortex) | 25 |
-| `G` | [シャドウ・ロード](Monster-774-shadowlord) | しゃどう・ろーど | [Shadowlord](Monster-774-shadowlord) | 62 |
-| `H` | [ジャバーウォック](Monster-778-jabberwock) | じゃばーうぉっく | [Jabberwock](Monster-778-jabberwock) | 65 |
-| `I` | [シャン](Monster-583-shan) | しゃん | [Shan](Monster-583-shan) | 37 |
-| `B` | [シャンタク鳥](Monster-434-shantak) | しゃんたくとり | [Shantak](Monster-434-shantak) | 27 |
-| `E` | [シャンブラー](Monster-786-shambler) | しゃんぶらー | [Shambler](Monster-786-shambler) | 67 |
-| `M` | [十一首ヒドラ](Monster-688-11-headed-hydra) | じゅういちしゅひどら | [11-headed hydra](Monster-688-11-headed-hydra) | 44 |
-| `e` | [充血アイ](Monster-129-bloodshot-eye) | じゅうけつあい | [Bloodshot eye](Monster-129-bloodshot-eye) | 7 |
-| `i` | [充血ベトベト](Monster-155-bloodshot-icky-thing) | じゅうけつべとべと | [Bloodshot icky thing](Monster-155-bloodshot-icky-thing) | 9 |
-| `Z` | [重力ハウンド](Monster-540-gravity-hound) | じゅうりょくはうんど | [Gravity hound](Monster-540-gravity-hound) | 35 |
-| `p` | [熟練戦士](Monster-372-hardened-warrior) | じゅくれんせんし | [Hardened warrior](Monster-372-hardened-warrior) | 23 |
-| `p` | [修験道師範代](Monster-1177-acting-master-mystic) | しゅげんどうしはんだい | [Acting master mystic](Monster-1177-acting-master-mystic) | 59 |
-| `p` | [修験道免許皆伝者](Monster-1178-grand-master-mystic) | しゅげんどうめんきょかいでんしゃ | [Grand master mystic](Monster-1178-grand-master-mystic) | 64 |
-| `#` | [シュブ=ニグラスの黒い仔山羊](Monster-677-dark-young-of-shub-niggurath) | しゅぶ=にぐらすのくろい仔やぎ | [Dark young of Shub-Niggurath](Monster-677-dark-young-of-shub-niggurath) | 43 |
-| `e` | [『シュマ=ゴラス』](Monster-841-shuma-gorath) | 『しゅま=ごらす』 | [Shuma-Gorath](Monster-841-shuma-gorath) | 88 |
-| `l` | [シュモクザメ](Monster-292-hammerhead) | しゅもくざめ | [Hammerhead](Monster-292-hammerhead) | 16 |
-| `h` | [『ジュラルの魔王』](Monster-1089-the-witch-king-of-jural) | 『じゅらるのまおう』 | [The Witch-King of Jural](Monster-1089-the-witch-king-of-jural) | 9 |
-| `h` | [ジュラル星人](Monster-1082-juralian) | じゅらるぼしじん | [Juralian](Monster-1082-juralian) | 5 |
-| `q` | [ジュリアンの乗馬『明の明星』](Monster-629-morgenstern-julian-s-steed) | じゅりあんのじょうば『あきらのみょうじょう』 | [Morgenstern, Julian's Steed](Monster-629-morgenstern-julian-s-steed) | 40 |
-| `C` | [ジュリアンのヘルハウンド](Monster-829-hell-hound-of-julian) | じゅりあんのへるはうんど | [Hell hound of Julian](Monster-829-hell-hound-of-julian) | 83 |
-| `B` | [ジュリアンの猟鷹](Monster-151-hunting-hawk-of-julian) | じゅりあんのりょうたか | [Hunting hawk of Julian](Monster-151-hunting-hawk-of-julian) | 8 |
-| `p` | [上級修験者](Monster-917-high-mystic) | じょうきゅうしゅげんしゃ | [High mystic](Monster-917-high-mystic) | 50 |
-| `a` | [『女王アリ』](Monster-581-the-queen-ant) | 『じょおうあり』 | [The Queen Ant](Monster-581-the-queen-ant) | 37 |
-| `I` | [女王虫『クイーンランゴスタ』](Monster-1253-vespoid-queen) | じょおうちゅう『くいーんらんごすた』 | [Vespoid Queen](Monster-1253-vespoid-queen) | 34 |
-| `i` | [『女王ベトベト』](Monster-909-the-icky-queen) | 『じょおうべとべと』 | [The Icky Queen](Monster-909-the-icky-queen) | 20 |
-| `l` | [『ジョーズ』](Monster-467-jaws) | 『じょーず』 | [Jaws](Monster-467-jaws) | 30 |
-| `p` | [初級修験者](Monster-915-elementary-mystic) | しょきゅうしゅげんしゃ | [Elementary mystic](Monster-915-elementary-mystic) | 33 |
-| `z` | [食屍鬼](Monster-418-ghoul) | しょくかばねおに | [Ghoul](Monster-418-ghoul) | 26 |
-| `z` | [食屍鬼の王](Monster-483-ghoulking) | しょくかばねおにのおう | [Ghoulking](Monster-483-ghoulking) | 32 |
-| `j` | [ショゴス](Monster-685-shoggoth) | しょごす | [Shoggoth](Monster-685-shoggoth) | 44 |
-| `p` | [女魔術師『フィオナ』](Monster-791-fiona-the-sorceress) | じょまじゅつし『ふぃおな』 | [Fiona the Sorceress](Monster-791-fiona-the-sorceress) | 68 |
-| `.` | [地雷](Monster-333-landmine) | じらい | [Landmine](Monster-333-landmine) | 20 |
-| `C` | [地雷犬](Monster-221-mine-dog) | じらいいぬ | [Mine-dog](Monster-221-mine-dog) | 12 |
-| `j` | [シルバー・ゼリー](Monster-73-silver-jelly) | しるばー・ぜりー | [Silver jelly](Monster-73-silver-jelly) | 3 |
-| `w` | [白イモムシの大群](Monster-31-white-worm-mass) | しろいもむしのたいぐん | [White worm mass](Monster-31-white-worm-mass) | 1 |
-| `U` | [白炎のバルログ『ルンゴルシン』](Monster-839-lungorthin-the-balrog-of-white-fire) | しろえんのばるろぐ『るんごるしん』 | [Lungorthin, the Balrog of White Fire](Monster-839-lungorthin-the-balrog-of-white-fire) | 85 |
-| `C` | [白狼](Monster-211-white-wolf) | しろおおかみ | [White wolf](Monster-211-white-wolf) | 12 |
-| `r` | [白き悪魔『ノロイ』](Monster-1138-norowi-the-white-devil) | しろきあくま『のろい』 | [Norowi, the White Devil](Monster-1138-norowi-the-white-devil) | 16 |
-| `p` | [白騎士](Monster-938-white-knight) | しろきし | [White knight](Monster-938-white-knight) | 28 |
-| `l` | [白鮫](Monster-317-white-shark) | しろさめ | [White shark](Monster-317-white-shark) | 18 |
-| `R` | [白ワニ](Monster-1044-white-crocodile) | しろわに | [White crocodile](Monster-1044-white-crocodile) | 26 |
-| `w` | [深淵イモムシの大群](Monster-214-abyss-worm-mass) | しんえんいもむしのたいぐん | [Abyss worm mass](Monster-214-abyss-worm-mass) | 12 |
-| `B` | [ズアオアトリ](Monster-4-chaffinch) | ずあおあとり | [Chaffinch](Monster-4-chaffinch) | 0 |
-| `g` | [水棲ゴーレム](Monster-910-aquatic-golem) | すいせいごーれむ | [Aquatic golem](Monster-910-aquatic-golem) | 19 |
-| `n` | [水棲ナーガ](Monster-919-aquatic-naga) | すいせいなーが | [Aquatic naga](Monster-919-aquatic-naga) | 26 |
-| `j` | [『スーパー・グレート・シルバー・ゼリー』](Monster-1273-the-super-great-silver-jelly) | 『すーぱー・ぐれーと・しるばー・ぜりー』 | [The Super Great Silver Jelly](Monster-1273-the-super-great-silver-jelly) | 4 |
-| `Y` | [スーパーモンキー『孫悟空』](Monster-1305-sun-wukong-the-punkiest-monkey) | すーぱーもんきー『そんごくう』 | [Sun Wukong, the Punkiest Monkey](Monster-1305-sun-wukong-the-punkiest-monkey) | 38 |
-| `g` | [スカイ・ゴーレム](Monster-895-sky-golem) | すかい・ごーれむ | [Sky golem](Monster-895-sky-golem) | 40 |
-| `D` | [スカイ・ドレイク](Monster-793-sky-drake) | すかい・どれいく | [Sky Drake](Monster-793-sky-drake) | 74 |
-| `M` | [『スキュラ』](Monster-610-scylla) | 『すきゅら』 | [Scylla](Monster-610-scylla) | 39 |
-| `r` | [スケイヴン](Monster-158-skaven) | すけいゔん | [Skaven](Monster-158-skaven) | 9 |
-| `r` | [スケイヴン・ウォーリア](Monster-1136-skaven-warrior) | すけいゔん・うぉーりあ | [Skaven warrior](Monster-1136-skaven-warrior) | 12 |
-| `r` | [スケイヴン・シャーマン](Monster-217-skaven-shaman) | すけいゔん・しゃーまん | [Skaven shaman](Monster-217-skaven-shaman) | 9 |
-| `p` | [『助さん』](Monster-1001-suke-san-the-mitsukuni-s-warder) | 『すけさん』 | [Suke-san, the Mitsukuni's Warder](Monster-1001-suke-san-the-mitsukuni-s-warder) | 30 |
-| `s` | [スケルトン](Monster-228-skeleton-human) | すけるとん | [Skeleton human](Monster-228-skeleton-human) | 12 |
-| `s` | [スケルトン・オーク](Monster-136-skeleton-orc) | すけるとん・おーく | [Skeleton orc](Monster-136-skeleton-orc) | 8 |
-| `s` | [スケルトン・コボルド](Monster-91-skeleton-kobold) | すけるとん・こぼるど | [Skeleton kobold](Monster-91-skeleton-kobold) | 5 |
-| `s` | [スケルトン・トロル](Monster-465-skeleton-troll) | すけるとん・とろる | [Skeleton troll](Monster-465-skeleton-troll) | 30 |
-| `e` | [『鈴木土下座ェ門』](Monster-1344-suzuki-dogezaemon) | 『すずきどげざぇもん』 | [SUZUKI Dogezaemon](Monster-1344-suzuki-dogezaemon) | 38 |
-| `B` | [すずめ](Monster-3-sparrow) | すずめ | [Sparrow](Monster-3-sparrow) | 0 |
-| `#` | [スタンウォール](Monster-326-stunwall) | すたんうぉーる | [Stunwall](Monster-326-stunwall) | 18 |
-| `P` | [ストーム・ジャイアント](Monster-487-storm-giant) | すとーむ・じゃいあんと | [Storm giant](Monster-487-storm-giant) | 35 |
-| `D` | [ストーム・ワイアーム](Monster-1190-storm-wyrm) | すとーむ・わいあーむ | [Storm Wyrm](Monster-1190-storm-wyrm) | 54 |
-| `T` | [ストームトロル](Monster-875-storm-troll) | すとーむとろる | [Storm troll](Monster-875-storm-troll) | 51 |
-| `\|` | [『ストームブリンガー』](Monster-698-the-stormbringer) | 『すとーむぶりんがー』 | [The Stormbringer](Monster-698-the-stormbringer) | 45 |
-| `P` | [ストーン・ジャイアント](Monster-321-stone-giant) | すとーん・じゃいあんと | [Stone giant](Monster-321-stone-giant) | 18 |
-| `L` | [ストーン・リッチ](Monster-666-stone-lich) | すとーん・りっち | [Stone lich](Monster-666-stone-lich) | 42 |
-| `U` | [『ストリガルドワー』](Monster-651-strygalldwir) | 『すとりがるどわー』 | [Strygalldwir](Monster-651-strygalldwir) | 41 |
-| `o` | [スナガ](Monster-118-snaga) | すなが | [Snaga](Monster-118-snaga) | 6 |
-| `o` | [スナガ『ムズガッシュ』](Monster-1095-muzgash-the-snaga) | すなが『むずがっしゅ』 | [Muzgash, the Snaga](Monster-1095-muzgash-the-snaga) | 8 |
-| `o` | [スナガ『ラグドゥフ』](Monster-140-lagduf-the-snaga) | すなが『らぐどぅふ』 | [Lagduf, the Snaga](Monster-140-lagduf-the-snaga) | 8 |
-| `u` | [砂に棲むもの](Monster-183-sand-dweller) | すなにすむもの | [Sand-dweller](Monster-183-sand-dweller) | 10 |
-| `H` | [スネッコ](Monster-1370-snecko) | すねっこ | [Snecko](Monster-1370-snecko) | 35 |
-| `S` | [スパイダー・ボム](Monster-1016-spider-bomb) | すぱいだー・ぼむ | [Spider bomb](Monster-1016-spider-bomb) | 20 |
-| `T` | [スピリット・トロル](Monster-630-spirit-troll) | すぴりっと・とろる | [Spirit troll](Monster-630-spirit-troll) | 40 |
-| `n` | [スピリット・ナーガ](Monster-436-spirit-naga) | すぴりっと・なーが | [Spirit naga](Monster-436-spirit-naga) | 28 |
-| `H` | [スフィンクス](Monster-295-sphinx) | すふぃんくす | [Sphinx](Monster-295-sphinx) | 17 |
-| `.` | [スペース・モンスター](Monster-144-space-monster) | すぺーす・もんすたー | [Space monster](Monster-144-space-monster) | 8 |
-| `G` | [スペクター](Monster-508-spectre) | すぺくたー | [Spectre](Monster-508-spectre) | 33 |
-| `e` | [スペクテイター](Monster-488-spectator) | すぺくていたー | [Spectator](Monster-488-spectator) | 32 |
-| `j` | [全てにして一つのもの『ヨグ=ソトート』](Monster-845-yog-sothoth-the-all-in-one) | すべてにしてひとつのもの『よぐ=そとーと』 | [Yog-Sothoth, the All-in-One](Monster-845-yog-sothoth-the-all-in-one) | 90 |
-| `h` | [『スメアゴル』](Monster-63-smeagol) | 『すめあごる』 | [Smeagol](Monster-63-smeagol) | 3 |
-| `k` | [スモール・コボルド](Monster-29-small-kobold) | すもーる・こぼるど | [Small kobold](Monster-29-small-kobold) | 1 |
-| `S` | [<スラーネッシュ>の蠍悪魔](Monster-438-fiend-of-slaanesh) | <すらーねっしゅ>のさそりあくま | [Fiend of Slaanesh](Monster-438-fiend-of-slaanesh) | 28 |
-| `u` | [<スラーネッシュ>の女悪魔](Monster-319-daemonette-of-slaanesh) | <すらーねっしゅ>のじょあくま | [Daemonette of Slaanesh](Monster-319-daemonette-of-slaanesh) | 18 |
-| `,` | [スライムモルド](Monster-962-slime-mold) | すらいむもるど | [Slime Mold](Monster-962-slime-mold) | 12 |
-| `h` | [スリング・ハーフリング](Monster-539-halfling-slinger) | すりんぐ・はーふりんぐ | [Halfling slinger](Monster-539-halfling-slinger) | 35 |
-| `p` | [世紀末覇者『ラオウ』](Monster-1018-raou-the-conqueror) | せいきまつはしゃ『らおう』 | [Raou the Conqueror](Monster-1018-raou-the-conqueror) | 69 |
-| `p` | [聖堂騎士](Monster-1037-knight-templar) | せいどうきし | [Knight templar](Monster-1037-knight-templar) | 52 |
-| `U` | [静の魔王『氷のジシスル』](Monster-946-jisisl-of-ice) | せいのまおう『こおりのじしする』 | [Jisisl of Ice](Monster-946-jisisl-of-ice) | 67 |
-| `q` | [精霊牛](Monster-1270-spirit-cow) | せいれいうし | [Spirit cow](Monster-1270-spirit-cow) | 41 |
-| `q` | [精霊馬](Monster-1269-spirit-horse) | せいれいば | [Spirit horse](Monster-1269-spirit-horse) | 38 |
-| `l` | [セイレーン](Monster-1272-siren) | せいれーん | [Siren](Monster-1272-siren) | 35 |
-| `C` | [セーヌの狼王『コートード』](Monster-1326-courtaud-the-king-wolf-of-seine) | せーぬのおおかみおう『こーとーど』 | [Courtaud, the king wolf of Seine](Monster-1326-courtaud-the-king-wolf-of-seine) | 13 |
-| `D` | [世界を喰らうもの『アルドゥイン』](Monster-1209-alduin-the-world-eater) | せかいをくらうもの『あるどぅいん』 | [Alduin, the World Eater](Monster-1209-alduin-the-world-eater) | 73 |
-| `%` | [石英の鉱脈](Monster-911-quartz-vein) | せきえいのこうみゃく | [Quartz vein](Monster-911-quartz-vein) | 18 |
-| `p` | [せっかくだから『コンバット越前』](Monster-873-combat-echizen-because-it-s-time) | せっかくだから『こんばっとえちぜん』 | [Combat-Echizen "Because it's time"](Monster-873-combat-echizen-because-it-s-time) | 85 |
-| `,` | [絶叫おばけキノコ](Monster-40-shrieker-mushroom-patch) | ぜっきょうおばけきのこ | [Shrieker mushroom patch](Monster-40-shrieker-mushroom-patch) | 2 |
-| `p` | [『摂政バーノール公』](Monster-933-banor-the-prince-regent) | 『せっしょうばーのーるおおやけ』 | [Banor the Prince Regent](Monster-933-banor-the-prince-regent) | 71 |
-| `W` | [ゼファーロード](Monster-671-zephyr-lord) | ぜふぁーろーど | [Zephyr Lord](Monster-671-zephyr-lord) | 43 |
-| `j` | [ゼラチナス・キューブ](Monster-286-gelatinous-cube) | ぜらちなす・きゅーぶ | [Gelatinous cube](Monster-286-gelatinous-cube) | 16 |
-| `A` | [セラの天使](Monster-1108-serra-angel) | せらのてんし | [Serra angel](Monster-1108-serra-angel) | 35 |
-| `g` | [全開装甲『カバード・コア』](Monster-1149-opened-core-the-uncovered-fortress) | ぜんかいそうこう『かばーど・こあ』 | [Opened core, the uncovered fortress](Monster-1149-opened-core-the-uncovered-fortress) | 4 |
-| `V` | [センギアの吸血鬼](Monster-1109-sengir-vampire) | せんぎあのきゅうけつき | [Sengir vampire](Monster-1109-sengir-vampire) | 35 |
-| `t` | [戦傷兵士](Monster-18-battle-scarred-veteran) | せんしょうへいし | [Battle scarred veteran](Monster-18-battle-scarred-veteran) | 0 |
-| `p` | [線の巨匠『ドワーキン』](Monster-763-dworkin-barimen) | せんのきょしょう『どわーきん』 | [Dworkin Barimen](Monster-763-dworkin-barimen) | 56 |
-| `M` | [双頭ヒドラ](Monster-301-2-headed-hydra) | そうとうひどら | [2-headed hydra](Monster-301-2-headed-hydra) | 17 |
-| `p` | [ソーサラー](Monster-638-sorcerer) | そーさらー | [Sorcerer](Monster-638-sorcerer) | 40 |
-| `p` | [ソーシャルディスタンスの王者『リー・ナス』](Monster-1306-lee-qiezi-the-king-of-social-distance-and-fucking-fucker-who-fuc) | そーしゃるでぃすたんすのおうじゃ『りー・なす』 | [Lee Qiezi, the King of Social Distance and Fucking Fucker who Fucks](Monster-1306-lee-qiezi-the-king-of-social-distance-and-fucking-fucker-who-fuc) | 62 |
-| `p` | [ソードマスター『ヤマト』](Monster-1240-yamato-the-sword-master) | そーどますたー『やまと』 | [Yamato, the Sword Master](Monster-1240-yamato-the-sword-master) | 18 |
-| `p` | [ソードマン](Monster-216-swordsman) | そーどまん | [Swordsman](Monster-216-swordsman) | 12 |
-| `A` | [ソーラー](Monster-943-solar) | そーらー | [Solar](Monster-943-solar) | 64 |
-| `X` | [ゾーン](Monster-550-xorn) | ぞーん | [Xorn](Monster-550-xorn) | 36 |
-| `R` | [『ゾス=オムモグ』](Monster-695-zoth-ommog) | 『ぞす=おむもぐ』 | [Zoth-Ommog](Monster-695-zoth-ommog) | 45 |
-| `h` | [ゾッグ](Monster-98-zog) | ぞっぐ | [Zog](Monster-98-zog) | 5 |
-| `I` | [ソフトウェア・バグ](Monster-246-software-bug) | そふとうぇあ・ばぐ | [Software bug](Monster-246-software-bug) | 14 |
-| `h` | [空鬼](Monster-1052-dimensional-shambler) | そらおに | [Dimensional shambler](Monster-1052-dimensional-shambler) | 29 |
-| `l` | [空飛ぶ鯨](Monster-594-sky-whale) | そらとぶくじら | [Sky whale](Monster-594-sky-whale) | 38 |
-| `,` | [『空飛ぶスパゲッティ・モンスター』](Monster-1080-flying-spaghetti-monster) | 『そらとぶすぱげってぃ・もんすたー』 | [Flying Spaghetti Monster](Monster-1080-flying-spaghetti-monster) | 70 |
-| `H` | [空飛ぶ人喰い猿](Monster-145-carnivorous-flying-monkey) | そらとぶひとくいさる | [Carnivorous flying monkey](Monster-145-carnivorous-flying-monkey) | 8 |
-| `.` | [それ](Monster-393-it) | それ | [It](Monster-393-it) | 26 |
-| `z` | [ゾンビ](Monster-229-zombified-human) | ぞんび | [Zombified human](Monster-229-zombified-human) | 12 |
-| `y` | [ゾンビ・イーク](Monster-1405-zombie-yeek) | ぞんび・いーく | [Zombie yeek](Monster-1405-zombie-yeek) | 7 |
-| `z` | [ゾンビ・オーク](Monster-208-zombified-orc) | ぞんび・おーく | [Zombified orc](Monster-208-zombified-orc) | 11 |
-| `z` | [ゾンビ・コボルド](Monster-123-zombified-kobold) | ぞんび・こぼるど | [Zombified kobold](Monster-123-zombified-kobold) | 7 |
+| ID | 記号 / Sym | 名前 / Name | 階層 / Lv | 希少度 / Rar | 速度 / Spd | 体力 / HP | AC | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 339 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-102.svg" width="32" height="46" alt="f" title="f · Yellow"> | [サーベル・タイガー](Monster-339-sabre-tooth-tiger)<br>Sabre-tooth tiger | 20 | 2 | 120 | 20d14 | 50 | 120 |
+| 883 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-74.svg" width="32" height="46" alt="J" title="J · Dark Gray"> | [サーペント・ゾンビ](Monster-883-zombified-serpent-of-chaos)<br>Zombified Serpent of Chaos | 127 | 4 | 160 | 200d150 | 200 | 666666 |
+| 396 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-35.svg" width="32" height="46" alt="#" title="# · Dark Gray"> | [ザイクロトル族](Monster-396-xiclotlan)<br>Xiclotlan | 25 | 2 | 110 | 25d25 | 60 | 60 |
+| 444 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-80.svg" width="32" height="46" alt="P" title="P · Brown"> | [サイクロプス](Monster-444-cyclops)<br>Cyclops | 30 | 1 | 120 | 60d12 | 90 | 350 |
+| 937 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-103.svg" width="32" height="46" alt="g" title="g · Light Gray"> | [サイバー『レムス』](Monster-937-lems-the-cyborg)<br>Lems the Cyborg | 61 | 3 | 130 | 50d100 | 160 | 26000 |
+| 816 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-85.svg" width="32" height="46" alt="U" title="U · Brown"> | [サイバーデーモン](Monster-816-cyberdemon)<br>Cyberdemon | 77 | 4 | 120 | 70d101 | 90 | 30000 |
+| 843 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-85.svg" width="32" height="46" alt="U" title="U · Brown"> | [サイバーデーモンの王『Oremorj』](Monster-843-oremorj-the-cyberdemon-lord)<br>Oremorj the Cyberdemon Lord | 89 | 4 | 130 | 90d100 | 90 | 100000 |
+| 1022 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-112.svg" width="32" height="46" alt="p" title="p · Light Brown"> | [サイヤ人『ナッパ』](Monster-1022-nappa-the-saiyan)<br>Nappa the Saiyan | 50 | 3 | 125 | 25d100 | 125 | 13500 |
+| 818 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [『サウロンの口』](Monster-818-the-mouth-of-sauron)<br>The Mouth of Sauron | 78 | 3 | 130 | 70d100 | 100 | 38000 |
+| 1286 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [『サウロンのロ』](Monster-1286-the-ro-of-sauron)<br>The Ro of Sauron | 58 | 3 | 120 | 35d100 | 100 | 19000 |
+| 343 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-89.svg" width="32" height="46" alt="Y" title="Y · Light Gray"> | [サスカッチ](Monster-343-sasquatch)<br>Sasquatch | 20 | 3 | 120 | 20d19 | 40 | 180 |
+| 1137 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-114.svg" width="32" height="46" alt="r" title="r · Light Gray"> | [殺人イタチ](Monster-1137-killer-weasel)<br>Killer weasel | 15 | 1 | 110 | 12d12 | 10 | 55 |
+| 366 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-75.svg" width="32" height="46" alt="K" title="K · Gray"> | [殺人クワガタ](Monster-366-killer-stag-beetle)<br>Killer stag beetle | 22 | 1 | 110 | 20d8 | 55 | 80 |
+| 1220 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-75.svg" width="32" height="46" alt="K" title="K · Light Green"> | [殺人スカラベ](Monster-1220-killer-scarab)<br>Killer scarab | 40 | 1 | 120 | 10d69 | 70 | 350 |
+| 586 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-75.svg" width="32" height="46" alt="K" title="K · Violet"> | [殺人タマムシ](Monster-586-killer-iridescent-beetle)<br>Killer iridescent beetle | 37 | 2 | 110 | 25d10 | 60 | 850 |
+| 174 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-73.svg" width="32" height="46" alt="I" title="I · Yellow"> | [殺人蜂](Monster-174-killer-bee)<br>Killer bee | 9 | 2 | 120 | 2d4 | 34 | 22 |
+| 1321 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-82.svg" width="32" height="46" alt="R" title="R · Green"> | [殺戮の暴君](Monster-1321-carnage-tyrant)<br>Carnage Tyrant | 45 | 3 | 120 | 60d50 | 125 | 10000 |
+| 511 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-65.svg" width="32" height="46" alt="A" title="A · Light Gray"> | [智天使](Monster-511-cherub)<br>Cherub | 33 | 4 | 120 | 45d10 | 68 | 400 |
+| 284 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-113.svg" width="32" height="46" alt="q" title="q · Orange"> | [錆の怪物](Monster-284-rust-monster)<br>Rust monster | 16 | 2 | 110 | 20d12 | 55 | 50 |
+| 1373 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-103.svg" width="32" height="46" alt="g" title="g · Blue"> | [サファイア・ゴーレム](Monster-1373-sapphire-golem)<br>Sapphire golem | 26 | 4 | 110 | 80d12 | 90 | 500 |
+| 1107 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-71.svg" width="32" height="46" alt="G" title="G · Blue"> | [さまようもの](Monster-1107-wandering-one)<br>Wandering one | 0 | 30 | 110 | 1d1 | 1 | 0 |
+| 901 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-112.svg" width="32" height="46" alt="p" title="p · Gray"> | [サムライ](Monster-901-samurai)<br>Samurai | 25 | 2 | 110 | 40d10 | 60 | 350 |
+| 50 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-82.svg" width="32" height="46" alt="R" title="R · Orange"> | [サラマンダー](Monster-50-salamander)<br>Salamander | 2 | 1 | 110 | 4d6 | 20 | 12 |
+| 137 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> | [サルマンの間者『ヘビの舌』](Monster-137-wormtongue-agent-of-saruman)<br>Wormtongue, Agent of Saruman | 8 | 2 | 110 | 25d10 | 30 | 150 |
+| 639 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-88.svg" width="32" height="46" alt="X" title="X · Yellow"> | [ザレン](Monster-639-xaren)<br>Xaren | 40 | 1 | 120 | 32d10 | 80 | 1200 |
+| 1070 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-119.svg" width="32" height="46" alt="w" title="w · Dark Gray"> | [塹壕ワーム](Monster-1070-trench-wurm)<br>Trench Wurm | 15 | 1 | 115 | 30d10 | 50 | 50 |
+| 1025 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-87.svg" width="32" height="46" alt="W" title="W · Dark Gray"> | [三途の川の渡し守『カロン』](Monster-1025-charon-boatman-of-the-styx)<br>Charon, Boatman of the Styx | 47 | 3 | 120 | 28d100 | 100 | 25000 |
+| 541 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-106.svg" width="32" height="46" alt="j" title="j · Light Green"> | [酸性細胞](Monster-541-acidic-cytoplasm)<br>Acidic cytoplasm | 35 | 5 | 120 | 40d10 | 18 | 36 |
+| 1113 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-107.svg" width="32" height="46" alt="k" title="k · Light Blue"> | [サンダー・コボルド](Monster-1113-electric-kobold)<br>Electric kobold | 12 | 1 | 110 | 12d10 | 35 | 42 |
+| 981 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-66.svg" width="32" height="46" alt="B" title="B · Yellow"> | [サンダーバード](Monster-981-thunder-bird)<br>Thunder bird | 32 | 3 | 120 | 20d25 | 30 | 900 |
+| 733 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-104.svg" width="32" height="46" alt="h" title="h · Red"> | [『サンタクロース』](Monster-733-santa-claus)<br>Santa Claus | 57 | 3 | 150 | 25d100 | 100 | 40000 |
+| 826 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-101.svg" width="32" height="46" alt="e" title="e · Dark Gray"> | [『シアエガ』](Monster-826-cyaegha)<br>Cyaegha | 80 | 3 | 130 | 64d100 | 120 | 44444 |
+| 1264 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-93.svg" width="32" height="46" alt="]" title="] · Light Brown"> | [★シヴァの化身の軟革ブーツ (+5,+5) [4,16] (+4加速) {+速器r因;麻浮(器}](Monster-1264-the-pair-of-soft-leather-boots-of-shiva-s-avatar-5-5-4-16-4-to-s)<br>The Pair of Soft Leather Boots of Shiva's Avatar (+5,+5) [4,+16] (+4 to speed) {SpDx;Nx;FaLv(Dx} | 45 | 4 | 140 | 35d24 | 80 | 3000 |
+| 263 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-89.svg" width="32" height="46" alt="Y" title="Y · Gray"> | [閾に棲む者](Monster-263-dweller-on-the-threshold)<br>Dweller on the threshold | 15 | 5 | 110 | 30d8 | 30 | 50 |
+| 1064 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-68.svg" width="32" height="46" alt="D" title="D · Violet"> | [時空ワイアーム](Monster-1064-great-wyrm-of-space-time)<br>Great Wyrm of Space-Time | 72 | 6 | 125 | 46d100 | 170 | 31000 |
+| 567 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-46.svg" width="32" height="46" alt="." title=". · White"> | [時限爆弾](Monster-567-time-bomb)<br>Time bomb | 36 | 5 | 130 | 12d12 | 40 | 50 |
+| 795 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-68.svg" width="32" height="46" alt="D" title="D · Violet"> | [地獄界ドラゴン『ティアマット』](Monster-795-tiamat-celestial-dragon-of-evil)<br>Tiamat, Celestial Dragon of Evil | 80 | 4 | 130 | 100d100 | 125 | 90000 |
+| 831 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-85.svg" width="32" height="46" alt="U" title="U · Red"> | [地獄の王『メフィストフェレス』](Monster-831-mephistopheles-lord-of-hell)<br>Mephistopheles, Lord of Hell | 84 | 2 | 140 | 30d222 | 150 | 85000 |
+| 731 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-112.svg" width="32" height="46" alt="p" title="p · Gray"> | [地獄の騎士](Monster-731-hell-knight)<br>Hell knight | 52 | 1 | 120 | 15d100 | 110 | 7000 |
+| 1244 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-85.svg" width="32" height="46" alt="U" title="U · Brown"> | [地獄の公爵](Monster-1244-duke-of-hell)<br>Duke of hell | 43 | 3 | 110 | 150d12 | 130 | 6000 |
+| 1363 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-55.svg" width="32" height="46" alt="7" title="7 · Dark Gray"> | [地獄の出店](Monster-1363-hell-s-market-stall)<br>Hell's market stall | 30 | 4 | 120 | 30d20 | 80 | 300 |
+| 609 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-85.svg" width="32" height="46" alt="U" title="U · Light Brown"> | [地獄の男爵](Monster-609-baron-of-hell)<br>Baron of hell | 38 | 3 | 110 | 100d12 | 130 | 3000 |
+| 627 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-92.svg" width="32" height="46" alt="\" title="\ · Violet"> | [地獄の鉄槌](Monster-627-hammer-of-hell)<br>Hammer of hell | 24 | 5 | 100 | 50d10 | 40 | 1000 |
+| 717 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-67.svg" width="32" height="46" alt="C" title="C · Brown"> | [地獄の番犬『ガルム』](Monster-717-garm-guardian-of-hel)<br>Garm, Guardian of Hel | 54 | 2 | 120 | 30d100 | 120 | 22000 |
+| 853 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-67.svg" width="32" height="46" alt="C" title="C · Red"> | [地獄の番犬『ケルベロス』](Monster-853-cerberus-guardian-of-hades)<br>Cerberus, Guardian of Hades | 94 | 1 | 130 | 100d100 | 160 | 80000 |
+| 1346 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-66.svg" width="32" height="46" alt="B" title="B · Dark Gray"> | [地獄の論客『カイム』](Monster-1346-caim-the-disputant-of-hell)<br>Caim, the disputant of hell | 48 | 4 | 120 | 24d100 | 120 | 18000 |
+| 439 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-62.svg" width="32" height="46" alt="&gt;" title="&gt; · Light Gray"> | [地獄への階段](Monster-439-stairway-to-hell)<br>Stairway to hell | 28 | 5 | 120 | 15d8 | 40 | 125 |
+| 1065 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-108.svg" width="32" height="46" alt="l" title="l · White"> | [地蔵尊の蛸](Monster-1065-octopus-of-kshitigarbha)<br>Octopus of Kshitigarbha | 30 | 100 | 110 | 10d20 | 30 | 30 |
+| 655 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-106.svg" width="32" height="46" alt="j" title="j · Light Gray"> | [自存する源『ウボ=サスラ』](Monster-655-ubbo-sathla-the-unbegotten-source)<br>Ubbo-Sathla, the Unbegotten Source | 41 | 3 | 120 | 20d100 | 80 | 13500 |
+| 202 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-106.svg" width="32" height="46" alt="j" title="j · Brown"> | [死体の塊](Monster-202-undead-mass)<br>Undead mass | 10 | 2 | 110 | 8d8 | 12 | 33 |
+| 384 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-66.svg" width="32" height="46" alt="B" title="B · Brown"> | [疾翼『メネルドール』](Monster-384-meneldor-the-swift)<br>Meneldor the Swift | 38 | 1 | 140 | 13d100 | 65 | 7000 |
+| 765 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-65.svg" width="32" height="46" alt="A" title="A · Dark Gray"> | [死天使『アズリエル』](Monster-765-azriel-angel-of-death)<br>Azriel, Angel of Death | 80 | 3 | 130 | 65d100 | 190 | 80000 |
+| 1336 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-112.svg" width="32" height="46" alt="p" title="p · Light Gray"> | [『死神ももえ』 ](Monster-1336-momoe-shinigami)<br>Momoe Shinigami | 78 | 3 | 190 | 35d100 | 50 | 558 |
+| 1325 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-76.svg" width="32" height="46" alt="L" title="L · Dark Gray"> | [死の『バルマー卿』](Monster-1325-lord-ballmer-the-undead)<br>Lord Ballmer, the undead | 43 | 2 | 120 | 21d100 | 90 | 12000 |
+| 597 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-112.svg" width="32" height="46" alt="p" title="p · Gray"> | [死の騎士](Monster-597-death-knight)<br>Death knight | 38 | 1 | 120 | 60d10 | 100 | 1111 |
+| 817 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-112.svg" width="32" height="46" alt="p" title="p · Green"> | [死の女王『ヘラ』](Monster-817-hela-queen-of-the-dead)<br>Hela, Queen of the Dead | 78 | 3 | 130 | 74d100 | 110 | 40000 |
+| 1385 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-103.svg" width="32" height="46" alt="g" title="g · Dark Gray"> | [忍び寄る人形『メリー』](Monster-1385-mary-the-creeping-doll)<br>Mary, the creeping doll | 0 | 3 | 110 | 1d6 | 0 | 12 |
+| 680 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-104.svg" width="32" height="46" alt="h" title="h · Dark Gray"> | [死のレプラコーン](Monster-680-death-leprechaun)<br>Death leprechaun | 44 | 6 | 120 | 6d6 | 13 | 85 |
+| 1012 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-71.svg" width="32" height="46" alt="G" title="G · Light Gray"> | [自縛霊](Monster-1012-jibaku-ghost)<br>Jibaku ghost | 8 | 2 | 110 | 20d5 | 10 | 20 |
+| 478 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-75.svg" width="32" height="46" alt="K" title="K · Light Blue"> | [死番虫](Monster-478-death-watch-beetle)<br>Death watch beetle | 31 | 3 | 110 | 25d12 | 60 | 190 |
+| 966 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-112.svg" width="32" height="46" alt="p" title="p · Light Green"> | [地味な脇役『ルイージ』](Monster-966-luigi)<br>Luigi | 31 | 4 | 110 | 80d10 | 80 | 2500 |
+| 143 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-82.svg" width="32" height="46" alt="R" title="R · Red"> | [ジャイアント・サラマンダー](Monster-143-giant-salamander)<br>Giant salamander | 8 | 1 | 110 | 6d7 | 40 | 50 |
+| 500 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-115.svg" width="32" height="46" alt="s" title="s · Blue"> | [ジャイアント・スケルトン・トロル](Monster-500-giant-skeleton-troll)<br>Giant skeleton troll | 33 | 1 | 110 | 45d10 | 50 | 325 |
+| 187 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-108.svg" width="32" height="46" alt="l" title="l · Light Blue"> | [ジャイアント・ピラニア](Monster-187-giant-piranha)<br>Giant piranha | 10 | 2 | 120 | 6d9 | 30 | 40 |
+| 1121 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-107.svg" width="32" height="46" alt="k" title="k · Brown"> | [ジャイアンの腰巾着『スネヲ』](Monster-1121-suneo-the-follower-of-jaian)<br>Suneo, the Follower of Jaian | 25 | 1 | 120 | 35d20 | 50 | 410 |
+| 1233 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-99.svg" width="32" height="46" alt="c" title="c · Dark Gray"> | [シャウラス](Monster-1233-chaurus)<br>Chaurus | 18 | 2 | 115 | 15d13 | 50 | 100 |
+| 1236 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-70.svg" width="32" height="46" alt="F" title="F · Green"> | [シャウラス・ハンター](Monster-1236-chaurus-hunter)<br>Chaurus hunter | 37 | 2 | 120 | 38d29 | 70 | 1200 |
+| 1235 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-70.svg" width="32" height="46" alt="F" title="F · Light Green"> | [シャウラス・ハンターの幼体](Monster-1235-chaurus-hunter-fledgling)<br>Chaurus hunter fledgling | 23 | 2 | 115 | 21d15 | 55 | 150 |
+| 1234 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-99.svg" width="32" height="46" alt="c" title="c · Gray"> | [シャウラス・リーパー](Monster-1234-chaurus-reaper)<br>Chaurus reaper | 33 | 2 | 115 | 30d25 | 80 | 500 |
+| 363 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-108.svg" width="32" height="46" alt="l" title="l · White"> | [シャチ](Monster-363-killer-whale)<br>Killer whale | 22 | 1 | 115 | 30d10 | 55 | 85 |
+| 35 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-67.svg" width="32" height="46" alt="C" title="C · Light Brown"> | [ジャッカル](Monster-35-jackal)<br>Jackal | 1 | 1 | 110 | 1d4 | 3 | 3 |
+| 665 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-71.svg" width="32" height="46" alt="G" title="G · Violet"> | [シャドウ・デーモン](Monster-665-shadow-demon)<br>Shadow demon | 42 | 3 | 120 | 10d20 | 30 | 425 |
+| 471 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-100.svg" width="32" height="46" alt="d" title="d · Dark Gray"> | [シャドウ・ドレイク](Monster-471-shadow-drake)<br>Shadow drake | 30 | 2 | 110 | 30d10 | 50 | 700 |
+| 272 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-90.svg" width="32" height="46" alt="Z" title="Z · Dark Gray"> | [シャドウ・ハウンド](Monster-272-shadow-hound)<br>Shadow hound | 15 | 1 | 110 | 6d6 | 30 | 50 |
+| 1377 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-118.svg" width="32" height="46" alt="v" title="v · Dark Gray"> | [シャドウ・ボルテックス](Monster-1377-shadow-vortex)<br>Shadow vortex | 25 | 1 | 110 | 12d12 | 30 | 200 |
+| 774 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-71.svg" width="32" height="46" alt="G" title="G · Blue"> | [シャドウ・ロード](Monster-774-shadowlord)<br>Shadowlord | 62 | 2 | 120 | 30d100 | 150 | 22500 |
+| 778 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-72.svg" width="32" height="46" alt="H" title="H · Light Red"> | [ジャバーウォック](Monster-778-jabberwock)<br>Jabberwock | 65 | 4 | 130 | 32d100 | 125 | 19000 |
+| 583 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-73.svg" width="32" height="46" alt="I" title="I · Light Blue"> | [シャン](Monster-583-shan)<br>Shan | 37 | 4 | 120 | 20d10 | 120 | 250 |
+| 434 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-66.svg" width="32" height="46" alt="B" title="B · Dark Gray"> | [シャンタク鳥](Monster-434-shantak)<br>Shantak | 27 | 2 | 120 | 25d20 | 55 | 280 |
+| 786 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-69.svg" width="32" height="46" alt="E" title="E · Light Gray"> | [シャンブラー](Monster-786-shambler)<br>Shambler | 67 | 4 | 130 | 50d100 | 150 | 22500 |
+| 688 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-77.svg" width="32" height="46" alt="M" title="M · Light Red"> | [十一首ヒドラ](Monster-688-11-headed-hydra)<br>11-headed hydra | 44 | 2 | 120 | 100d18 | 100 | 6000 |
+| 129 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-101.svg" width="32" height="46" alt="e" title="e · Red"> | [充血アイ](Monster-129-bloodshot-eye)<br>Bloodshot eye | 7 | 3 | 110 | 5d8 | 6 | 15 |
+| 155 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-105.svg" width="32" height="46" alt="i" title="i · Red"> | [充血ベトベト](Monster-155-bloodshot-icky-thing)<br>Bloodshot icky thing | 9 | 3 | 110 | 7d8 | 18 | 24 |
+| 540 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-90.svg" width="32" height="46" alt="Z" title="Z · Gray"> | [重力ハウンド](Monster-540-gravity-hound)<br>Gravity hound | 35 | 2 | 110 | 35d10 | 30 | 500 |
+| 372 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-112.svg" width="32" height="46" alt="p" title="p · Brown"> | [熟練戦士](Monster-372-hardened-warrior)<br>Hardened warrior | 23 | 1 | 110 | 15d11 | 40 | 60 |
+| 1177 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-112.svg" width="32" height="46" alt="p" title="p · Light Blue"> | [修験道師範代](Monster-1177-acting-master-mystic)<br>Acting master mystic | 59 | 3 | 125 | 22d90 | 80 | 15000 |
+| 1178 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [修験道免許皆伝者](Monster-1178-grand-master-mystic)<br>Grand master mystic | 64 | 3 | 130 | 22d100 | 80 | 20000 |
+| 677 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-35.svg" width="32" height="46" alt="#" title="# · Dark Gray"> | [シュブ=ニグラスの黒い仔山羊](Monster-677-dark-young-of-shub-niggurath)<br>Dark young of Shub-Niggurath | 43 | 2 | 120 | 12d100 | 75 | 5000 |
+| 841 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-101.svg" width="32" height="46" alt="e" title="e · Light Green"> | [『シュマ=ゴラス』](Monster-841-shuma-gorath)<br>Shuma-Gorath | 88 | 3 | 130 | 85d100 | 150 | 94000 |
+| 292 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-108.svg" width="32" height="46" alt="l" title="l · Blue"> | [シュモクザメ](Monster-292-hammerhead)<br>Hammerhead | 16 | 3 | 115 | 16d10 | 59 | 40 |
+| 1089 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-104.svg" width="32" height="46" alt="h" title="h · Gray"> | [『ジュラルの魔王』](Monster-1089-the-witch-king-of-jural)<br>The Witch-King of Jural | 9 | 3 | 112 | 12d12 | 25 | 100 |
+| 1082 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-104.svg" width="32" height="46" alt="h" title="h · Violet"> | [ジュラル星人](Monster-1082-juralian)<br>Juralian | 5 | 8 | 105 | 3d6 | 10 | 20 |
+| 629 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-113.svg" width="32" height="46" alt="q" title="q · Light Gray"> | [ジュリアンの乗馬『明の明星』](Monster-629-morgenstern-julian-s-steed)<br>Morgenstern, Julian's Steed | 40 | 3 | 130 | 30d100 | 100 | 2000 |
+| 829 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-67.svg" width="32" height="46" alt="C" title="C · Red"> | [ジュリアンのヘルハウンド](Monster-829-hell-hound-of-julian)<br>Hell hound of Julian | 83 | 4 | 120 | 48d10 | 80 | 600 |
+| 151 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-66.svg" width="32" height="46" alt="B" title="B · Brown"> | [ジュリアンの猟鷹](Monster-151-hunting-hawk-of-julian)<br>Hunting hawk of Julian | 8 | 2 | 120 | 8d8 | 25 | 22 |
+| 917 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-112.svg" width="32" height="46" alt="p" title="p · Orange"> | [上級修験者](Monster-917-high-mystic)<br>High mystic | 50 | 3 | 125 | 11d100 | 60 | 6000 |
+| 581 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-97.svg" width="32" height="46" alt="a" title="a · Violet"> | [『女王アリ』](Monster-581-the-queen-ant)<br>The Queen Ant | 37 | 2 | 120 | 15d100 | 100 | 1000 |
+| 1253 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-73.svg" width="32" height="46" alt="I" title="I · Brown"> | [女王虫『クイーンランゴスタ』](Monster-1253-vespoid-queen)<br>Vespoid Queen | 34 | 4 | 120 | 120d10 | 80 | 1000 |
+| 909 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-105.svg" width="32" height="46" alt="i" title="i · Violet"> | [『女王ベトベト』](Monster-909-the-icky-queen)<br>The Icky Queen | 20 | 5 | 120 | 40d15 | 60 | 400 |
+| 467 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-108.svg" width="32" height="46" alt="l" title="l · White"> | [『ジョーズ』](Monster-467-jaws)<br>Jaws | 30 | 2 | 120 | 72d12 | 80 | 500 |
+| 915 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-112.svg" width="32" height="46" alt="p" title="p · Orange"> | [初級修験者](Monster-915-elementary-mystic)<br>Elementary mystic | 33 | 3 | 115 | 35d10 | 50 | 700 |
+| 418 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-122.svg" width="32" height="46" alt="z" title="z · Light Brown"> | [食屍鬼](Monster-418-ghoul)<br>Ghoul | 26 | 1 | 110 | 15d9 | 30 | 95 |
+| 483 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-122.svg" width="32" height="46" alt="z" title="z · Dark Gray"> | [食屍鬼の王](Monster-483-ghoulking)<br>Ghoulking | 32 | 2 | 120 | 15d12 | 60 | 340 |
+| 685 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-106.svg" width="32" height="46" alt="j" title="j · Dark Gray"> | [ショゴス](Monster-685-shoggoth)<br>Shoggoth | 44 | 2 | 140 | 50d20 | 80 | 2500 |
+| 791 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-112.svg" width="32" height="46" alt="p" title="p · Yellow"> | [女魔術師『フィオナ』](Monster-791-fiona-the-sorceress)<br>Fiona the Sorceress | 68 | 1 | 130 | 49d99 | 100 | 35000 |
+| 333 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-46.svg" width="32" height="46" alt="." title=". · White"> | [地雷](Monster-333-landmine)<br>Landmine | 20 | 5 | 110 | 6d6 | 25 | 50 |
+| 221 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-67.svg" width="32" height="46" alt="C" title="C · Brown"> | [地雷犬](Monster-221-mine-dog)<br>Mine-dog | 12 | 4 | 120 | 6d6 | 30 | 40 |
+| 73 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-106.svg" width="32" height="46" alt="j" title="j · Light Gray"> | [シルバー・ゼリー](Monster-73-silver-jelly)<br>Silver jelly | 3 | 2 | 120 | 10d8 | 1 | 14 |
+| 31 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-119.svg" width="32" height="46" alt="w" title="w · White"> | [白イモムシの大群](Monster-31-white-worm-mass)<br>White worm mass | 1 | 1 | 100 | 4d4 | 1 | 4 |
+| 839 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-85.svg" width="32" height="46" alt="U" title="U · White"> | [白炎のバルログ『ルンゴルシン』](Monster-839-lungorthin-the-balrog-of-white-fire)<br>Lungorthin, the Balrog of White Fire | 85 | 2 | 130 | 80d100 | 125 | 74000 |
+| 211 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-67.svg" width="32" height="46" alt="C" title="C · White"> | [白狼](Monster-211-white-wolf)<br>White wolf | 12 | 1 | 120 | 7d7 | 30 | 30 |
+| 1138 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-114.svg" width="32" height="46" alt="r" title="r · White"> | [白き悪魔『ノロイ』](Monster-1138-norowi-the-white-devil)<br>Norowi, the White Devil | 16 | 2 | 115 | 20d16 | 35 | 220 |
+| 938 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-112.svg" width="32" height="46" alt="p" title="p · White"> | [白騎士](Monster-938-white-knight)<br>White knight | 28 | 1 | 120 | 30d10 | 70 | 240 |
+| 317 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-108.svg" width="32" height="46" alt="l" title="l · Light Gray"> | [白鮫](Monster-317-white-shark)<br>White shark | 18 | 1 | 120 | 10d10 | 50 | 68 |
+| 1044 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-82.svg" width="32" height="46" alt="R" title="R · White"> | [白ワニ](Monster-1044-white-crocodile)<br>White crocodile | 26 | 3 | 115 | 30d10 | 40 | 200 |
+| 214 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-119.svg" width="32" height="46" alt="w" title="w · Dark Gray"> | [深淵イモムシの大群](Monster-214-abyss-worm-mass)<br>Abyss worm mass | 12 | 4 | 100 | 5d8 | 15 | 7 |
+| 4 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-66.svg" width="32" height="46" alt="B" title="B · Red"> | [ズアオアトリ](Monster-4-chaffinch)<br>Chaffinch | 0 | 3 | 110 | 1d1 | 1 | 0 |
+| 910 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-103.svg" width="32" height="46" alt="g" title="g · Blue"> | [水棲ゴーレム](Monster-910-aquatic-golem)<br>Aquatic golem | 19 | 1 | 100 | 25d10 | 50 | 100 |
+| 919 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-110.svg" width="32" height="46" alt="n" title="n · White"> | [水棲ナーガ](Monster-919-aquatic-naga)<br>Aquatic naga | 26 | 1 | 110 | 30d10 | 50 | 60 |
+| 1273 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-106.svg" width="32" height="46" alt="j" title="j · Gray"> | [『スーパー・グレート・シルバー・ゼリー』](Monster-1273-the-super-great-silver-jelly)<br>The Super Great Silver Jelly | 4 | 1 | 120 | 15d4 | 1 | 80 |
+| 1305 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-89.svg" width="32" height="46" alt="Y" title="Y · Brown"> | [スーパーモンキー『孫悟空』](Monster-1305-sun-wukong-the-punkiest-monkey)<br>Sun Wukong, the Punkiest Monkey | 38 | 3 | 120 | 30d50 | 80 | 3300 |
+| 895 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-103.svg" width="32" height="46" alt="g" title="g · Light Blue"> | [スカイ・ゴーレム](Monster-895-sky-golem)<br>Sky golem | 40 | 3 | 110 | 10d80 | 116 | 4000 |
+| 793 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-68.svg" width="32" height="46" alt="D" title="D · Light Blue"> | [スカイ・ドレイク](Monster-793-sky-drake)<br>Sky Drake | 74 | 4 | 130 | 60d100 | 200 | 31000 |
+| 610 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-77.svg" width="32" height="46" alt="M" title="M · Light Green"> | [『スキュラ』](Monster-610-scylla)<br>Scylla | 39 | 2 | 125 | 100d15 | 90 | 3500 |
+| 158 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-114.svg" width="32" height="46" alt="r" title="r · Light Green"> | [スケイヴン](Monster-158-skaven)<br>Skaven | 9 | 1 | 110 | 11d9 | 25 | 20 |
+| 1136 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-114.svg" width="32" height="46" alt="r" title="r · Brown"> | [スケイヴン・ウォーリア](Monster-1136-skaven-warrior)<br>Skaven warrior | 12 | 1 | 110 | 11d11 | 10 | 48 |
+| 217 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-114.svg" width="32" height="46" alt="r" title="r · Green"> | [スケイヴン・シャーマン](Monster-217-skaven-shaman)<br>Skaven shaman | 9 | 1 | 110 | 10d8 | 15 | 36 |
+| 1001 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-112.svg" width="32" height="46" alt="p" title="p · Gray"> | [『助さん』](Monster-1001-suke-san-the-mitsukuni-s-warder)<br>Suke-san, the Mitsukuni's Warder | 30 | 255 | 115 | 40d15 | 80 | 500 |
+| 228 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-115.svg" width="32" height="46" alt="s" title="s · White"> | [スケルトン](Monster-228-skeleton-human)<br>Skeleton human | 12 | 1 | 110 | 10d8 | 30 | 38 |
+| 136 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-115.svg" width="32" height="46" alt="s" title="s · White"> | [スケルトン・オーク](Monster-136-skeleton-orc)<br>Skeleton orc | 8 | 1 | 110 | 10d8 | 36 | 26 |
+| 91 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-115.svg" width="32" height="46" alt="s" title="s · White"> | [スケルトン・コボルド](Monster-91-skeleton-kobold)<br>Skeleton kobold | 5 | 1 | 110 | 5d8 | 26 | 12 |
+| 465 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-115.svg" width="32" height="46" alt="s" title="s · White"> | [スケルトン・トロル](Monster-465-skeleton-troll)<br>Skeleton troll | 30 | 1 | 110 | 20d10 | 55 | 225 |
+| 1344 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-101.svg" width="32" height="46" alt="e" title="e · Green"> | [『鈴木土下座ェ門』](Monster-1344-suzuki-dogezaemon)<br>SUZUKI Dogezaemon | 38 | 4 | 120 | 16d100 | 80 | 8000 |
+| 3 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-66.svg" width="32" height="46" alt="B" title="B · Light Brown"> | [すずめ](Monster-3-sparrow)<br>Sparrow | 0 | 3 | 110 | 1d1 | 1 | 0 |
+| 326 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-35.svg" width="32" height="46" alt="#" title="# · Light Gray"> | [スタンウォール](Monster-326-stunwall)<br>Stunwall | 18 | 5 | 110 | 4d8 | 25 | 50 |
+| 487 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-80.svg" width="32" height="46" alt="P" title="P · Blue"> | [ストーム・ジャイアント](Monster-487-storm-giant)<br>Storm giant | 35 | 1 | 110 | 38d18 | 60 | 1500 |
+| 1190 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-68.svg" width="32" height="46" alt="D" title="D · Light Blue"> | [ストーム・ワイアーム](Monster-1190-storm-wyrm)<br>Storm Wyrm | 54 | 1 | 120 | 66d50 | 125 | 14000 |
+| 875 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-84.svg" width="32" height="46" alt="T" title="T · Blue"> | [ストームトロル](Monster-875-storm-troll)<br>Storm troll | 51 | 2 | 120 | 60d50 | 110 | 3500 |
+| 698 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-124.svg" width="32" height="46" alt="&#124;" title="&#124; · Dark Gray"> | [『ストームブリンガー』](Monster-698-the-stormbringer)<br>The Stormbringer | 45 | 2 | 120 | 13d123 | 99 | 13333 |
+| 321 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-80.svg" width="32" height="46" alt="P" title="P · Gray"> | [ストーン・ジャイアント](Monster-321-stone-giant)<br>Stone giant | 18 | 1 | 110 | 24d8 | 75 | 90 |
+| 666 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-76.svg" width="32" height="46" alt="L" title="L · Dark Gray"> | [ストーン・リッチ](Monster-666-stone-lich)<br>Stone lich | 42 | 3 | 115 | 40d35 | 70 | 4000 |
+| 651 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-85.svg" width="32" height="46" alt="U" title="U · Light Gray"> | [『ストリガルドワー』](Monster-651-strygalldwir)<br>Strygalldwir | 41 | 3 | 120 | 12d100 | 60 | 8000 |
+| 118 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-111.svg" width="32" height="46" alt="o" title="o · Light Green"> | [スナガ](Monster-118-snaga)<br>Snaga | 6 | 1 | 110 | 8d8 | 32 | 15 |
+| 1095 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-111.svg" width="32" height="46" alt="o" title="o · Brown"> | [スナガ『ムズガッシュ』](Monster-1095-muzgash-the-snaga)<br>Muzgash, the Snaga | 8 | 2 | 110 | 18d9 | 30 | 80 |
+| 140 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-111.svg" width="32" height="46" alt="o" title="o · Brown"> | [スナガ『ラグドゥフ』](Monster-140-lagduf-the-snaga)<br>Lagduf, the Snaga | 8 | 2 | 110 | 19d10 | 32 | 80 |
+| 183 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-117.svg" width="32" height="46" alt="u" title="u · Light Brown"> | [砂に棲むもの](Monster-183-sand-dweller)<br>Sand-dweller | 10 | 1 | 110 | 9d10 | 20 | 30 |
+| 1370 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-72.svg" width="32" height="46" alt="H" title="H · Light Green"> | [スネッコ](Monster-1370-snecko)<br>Snecko | 35 | 2 | 115 | 30d20 | 80 | 1100 |
+| 1016 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-83.svg" width="32" height="46" alt="S" title="S · Light Gray"> | [スパイダー・ボム](Monster-1016-spider-bomb)<br>Spider bomb | 20 | 4 | 120 | 5d10 | 50 | 10 |
+| 630 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-84.svg" width="32" height="46" alt="T" title="T · Violet"> | [スピリット・トロル](Monster-630-spirit-troll)<br>Spirit troll | 40 | 3 | 110 | 10d100 | 90 | 900 |
+| 436 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-110.svg" width="32" height="46" alt="n" title="n · Light Blue"> | [スピリット・ナーガ](Monster-436-spirit-naga)<br>Spirit naga | 28 | 2 | 110 | 30d15 | 75 | 60 |
+| 295 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-72.svg" width="32" height="46" alt="H" title="H · Orange"> | [スフィンクス](Monster-295-sphinx)<br>Sphinx | 17 | 2 | 110 | 60d5 | 80 | 80 |
+| 144 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-black-46.svg" width="32" height="46" alt="." title=". · Black"> | [スペース・モンスター](Monster-144-space-monster)<br>Space monster | 8 | 2 | 110 | 21d8 | 14 | 28 |
+| 508 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-71.svg" width="32" height="46" alt="G" title="G · Light Green"> | [スペクター](Monster-508-spectre)<br>Spectre | 33 | 3 | 120 | 14d20 | 30 | 350 |
+| 488 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-101.svg" width="32" height="46" alt="e" title="e · Light Blue"> | [スペクテイター](Monster-488-spectator)<br>Spectator | 32 | 3 | 110 | 20d10 | 1 | 150 |
+| 845 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-106.svg" width="32" height="46" alt="j" title="j · Violet"> | [全てにして一つのもの『ヨグ=ソトート』](Monster-845-yog-sothoth-the-all-in-one)<br>Yog-Sothoth, the All-in-One | 90 | 3 | 130 | 66d99 | 100 | 90000 |
+| 63 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-104.svg" width="32" height="46" alt="h" title="h · Brown"> | [『スメアゴル』](Monster-63-smeagol)<br>Smeagol | 3 | 2 | 130 | 20d20 | 12 | 18 |
+| 29 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-107.svg" width="32" height="46" alt="k" title="k · Light Green"> | [スモール・コボルド](Monster-29-small-kobold)<br>Small kobold | 1 | 1 | 110 | 2d7 | 16 | 10 |
+| 438 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-83.svg" width="32" height="46" alt="S" title="S · Light Red"> | [<スラーネッシュ>の蠍悪魔](Monster-438-fiend-of-slaanesh)<br>Fiend of Slaanesh | 28 | 4 | 120 | 25d20 | 50 | 225 |
+| 319 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-117.svg" width="32" height="46" alt="u" title="u · Light Red"> | [<スラーネッシュ>の女悪魔](Monster-319-daemonette-of-slaanesh)<br>Daemonette of Slaanesh | 18 | 2 | 120 | 12d8 | 50 | 75 |
+| 962 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-44.svg" width="32" height="46" alt="," title=", · Green"> | [スライムモルド](Monster-962-slime-mold)<br>Slime Mold | 12 | 4 | 105 | 2d8 | 0 | 10 |
+| 539 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-104.svg" width="32" height="46" alt="h" title="h · Light Brown"> | [スリング・ハーフリング](Monster-539-halfling-slinger)<br>Halfling slinger | 35 | 1 | 110 | 30d9 | 40 | 330 |
+| 1018 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-112.svg" width="32" height="46" alt="p" title="p · Light Gray"> | [世紀末覇者『ラオウ』](Monster-1018-raou-the-conqueror)<br>Raou the Conqueror | 69 | 2 | 123 | 66d139 | 170 | 30000 |
+| 1037 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-112.svg" width="32" height="46" alt="p" title="p · White"> | [聖堂騎士](Monster-1037-knight-templar)<br>Knight templar | 52 | 2 | 120 | 60d25 | 130 | 5000 |
+| 946 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-85.svg" width="32" height="46" alt="U" title="U · Light Blue"> | [静の魔王『氷のジシスル』](Monster-946-jisisl-of-ice)<br>Jisisl of Ice | 67 | 2 | 125 | 60d100 | 120 | 30000 |
+| 1270 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-113.svg" width="32" height="46" alt="q" title="q · Blue"> | [精霊牛](Monster-1270-spirit-cow)<br>Spirit cow | 41 | 3 | 94 | 272d3 | 16 | 816 |
+| 1269 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-113.svg" width="32" height="46" alt="q" title="q · Light Green"> | [精霊馬](Monster-1269-spirit-horse)<br>Spirit horse | 38 | 3 | 123 | 271d3 | 13 | 813 |
+| 1272 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-108.svg" width="32" height="46" alt="l" title="l · Yellow"> | [セイレーン](Monster-1272-siren)<br>Siren | 35 | 3 | 120 | 80d20 | 50 | 500 |
+| 1326 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-67.svg" width="32" height="46" alt="C" title="C · Orange"> | [セーヌの狼王『コートード』](Monster-1326-courtaud-the-king-wolf-of-seine)<br>Courtaud, the king wolf of Seine | 13 | 2 | 120 | 22d10 | 30 | 150 |
+| 1209 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-68.svg" width="32" height="46" alt="D" title="D · Violet"> | [世界を喰らうもの『アルドゥイン』](Monster-1209-alduin-the-world-eater)<br>Alduin, the World Eater | 73 | 3 | 125 | 90d100 | 180 | 38000 |
+| 911 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-37.svg" width="32" height="46" alt="%" title="% · White"> | [石英の鉱脈](Monster-911-quartz-vein)<br>Quartz vein | 18 | 2 | 100 | 15d11 | 30 | 40 |
+| 873 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-112.svg" width="32" height="46" alt="p" title="p · Light Red"> | [せっかくだから『コンバット越前』](Monster-873-combat-echizen-because-it-s-time)<br>Combat-Echizen "Because it's time" | 85 | 2 | 170 | 20d100 | 350 | 70000 |
+| 40 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-44.svg" width="32" height="46" alt="," title=", · Light Red"> | [絶叫おばけキノコ](Monster-40-shrieker-mushroom-patch)<br>Shrieker mushroom patch | 2 | 1 | 110 | 1d1 | 1 | 3 |
+| 933 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-112.svg" width="32" height="46" alt="p" title="p · Blue"> | [『摂政バーノール公』](Monster-933-banor-the-prince-regent)<br>Banor the Prince Regent | 71 | 255 | 130 | 35d100 | 140 | 18000 |
+| 671 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-87.svg" width="32" height="46" alt="W" title="W · Violet"> | [ゼファーロード](Monster-671-zephyr-lord)<br>Zephyr Lord | 43 | 2 | 125 | 80d11 | 70 | 3000 |
+| 286 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-106.svg" width="32" height="46" alt="j" title="j · Light Blue"> | [ゼラチナス・キューブ](Monster-286-gelatinous-cube)<br>Gelatinous cube | 16 | 4 | 110 | 36d10 | 18 | 80 |
+| 1108 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-65.svg" width="32" height="46" alt="A" title="A · White"> | [セラの天使](Monster-1108-serra-angel)<br>Serra angel | 35 | 2 | 120 | 50d14 | 68 | 1800 |
+| 1149 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-103.svg" width="32" height="46" alt="g" title="g · Light Green"> | [全開装甲『カバード・コア』](Monster-1149-opened-core-the-uncovered-fortress)<br>Opened core, the uncovered fortress | 4 | 1 | 110 | 9d5 | 1 | 40 |
+| 1109 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-86.svg" width="32" height="46" alt="V" title="V · Orange"> | [センギアの吸血鬼](Monster-1109-sengir-vampire)<br>Sengir vampire | 35 | 2 | 120 | 50d14 | 80 | 1800 |
+| 18 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-116.svg" width="32" height="46" alt="t" title="t · Red"> | [戦傷兵士](Monster-18-battle-scarred-veteran)<br>Battle scarred veteran | 0 | 1 | 110 | 7d8 | 30 | 0 |
+| 763 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [線の巨匠『ドワーキン』](Monster-763-dworkin-barimen)<br>Dworkin Barimen | 56 | 2 | 130 | 100d48 | 195 | 22200 |
+| 301 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-77.svg" width="32" height="46" alt="M" title="M · Brown"> | [双頭ヒドラ](Monster-301-2-headed-hydra)<br>2-headed hydra | 17 | 2 | 110 | 100d3 | 60 | 80 |
+| 638 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-112.svg" width="32" height="46" alt="p" title="p · Orange"> | [ソーサラー](Monster-638-sorcerer)<br>Sorcerer | 40 | 2 | 130 | 52d10 | 60 | 2150 |
+| 1306 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-112.svg" width="32" height="46" alt="p" title="p · Yellow"> | [ソーシャルディスタンスの王者『リー・ナス』](Monster-1306-lee-qiezi-the-king-of-social-distance-and-fucking-fucker-who-fuc)<br>Lee Qiezi, the King of Social Distance and Fucking Fucker who Fucks | 62 | 4 | 120 | 80d60 | 100 | 19000 |
+| 1240 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-112.svg" width="32" height="46" alt="p" title="p · Gray"> | [ソードマスター『ヤマト』](Monster-1240-yamato-the-sword-master)<br>Yamato, the Sword Master | 18 | 3 | 120 | 25d12 | 40 | 350 |
+| 216 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-112.svg" width="32" height="46" alt="p" title="p · Light Brown"> | [ソードマン](Monster-216-swordsman)<br>Swordsman | 12 | 1 | 110 | 12d8 | 34 | 40 |
+| 943 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-65.svg" width="32" height="46" alt="A" title="A · Yellow"> | [ソーラー](Monster-943-solar)<br>Solar | 64 | 6 | 130 | 100d30 | 160 | 22000 |
+| 550 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-88.svg" width="32" height="46" alt="X" title="X · Orange"> | [ゾーン](Monster-550-xorn)<br>Xorn | 36 | 2 | 110 | 16d10 | 80 | 650 |
+| 695 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-82.svg" width="32" height="46" alt="R" title="R · Brown"> | [『ゾス=オムモグ』](Monster-695-zoth-ommog)<br>Zoth-Ommog | 45 | 4 | 120 | 25d100 | 50 | 18000 |
+| 98 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-104.svg" width="32" height="46" alt="h" title="h · Blue"> | [ゾッグ](Monster-98-zog)<br>Zog | 5 | 2 | 110 | 13d9 | 20 | 25 |
+| 246 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-73.svg" width="32" height="46" alt="I" title="I · Red"> | [ソフトウェア・バグ](Monster-246-software-bug)<br>Software bug | 14 | 2 | 120 | 2d2 | 25 | 4 |
+| 1052 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-104.svg" width="32" height="46" alt="h" title="h · Light Blue"> | [空鬼](Monster-1052-dimensional-shambler)<br>Dimensional shambler | 29 | 6 | 120 | 40d10 | 68 | 400 |
+| 594 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-108.svg" width="32" height="46" alt="l" title="l · Light Blue"> | [空飛ぶ鯨](Monster-594-sky-whale)<br>Sky whale | 38 | 6 | 110 | 80d10 | 75 | 1750 |
+| 1080 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-44.svg" width="32" height="46" alt="," title=", · Yellow"> | [『空飛ぶスパゲッティ・モンスター』](Monster-1080-flying-spaghetti-monster)<br>Flying Spaghetti Monster | 70 | 3 | 125 | 91d111 | 111 | 45678 |
+| 145 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-72.svg" width="32" height="46" alt="H" title="H · Light Red"> | [空飛ぶ人喰い猿](Monster-145-carnivorous-flying-monkey)<br>Carnivorous flying monkey | 8 | 2 | 110 | 22d9 | 20 | 30 |
+| 393 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-46.svg" width="32" height="46" alt="." title=". · Light Gray"> | [それ](Monster-393-it)<br>It | 26 | 3 | 110 | 77d11 | 80 | 800 |
+| 229 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-122.svg" width="32" height="46" alt="z" title="z · Gray"> | [ゾンビ](Monster-229-zombified-human)<br>Zombified human | 12 | 1 | 110 | 12d8 | 24 | 34 |
+| 1405 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-121.svg" width="32" height="46" alt="y" title="y · Violet"> | [ゾンビ・イーク](Monster-1405-zombie-yeek)<br>Zombie yeek | 7 | 1 | 105 | 3d6 | 8 | 18 |
+| 208 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-122.svg" width="32" height="46" alt="z" title="z · Gray"> | [ゾンビ・オーク](Monster-208-zombified-orc)<br>Zombified orc | 11 | 1 | 110 | 11d8 | 24 | 30 |
+| 123 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-122.svg" width="32" height="46" alt="z" title="z · Gray"> | [ゾンビ・コボルド](Monster-123-zombified-kobold)<br>Zombified kobold | 7 | 1 | 110 | 6d8 | 14 | 14 |
 
 <a name="name-ta"></a>
 
 ## た行（179）
 
-| 記号 / Sym | 名前 / Name | よみ / Reading | 英名 / Name (EN) | Lv |
-| --- | --- | --- | --- | --- |
-| `n` | [ダーク・ナーガ](Monster-265-dark-naga) | だーく・なーが | [Dark naga](Monster-265-dark-naga) | 15 |
-| `h` | [ダークエルフ](Monster-122-dark-elf) | だーくえるふ | [Dark elf](Monster-122-dark-elf) | 7 |
-| `h` | [ダークエルフ・ソーサラー](Monster-657-dark-elven-sorcerer) | だーくえるふ・そーさらー | [Dark elven sorcerer](Monster-657-dark-elven-sorcerer) | 41 |
-| `h` | [ダークエルフ・ドルイド僧](Monster-400-dark-elven-druid) | だーくえるふ・どるいどそう | [Dark elven druid](Monster-400-dark-elven-druid) | 25 |
-| `h` | [ダークエルフ・プリースト](Monster-226-dark-elven-priest) | だーくえるふ・ぷりーすと | [Dark elven priest](Monster-226-dark-elven-priest) | 12 |
-| `h` | [ダークエルフ・メイジ](Monster-178-dark-elven-mage) | だーくえるふ・めいじ | [Dark elven mage](Monster-178-dark-elven-mage) | 10 |
-| `h` | [ダークエルフ・ロード](Monster-348-dark-elven-lord) | だーくえるふ・ろーど | [Dark elven lord](Monster-348-dark-elven-lord) | 20 |
-| `h` | [ダークエルフ・ワーロック](Monster-375-dark-elven-warlock) | だーくえるふ・わーろっく | [Dark elven warlock](Monster-375-dark-elven-warlock) | 23 |
-| `h` | [ダークエルフ戦士](Monster-182-dark-elven-warrior) | だーくえるふせんし | [Dark elven warrior](Monster-182-dark-elven-warrior) | 10 |
-| `h` | [ダークエルフの鍛冶師『エオル』](Monster-976-eol-the-dark-elven-smith) | だーくえるふのたんやし『えおる』 | [Eol, the Dark Elven Smith](Monster-976-eol-the-dark-elven-smith) | 40 |
-| `U` | [第一の乗り手『ペスティレンス』](Monster-1341-pestilence-the-first-rider) | だいいちののりて『ぺすてぃれんす』 | [Pestilence, the first rider](Monster-1341-pestilence-the-first-rider) | 80 |
-| `J` | [大黄色ヘビ](Monster-59-large-yellow-snake) | だいきいろへび | [Large yellow snake](Monster-59-large-yellow-snake) | 2 |
-| `S` | [大蜘蛛](Monster-175-giant-spider) | だいくも | [Giant spider](Monster-175-giant-spider) | 10 |
-| `z` | [太古の大神官『イムホテップ』](Monster-1221-imhotep-the-great-ancient-priest) | たいこのだいしんかん『いむほてっぷ』 | [Imhotep, the great ancient priest](Monster-1221-imhotep-the-great-ancient-priest) | 43 |
-| `U` | [第三の乗り手『フェミン』](Monster-1342-famine-the-third-rider) | だいさんののりて『ふぇみん』 | [Famine, the third rider](Monster-1342-famine-the-third-rider) | 80 |
-| `P` | [タイタン・ゾンビ](Monster-1365-fallen-titan) | たいたん・ぞんび | [Fallen titan](Monster-1365-fallen-titan) | 63 |
-| `P` | [タイタン族の王『クロノス』](Monster-1051-kronos-lord-of-the-titans) | たいたんぞくのおう『くろのす』 | [Kronos, Lord of the Titans](Monster-1051-kronos-lord-of-the-titans) | 87 |
-| `P` | [タイタンの『アトラス』](Monster-1050-atlas-the-titan) | たいたんの『あとらす』 | [Atlas, the Titan](Monster-1050-atlas-the-titan) | 76 |
-| `E` | [大地の主『クェイカー』](Monster-679-quaker-master-of-earth) | だいちのあるじ『くぇいかー』 | [Quaker, Master of Earth](Monster-679-quaker-master-of-earth) | 43 |
-| `A` | [大天使](Monster-456-archangel) | だいてんし | [Archangel](Monster-456-archangel) | 29 |
-| `p` | [大盗賊](Monster-376-master-rogue) | だいとうぞく | [Master rogue](Monster-376-master-rogue) | 23 |
-| `p` | [大泥棒](Monster-516-master-thief) | だいどろぼう | [Master thief](Monster-516-master-thief) | 34 |
-| `w` | [大長虫](Monster-404-wereworm) | だいながむし | [Wereworm](Monster-404-wereworm) | 25 |
-| `J` | [大灰色ヘビ](Monster-90-large-grey-snake) | だいはいいろへび | [Large grey snake](Monster-90-large-grey-snake) | 4 |
-| `R` | [大バシリスク](Monster-668-large-basilisk) | だいばしりすく | [Large basilisk](Monster-668-large-basilisk) | 42 |
-| `E` | [タイム・エレメンタル](Monster-579-time-elemental) | たいむ・えれめんたる | [Time elemental](Monster-579-time-elemental) | 37 |
-| `Z` | [タイム・ハウンド](Monster-725-time-hound) | たいむ・はうんど | [Time hound](Monster-725-time-hound) | 51 |
-| `v` | [タイム・ボルテックス](Monster-599-time-vortex) | たいむ・ぼるてっくす | [Time vortex](Monster-599-time-vortex) | 38 |
-| `g` | [ダイヤモンド・ゴーレム](Monster-1375-diamond-golem) | だいやもんど・ごーれむ | [Diamond golem](Monster-1375-diamond-golem) | 28 |
-| `U` | [第四の乗り手『デス』](Monster-1343-death-the-fourth-rider) | だいよんののりて『です』 | [Death, the fourth rider](Monster-1343-death-the-fourth-rider) | 80 |
-| `P` | [ダオ](Monster-993-dao) | だお | [Dao](Monster-993-dao) | 40 |
-| `B` | [タカ](Monster-1315-hawk) | たか | [Hawk](Monster-1315-hawk) | 5 |
-| `p` | [ダガシ](Monster-532-dagashi) | だがし | [Dagashi](Monster-532-dagashi) | 35 |
-| `d` | [多首の『カブラックス』](Monster-616-kavlax-the-many-headed) | たくびの『かぶらっくす』 | [Kavlax, the Many-Headed](Monster-616-kavlax-the-many-headed) | 40 |
-| `p` | [孟獲の弟『孟優』](Monster-1073-meng-you-the-brother-of-meng-huo) | たけしえのおとうと『たけしゆう』 | [Meng You, the Brother of Meng Huo](Monster-1073-meng-you-the-brother-of-meng-huo) | 12 |
-| `H` | [たこぶえ](Monster-1287-takobue) | たこぶえ | [Takobue](Monster-1287-takobue) | 30 |
-| `p` | [達人超能力者](Monster-1056-master-mindcrafter) | たつじんちょうのうりょくしゃ | [Master mindcrafter](Monster-1056-master-mindcrafter) | 40 |
-| `l` | [タツノオトシゴ](Monster-443-seahorse) | たつのおとしご | [Seahorse](Monster-443-seahorse) | 36 |
-| `A` | [堕天使](Monster-652-fallen-angel) | だてんし | [Fallen angel](Monster-652-fallen-angel) | 41 |
-| `q` | [たぬき](Monster-1067-tanuki) | たぬき | [Tanuki](Monster-1067-tanuki) | 24 |
-| `R` | [『タラスク』](Monster-838-the-tarrasque) | 『たらすく』 | [The Tarrasque](Monster-838-the-tarrasque) | 84 |
-| `c` | [単龍虫](Monster-1255-dragon-insect) | たんりゅうちゅう | [Dragon insect](Monster-1255-dragon-insect) | 61 |
-| `j` | [小さな泡](Monster-1151-small-aqua-illusion) | ちいさなあわ | [Small aqua illusion](Monster-1151-small-aqua-illusion) | 15 |
-| `h` | [チーターマン『アポロ』](Monster-1168-apollo-the-eldest-cheetahmen) | ちーたーまん『あぽろ』 | [Apollo, the eldest cheetahmen](Monster-1168-apollo-the-eldest-cheetahmen) | 15 |
-| `h` | [チーターマン『アリエス』 ](Monster-1166-aries-the-youngest-cheetahmen) | ちーたーまん『ありえす』  | [Aries, the youngest cheetahmen](Monster-1166-aries-the-youngest-cheetahmen) | 11 |
-| `h` | [チーターマン『ヘラクレス』](Monster-1167-hercules-the-second-eldest-cheetahmen) | ちーたーまん『へらくれす』 | [Hercules, the second eldest cheetahmen](Monster-1167-hercules-the-second-eldest-cheetahmen) | 12 |
-| `B` | [チォコヴォ](Monster-997-chiokovo) | ちぉこゔぉ | [Chiokovo](Monster-997-chiokovo) | 8 |
-| `z` | [力の亡者『カリス』](Monster-409-kharis-the-powerslave) | ちからのもうじゃ『かりす』 | [Kharis the Powerslave](Monster-409-kharis-the-powerslave) | 26 |
-| `u` | [父なる『ダゴン』](Monster-595-father-dagon) | ちちなる『だごん』 | [Father Dagon](Monster-595-father-dagon) | 38 |
-| `q` | [『秩序のユニコーン』](Monster-859-the-unicorn-of-order) | 『ちつじょのゆにこーん』 | [The Unicorn of Order](Monster-859-the-unicorn-of-order) | 99 |
-| `w` | [地底を掘り進むもの『シュド=メル』](Monster-747-shudde-m-ell-the-burrowers-beneath) | ちていをほりすすむもの『しゅど=める』 | [Shudde M'ell, The Burrowers Beneath](Monster-747-shudde-m-ell-the-burrowers-beneath) | 54 |
-| `Z` | [遅鈍ハウンド](Monster-542-inertia-hound) | ちどんはうんど | [Inertia hound](Monster-542-inertia-hound) | 35 |
-| `E` | [地のエレメンタル](Monster-525-earth-elemental) | ちのえれめんたる | [Earth elemental](Monster-525-earth-elemental) | 34 |
-| `E` | [地のスピリット](Monster-305-earth-spirit) | ちのすぴりっと | [Earth spirit](Monster-305-earth-spirit) | 17 |
-| `p` | [チャージマン『研』](Monster-1081-ken-the-charge-man) | ちゃーじまん『けん』 | [Ken, the Charge Man](Monster-1081-ken-the-charge-man) | 9 |
-| `p` | [中級修験者](Monster-916-medium-mystic) | ちゅうきゅうしゅげんしゃ | [Medium mystic](Monster-916-medium-mystic) | 38 |
-| `*` | [宙に浮かぶ宝珠](Monster-912-floating-orb) | ちゅうにうかぶほうしゅ | [Floating orb](Monster-912-floating-orb) | 15 |
-| `p` | [超エリート・パラディン](Monster-699-ultra-elite-paladin) | ちょうえりーと・ぱらでぃん | [Ultra-elite paladin](Monster-699-ultra-elite-paladin) | 45 |
-| `p` | [超人『ロック』](Monster-881-locke-the-superman) | ちょうじん『ろっく』 | [Locke, the Superman](Monster-881-locke-the-superman) | 65 |
-| `p` | [超人ロックのクローン](Monster-930-clone-of-locke-the-superman) | ちょうじんろっくのくろーん | [Clone of Locke the Superman](Monster-930-clone-of-locke-the-superman) | 65 |
-| `p` | [徴税官](Monster-199-tax-collector) | ちょうぜいかん | [Tax collector](Monster-199-tax-collector) | 10 |
-| `l` | [超大なる『ギガント』](Monster-650-giganto-the-gargantuan) | ちょうだいなる『ぎがんと』 | [Giganto the Gargantuan](Monster-650-giganto-the-gargantuan) | 38 |
-| `l` | [チョウチンアンコウ](Monster-918-devilfish) | ちょうちんあんこう | [Devilfish](Monster-918-devilfish) | 12 |
-| `p` | [超能力者](Monster-1055-mindcrafter) | ちょうのうりょくしゃ | [Mindcrafter](Monster-1055-mindcrafter) | 22 |
-| `#` | [長老岩](Monster-718-greater-wall-monster) | ちょうろういわ | [Greater wall monster](Monster-718-greater-wall-monster) | 50 |
-| `m` | [『チョコラータ』](Monster-1292-cioccolata) | 『ちょこらーた』 | [Cioccolata](Monster-1292-cioccolata) | 53 |
-| `z` | [塵の中を歩くもの『クァチル・ウタウス』](Monster-684-quachil-uttaus-treader-of-the-dust) | ちりのなかをあるくもの『くぁちる・うたうす』 | [Quachil Uttaus, Treader of the Dust](Monster-684-quachil-uttaus-treader-of-the-dust) | 52 |
-| `F` | [チロン・ローカスト](Monster-1087-locust-of-chiron) | ちろん・ろーかすと | [Locust of Chiron](Monster-1087-locust-of-chiron) | 68 |
-| `r` | [チンピラウサギ](Monster-1307-thug-rabbit) | ちんぴらうさぎ | [Thug rabbit](Monster-1307-thug-rabbit) | 3 |
-| `U` | [ツァトゥグァの落とし子](Monster-662-formless-spawn-of-tsathoggua) | つぁとぅぐぁのおとしこ | [Formless spawn of Tsathoggua](Monster-662-formless-spawn-of-tsathoggua) | 41 |
-| `W` | [塚ワイト](Monster-499-barrow-wight) | つかわいと | [Barrow wight](Monster-499-barrow-wight) | 33 |
-| `q` | [月の怪物](Monster-223-moon-beast) | つきのかいぶつ | [Moon beast](Monster-223-moon-beast) | 12 |
-| `J` | [ツチノコ](Monster-926-tsuchinoko) | つちのこ | [Tsuchinoko](Monster-926-tsuchinoko) | 30 |
-| `B` | [つばめ](Monster-1313-swallow) | つばめ | [Swallow](Monster-1313-swallow) | 4 |
-| `W` | [ディアの『ホアルムラス』](Monster-939-hoarmurath-of-dir) | でぃあの『ほあるむらす』 | [Hoarmurath of Dir](Monster-939-hoarmurath-of-dir) | 52 |
-| `p` | [『ディアボロ』](Monster-1291-diavolo) | 『でぃあぼろ』 | [Diavolo](Monster-1291-diavolo) | 66 |
-| `p` | [ティーパーティーの魔女『聖園ミカ』](Monster-1362-mika-misono-the-witch-of-tea-party) | てぃーぱーてぃーのまじょ『きよしえんみか』 | [Mika Misono, the witch of Tea Party](Monster-1362-mika-misono-the-witch-of-tea-party) | 60 |
-| `,` | [<ティーンチ>の火炎悪魔](Monster-425-flamer-of-tzeentch) | <てぃーんち>のかえんあくま | [Flamer of Tzeentch](Monster-425-flamer-of-tzeentch) | 27 |
-| `V` | [『ディオ・ブランドー』](Monster-878-dio-brando) | 『でぃお・ぶらんどー』 | [Dio Brando](Monster-878-dio-brando) | 66 |
-| `P` | [ディジニ](Monster-892-djinni) | でぃじに | [Djinni](Monster-892-djinni) | 40 |
-| `f` | [ディスプレイサー・ビースト](Monster-412-displacer-beast) | でぃすぷれいさー・びーすと | [Displacer beast](Monster-412-displacer-beast) | 26 |
-| `D` | [デイドラ・グリーン・ドラゴン](Monster-890-daedra-green-dragon) | でいどら・ぐりーん・どらごん | [Daedra Green Dragon](Monster-890-daedra-green-dragon) | 47 |
-| `D` | [デイドラ・ブラック・ドラゴン](Monster-1066-daedra-black-dragon) | でいどら・ぶらっく・どらごん | [Daedra Black Dragon](Monster-1066-daedra-black-dragon) | 47 |
-| `D` | [デイドラ・ブルー・ドラゴン](Monster-728-daedra-blue-dragon) | でいどら・ぶるー・どらごん | [Daedra Blue Dragon](Monster-728-daedra-blue-dragon) | 47 |
-| `D` | [デイドラ・ホワイト・ドラゴン](Monster-741-daedra-white-dragon) | でいどら・ほわいと・どらごん | [Daedra White Dragon](Monster-741-daedra-white-dragon) | 47 |
-| `D` | [デイドラ・レッド・ドラゴン](Monster-756-daedra-red-dragon) | でいどら・れっど・どらごん | [Daedra Red Dragon](Monster-756-daedra-red-dragon) | 48 |
-| `K` | [『ディファイラー』](Monster-1033-the-defiler) | 『でぃふぁいらー』 | [The Defiler](Monster-1033-the-defiler) | 58 |
-| `R` | [ティラノサウルス](Monster-389-tyrannosaurus) | てぃらのさうるす | [Tyrannosaurus](Monster-389-tyrannosaurus) | 24 |
-| `Z` | [ティンダロスの猟犬](Monster-739-hound-of-tindalos) | てぃんだろすのりょうけん | [Hound of Tindalos](Monster-739-hound-of-tindalos) | 54 |
-| `B` | [デヴチォコヴォ](Monster-999-devu-chiokovo) | でゔちぉこゔぉ | [Devu Chiokovo](Monster-999-devu-chiokovo) | 43 |
-| `Q` | [デーモン・クイルスルグ](Monster-727-demonic-quylthulg) | でーもん・くいるするぐ | [Demonic quylthulg](Monster-727-demonic-quylthulg) | 51 |
-| `q` | [『手負いの熊』](Monster-159-the-wounded-bear) | 『ておいのくま』 | [The Wounded Bear](Monster-159-the-wounded-bear) | 9 |
-| `w` | [デカアゴムシ](Monster-1369-jaw-worm) | でかあごむし | [jaw worm](Monster-1369-jaw-worm) | 18 |
-| `u` | [デス・クアシト](Monster-649-death-quasit) | です・くあしと | [Death quasit](Monster-649-death-quasit) | 40 |
-| `D` | [デス・ドレイク](Monster-643-death-drake) | です・どれいく | [Death drake](Monster-643-death-drake) | 41 |
-| `m` | [デス・モルド](Monster-711-death-mold) | です・もるど | [Death mold](Monster-711-death-mold) | 47 |
-| `\|` | [デスソード](Monster-107-death-sword) | ですそーど | [Death sword](Monster-107-death-sword) | 8 |
-| `g` | [鉄ゴーレム](Monster-367-iron-golem) | てつごーれむ | [Iron golem](Monster-367-iron-golem) | 22 |
-| `s` | [手のドルジ](Monster-748-hand-druj) | てのどるじ | [Hand druj](Monster-748-hand-druj) | 55 |
-| `{` | [テポドン](Monster-1015-taepodong) | てぽどん | [TaepoDong](Monster-1015-taepodong) | 50 |
-| `L` | [デミリッチ](Monster-742-demilich) | でみりっち | [Demilich](Monster-742-demilich) | 61 |
-| `U` | [『デモゴルゴン』](Monster-920-the-demogorgon) | 『でもごるごん』 | [The Demogorgon](Monster-920-the-demogorgon) | 75 |
-| `p` | [デュラハン](Monster-982-durahan) | でゅらはん | [Durahan](Monster-982-durahan) | 45 |
-| `{` | [手榴弾](Monster-1023-hand-grenade) | てりゅうだん | [Hand grenade](Monster-1023-hand-grenade) | 38 |
-| `G` | [テレサ](Monster-1265-boo) | てれさ | [Boo](Monster-1265-boo) | 34 |
-| `G` | [テレサの親玉『キングテレサ』](Monster-1266-king-boo) | てれさのおやだま『きんぐてれさ』 | [King Boo](Monster-1266-king-boo) | 44 |
-| `.` | [点『P』](Monster-1276-point-p) | てん『P』 | [Point P](Monster-1276-point-p) | 39 |
-| `J` | [電気ウナギ](Monster-346-electric-eel) | でんきうなぎ | [Electric eel](Monster-346-electric-eel) | 20 |
-| `*` | [電気の球体](Monster-300-ball-lightning) | でんきのきゅうたい | [Ball lightning](Monster-300-ball-lightning) | 17 |
-| `u` | [テング](Monster-194-tengu) | てんぐ | [Tengu](Monster-194-tengu) | 10 |
-| `A` | [天使](Monster-417-angel) | てんし | [Angel](Monster-417-angel) | 26 |
-| `Q` | [天使・クイルスルグ](Monster-1260-angel-quylthulg) | てんし・くいるするぐ | [Angel quylthulg](Monster-1260-angel-quylthulg) | 51 |
-| `D` | [天上界ドラゴン](Monster-676-ethereal-dragon) | てんじょうかいどらごん | [Ethereal dragon](Monster-676-ethereal-dragon) | 41 |
-| `d` | [天上界ドレイク](Monster-504-ethereal-drake) | てんじょうかいどれいく | [Ethereal drake](Monster-504-ethereal-drake) | 33 |
-| `,` | [点滅する点](Monster-22-blinking-dot) | てんめつするてん | [Blinking dot](Monster-22-blinking-dot) | 1 |
-| `W` | [東夷『カムル』](Monster-738-khamul-the-easterling) | とうい『かむる』 | [Khamul the Easterling](Monster-738-khamul-the-easterling) | 53 |
-| `p` | [東夷『ブロッダ』](Monster-169-brodda-the-easterling) | とうい『ぶろっだ』 | [Brodda, the Easterling](Monster-169-brodda-the-easterling) | 9 |
-| `d` | [ドゥーム・ドレイク](Monster-527-doom-drake) | どぅーむ・どれいく | [Doom drake](Monster-527-doom-drake) | 34 |
-| `b` | [ドゥームバット](Monster-484-doombat) | どぅーむばっと | [Doombat](Monster-484-doombat) | 32 |
-| `s` | [頭蓋のドルジ](Monster-750-skull-druj) | とうがいのどるじ | [Skull druj](Monster-750-skull-druj) | 65 |
-| `O` | [洞窟オーガ](Monster-415-cave-ogre) | どうくつおーが | [Cave ogre](Monster-415-cave-ogre) | 26 |
-| `o` | [洞窟オーク](Monster-126-cave-orc) | どうくつおーく | [Cave orc](Monster-126-cave-orc) | 7 |
-| `S` | [洞窟蜘蛛](Monster-60-cave-spider) | どうくつくも | [Cave spider](Monster-60-cave-spider) | 2 |
-| `R` | [洞窟トカゲ](Monster-82-cave-lizard) | どうくつとかげ | [Cave lizard](Monster-82-cave-lizard) | 4 |
-| `T` | [洞窟トロル](Monster-496-cave-troll) | どうくつとろる | [Cave troll](Monster-496-cave-troll) | 33 |
-| `q` | [闘熊](Monster-173-war-bear) | とうくま | [War bear](Monster-173-war-bear) | 9 |
-| `p` | [透視術者](Monster-445-clairvoyant) | とうしじゅつしゃ | [Clairvoyant](Monster-445-clairvoyant) | 28 |
-| `p` | [盗賊『鼠小僧』](Monster-1282-nezumi-kozou-the-thief) | とうぞく『ねずみこぞう』 | [Nezumi-Kozou, the Thief](Monster-1282-nezumi-kozou-the-thief) | 8 |
-| `p` | [盗賊『プアー』](Monster-947-poor-the-thief) | とうぞく『ぷあー』 | [Poor, the Thief](Monster-947-poor-the-thief) | 25 |
-| `p` | [盗賊『リッチ』](Monster-948-rich-the-thief) | とうぞく『りっち』 | [Rich, the Thief](Monster-948-rich-the-thief) | 29 |
-| `p` | [盗賊の頭領](Monster-1024-grand-master-thief) | とうぞくのとうりょう | [Grand master thief](Monster-1024-grand-master-thief) | 46 |
-| `T` | [闘トロル](Monster-631-war-troll) | とうとろる | [War troll](Monster-631-war-troll) | 40 |
-| `$` | [銅のクリーピングコイン](Monster-85-creeping-copper-coins) | どうのくりーぴんぐこいん | [Creeping copper coins](Monster-85-creeping-copper-coins) | 4 |
-| `w` | [透明イモムシの大群](Monster-79-clear-worm-mass) | とうめいいもむしのたいぐん | [Clear worm mass](Monster-79-clear-worm-mass) | 3 |
-| `,` | [透明おばけキノコ](Monster-184-clear-mushroom-patch) | とうめいおばけきのこ | [Clear mushroom patch](Monster-184-clear-mushroom-patch) | 10 |
-| `i` | [透明ベトベト](Monster-26-clear-icky-thing) | とうめいべとべと | [Clear icky thing](Monster-26-clear-icky-thing) | 2 |
-| `V` | [東洋の吸血鬼](Monster-521-oriental-vampire) | とうようのきゅうけつき | [Oriental vampire](Monster-521-oriental-vampire) | 34 |
-| `g` | [トーテムモアイ](Monster-1161-totem-moai) | とーてむもあい | [Totem Moai](Monster-1161-totem-moai) | 40 |
-| `w` | [ドール](Monster-455-dhole) | どーる | [Dhole](Monster-455-dhole) | 29 |
-| `p` | [時を統べる者『リチャード・ウォン』](Monster-880-richard-wong-master-of-time) | ときをすべるもの『りちゃーど・うぉん』 | [Richard Wong, Master of Time](Monster-880-richard-wong-master-of-time) | 81 |
-| `j` | [特大の泡](Monster-1154-extra-large-aqua-illusion) | とくだいのあわ | [Extra large aqua illusion](Monster-1154-extra-large-aqua-illusion) | 24 |
-| `C` | [毒チワワ](Monster-1392-poison-chihuahua) | どくちわわ | [Poison Chihuahua](Monster-1392-poison-chihuahua) | 4 |
-| `g` | [土ゴーレム](Monster-261-clay-golem) | どごーれむ | [Clay golem](Monster-261-clay-golem) | 15 |
-| `E` | [年経た汚物エレメンタル](Monster-1145-elder-ooze-elemental) | としへたおぶつえれめんたる | [Elder ooze elemental](Monster-1145-elder-ooze-elemental) | 45 |
-| `E` | [年経た風のエレメンタル](Monster-1141-elder-air-elemental) | としへたかぜのえれめんたる | [Elder air elemental](Monster-1141-elder-air-elemental) | 43 |
-| `E` | [年経た氷のエレメンタル](Monster-1144-elder-ice-elemental) | としへたこおりのえれめんたる | [Elder ice elemental](Monster-1144-elder-ice-elemental) | 43 |
-| `E` | [年経た火のエレメンタル](Monster-1143-elder-fire-elemental) | としへたひのえれめんたる | [Elder fire elemental](Monster-1143-elder-fire-elemental) | 44 |
-| `E` | [年経たマグマのエレメンタル](Monster-1142-elder-magma-elemental) | としへたまぐまのえれめんたる | [Elder magma elemental](Monster-1142-elder-magma-elemental) | 45 |
-| `h` | [突撃狂信レプラコーン](Monster-700-leprechaun-fanatic) | とつげききょうしんれぷらこーん | [Leprechaun fanatic](Monster-700-leprechaun-fanatic) | 46 |
-| `O` | [土の鬼](Monster-1131-earth-ogre) | どのおに | [Earth ogre](Monster-1131-earth-ogre) | 45 |
-| `J` | [土ヘビ](Monster-28-large-brown-snake) | どへび | [Large brown snake](Monster-28-large-brown-snake) | 1 |
-| `p` | [巴流『葦名弦一郎』](Monster-1123-way-of-tomoe-genichiro-ashina) | ともえりゅう『あしめいつるいちろう』 | [Way of Tomoe, Genichiro Ashina](Monster-1123-way-of-tomoe-genichiro-ashina) | 29 |
-| `f` | [トラ](Monster-230-tiger) | とら | [Tiger](Monster-230-tiger) | 12 |
-| `z` | [ドラウグル](Monster-1214-draugr) | どらうぐる | [Draugr](Monster-1214-draugr) | 8 |
-| `z` | [ドラウグル・ウォーカー](Monster-1215-draugr-walker) | どらうぐる・うぉーかー | [Draugr walker](Monster-1215-draugr-walker) | 16 |
-| `z` | [ドラウグル・スカージ](Monster-1217-draugr-scourge) | どらうぐる・すかーじ | [Draugr scourge](Monster-1217-draugr-scourge) | 35 |
-| `z` | [ドラウグル・デス・オーバーロード](Monster-1219-draugr-death-overlord) | どらうぐる・です・おーばーろーど | [Draugr death overlord](Monster-1219-draugr-death-overlord) | 51 |
-| `z` | [ドラウグル・デスロード](Monster-1218-draugr-deathlord) | どらうぐる・ですろーど | [Draugr deathlord](Monster-1218-draugr-deathlord) | 42 |
-| `z` | [ドラウグル・ワイト](Monster-1216-draugr-wight) | どらうぐる・わいと | [Draugr wight](Monster-1216-draugr-wight) | 29 |
-| `D` | [ドラコリスク](Monster-703-dracolisk) | どらこりすく | [Dracolisk](Monster-703-dracolisk) | 46 |
-| `D` | [ドラコリッチ](Monster-701-dracolich) | どらこりっち | [Dracolich](Monster-701-dracolich) | 46 |
-| `Q` | [ドラゴン・クイルスルグ](Monster-759-draconic-quylthulg) | どらごん・くいるするぐ | [Draconic quylthulg](Monster-759-draconic-quylthulg) | 55 |
-| `D` | [ドラゴン族の祖『グラウルング』](Monster-715-glaurung-father-of-the-dragons) | どらごんぞくのそ『ぐらうるんぐ』 | [Glaurung, Father of the Dragons](Monster-715-glaurung-father-of-the-dragons) | 48 |
-| `.` | [トラッパー](Monster-565-trapper) | とらっぱー | [Trapper](Monster-565-trapper) | 36 |
-| `p` | [トラップマスター](Monster-1036-trap-master) | とらっぷますたー | [Trap master](Monster-1036-trap-master) | 28 |
-| `f` | [『トラのホッブス』](Monster-200-hobbes-the-tiger) | 『とらのほっぶす』 | [Hobbes the Tiger](Monster-200-hobbes-the-tiger) | 10 |
-| `G` | [ドリード](Monster-534-dread) | どりーど | [Dread](Monster-534-dread) | 35 |
-| `G` | [ドリード](Monster-667-dread) | どりーど | [Dread](Monster-667-dread) | 42 |
-| `G` | [ドリードマスター](Monster-690-dreadmaster) | どりーどますたー | [Dreadmaster](Monster-690-dreadmaster) | 44 |
-| `G` | [ドリードロード『ツエラクス』](Monster-792-tselakus-the-dreadlord) | どりーどろーど『つえらくす』 | [Tselakus, the Dreadlord](Monster-792-tselakus-the-dreadlord) | 68 |
-| `P` | [トリクロプス](Monster-1186-triclops) | とりくろぷす | [Triclops](Monster-1186-triclops) | 42 |
-| `S` | [ドリダー](Monster-234-drider) | どりだー | [Drider](Monster-234-drider) | 13 |
-| `h` | [『ドルアーガ』](Monster-935-druaga) | 『どるあーが』 | [Druaga](Monster-935-druaga) | 59 |
-| `p` | [ドルイド僧](Monster-241-druid) | どるいどそう | [Druid](Monster-241-druid) | 13 |
-| `g` | [ドローレム](Monster-691-drolem) | どろーれむ | [Drolem](Monster-691-drolem) | 44 |
-| `T` | [トロル・プリースト](Monster-403-troll-priest) | とろる・ぷりーすと | [Troll priest](Monster-403-troll-priest) | 25 |
-| `T` | [トロルの『ウリク』](Monster-729-ulik-the-troll) | とろるの『うりく』 | [Ulik the Troll](Monster-729-ulik-the-troll) | 51 |
-| `T` | [トロルの王](Monster-894-troll-king) | とろるのおう | [Troll king](Monster-894-troll-king) | 40 |
-| `h` | [ドワーフ『ナル』](Monster-996-nar-the-dwarf) | どわーふ『なる』 | [Nar, the Dwarf](Monster-996-nar-the-dwarf) | 17 |
+| ID | 記号 / Sym | 名前 / Name | 階層 / Lv | 希少度 / Rar | 速度 / Spd | 体力 / HP | AC | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 265 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-110.svg" width="32" height="46" alt="n" title="n · Dark Gray"> | [ダーク・ナーガ](Monster-265-dark-naga)<br>Dark naga | 15 | 2 | 110 | 22d11 | 65 | 90 |
+| 122 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-104.svg" width="32" height="46" alt="h" title="h · Dark Gray"> | [ダークエルフ](Monster-122-dark-elf)<br>Dark elf | 7 | 2 | 110 | 7d10 | 16 | 25 |
+| 657 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-104.svg" width="32" height="46" alt="h" title="h · Violet"> | [ダークエルフ・ソーサラー](Monster-657-dark-elven-sorcerer)<br>Dark elven sorcerer | 41 | 2 | 130 | 80d10 | 70 | 3000 |
+| 400 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-104.svg" width="32" height="46" alt="h" title="h · Light Green"> | [ダークエルフ・ドルイド僧](Monster-400-dark-elven-druid)<br>Dark elven druid | 25 | 3 | 120 | 20d20 | 75 | 500 |
+| 226 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-104.svg" width="32" height="46" alt="h" title="h · Blue"> | [ダークエルフ・プリースト](Monster-226-dark-elven-priest)<br>Dark elven priest | 12 | 1 | 115 | 7d10 | 30 | 50 |
+| 178 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-104.svg" width="32" height="46" alt="h" title="h · Violet"> | [ダークエルフ・メイジ](Monster-178-dark-elven-mage)<br>Dark elven mage | 10 | 1 | 120 | 7d10 | 16 | 50 |
+| 348 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-104.svg" width="32" height="46" alt="h" title="h · Dark Gray"> | [ダークエルフ・ロード](Monster-348-dark-elven-lord)<br>Dark elven lord | 20 | 2 | 120 | 18d15 | 40 | 500 |
+| 375 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-104.svg" width="32" height="46" alt="h" title="h · Violet"> | [ダークエルフ・ワーロック](Monster-375-dark-elven-warlock)<br>Dark elven warlock | 23 | 1 | 120 | 7d10 | 16 | 75 |
+| 182 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-104.svg" width="32" height="46" alt="h" title="h · Dark Gray"> | [ダークエルフ戦士](Monster-182-dark-elven-warrior)<br>Dark elven warrior | 10 | 1 | 110 | 10d11 | 16 | 50 |
+| 976 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-104.svg" width="32" height="46" alt="h" title="h · Dark Gray"> | [ダークエルフの鍛冶師『エオル』](Monster-976-eol-the-dark-elven-smith)<br>Eol, the Dark Elven Smith | 40 | 3 | 120 | 22d100 | 110 | 8000 |
+| 1341 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-85.svg" width="32" height="46" alt="U" title="U · Light Gray"> | [第一の乗り手『ペスティレンス』](Monster-1341-pestilence-the-first-rider)<br>Pestilence, the first rider | 80 | 16 | 130 | 100d80 | 75 | 60000 |
+| 59 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-74.svg" width="32" height="46" alt="J" title="J · Yellow"> | [大黄色ヘビ](Monster-59-large-yellow-snake)<br>Large yellow snake | 2 | 1 | 100 | 4d8 | 38 | 11 |
+| 175 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-83.svg" width="32" height="46" alt="S" title="S · Gray"> | [大蜘蛛](Monster-175-giant-spider)<br>Giant spider | 10 | 2 | 110 | 10d10 | 16 | 35 |
+| 1221 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-122.svg" width="32" height="46" alt="z" title="z · Violet"> | [太古の大神官『イムホテップ』](Monster-1221-imhotep-the-great-ancient-priest)<br>Imhotep, the great ancient priest | 43 | 2 | 120 | 30d70 | 80 | 14000 |
+| 1342 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-85.svg" width="32" height="46" alt="U" title="U · Dark Gray"> | [第三の乗り手『フェミン』](Monster-1342-famine-the-third-rider)<br>Famine, the third rider | 80 | 16 | 130 | 100d80 | 75 | 60000 |
+| 1365 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-80.svg" width="32" height="46" alt="P" title="P · Brown"> | [タイタン・ゾンビ](Monster-1365-fallen-titan)<br>Fallen titan | 63 | 1 | 120 | 50d90 | 90 | 12000 |
+| 1051 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-80.svg" width="32" height="46" alt="P" title="P · Violet"> | [タイタン族の王『クロノス』](Monster-1051-kronos-lord-of-the-titans)<br>Kronos, Lord of the Titans | 87 | 3 | 125 | 110d100 | 150 | 84000 |
+| 1050 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-80.svg" width="32" height="46" alt="P" title="P · Gray"> | [タイタンの『アトラス』](Monster-1050-atlas-the-titan)<br>Atlas, the Titan | 76 | 3 | 125 | 100d100 | 160 | 37000 |
+| 679 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-69.svg" width="32" height="46" alt="E" title="E · Brown"> | [大地の主『クェイカー』](Monster-679-quaker-master-of-earth)<br>Quaker, Master of Earth | 43 | 4 | 110 | 18d100 | 97 | 6000 |
+| 456 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-65.svg" width="32" height="46" alt="A" title="A · Light Blue"> | [大天使](Monster-456-archangel)<br>Archangel | 29 | 4 | 110 | 40d10 | 68 | 400 |
+| 376 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> | [大盗賊](Monster-376-master-rogue)<br>Master rogue | 23 | 2 | 120 | 15d9 | 30 | 110 |
+| 516 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> | [大泥棒](Monster-516-master-thief)<br>Master thief | 34 | 2 | 130 | 18d10 | 30 | 350 |
+| 404 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-119.svg" width="32" height="46" alt="w" title="w · Brown"> | [大長虫](Monster-404-wereworm)<br>Wereworm | 25 | 3 | 110 | 100d11 | 70 | 300 |
+| 90 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-74.svg" width="32" height="46" alt="J" title="J · Gray"> | [大灰色ヘビ](Monster-90-large-grey-snake)<br>Large grey snake | 4 | 1 | 100 | 6d8 | 41 | 14 |
+| 668 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-82.svg" width="32" height="46" alt="R" title="R · Dark Gray"> | [大バシリスク](Monster-668-large-basilisk)<br>Large basilisk | 42 | 2 | 120 | 50d30 | 90 | 7000 |
+| 579 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-69.svg" width="32" height="46" alt="E" title="E · Light Green"> | [タイム・エレメンタル](Monster-579-time-elemental)<br>Time elemental | 37 | 2 | 120 | 35d10 | 70 | 1000 |
+| 725 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-90.svg" width="32" height="46" alt="Z" title="Z · Light Green"> | [タイム・ハウンド](Monster-725-time-hound)<br>Time hound | 51 | 4 | 125 | 60d10 | 100 | 5000 |
+| 599 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-118.svg" width="32" height="46" alt="v" title="v · Light Green"> | [タイム・ボルテックス](Monster-599-time-vortex)<br>Time vortex | 38 | 4 | 130 | 32d10 | 40 | 900 |
+| 1375 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-103.svg" width="32" height="46" alt="g" title="g · White"> | [ダイヤモンド・ゴーレム](Monster-1375-diamond-golem)<br>Diamond golem | 28 | 4 | 110 | 80d14 | 100 | 600 |
+| 1343 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-85.svg" width="32" height="46" alt="U" title="U · Blue"> | [第四の乗り手『デス』](Monster-1343-death-the-fourth-rider)<br>Death, the fourth rider | 80 | 16 | 130 | 100d80 | 75 | 60000 |
+| 993 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-80.svg" width="32" height="46" alt="P" title="P · Orange"> | [ダオ](Monster-993-dao)<br>Dao | 40 | 6 | 120 | 70d10 | 70 | 900 |
+| 1315 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-66.svg" width="32" height="46" alt="B" title="B · Brown"> | [タカ](Monster-1315-hawk)<br>Hawk | 5 | 2 | 110 | 4d6 | 10 | 18 |
+| 532 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-112.svg" width="32" height="46" alt="p" title="p · Yellow"> | [ダガシ](Monster-532-dagashi)<br>Dagashi | 35 | 4 | 120 | 13d25 | 70 | 500 |
+| 616 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-100.svg" width="32" height="46" alt="d" title="d · Violet"> | [多首の『カブラックス』](Monster-616-kavlax-the-many-headed)<br>Kavlax, the Many-Headed | 40 | 3 | 120 | 13d100 | 85 | 4000 |
+| 1073 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-112.svg" width="32" height="46" alt="p" title="p · Orange"> | [孟獲の弟『孟優』](Monster-1073-meng-you-the-brother-of-meng-huo)<br>Meng You, the Brother of Meng Huo | 12 | 2 | 110 | 25d10 | 25 | 100 |
+| 1287 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-black-72.svg" width="32" height="46" alt="H" title="H · Black"> | [たこぶえ](Monster-1287-takobue)<br>Takobue | 30 | 10 | 110 | 10d20 | 30 | 300 |
+| 1056 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-112.svg" width="32" height="46" alt="p" title="p · Yellow"> | [達人超能力者](Monster-1056-master-mindcrafter)<br>Master mindcrafter | 40 | 2 | 120 | 80d10 | 60 | 2000 |
+| 443 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-108.svg" width="32" height="46" alt="l" title="l · Orange"> | [タツノオトシゴ](Monster-443-seahorse)<br>Seahorse | 36 | 2 | 120 | 111d11 | 60 | 860 |
+| 652 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-65.svg" width="32" height="46" alt="A" title="A · Dark Gray"> | [堕天使](Monster-652-fallen-angel)<br>Fallen angel | 41 | 5 | 130 | 100d35 | 140 | 8000 |
+| 1067 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-113.svg" width="32" height="46" alt="q" title="q · Light Brown"> | [たぬき](Monster-1067-tanuki)<br>Tanuki | 24 | 10 | 120 | 30d20 | 5 | 200 |
+| 838 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-82.svg" width="32" height="46" alt="R" title="R · Violet"> | [『タラスク』](Monster-838-the-tarrasque)<br>The Tarrasque | 84 | 2 | 130 | 85d100 | 185 | 70000 |
+| 1255 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-99.svg" width="32" height="46" alt="c" title="c · Violet"> | [単龍虫](Monster-1255-dragon-insect)<br>Dragon insect | 61 | 255 | 120 | 25d20 | 150 | 2500 |
+| 1151 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-106.svg" width="32" height="46" alt="j" title="j · Light Blue"> | [小さな泡](Monster-1151-small-aqua-illusion)<br>Small aqua illusion | 15 | 2 | 110 | 12d12 | 30 | 50 |
+| 1168 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-104.svg" width="32" height="46" alt="h" title="h · Yellow"> | [チーターマン『アポロ』](Monster-1168-apollo-the-eldest-cheetahmen)<br>Apollo, the eldest cheetahmen | 15 | 1 | 120 | 16d18 | 40 | 320 |
+| 1166 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-104.svg" width="32" height="46" alt="h" title="h · Yellow"> | [チーターマン『アリエス』 ](Monster-1166-aries-the-youngest-cheetahmen)<br>Aries, the youngest cheetahmen | 11 | 1 | 110 | 15d15 | 30 | 200 |
+| 1167 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-104.svg" width="32" height="46" alt="h" title="h · Yellow"> | [チーターマン『ヘラクレス』](Monster-1167-hercules-the-second-eldest-cheetahmen)<br>Hercules, the second eldest cheetahmen | 12 | 1 | 110 | 15d16 | 35 | 250 |
+| 997 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-66.svg" width="32" height="46" alt="B" title="B · Yellow"> | [チォコヴォ](Monster-997-chiokovo)<br>Chiokovo | 8 | 3 | 110 | 8d8 | 35 | 20 |
+| 409 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-122.svg" width="32" height="46" alt="z" title="z · Brown"> | [力の亡者『カリス』](Monster-409-kharis-the-powerslave)<br>Kharis the Powerslave | 26 | 4 | 110 | 85d11 | 40 | 500 |
+| 595 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-117.svg" width="32" height="46" alt="u" title="u · Green"> | [父なる『ダゴン』](Monster-595-father-dagon)<br>Father Dagon | 38 | 3 | 120 | 19d99 | 80 | 3250 |
+| 859 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-113.svg" width="32" height="46" alt="q" title="q · White"> | [『秩序のユニコーン』](Monster-859-the-unicorn-of-order)<br>The Unicorn of Order | 99 | 1 | 160 | 200d100 | 170 | 130000 |
+| 747 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-119.svg" width="32" height="46" alt="w" title="w · Gray"> | [地底を掘り進むもの『シュド=メル』](Monster-747-shudde-m-ell-the-burrowers-beneath)<br>Shudde M'ell, The Burrowers Beneath | 54 | 2 | 125 | 100d40 | 90 | 23000 |
+| 542 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-90.svg" width="32" height="46" alt="Z" title="Z · Light Gray"> | [遅鈍ハウンド](Monster-542-inertia-hound)<br>Inertia hound | 35 | 2 | 110 | 35d10 | 30 | 500 |
+| 525 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-69.svg" width="32" height="46" alt="E" title="E · Brown"> | [地のエレメンタル](Monster-525-earth-elemental)<br>Earth elemental | 34 | 2 | 100 | 30d10 | 60 | 375 |
+| 305 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-69.svg" width="32" height="46" alt="E" title="E · Light Brown"> | [地のスピリット](Monster-305-earth-spirit)<br>Earth spirit | 17 | 2 | 120 | 13d8 | 40 | 64 |
+| 1081 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-112.svg" width="32" height="46" alt="p" title="p · Yellow"> | [チャージマン『研』](Monster-1081-ken-the-charge-man)<br>Ken, the Charge Man | 9 | 10 | 120 | 14d14 | 30 | 150 |
+| 916 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-112.svg" width="32" height="46" alt="p" title="p · Orange"> | [中級修験者](Monster-916-medium-mystic)<br>Medium mystic | 38 | 3 | 120 | 35d15 | 50 | 900 |
+| 912 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-42.svg" width="32" height="46" alt="*" title="* · Light Blue"> | [宙に浮かぶ宝珠](Monster-912-floating-orb)<br>Floating orb | 15 | 2 | 120 | 10d7 | 25 | 50 |
+| 699 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-112.svg" width="32" height="46" alt="p" title="p · White"> | [超エリート・パラディン](Monster-699-ultra-elite-paladin)<br>Ultra-elite paladin | 45 | 2 | 120 | 77d10 | 144 | 1200 |
+| 881 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-112.svg" width="32" height="46" alt="p" title="p · Light Green"> | [超人『ロック』](Monster-881-locke-the-superman)<br>Locke, the Superman | 65 | 3 | 130 | 60d100 | 170 | 32000 |
+| 930 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-112.svg" width="32" height="46" alt="p" title="p · Light Green"> | [超人ロックのクローン](Monster-930-clone-of-locke-the-superman)<br>Clone of Locke the Superman | 65 | 30 | 130 | 30d100 | 130 | 18000 |
+| 199 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> | [徴税官](Monster-199-tax-collector)<br>Tax collector | 10 | 3 | 110 | 9d8 | 32 | 35 |
+| 650 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-108.svg" width="32" height="46" alt="l" title="l · Gray"> | [超大なる『ギガント』](Monster-650-giganto-the-gargantuan)<br>Giganto the Gargantuan | 38 | 6 | 110 | 80d25 | 75 | 7750 |
+| 918 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-108.svg" width="32" height="46" alt="l" title="l · Violet"> | [チョウチンアンコウ](Monster-918-devilfish)<br>Devilfish | 12 | 4 | 105 | 11d5 | 16 | 60 |
+| 1055 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-112.svg" width="32" height="46" alt="p" title="p · Yellow"> | [超能力者](Monster-1055-mindcrafter)<br>Mindcrafter | 22 | 2 | 110 | 12d11 | 30 | 50 |
+| 718 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-35.svg" width="32" height="46" alt="#" title="# · Light Gray"> | [長老岩](Monster-718-greater-wall-monster)<br>Greater wall monster | 50 | 4 | 120 | 15d40 | 80 | 500 |
+| 1292 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-109.svg" width="32" height="46" alt="m" title="m · Green"> | [『チョコラータ』](Monster-1292-cioccolata)<br>Cioccolata | 53 | 2 | 130 | 100d30 | 100 | 20000 |
+| 684 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-122.svg" width="32" height="46" alt="z" title="z · Dark Gray"> | [塵の中を歩くもの『クァチル・ウタウス』](Monster-684-quachil-uttaus-treader-of-the-dust)<br>Quachil Uttaus, Treader of the Dust | 52 | 3 | 120 | 50d66 | 80 | 20000 |
+| 1087 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-70.svg" width="32" height="46" alt="F" title="F · Light Brown"> | [チロン・ローカスト](Monster-1087-locust-of-chiron)<br>Locust of Chiron | 68 | 3 | 130 | 150d10 | 80 | 5000 |
+| 1307 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-114.svg" width="32" height="46" alt="r" title="r · Violet"> | [チンピラウサギ](Monster-1307-thug-rabbit)<br>Thug rabbit | 3 | 2 | 110 | 3d6 | 10 | 12 |
+| 662 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-85.svg" width="32" height="46" alt="U" title="U · Dark Gray"> | [ツァトゥグァの落とし子](Monster-662-formless-spawn-of-tsathoggua)<br>Formless spawn of Tsathoggua | 41 | 2 | 110 | 22d20 | 50 | 1850 |
+| 499 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-87.svg" width="32" height="46" alt="W" title="W · Light Gray"> | [塚ワイト](Monster-499-barrow-wight)<br>Barrow wight | 33 | 3 | 110 | 15d10 | 40 | 375 |
+| 223 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-113.svg" width="32" height="46" alt="q" title="q · Light Gray"> | [月の怪物](Monster-223-moon-beast)<br>Moon beast | 12 | 1 | 120 | 9d10 | 30 | 57 |
+| 926 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-74.svg" width="32" height="46" alt="J" title="J · Brown"> | [ツチノコ](Monster-926-tsuchinoko)<br>Tsuchinoko | 30 | 100 | 110 | 10d10 | 10 | 1000 |
+| 1313 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-66.svg" width="32" height="46" alt="B" title="B · Light Blue"> | [つばめ](Monster-1313-swallow)<br>Swallow | 4 | 2 | 110 | 3d6 | 10 | 15 |
+| 939 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-87.svg" width="32" height="46" alt="W" title="W · Dark Gray"> | [ディアの『ホアルムラス』](Monster-939-hoarmurath-of-dir)<br>Hoarmurath of Dir | 52 | 3 | 120 | 25d100 | 100 | 20000 |
+| 1291 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [『ディアボロ』](Monster-1291-diavolo)<br>Diavolo | 66 | 255 | 130 | 50d100 | 100 | 55555 |
+| 1362 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-112.svg" width="32" height="46" alt="p" title="p · White"> | [ティーパーティーの魔女『聖園ミカ』](Monster-1362-mika-misono-the-witch-of-tea-party)<br>Mika Misono, the witch of Tea Party | 60 | 2 | 120 | 888d7 | 160 | 25000 |
+| 425 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-44.svg" width="32" height="46" alt="," title=", · Light Red"> | [<ティーンチ>の火炎悪魔](Monster-425-flamer-of-tzeentch)<br>Flamer of Tzeentch | 27 | 2 | 110 | 60d15 | 70 | 500 |
+| 878 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-86.svg" width="32" height="46" alt="V" title="V · Yellow"> | [『ディオ・ブランドー』](Monster-878-dio-brando)<br>Dio Brando | 66 | 4 | 130 | 50d100 | 166 | 33333 |
+| 892 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-80.svg" width="32" height="46" alt="P" title="P · Blue"> | [ディジニ](Monster-892-djinni)<br>Djinni | 40 | 3 | 130 | 70d10 | 90 | 900 |
+| 412 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-102.svg" width="32" height="46" alt="f" title="f · Blue"> | [ディスプレイサー・ビースト](Monster-412-displacer-beast)<br>Displacer beast | 26 | 2 | 110 | 25d10 | 100 | 100 |
+| 890 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-68.svg" width="32" height="46" alt="D" title="D · Green"> | [デイドラ・グリーン・ドラゴン](Monster-890-daedra-green-dragon)<br>Daedra Green Dragon | 47 | 1 | 120 | 39d50 | 110 | 9000 |
+| 1066 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-68.svg" width="32" height="46" alt="D" title="D · Dark Gray"> | [デイドラ・ブラック・ドラゴン](Monster-1066-daedra-black-dragon)<br>Daedra Black Dragon | 47 | 1 | 120 | 39d50 | 110 | 9000 |
+| 728 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-68.svg" width="32" height="46" alt="D" title="D · Blue"> | [デイドラ・ブルー・ドラゴン](Monster-728-daedra-blue-dragon)<br>Daedra Blue Dragon | 47 | 1 | 120 | 39d50 | 110 | 9000 |
+| 741 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-68.svg" width="32" height="46" alt="D" title="D · Light Gray"> | [デイドラ・ホワイト・ドラゴン](Monster-741-daedra-white-dragon)<br>Daedra White Dragon | 47 | 1 | 120 | 39d50 | 110 | 9000 |
+| 756 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-68.svg" width="32" height="46" alt="D" title="D · Red"> | [デイドラ・レッド・ドラゴン](Monster-756-daedra-red-dragon)<br>Daedra Red Dragon | 48 | 1 | 120 | 45d50 | 120 | 10000 |
+| 1033 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-75.svg" width="32" height="46" alt="K" title="K · Dark Gray"> | [『ディファイラー』](Monster-1033-the-defiler)<br>The Defiler | 58 | 3 | 120 | 75d100 | 120 | 30000 |
+| 389 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-82.svg" width="32" height="46" alt="R" title="R · Green"> | [ティラノサウルス](Monster-389-tyrannosaurus)<br>Tyrannosaurus | 24 | 2 | 120 | 200d3 | 70 | 350 |
+| 739 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-90.svg" width="32" height="46" alt="Z" title="Z · Gray"> | [ティンダロスの猟犬](Monster-739-hound-of-tindalos)<br>Hound of Tindalos | 54 | 3 | 120 | 60d15 | 100 | 8000 |
+| 999 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-66.svg" width="32" height="46" alt="B" title="B · Yellow"> | [デヴチォコヴォ](Monster-999-devu-chiokovo)<br>Devu Chiokovo | 43 | 9 | 105 | 35d100 | 180 | 2500 |
+| 727 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-81.svg" width="32" height="46" alt="Q" title="Q · Light Red"> | [デーモン・クイルスルグ](Monster-727-demonic-quylthulg)<br>Demonic quylthulg | 51 | 1 | 120 | 48d10 | 1 | 3000 |
+| 159 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-113.svg" width="32" height="46" alt="q" title="q · Red"> | [『手負いの熊』](Monster-159-the-wounded-bear)<br>The Wounded Bear | 9 | 1 | 110 | 10d10 | 35 | 25 |
+| 1369 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-119.svg" width="32" height="46" alt="w" title="w · Dark Gray"> | [デカアゴムシ](Monster-1369-jaw-worm)<br>jaw worm | 18 | 2 | 110 | 25d14 | 40 | 150 |
+| 649 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-117.svg" width="32" height="46" alt="u" title="u · White"> | [デス・クアシト](Monster-649-death-quasit)<br>Death quasit | 40 | 3 | 130 | 44d10 | 80 | 1000 |
+| 643 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-68.svg" width="32" height="46" alt="D" title="D · Brown"> | [デス・ドレイク](Monster-643-death-drake)<br>Death drake | 41 | 2 | 120 | 12d100 | 90 | 3500 |
+| 711 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-109.svg" width="32" height="46" alt="m" title="m · Dark Gray"> | [デス・モルド](Monster-711-death-mold)<br>Death mold | 47 | 1 | 140 | 100d20 | 60 | 1000 |
+| 107 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-124.svg" width="32" height="46" alt="&#124;" title="&#124; · Light Gray"> | [デスソード](Monster-107-death-sword)<br>Death sword | 8 | 5 | 130 | 6d6 | 40 | 30 |
+| 367 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-103.svg" width="32" height="46" alt="g" title="g · Light Gray"> | [鉄ゴーレム](Monster-367-iron-golem)<br>Iron golem | 22 | 2 | 110 | 80d12 | 80 | 160 |
+| 748 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-115.svg" width="32" height="46" alt="s" title="s · Yellow"> | [手のドルジ](Monster-748-hand-druj)<br>Hand druj | 55 | 4 | 130 | 60d10 | 110 | 6000 |
+| 1015 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-123.svg" width="32" height="46" alt="{" title="{ · Light Gray"> | [テポドン](Monster-1015-taepodong)<br>TaepoDong | 50 | 10 | 120 | 7d14 | 80 | 200 |
+| 742 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-76.svg" width="32" height="46" alt="L" title="L · Light Brown"> | [デミリッチ](Monster-742-demilich)<br>Demilich | 61 | 2 | 120 | 30d100 | 100 | 14500 |
+| 920 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-85.svg" width="32" height="46" alt="U" title="U · Brown"> | [『デモゴルゴン』](Monster-920-the-demogorgon)<br>The Demogorgon | 75 | 2 | 125 | 65d100 | 140 | 37000 |
+| 982 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [デュラハン](Monster-982-durahan)<br>Durahan | 45 | 3 | 120 | 12d100 | 85 | 3900 |
+| 1023 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-123.svg" width="32" height="46" alt="{" title="{ · Red"> | [手榴弾](Monster-1023-hand-grenade)<br>Hand grenade | 38 | 255 | 130 | 5d1 | 0 | 0 |
+| 1265 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-71.svg" width="32" height="46" alt="G" title="G · Light Gray"> | [テレサ](Monster-1265-boo)<br>Boo | 34 | 3 | 115 | 30d19 | 50 | 500 |
+| 1266 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-71.svg" width="32" height="46" alt="G" title="G · White"> | [テレサの親玉『キングテレサ』](Monster-1266-king-boo)<br>King Boo | 44 | 4 | 125 | 60d30 | 50 | 13000 |
+| 1276 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-46.svg" width="32" height="46" alt="." title=". · Violet"> | [点『P』](Monster-1276-point-p)<br>Point P | 39 | 5 | 140 | 10d100 | 50 | 3800 |
+| 346 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-74.svg" width="32" height="46" alt="J" title="J · Light Blue"> | [電気ウナギ](Monster-346-electric-eel)<br>Electric eel | 20 | 2 | 110 | 15d15 | 40 | 145 |
+| 300 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-42.svg" width="32" height="46" alt="*" title="* · Light Blue"> | [電気の球体](Monster-300-ball-lightning)<br>Ball lightning | 17 | 1 | 120 | 6d6 | 30 | 50 |
+| 194 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-117.svg" width="32" height="46" alt="u" title="u · Blue"> | [テング](Monster-194-tengu)<br>Tengu | 10 | 1 | 120 | 16d9 | 32 | 40 |
+| 417 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-65.svg" width="32" height="46" alt="A" title="A · Blue"> | [天使](Monster-417-angel)<br>Angel | 26 | 4 | 110 | 30d10 | 60 | 220 |
+| 1260 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-81.svg" width="32" height="46" alt="Q" title="Q · White"> | [天使・クイルスルグ](Monster-1260-angel-quylthulg)<br>Angel quylthulg | 51 | 2 | 120 | 48d10 | 1 | 3000 |
+| 676 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-68.svg" width="32" height="46" alt="D" title="D · Orange"> | [天上界ドラゴン](Monster-676-ethereal-dragon)<br>Ethereal dragon | 41 | 2 | 120 | 12d100 | 100 | 3500 |
+| 504 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-100.svg" width="32" height="46" alt="d" title="d · Orange"> | [天上界ドレイク](Monster-504-ethereal-drake)<br>Ethereal drake | 33 | 2 | 110 | 45d10 | 80 | 700 |
+| 22 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-44.svg" width="32" height="46" alt="," title=", · Gray"> | [点滅する点](Monster-22-blinking-dot)<br>Blinking dot | 1 | 1 | 110 | 1d2 | 1 | 3 |
+| 738 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-87.svg" width="32" height="46" alt="W" title="W · Dark Gray"> | [東夷『カムル』](Monster-738-khamul-the-easterling)<br>Khamul the Easterling | 53 | 3 | 120 | 35d100 | 100 | 22000 |
+| 169 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-112.svg" width="32" height="46" alt="p" title="p · Orange"> | [東夷『ブロッダ』](Monster-169-brodda-the-easterling)<br>Brodda, the Easterling | 9 | 2 | 110 | 21d10 | 25 | 100 |
+| 527 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-100.svg" width="32" height="46" alt="d" title="d · Violet"> | [ドゥーム・ドレイク](Monster-527-doom-drake)<br>Doom drake | 34 | 3 | 110 | 40d11 | 100 | 750 |
+| 484 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-98.svg" width="32" height="46" alt="b" title="b · Blue"> | [ドゥームバット](Monster-484-doombat)<br>Doombat | 32 | 2 | 120 | 24d24 | 75 | 250 |
+| 750 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-115.svg" width="32" height="46" alt="s" title="s · Orange"> | [頭蓋のドルジ](Monster-750-skull-druj)<br>Skull druj | 65 | 4 | 130 | 14d100 | 120 | 12500 |
+| 415 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-79.svg" width="32" height="46" alt="O" title="O · Brown"> | [洞窟オーガ](Monster-415-cave-ogre)<br>Cave ogre | 26 | 1 | 110 | 30d9 | 33 | 100 |
+| 126 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-111.svg" width="32" height="46" alt="o" title="o · Light Brown"> | [洞窟オーク](Monster-126-cave-orc)<br>Cave orc | 7 | 1 | 110 | 11d9 | 32 | 20 |
+| 60 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-83.svg" width="32" height="46" alt="S" title="S · Dark Gray"> | [洞窟蜘蛛](Monster-60-cave-spider)<br>Cave spider | 2 | 1 | 120 | 2d6 | 16 | 9 |
+| 82 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-82.svg" width="32" height="46" alt="R" title="R · Brown"> | [洞窟トカゲ](Monster-82-cave-lizard)<br>Cave lizard | 4 | 1 | 110 | 3d6 | 16 | 9 |
+| 496 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-84.svg" width="32" height="46" alt="T" title="T · Brown"> | [洞窟トロル](Monster-496-cave-troll)<br>Cave troll | 33 | 1 | 110 | 24d12 | 50 | 350 |
+| 173 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-113.svg" width="32" height="46" alt="q" title="q · Brown"> | [闘熊](Monster-173-war-bear)<br>War bear | 9 | 1 | 110 | 10d10 | 35 | 25 |
+| 445 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-112.svg" width="32" height="46" alt="p" title="p · Light Blue"> | [透視術者](Monster-445-clairvoyant)<br>Clairvoyant | 28 | 3 | 120 | 25d10 | 50 | 250 |
+| 1282 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-112.svg" width="32" height="46" alt="p" title="p · Light Gray"> | [盗賊『鼠小僧』](Monster-1282-nezumi-kozou-the-thief)<br>Nezumi-Kozou, the Thief | 8 | 2 | 120 | 14d12 | 30 | 150 |
+| 947 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-112.svg" width="32" height="46" alt="p" title="p · Blue"> | [盗賊『プアー』](Monster-947-poor-the-thief)<br>Poor, the Thief | 25 | 3 | 105 | 80d10 | 50 | 500 |
+| 948 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-112.svg" width="32" height="46" alt="p" title="p · Blue"> | [盗賊『リッチ』](Monster-948-rich-the-thief)<br>Rich, the Thief | 29 | 3 | 130 | 50d10 | 80 | 700 |
+| 1024 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-112.svg" width="32" height="46" alt="p" title="p · Light Blue"> | [盗賊の頭領](Monster-1024-grand-master-thief)<br>Grand master thief | 46 | 2 | 130 | 15d100 | 75 | 1500 |
+| 631 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-84.svg" width="32" height="46" alt="T" title="T · Green"> | [闘トロル](Monster-631-war-troll)<br>War troll | 40 | 3 | 120 | 50d10 | 100 | 800 |
+| 85 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-36.svg" width="32" height="46" alt="$" title="$ · Brown"> | [銅のクリーピングコイン](Monster-85-creeping-copper-coins)<br>Creeping copper coins | 4 | 2 | 100 | 9d8 | 24 | 11 |
+| 79 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-119.svg" width="32" height="46" alt="w" title="w · Light Blue"> | [透明イモムシの大群](Monster-79-clear-worm-mass)<br>Clear worm mass | 3 | 2 | 100 | 4d4 | 1 | 5 |
+| 184 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-44.svg" width="32" height="46" alt="," title=", · White"> | [透明おばけキノコ](Monster-184-clear-mushroom-patch)<br>Clear mushroom patch | 10 | 2 | 115 | 1d1 | 1 | 3 |
+| 26 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-105.svg" width="32" height="46" alt="i" title="i · Light Blue"> | [透明ベトベト](Monster-26-clear-icky-thing)<br>Clear icky thing | 2 | 1 | 110 | 3d5 | 6 | 3 |
+| 521 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-86.svg" width="32" height="46" alt="V" title="V · Green"> | [東洋の吸血鬼](Monster-521-oriental-vampire)<br>Oriental vampire | 34 | 3 | 110 | 30d12 | 60 | 750 |
+| 1161 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-103.svg" width="32" height="46" alt="g" title="g · Light Brown"> | [トーテムモアイ](Monster-1161-totem-moai)<br>Totem Moai | 40 | 2 | 110 | 20d20 | 90 | 750 |
+| 455 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-119.svg" width="32" height="46" alt="w" title="w · Gray"> | [ドール](Monster-455-dhole)<br>Dhole | 29 | 4 | 110 | 65d12 | 64 | 555 |
+| 880 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-112.svg" width="32" height="46" alt="p" title="p · White"> | [時を統べる者『リチャード・ウォン』](Monster-880-richard-wong-master-of-time)<br>Richard Wong, Master of Time | 81 | 3 | 135 | 60d100 | 190 | 90000 |
+| 1154 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-106.svg" width="32" height="46" alt="j" title="j · Light Blue"> | [特大の泡](Monster-1154-extra-large-aqua-illusion)<br>Extra large aqua illusion | 24 | 3 | 110 | 18d18 | 30 | 400 |
+| 1392 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-67.svg" width="32" height="46" alt="C" title="C · Violet"> | [毒チワワ](Monster-1392-poison-chihuahua)<br>Poison Chihuahua | 4 | 3 | 115 | 3d5 | 12 | 24 |
+| 261 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-103.svg" width="32" height="46" alt="g" title="g · Light Brown"> | [土ゴーレム](Monster-261-clay-golem)<br>Clay golem | 15 | 2 | 110 | 14d8 | 30 | 50 |
+| 1145 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-69.svg" width="32" height="46" alt="E" title="E · Light Brown"> | [年経た汚物エレメンタル](Monster-1145-elder-ooze-elemental)<br>Elder ooze elemental | 45 | 3 | 120 | 118d20 | 100 | 3600 |
+| 1141 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-69.svg" width="32" height="46" alt="E" title="E · Light Blue"> | [年経た風のエレメンタル](Monster-1141-elder-air-elemental)<br>Elder air elemental | 43 | 2 | 125 | 95d20 | 60 | 5000 |
+| 1144 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-69.svg" width="32" height="46" alt="E" title="E · White"> | [年経た氷のエレメンタル](Monster-1144-elder-ice-elemental)<br>Elder ice elemental | 43 | 2 | 120 | 125d20 | 70 | 3500 |
+| 1143 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-69.svg" width="32" height="46" alt="E" title="E · Red"> | [年経た火のエレメンタル](Monster-1143-elder-fire-elemental)<br>Elder fire elemental | 44 | 2 | 120 | 135d20 | 70 | 6000 |
+| 1142 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-69.svg" width="32" height="46" alt="E" title="E · Orange"> | [年経たマグマのエレメンタル](Monster-1142-elder-magma-elemental)<br>Elder magma elemental | 45 | 2 | 115 | 100d20 | 70 | 4500 |
+| 700 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-104.svg" width="32" height="46" alt="h" title="h · Dark Gray"> | [突撃狂信レプラコーン](Monster-700-leprechaun-fanatic)<br>Leprechaun fanatic | 46 | 6 | 123 | 6d6 | 13 | 80 |
+| 1131 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-79.svg" width="32" height="46" alt="O" title="O · Brown"> | [土の鬼](Monster-1131-earth-ogre)<br>Earth ogre | 45 | 2 | 115 | 40d20 | 80 | 1100 |
+| 28 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-74.svg" width="32" height="46" alt="J" title="J · Brown"> | [土ヘビ](Monster-28-large-brown-snake)<br>Large brown snake | 1 | 1 | 100 | 4d6 | 35 | 6 |
+| 1123 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-112.svg" width="32" height="46" alt="p" title="p · Orange"> | [巴流『葦名弦一郎』](Monster-1123-way-of-tomoe-genichiro-ashina)<br>Way of Tomoe, Genichiro Ashina | 29 | 2 | 120 | 30d24 | 70 | 1800 |
+| 230 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-102.svg" width="32" height="46" alt="f" title="f · Orange"> | [トラ](Monster-230-tiger)<br>Tiger | 12 | 2 | 120 | 12d10 | 40 | 40 |
+| 1214 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-122.svg" width="32" height="46" alt="z" title="z · Yellow"> | [ドラウグル](Monster-1214-draugr)<br>Draugr | 8 | 1 | 110 | 10d9 | 20 | 25 |
+| 1215 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-122.svg" width="32" height="46" alt="z" title="z · Blue"> | [ドラウグル・ウォーカー](Monster-1215-draugr-walker)<br>Draugr walker | 16 | 1 | 110 | 13d13 | 35 | 70 |
+| 1217 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-122.svg" width="32" height="46" alt="z" title="z · Light Blue"> | [ドラウグル・スカージ](Monster-1217-draugr-scourge)<br>Draugr scourge | 35 | 2 | 115 | 25d25 | 55 | 400 |
+| 1219 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-122.svg" width="32" height="46" alt="z" title="z · Red"> | [ドラウグル・デス・オーバーロード](Monster-1219-draugr-death-overlord)<br>Draugr death overlord | 51 | 4 | 120 | 100d26 | 90 | 13000 |
+| 1218 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-122.svg" width="32" height="46" alt="z" title="z · Dark Gray"> | [ドラウグル・デスロード](Monster-1218-draugr-deathlord)<br>Draugr deathlord | 42 | 3 | 120 | 21d50 | 80 | 3200 |
+| 1216 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-122.svg" width="32" height="46" alt="z" title="z · Light Gray"> | [ドラウグル・ワイト](Monster-1216-draugr-wight)<br>Draugr wight | 29 | 1 | 110 | 21d21 | 45 | 200 |
+| 703 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-68.svg" width="32" height="46" alt="D" title="D · Red"> | [ドラコリスク](Monster-703-dracolisk)<br>Dracolisk | 46 | 2 | 120 | 28d70 | 110 | 16000 |
+| 701 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-68.svg" width="32" height="46" alt="D" title="D · Light Blue"> | [ドラコリッチ](Monster-701-dracolich)<br>Dracolich | 46 | 2 | 120 | 28d70 | 110 | 16000 |
+| 759 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-81.svg" width="32" height="46" alt="Q" title="Q · Light Green"> | [ドラゴン・クイルスルグ](Monster-759-draconic-quylthulg)<br>Draconic quylthulg | 55 | 3 | 120 | 72d10 | 1 | 5500 |
+| 715 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-68.svg" width="32" height="46" alt="D" title="D · Red"> | [ドラゴン族の祖『グラウルング』](Monster-715-glaurung-father-of-the-dragons)<br>Glaurung, Father of the Dragons | 48 | 2 | 120 | 28d100 | 120 | 25000 |
+| 565 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-46.svg" width="32" height="46" alt="." title=". · White"> | [トラッパー](Monster-565-trapper)<br>Trapper | 36 | 3 | 120 | 60d10 | 75 | 580 |
+| 1036 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-112.svg" width="32" height="46" alt="p" title="p · Blue"> | [トラップマスター](Monster-1036-trap-master)<br>Trap master | 28 | 5 | 125 | 30d10 | 70 | 240 |
+| 200 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-102.svg" width="32" height="46" alt="f" title="f · Yellow"> | [『トラのホッブス』](Monster-200-hobbes-the-tiger)<br>Hobbes the Tiger | 10 | 2 | 120 | 10d10 | 30 | 45 |
+| 534 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-71.svg" width="32" height="46" alt="G" title="G · Orange"> | [ドリード](Monster-534-dread)<br>Dread | 35 | 2 | 120 | 25d20 | 30 | 600 |
+| 667 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-71.svg" width="32" height="46" alt="G" title="G · Orange"> | [ドリード](Monster-667-dread)<br>Dread | 42 | 1 | 120 | 25d20 | 30 | 600 |
+| 690 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-71.svg" width="32" height="46" alt="G" title="G · Orange"> | [ドリードマスター](Monster-690-dreadmaster)<br>Dreadmaster | 44 | 2 | 120 | 12d100 | 100 | 8000 |
+| 792 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-71.svg" width="32" height="46" alt="G" title="G · Light Red"> | [ドリードロード『ツエラクス』](Monster-792-tselakus-the-dreadlord)<br>Tselakus, the Dreadlord | 68 | 2 | 130 | 65d100 | 150 | 35000 |
+| 1186 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-80.svg" width="32" height="46" alt="P" title="P · Brown"> | [トリクロプス](Monster-1186-triclops)<br>Triclops | 42 | 3 | 120 | 72d12 | 100 | 2000 |
+| 234 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-83.svg" width="32" height="46" alt="S" title="S · Blue"> | [ドリダー](Monster-234-drider)<br>Drider | 13 | 2 | 110 | 10d13 | 30 | 55 |
+| 935 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-104.svg" width="32" height="46" alt="h" title="h · Violet"> | [『ドルアーガ』](Monster-935-druaga)<br>Druaga | 59 | 2 | 120 | 45d100 | 120 | 28000 |
+| 241 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-112.svg" width="32" height="46" alt="p" title="p · Green"> | [ドルイド僧](Monster-241-druid)<br>Druid | 13 | 2 | 110 | 12d12 | 10 | 50 |
+| 691 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-103.svg" width="32" height="46" alt="g" title="g · Green"> | [ドローレム](Monster-691-drolem)<br>Drolem | 44 | 8 | 120 | 30d100 | 130 | 12000 |
+| 403 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-84.svg" width="32" height="46" alt="T" title="T · Blue"> | [トロル・プリースト](Monster-403-troll-priest)<br>Troll priest | 25 | 1 | 110 | 30d10 | 50 | 100 |
+| 729 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-84.svg" width="32" height="46" alt="T" title="T · Orange"> | [トロルの『ウリク』](Monster-729-ulik-the-troll)<br>Ulik the Troll | 51 | 4 | 130 | 35d100 | 120 | 18000 |
+| 894 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-84.svg" width="32" height="46" alt="T" title="T · Light Red"> | [トロルの王](Monster-894-troll-king)<br>Troll king | 40 | 1 | 120 | 10d100 | 90 | 2000 |
+| 996 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-104.svg" width="32" height="46" alt="h" title="h · Yellow"> | [ドワーフ『ナル』](Monster-996-nar-the-dwarf)<br>Nar, the Dwarf | 17 | 2 | 110 | 45d10 | 70 | 250 |
 
 <a name="name-na"></a>
 
 ## な行（57）
 
-| 記号 / Sym | 名前 / Name | よみ / Reading | 英名 / Name (EN) | Lv |
-| --- | --- | --- | --- | --- |
-| `u` | [ナーグリング](Monster-139-nurgling) | なーぐりんぐ | [Nurgling](Monster-139-nurgling) | 8 |
-| `z` | [<ナーグル>の疫病人間](Monster-268-plaguebearer-of-nurgle) | <なーぐる>のやくびょうにんげん | [Plaguebearer of Nurgle](Monster-268-plaguebearer-of-nurgle) | 15 |
-| `q` | [<ナーグル>の妖獣](Monster-422-beast-of-nurgle) | <なーぐる>のようじゅう | [Beast of Nurgle](Monster-422-beast-of-nurgle) | 27 |
-| `#` | [ナイアルラトホテップの化身『アフトゥ』](Monster-761-ahtu-avatar-of-nyarlathotep) | ないあるらとほてっぷのけしん『あふとぅ』 | [Ahtu, Avatar of Nyarlathotep](Monster-761-ahtu-avatar-of-nyarlathotep) | 56 |
-| `p` | [ナイト・アーチャー](Monster-219-knight-archer) | ないと・あーちゃー | [Knight archer](Monster-219-knight-archer) | 12 |
-| `W` | [ナイトウィング](Monster-722-nightwing) | ないとうぃんぐ | [Nightwing](Monster-722-nightwing) | 50 |
-| `W` | [ナイトウォーカー](Monster-768-nightwalker) | ないとうぉーかー | [Nightwalker](Monster-768-nightwalker) | 59 |
-| `W` | [ナイトクローラー](Monster-744-nightcrawler) | ないとくろーらー | [Nightcrawler](Monster-744-nightcrawler) | 54 |
-| `E` | [ナイトストーカー](Monster-514-night-stalker) | ないとすとーかー | [Night stalker](Monster-514-night-stalker) | 34 |
-| `h` | [ナイトブレード](Monster-564-nightblade) | ないとぶれーど | [Nightblade](Monster-564-nightblade) | 36 |
-| `q` | [ナイトメア](Monster-622-night-mare) | ないとめあ | [Night mare](Monster-622-night-mare) | 39 |
-| `D` | [長虫『スカサ』](Monster-692-scatha-the-worm) | ながむし『すかさ』 | [Scatha the Worm](Monster-692-scatha-the-worm) | 44 |
-| `t` | [泣きじゃくる白痴](Monster-9-blubbering-idiot) | なきじゃくるはくち | [Blubbering idiot](Monster-9-blubbering-idiot) | 0 |
-| `W` | [ナズグル](Monster-696-nazgul) | なずぐる | [Nazgul](Monster-696-nazgul) | 63 |
-| `M` | [七首ヒドラ](Monster-614-7-headed-hydra) | ななしゅひどら | [7-headed hydra](Monster-614-7-headed-hydra) | 39 |
-| `r` | [ナマチャウ](Monster-1318-beerchau) | なまちゃう | [Beerchau](Monster-1318-beerchau) | 29 |
-| `p` | [南蛮王『孟獲』](Monster-1030-meng-huo-the-king-of-the-southerners) | なんばんおう『たけしえ』 | [Meng Huo, the King of the Southerners](Monster-1030-meng-huo-the-king-of-the-southerners) | 18 |
-| `p` | [南蛮人『帯来洞主』](Monster-1075-dailai-dongzhu-the-captain-of-the-southerners) | なんばんじん『おびらいほらぬし』 | [Dailai Dongzhu, the Captain of the Southerners](Monster-1075-dailai-dongzhu-the-captain-of-the-southerners) | 10 |
-| `p` | [南蛮の酋長『木鹿大王』](Monster-1077-king-mulu-the-chief-of-the-southerners) | なんばんのしゅうちょう『きしかだいおう』 | [King Mulu, the Chief of the Southerners](Monster-1077-king-mulu-the-chief-of-the-southerners) | 16 |
-| `h` | [ニーベルング](Monster-111-nibelung) | にーべるんぐ | [Nibelung](Monster-111-nibelung) | 6 |
-| `h` | [ニーベルング族の『ミーメ』](Monster-382-mime-the-nibelung) | にーべるんぐぞくの『みーめ』 | [Mime, the Nibelung](Monster-382-mime-the-nibelung) | 24 |
-| `h` | [ニーベルング族の王『アルベリヒ』](Monster-419-alberich-the-nibelung-king) | にーべるんぐぞくのおう『あるべりひ』 | [Alberich the Nibelung King](Monster-419-alberich-the-nibelung-king) | 27 |
-| `U` | [ニカデーモン](Monster-719-nycadaemon) | にかでーもん | [Nycadaemon](Monster-719-nycadaemon) | 50 |
-| `Q` | [肉塊の帝王『クルズククルズップ』](Monster-822-qlzqqlzuup-the-lord-of-flesh) | にくかたまりのていおう『くるずくくるずっぷ』 | [Qlzqqlzuup, the Lord of Flesh](Monster-822-qlzqqlzuup-the-lord-of-flesh) | 92 |
-| `g` | [肉ゴーレム](Monster-256-flesh-golem) | にくごーれむ | [Flesh golem](Monster-256-flesh-golem) | 14 |
-| `h` | [ニクシー](Monster-248-nixie) | にくしー | [Nixie](Monster-248-nixie) | 14 |
-| `&` | [虹色の宝箱](Monster-1366-legendary-loot-box-mimic) | にじしょくのたからばこ | [Legendary loot box mimic](Monster-1366-legendary-loot-box-mimic) | 66 |
-| `I` | [虹色の蝶人](Monster-578-chaos-butterfly) | にじしょくのちょうじん | [Chaos butterfly](Monster-578-chaos-butterfly) | 37 |
-| `j` | [二周目の大きな泡](Monster-1157-large-aqua-illusion-in-2nd-lap) | にしゅうめのおおきなあわ | [Large aqua illusion in 2nd lap](Monster-1157-large-aqua-illusion-in-2nd-lap) | 36 |
-| `j` | [二周目の小さな泡](Monster-1155-small-aqua-illusion-in-2nd-lap) | にしゅうめのちいさなあわ | [Small aqua illusion in 2nd lap](Monster-1155-small-aqua-illusion-in-2nd-lap) | 30 |
-| `j` | [二周目の特大の泡](Monster-1158-extra-large-aqua-illusion-in-2nd-lap) | にしゅうめのとくだいのあわ | [Extra large aqua illusion in 2nd lap](Monster-1158-extra-large-aqua-illusion-in-2nd-lap) | 39 |
-| `j` | [二周目のやや大きな泡](Monster-1156-medium-aqua-illusion-in-2nd-lap) | にしゅうめのややおおきなあわ | [Medium aqua illusion in 2nd lap](Monster-1156-medium-aqua-illusion-in-2nd-lap) | 33 |
-| `d` | [ニセドラゴン](Monster-193-pseudo-dragon) | にせどらごん | [Pseudo dragon](Monster-193-pseudo-dragon) | 10 |
-| `Y` | [日光猿](Monster-925-monkey-of-nikko) | にっこうさる | [Monkey of Nikko](Monster-925-monkey-of-nikko) | 18 |
-| `p` | [人間トランプ『ジャート』](Monster-517-jurt-the-living-trump) | にんげんとらんぷ『じゃーと』 | [Jurt the Living Trump](Monster-517-jurt-the-living-trump) | 34 |
-| `p` | [ニンジャ](Monster-485-ninja) | にんじゃ | [Ninja](Monster-485-ninja) | 32 |
-| `P` | [忍耐強きもの『イブ=ツトゥル』](Monster-706-yibb-tstll-the-patient-one) | にんたいつよきもの『いぶ=つとぅる』 | [Yibb-Tstll the Patient One](Monster-706-yibb-tstll-the-patient-one) | 46 |
-| `H` | [鵺](Monster-984-nue) | ぬえ | [Nue](Monster-984-nue) | 20 |
-| `B` | [抜け雀](Monster-1297-passing-sparrow) | ぬけすずめ | [Passing sparrow](Monster-1297-passing-sparrow) | 3 |
-| `Q` | [ネクサス・クイルスルグ](Monster-480-nexus-quylthulg) | ねくさす・くいるするぐ | [Nexus quylthulg](Monster-480-nexus-quylthulg) | 32 |
-| `Z` | [ネクサス・ハウンド](Monster-429-nexus-hound) | ねくさす・はうんど | [Nexus hound](Monster-429-nexus-hound) | 27 |
-| `v` | [ネクサス・ボルテックス](Monster-587-nexus-vortex) | ねくさす・ぼるてっくす | [Nexus vortex](Monster-587-nexus-vortex) | 37 |
-| `f` | [猫の女神『バスト』](Monster-777-bast-goddess-of-cats) | ねこのめがみ『ばすと』 | [Bast, Goddess of Cats](Monster-777-bast-goddess-of-cats) | 62 |
-| `f` | [猫又](Monster-986-nekomata) | ねこまた | [Nekomata](Monster-986-nekomata) | 17 |
-| `r` | [ネズミ怪物](Monster-115-rat-thing) | ねずみかいぶつ | [Rat-thing](Monster-115-rat-thing) | 6 |
-| `l` | [ネプト竜](Monster-1304-nepto-dragon) | ねぷとりゅう | [Nepto dragon](Monster-1304-nepto-dragon) | 79 |
-| `P` | [眠りの主『ヒュプノス』](Monster-787-hypnos-lord-of-sleep) | ねむりのあるじ『ひゅぷのす』 | [Hypnos, Lord of Sleep](Monster-787-hypnos-lord-of-sleep) | 67 |
-| `r` | [野うさぎ](Monster-5-wild-rabbit) | のうさぎ | [Wild rabbit](Monster-5-wild-rabbit) | 0 |
-| `h` | [農夫『マゴット』](Monster-8-farmer-maggot) | のうふ『まごっと』 | [Farmer Maggot](Monster-8-farmer-maggot) | 0 |
-| `C` | [農夫マゴットの飼犬『おおかみ』](Monster-54-wolf-farmer-maggot-s-dog) | のうふまごっとの飼けん『おおかみ』 | [Wolf, Farmer Maggot's dog](Monster-54-wolf-farmer-maggot-s-dog) | 2 |
-| `C` | [農夫マゴットの飼犬『きば』](Monster-55-fang-farmer-maggot-s-dog) | のうふまごっとの飼けん『きば』 | [Fang, Farmer Maggot's dog](Monster-55-fang-farmer-maggot-s-dog) | 2 |
-| `C` | [農夫マゴットの飼犬『くいつき』](Monster-53-grip-farmer-maggot-s-dog) | のうふまごっとの飼けん『くいつき』 | [Grip, Farmer Maggot's dog](Monster-53-grip-farmer-maggot-s-dog) | 2 |
-| `H` | [『ノーサ』](Monster-796-the-norsa) | 『のーさ』 | [The Norsa](Monster-796-the-norsa) | 70 |
-| `W` | [ノーブル・ワイト](Monster-604-noble-wight) | のーぶる・わいと | [Noble wight](Monster-604-noble-wight) | 38 |
-| `h` | [ノーム・メイジ](Monster-281-gnome-mage) | のーむ・めいじ | [Gnome mage](Monster-281-gnome-mage) | 15 |
-| `z` | [喉を絞める手](Monster-112-disembodied-hand-that-strangled-people) | のどをしめるて | [Disembodied hand that strangled people](Monster-112-disembodied-hand-that-strangled-people) | 6 |
-| `h` | [呪われし『マレキス』](Monster-628-malekith-the-accursed) | のろわれし『まれきす』 | [Malekith the Accursed](Monster-628-malekith-the-accursed) | 47 |
+| ID | 記号 / Sym | 名前 / Name | 階層 / Lv | 希少度 / Rar | 速度 / Spd | 体力 / HP | AC | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 139 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-117.svg" width="32" height="46" alt="u" title="u · Light Brown"> | [ナーグリング](Monster-139-nurgling)<br>Nurgling | 8 | 2 | 110 | 9d9 | 32 | 19 |
+| 268 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-122.svg" width="32" height="46" alt="z" title="z · Orange"> | [<ナーグル>の疫病人間](Monster-268-plaguebearer-of-nurgle)<br>Plaguebearer of Nurgle | 15 | 2 | 110 | 11d10 | 50 | 75 |
+| 422 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-113.svg" width="32" height="46" alt="q" title="q · Orange"> | [<ナーグル>の妖獣](Monster-422-beast-of-nurgle)<br>Beast of Nurgle | 27 | 2 | 110 | 15d10 | 50 | 100 |
+| 761 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-35.svg" width="32" height="46" alt="#" title="# · Dark Gray"> | [ナイアルラトホテップの化身『アフトゥ』](Monster-761-ahtu-avatar-of-nyarlathotep)<br>Ahtu, Avatar of Nyarlathotep | 56 | 3 | 130 | 50d110 | 120 | 22500 |
+| 219 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-112.svg" width="32" height="46" alt="p" title="p · Light Brown"> | [ナイト・アーチャー](Monster-219-knight-archer)<br>Knight archer | 12 | 1 | 110 | 11d10 | 40 | 40 |
+| 722 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-87.svg" width="32" height="46" alt="W" title="W · Dark Gray"> | [ナイトウィング](Monster-722-nightwing)<br>Nightwing | 50 | 4 | 120 | 60d30 | 120 | 6000 |
+| 768 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-87.svg" width="32" height="46" alt="W" title="W · Dark Gray"> | [ナイトウォーカー](Monster-768-nightwalker)<br>Nightwalker | 59 | 4 | 130 | 50d65 | 175 | 15000 |
+| 744 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-87.svg" width="32" height="46" alt="W" title="W · Dark Gray"> | [ナイトクローラー](Monster-744-nightcrawler)<br>Nightcrawler | 54 | 4 | 120 | 80d60 | 160 | 8100 |
+| 514 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-69.svg" width="32" height="46" alt="E" title="E · White"> | [ナイトストーカー](Monster-514-night-stalker)<br>Night stalker | 34 | 3 | 130 | 20d13 | 46 | 310 |
+| 564 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-104.svg" width="32" height="46" alt="h" title="h · Dark Gray"> | [ナイトブレード](Monster-564-nightblade)<br>Nightblade | 36 | 2 | 120 | 19d13 | 60 | 315 |
+| 622 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-113.svg" width="32" height="46" alt="q" title="q · Violet"> | [ナイトメア](Monster-622-night-mare)<br>Night mare | 39 | 3 | 120 | 15d100 | 85 | 2900 |
+| 692 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-68.svg" width="32" height="46" alt="D" title="D · White"> | [長虫『スカサ』](Monster-692-scatha-the-worm)<br>Scatha the Worm | 44 | 2 | 120 | 20d100 | 130 | 17000 |
+| 9 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-116.svg" width="32" height="46" alt="t" title="t · Light Gray"> | [泣きじゃくる白痴](Monster-9-blubbering-idiot)<br>Blubbering idiot | 0 | 1 | 110 | 1d2 | 1 | 0 |
+| 696 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-87.svg" width="32" height="46" alt="W" title="W · Dark Gray"> | [ナズグル](Monster-696-nazgul)<br>Nazgul | 63 | 7 | 125 | 66d66 | 141 | 22000 |
+| 614 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-77.svg" width="32" height="46" alt="M" title="M · Light Green"> | [七首ヒドラ](Monster-614-7-headed-hydra)<br>7-headed hydra | 39 | 2 | 120 | 100d10 | 90 | 2000 |
+| 1318 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-114.svg" width="32" height="46" alt="r" title="r · Yellow"> | [ナマチャウ](Monster-1318-beerchau)<br>Beerchau | 29 | 3 | 115 | 23d15 | 45 | 350 |
+| 1030 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-112.svg" width="32" height="46" alt="p" title="p · Orange"> | [南蛮王『孟獲』](Monster-1030-meng-huo-the-king-of-the-southerners)<br>Meng Huo, the King of the Southerners | 18 | 2 | 110 | 38d10 | 50 | 250 |
+| 1075 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-112.svg" width="32" height="46" alt="p" title="p · Brown"> | [南蛮人『帯来洞主』](Monster-1075-dailai-dongzhu-the-captain-of-the-southerners)<br>Dailai Dongzhu, the Captain of the Southerners | 10 | 2 | 110 | 22d10 | 35 | 100 |
+| 1077 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-112.svg" width="32" height="46" alt="p" title="p · Green"> | [南蛮の酋長『木鹿大王』](Monster-1077-king-mulu-the-chief-of-the-southerners)<br>King Mulu, the Chief of the Southerners | 16 | 2 | 110 | 35d10 | 45 | 250 |
+| 111 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-104.svg" width="32" height="46" alt="h" title="h · Dark Gray"> | [ニーベルング](Monster-111-nibelung)<br>Nibelung | 6 | 1 | 110 | 8d4 | 12 | 6 |
+| 382 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-104.svg" width="32" height="46" alt="h" title="h · Brown"> | [ニーベルング族の『ミーメ』](Monster-382-mime-the-nibelung)<br>Mime, the Nibelung | 24 | 2 | 110 | 82d10 | 80 | 300 |
+| 419 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-104.svg" width="32" height="46" alt="h" title="h · Dark Gray"> | [ニーベルング族の王『アルベリヒ』](Monster-419-alberich-the-nibelung-king)<br>Alberich the Nibelung King | 27 | 4 | 120 | 80d11 | 80 | 1000 |
+| 719 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-85.svg" width="32" height="46" alt="U" title="U · Orange"> | [ニカデーモン](Monster-719-nycadaemon)<br>Nycadaemon | 50 | 3 | 120 | 31d99 | 80 | 10000 |
+| 822 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-81.svg" width="32" height="46" alt="Q" title="Q · Light Blue"> | [肉塊の帝王『クルズククルズップ』](Monster-822-qlzqqlzuup-the-lord-of-flesh)<br>Qlzqqlzuup, the Lord of Flesh | 92 | 3 | 130 | 65d100 | 1 | 75000 |
+| 256 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-103.svg" width="32" height="46" alt="g" title="g · Orange"> | [肉ゴーレム](Monster-256-flesh-golem)<br>Flesh golem | 14 | 1 | 110 | 12d8 | 30 | 50 |
+| 248 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-104.svg" width="32" height="46" alt="h" title="h · Light Blue"> | [ニクシー](Monster-248-nixie)<br>Nixie | 14 | 1 | 110 | 16d10 | 45 | 60 |
+| 1366 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Yellow"> | [虹色の宝箱](Monster-1366-legendary-loot-box-mimic)<br>Legendary loot box mimic | 66 | 8 | 122 | 20d130 | 140 | 7000 |
+| 578 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-73.svg" width="32" height="46" alt="I" title="I · Light Green"> | [虹色の蝶人](Monster-578-chaos-butterfly)<br>Chaos butterfly | 37 | 2 | 120 | 60d10 | 60 | 1000 |
+| 1157 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-106.svg" width="32" height="46" alt="j" title="j · Blue"> | [二周目の大きな泡](Monster-1157-large-aqua-illusion-in-2nd-lap)<br>Large aqua illusion in 2nd lap | 36 | 2 | 120 | 25d25 | 50 | 500 |
+| 1155 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-106.svg" width="32" height="46" alt="j" title="j · Blue"> | [二周目の小さな泡](Monster-1155-small-aqua-illusion-in-2nd-lap)<br>Small aqua illusion in 2nd lap | 30 | 2 | 120 | 20d20 | 50 | 125 |
+| 1158 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-106.svg" width="32" height="46" alt="j" title="j · Blue"> | [二周目の特大の泡](Monster-1158-extra-large-aqua-illusion-in-2nd-lap)<br>Extra large aqua illusion in 2nd lap | 39 | 3 | 120 | 25d25 | 50 | 1000 |
+| 1156 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-106.svg" width="32" height="46" alt="j" title="j · Blue"> | [二周目のやや大きな泡](Monster-1156-medium-aqua-illusion-in-2nd-lap)<br>Medium aqua illusion in 2nd lap | 33 | 2 | 120 | 20d20 | 50 | 250 |
+| 193 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-100.svg" width="32" height="46" alt="d" title="d · Violet"> | [ニセドラゴン](Monster-193-pseudo-dragon)<br>Pseudo dragon | 10 | 2 | 110 | 20d10 | 30 | 150 |
+| 925 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-89.svg" width="32" height="46" alt="Y" title="Y · Light Brown"> | [日光猿](Monster-925-monkey-of-nikko)<br>Monkey of Nikko | 18 | 3 | 110 | 20d8 | 30 | 50 |
+| 517 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-112.svg" width="32" height="46" alt="p" title="p · Light Red"> | [人間トランプ『ジャート』](Monster-517-jurt-the-living-trump)<br>Jurt the Living Trump | 34 | 5 | 120 | 10d100 | 90 | 1200 |
+| 485 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> | [ニンジャ](Monster-485-ninja)<br>Ninja | 32 | 2 | 120 | 13d12 | 60 | 300 |
+| 706 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-80.svg" width="32" height="46" alt="P" title="P · Dark Gray"> | [忍耐強きもの『イブ=ツトゥル』](Monster-706-yibb-tstll-the-patient-one)<br>Yibb-Tstll the Patient One | 46 | 2 | 120 | 55d55 | 100 | 16000 |
+| 984 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-72.svg" width="32" height="46" alt="H" title="H · Yellow"> | [鵺](Monster-984-nue)<br>Nue | 20 | 1 | 110 | 13d8 | 30 | 100 |
+| 1297 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-66.svg" width="32" height="46" alt="B" title="B · Light Brown"> | [抜け雀](Monster-1297-passing-sparrow)<br>Passing sparrow | 3 | 3 | 110 | 3d6 | 5 | 10 |
+| 480 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-81.svg" width="32" height="46" alt="Q" title="Q · Violet"> | [ネクサス・クイルスルグ](Monster-480-nexus-quylthulg)<br>Nexus quylthulg | 32 | 1 | 110 | 10d12 | 1 | 300 |
+| 429 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-90.svg" width="32" height="46" alt="Z" title="Z · Violet"> | [ネクサス・ハウンド](Monster-429-nexus-hound)<br>Nexus hound | 27 | 3 | 110 | 25d10 | 30 | 250 |
+| 587 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-118.svg" width="32" height="46" alt="v" title="v · Violet"> | [ネクサス・ボルテックス](Monster-587-nexus-vortex)<br>Nexus vortex | 37 | 1 | 120 | 32d10 | 40 | 800 |
+| 777 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-102.svg" width="32" height="46" alt="f" title="f · Orange"> | [猫の女神『バスト』](Monster-777-bast-goddess-of-cats)<br>Bast, Goddess of Cats | 62 | 3 | 130 | 48d100 | 200 | 30500 |
+| 986 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-102.svg" width="32" height="46" alt="f" title="f · Brown"> | [猫又](Monster-986-nekomata)<br>Nekomata | 17 | 3 | 110 | 12d16 | 32 | 60 |
+| 115 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-114.svg" width="32" height="46" alt="r" title="r · Light Red"> | [ネズミ怪物](Monster-115-rat-thing)<br>Rat-thing | 6 | 1 | 120 | 9d10 | 20 | 10 |
+| 1304 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-108.svg" width="32" height="46" alt="l" title="l · Light Blue"> | [ネプト竜](Monster-1304-nepto-dragon)<br>Nepto dragon | 79 | 3 | 125 | 250d100 | 200 | 20000 |
+| 787 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-80.svg" width="32" height="46" alt="P" title="P · Light Green"> | [眠りの主『ヒュプノス』](Monster-787-hypnos-lord-of-sleep)<br>Hypnos, Lord of Sleep | 67 | 2 | 130 | 51d99 | 150 | 36000 |
+| 5 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-114.svg" width="32" height="46" alt="r" title="r · Light Brown"> | [野うさぎ](Monster-5-wild-rabbit)<br>Wild rabbit | 0 | 3 | 110 | 1d2 | 1 | 0 |
+| 8 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-104.svg" width="32" height="46" alt="h" title="h · White"> | [農夫『マゴット』](Monster-8-farmer-maggot)<br>Farmer Maggot | 0 | 3 | 110 | 35d10 | 10 | 0 |
+| 54 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-67.svg" width="32" height="46" alt="C" title="C · White"> | [農夫マゴットの飼犬『おおかみ』](Monster-54-wolf-farmer-maggot-s-dog)<br>Wolf, Farmer Maggot's dog | 2 | 2 | 120 | 5d5 | 30 | 40 |
+| 55 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-67.svg" width="32" height="46" alt="C" title="C · White"> | [農夫マゴットの飼犬『きば』](Monster-55-fang-farmer-maggot-s-dog)<br>Fang, Farmer Maggot's dog | 2 | 2 | 120 | 5d5 | 30 | 40 |
+| 53 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-67.svg" width="32" height="46" alt="C" title="C · White"> | [農夫マゴットの飼犬『くいつき』](Monster-53-grip-farmer-maggot-s-dog)<br>Grip, Farmer Maggot's dog | 2 | 2 | 120 | 5d5 | 30 | 40 |
+| 796 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-72.svg" width="32" height="46" alt="H" title="H · Light Blue"> | [『ノーサ』](Monster-796-the-norsa)<br>The Norsa | 70 | 4 | 130 | 100d100 | 125 | 47500 |
+| 604 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-87.svg" width="32" height="46" alt="W" title="W · Orange"> | [ノーブル・ワイト](Monster-604-noble-wight)<br>Noble wight | 38 | 2 | 115 | 38d10 | 40 | 1600 |
+| 281 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-104.svg" width="32" height="46" alt="h" title="h · Light Red"> | [ノーム・メイジ](Monster-281-gnome-mage)<br>Gnome mage | 15 | 2 | 110 | 7d8 | 20 | 40 |
+| 112 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-122.svg" width="32" height="46" alt="z" title="z · Green"> | [喉を絞める手](Monster-112-disembodied-hand-that-strangled-people)<br>Disembodied hand that strangled people | 6 | 2 | 130 | 7d8 | 15 | 20 |
+| 628 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-104.svg" width="32" height="46" alt="h" title="h · Violet"> | [呪われし『マレキス』](Monster-628-malekith-the-accursed)<br>Malekith the Accursed | 47 | 2 | 125 | 25d100 | 70 | 7500 |
 
 <a name="name-ha"></a>
 
 ## は行（219）
 
-| 記号 / Sym | 名前 / Name | よみ / Reading | 英名 / Name (EN) | Lv |
-| --- | --- | --- | --- | --- |
-| `C` | [バーゲスト](Monster-1237-barghest) | ばーげすと | [Barghest](Monster-1237-barghest) | 23 |
-| `p` | [バーサーカー](Monster-293-berserker) | ばーさーかー | [Berserker](Monster-293-berserker) | 16 |
-| `p` | [『バーノール=ルパート』](Monster-932-banor-rupart) | 『ばーのーる=るぱーと』 | [Banor=Rupart](Monster-932-banor-rupart) | 71 |
-| `y` | [ハーフ・イーク](Monster-1397-half-yeek) | はーふ・いーく | [Half yeek](Monster-1397-half-yeek) | 5 |
-| `O` | [ハーフオーガ](Monster-1300-half-ogre) | はーふおーが | [Half-ogre](Monster-1300-half-ogre) | 25 |
-| `o` | [ハーフオーク](Monster-264-half-orc) | はーふおーく | [Half-orc](Monster-264-half-orc) | 15 |
-| `P` | [ハーフジャイアント](Monster-1301-half-giant) | はーふじゃいあんと | [Half-giant](Monster-1301-half-giant) | 35 |
-| `P` | [ハーフタイタン](Monster-1302-half-titan) | はーふたいたん | [Half-titan](Monster-1302-half-titan) | 49 |
-| `T` | [ハーフトロル](Monster-491-half-troll) | はーふとろる | [Half-troll](Monster-491-half-troll) | 33 |
-| `p` | [ハイ・プリースト](Monster-689-high-priest) | はい・ぷりーすと | [High priest](Monster-689-high-priest) | 44 |
-| `h` | [ハイ=エルフ・レンジャー](Monster-1006-high-elven-ranger) | はい=えるふ・れんじゃー | [High-elven ranger](Monster-1006-high-elven-ranger) | 40 |
-| `U` | [バイアクヘー](Monster-659-byakhee) | ばいあくへー | [Byakhee](Monster-659-byakhee) | 41 |
-| `p` | [灰色の『ガンダルフ』](Monster-772-gandalf-the-grey) | はいいろの『がんだるふ』 | [Gandalf the Grey](Monster-772-gandalf-the-grey) | 60 |
-| `L` | [灰色の掠奪者](Monster-694-lesser-black-reaver) | はいいろのりゃくだつしゃ | [Lesser black reaver](Monster-694-lesser-black-reaver) | 45 |
-| `U` | [這いうねる混沌『ナイアルラトホテップ』](Monster-851-nyarlathotep-the-crawling-chaos) | はいうねるこんとん『ないあるらとほてっぷ』 | [Nyarlathotep, the Crawling Chaos](Monster-851-nyarlathotep-the-crawling-chaos) | 93 |
-| `P` | [バイクロプス](Monster-490-biclops) | ばいくろぷす | [Biclops](Monster-490-biclops) | 36 |
-| `j` | [這いずる粘体](Monster-1364-creeping-ooze) | はいずるねんたい | [Creeping Ooze](Monster-1364-creeping-ooze) | 60 |
-| `Z` | [バイブレーション・ハウンド](Monster-428-vibration-hound) | ばいぶれーしょん・はうんど | [Vibration hound](Monster-428-vibration-hound) | 27 |
-| `D` | [バイル・ワイアーム](Monster-1188-bile-wyrm) | ばいる・わいあーむ | [Bile Wyrm](Monster-1188-bile-wyrm) | 54 |
-| `g` | [『破壊スル者』](Monster-855-the-destroyer) | 『はかいするしゃ』 | [The Destroyer](Monster-855-the-destroyer) | 94 |
-| `P` | [破壊と憎悪の化身『サルーイン』](Monster-1353-saruin-the-avatar-of-destruction-and-hatred) | はかいとぞうおのけしん『さるーいん』 | [Saruin, The avatar of destruction and hatred](Monster-1353-saruin-the-avatar-of-destruction-and-hatred) | 79 |
-| `f` | [破壊の怨念『久遠』](Monster-1277-kuwon-the-dream-exchanger) | はかいのおんねん『くおん』 | [Kuwon, the dream exchanger](Monster-1277-kuwon-the-dream-exchanger) | 45 |
-| `W` | [墓ワイト](Monster-470-grave-wight) | はかわいと | [Grave wight](Monster-470-grave-wight) | 30 |
-| `p` | [白衣の高位修行僧](Monster-1173-high-ivory-monk) | はくいのこういしゅぎょうそう | [High ivory monk](Monster-1173-high-ivory-monk) | 38 |
-| `p` | [白衣の修行僧](Monster-492-ivory-monk) | はくいのしゅぎょうそう | [Ivory monk](Monster-492-ivory-monk) | 33 |
-| `I` | [爆弾をとりつけられた蚊](Monster-1017-bomb-mosquito) | ばくだんをとりつけられたか | [Bomb mosquito](Monster-1017-bomb-mosquito) | 1 |
-| `q` | [バグピエロ『カフモ』](Monster-1355-kaufmo-the-abstracted-clown) | ばぐぴえろ『かふも』 | [Kaufmo, the abstracted clown](Monster-1355-kaufmo-the-abstracted-clown) | 35 |
-| `i` | [白ベトベト](Monster-25-white-icky-thing) | はくべとべと | [White icky thing](Monster-25-white-icky-thing) | 1 |
-| `R` | [『パクマン』](Monster-1337-pakuman) | 『ぱくまん』 | [Pakuman](Monster-1337-pakuman) | 6 |
-| `o` | [爆裂スナガ](Monster-251-snaga-sapper) | ばくれつすなが | [Snaga sapper](Monster-251-snaga-sapper) | 14 |
-| `j` | [はぐれメタル](Monster-871-metal-babble) | はぐれめたる | [Metal Babble](Monster-871-metal-babble) | 80 |
-| `R` | [バシリスク](Monster-453-basilisk) | ばしりすく | [Basilisk](Monster-453-basilisk) | 28 |
-| `h` | [バズーカ](Monster-896-bazooker) | ばずーか | [Bazooker](Monster-896-bazooker) | 35 |
-| `G` | [パターン・ゴースト](Monster-553-pattern-ghost) | ぱたーん・ごーすと | [Pattern ghost](Monster-553-pattern-ghost) | 36 |
-| `M` | [『八岐大蛇』](Monster-872-the-yamata-no-orochi) | 『はち岐だいじゃ』 | [The Yamata-no-Orochi](Monster-872-the-yamata-no-orochi) | 63 |
-| `#` | [パックンフラワー](Monster-1327-piranha-plant) | ぱっくんふらわー | [Piranha Plant](Monster-1327-piranha-plant) | 22 |
-| `e` | [発光アイ](Monster-80-radiation-eye) | はっこうあい | [Radiation eye](Monster-80-radiation-eye) | 3 |
-| `q` | [発光カヴー](Monster-1071-radiant-kavu) | はっこうかゔー | [Radiant Kavu](Monster-1071-radiant-kavu) | 15 |
-| `v` | [発光ボルテックス](Monster-600-shimmering-vortex) | はっこうぼるてっくす | [Shimmering vortex](Monster-600-shimmering-vortex) | 38 |
-| `B` | [鳩『ポッポ』](Monster-1083-hato-poppo) | はと『ぽっぽ』 | [Hato Poppo](Monster-1083-hato-poppo) | 0 |
-| `*` | [跳ねる火の玉](Monster-299-jumping-fireball) | はねるひのたま | [Jumping fireball](Monster-299-jumping-fireball) | 17 |
-| `u` | [母なる『ハイドラ』](Monster-596-mother-hydra) | ははなる『はいどら』 | [Mother Hydra](Monster-596-mother-hydra) | 38 |
-| `q` | [バファロー](Monster-1311-buffalo) | ばふぁろー | [Buffalo](Monster-1311-buffalo) | 18 |
-| `v` | [破片ボルテックス](Monster-897-shard-vortex) | はへんぼるてっくす | [Shard vortex](Monster-897-shard-vortex) | 35 |
-| `I` | [ハマーホーン](Monster-289-hummerhorn) | はまーほーん | [Hummerhorn](Monster-289-hummerhorn) | 16 |
-| `B` | [ハヤブサ](Monster-1146-ki-43-oscar) | はやぶさ | [Ki-43 'Oscar'](Monster-1146-ki-43-oscar) | 45 |
-| `B` | [ハヤブサ](Monster-1147-ki-43-oscar) | はやぶさ | [Ki-43 'Oscar'](Monster-1147-ki-43-oscar) | 45 |
-| `l` | [バラクーダ](Monster-96-barracuda) | ばらくーだ | [Barracuda](Monster-96-barracuda) | 5 |
-| `p` | [パラディン](Monster-1038-paladin) | ぱらでぃん | [Paladin](Monster-1038-paladin) | 20 |
-| `z` | [バラヒアを裏切りし『ゴルリム』](Monster-891-gorlim-betrayer-of-barahir) | ばらひあをうらぎりし『ごるりむ』 | [Gorlim, Betrayer of Barahir](Monster-891-gorlim-betrayer-of-barahir) | 41 |
-| `d` | [バランス・ドレイク](Monster-503-balance-drake) | ばらんす・どれいく | [Balance drake](Monster-503-balance-drake) | 33 |
-| `D` | [バランス・ワイアーム](Monster-785-great-wyrm-of-balance) | ばらんす・わいあーむ | [Great Wyrm of Balance](Monster-785-great-wyrm-of-balance) | 72 |
-| `r` | [ハリモグラ](Monster-1170-echidna) | はりもぐら | [Echidna](Monster-1170-echidna) | 1 |
-| `U` | [バルログの長『ゴスモグ』](Monster-856-gothmog-the-high-captain-of-balrogs) | ばるろぐのちょう『ごすもぐ』 | [Gothmog, the High Captain of Balrogs](Monster-856-gothmog-the-high-captain-of-balrogs) | 95 |
-| `D` | [パワー・ワイアーム](Monster-847-great-wyrm-of-power) | ぱわー・わいあーむ | [Great Wyrm of Power](Monster-847-great-wyrm-of-power) | 90 |
-| `p` | [反逆パラディン](Monster-497-anti-paladin) | はんぎゃくぱらでぃん | [Anti-paladin](Monster-497-anti-paladin) | 33 |
-| `G` | [バンシー](Monster-394-banshee) | ばんしー | [Banshee](Monster-394-banshee) | 24 |
-| `,` | [斑点おばけキノコ](Monster-72-spotted-mushroom-patch) | はんてんおばけきのこ | [Spotted mushroom patch](Monster-72-spotted-mushroom-patch) | 3 |
-| `j` | [斑点ゼリー](Monster-233-spotted-jelly) | はんてんぜりー | [Spotted jelly](Monster-233-spotted-jelly) | 12 |
-| `V` | [バンパイア](Monster-432-vampire) | ばんぱいあ | [Vampire](Monster-432-vampire) | 27 |
-| `b` | [バンパイア・バット](Monster-391-vampire-bat) | ばんぱいあ・ばっと | [Vampire bat](Monster-391-vampire-bat) | 24 |
-| `V` | [バンパイア・ロード](Monster-623-vampire-lord) | ばんぱいあ・ろーど | [Vampire lord](Monster-623-vampire-lord) | 39 |
-| `h` | [ハンマーブロス](Monster-950-hammer-brother) | はんまーぶろす | [Hammer brother](Monster-950-hammer-brother) | 22 |
-| `o` | [半魔のオーク](Monster-1122-half-demon-orc) | はんまのおーく | [Half-demon orc](Monster-1122-half-demon-orc) | 35 |
-| `r` | [ピカチャウ](Monster-1317-pikachau) | ぴかちゃう | [Pikachau](Monster-1317-pikachau) | 24 |
-| `r` | [ピカチャウ (ルルイエのすがた)](Monster-1328-pikachau-r-lyehian-form) | ぴかちゃう (るるいえのすがた) | [Pikachau (R'lyehian Form)](Monster-1328-pikachau-r-lyehian-form) | 80 |
-| `S` | [光なき闇の大蜘蛛『ウンゴリアント』](Monster-808-ungoliant-the-unlight) | ひかりなきやみのだいくも『うんごりあんと』 | [Ungoliant, the Unlight](Monster-808-ungoliant-the-unlight) | 75 |
-| `A` | [光の堕天使『エミリオ・ミハイロフ』](Monster-1106-emilio-michaelov-fallen-angel-of-light) | ひかりのだてんし『えみりお・みはいろふ』 | [Emilio Michaelov, Fallen Angel of Light](Monster-1106-emilio-michaelov-fallen-angel-of-light) | 57 |
-| `p` | [ひげおやじ『マリオ』](Monster-927-mario) | ひげおやじ『まりお』 | [Mario](Monster-927-mario) | 31 |
-| `D` | [火竜山の魔竜『シューティングスター』](Monster-972-shooting-star-the-red-dragon) | ひたつやまのまりゅう『しゅーてぃんぐすたー』 | [Shooting Star the Red Dragon](Monster-972-shooting-star-the-red-dragon) | 60 |
-| `r` | [ピチャウ](Monster-922-pichau) | ぴちゃう | [Pichau](Monster-922-pichau) | 14 |
-| `e` | [ビッグ・ビホルダー](Monster-664-big-beholder) | びっぐ・びほるだー | [Big beholder](Monster-664-big-beholder) | 45 |
-| `B` | [『ビッグキューちゃん』](Monster-1268-raphael-the-big-raven) | 『びっぐきゅーちゃん』 | [Raphael, the Big Raven](Monster-1268-raphael-the-big-raven) | 37 |
-| `H` | [ヒッポカンポス](Monster-207-hippocampus) | ひっぽかんぽす | [Hippocampus](Monster-207-hippocampus) | 11 |
-| `{` | [人々を爆死させてきた左手『シアーハートアタック』](Monster-531-sheer-heart-attack-the-bomb-hand) | ひとびとをばくしさせてきたひだりて『しあーはーとあたっく』 | [Sheer Heart Attack, the Bomb Hand](Monster-531-sheer-heart-attack-the-bomb-hand) | 35 |
-| `E` | [火のエレメンタル](Monster-510-fire-elemental) | ひのえれめんたる | [Fire elemental](Monster-510-fire-elemental) | 33 |
-| `p` | [火の神『祝融』](Monster-1074-lady-zhurong-avatar-of-the-flame-spirit) | ひのかみ『しゅくゆう』 | [Lady Zhurong, Avatar of the Flame Spirit](Monster-1074-lady-zhurong-avatar-of-the-flame-spirit) | 14 |
-| `P` | [火の巨人『スルト』](Monster-837-surtur-the-giant-fire-demon) | ひのきょじん『すると』 | [Surtur the Giant Fire Demon](Monster-837-surtur-the-giant-fire-demon) | 85 |
-| `E` | [火のスピリット](Monster-306-fire-spirit) | ひのすぴりっと | [Fire spirit](Monster-306-fire-spirit) | 18 |
-| `B` | [『火の鳥』](Monster-743-the-phoenix) | 『ひのとり』 | [The Phoenix](Monster-743-the-phoenix) | 54 |
-| `.` | [ビハインダー](Monster-868-behinder) | びはいんだー | [Behinder](Monster-868-behinder) | 30 |
-| `Y` | [ヒバゴン](Monster-983-hibagon) | ひばごん | [Hibagon](Monster-983-hibagon) | 14 |
-| `I` | [『火蜂』](Monster-1283-hibachi) | 『ひはち』 | [Hibachi](Monster-1283-hibachi) | 88 |
-| `H` | [ヒポグリフ](Monster-209-hippogriff) | ひぽぐりふ | [Hippogriff](Monster-209-hippogriff) | 15 |
-| `e` | [ビホルダー](Monster-603-beholder) | びほるだー | [Beholder](Monster-603-beholder) | 38 |
-| `j` | [百目口](Monster-253-gibbering-mouther) | ひゃくもくぐち | [Gibbering mouther](Monster-253-gibbering-mouther) | 14 |
-| `f` | [屏風の虎](Monster-1296-tiger-in-folding-screen) | びょうぶのとら | [Tiger in folding screen](Monster-1296-tiger-in-folding-screen) | 17 |
-| `l` | [ピラニア](Monster-70-piranha) | ぴらにあ | [Piranha](Monster-70-piranha) | 3 |
-| `P` | [ビルダー帝国帝王『ボ帝ビル』](Monster-963-botei-building-the-emperor) | びるだーていこくていおう『ぼみかどびる』 | [Botei-Building, the Emperor](Monster-963-botei-building-the-emperor) | 36 |
-| `u` | [ピンク・ホラー](Monster-242-pink-horror) | ぴんく・ほらー | [Pink horror](Monster-242-pink-horror) | 16 |
-| `h` | [貧弱ホビット](Monster-74-scruffy-looking-hobbit) | ひんじゃくほびっと | [Scruffy looking hobbit](Monster-74-scruffy-looking-hobbit) | 3 |
-| `k` | [ファイア・コボルド](Monster-1111-fire-kobold) | ふぁいあ・こぼるど | [Fire kobold](Monster-1111-fire-kobold) | 12 |
-| `D` | [ファイア・ドレイク『イタンガスト』](Monster-710-itangast-the-fire-drake) | ふぁいあ・どれいく『いたんがすと』 | [Itangast the Fire Drake](Monster-710-itangast-the-fire-drake) | 47 |
-| `T` | [ファイア・トロル](Monster-899-fire-troll) | ふぁいあ・とろる | [Fire troll](Monster-899-fire-troll) | 25 |
-| `Z` | [ファイア・ハウンド](Monster-307-fire-hound) | ふぁいあ・はうんど | [Fire hound](Monster-307-fire-hound) | 18 |
-| `v` | [ファイア・ボルテックス](Monster-354-fire-vortex) | ふぁいあ・ぼるてっくす | [Fire vortex](Monster-354-fire-vortex) | 21 |
-| `P` | [ファイアー・ジャイアント](Monster-288-fire-giant) | ふぁいあー・じゃいあんと | [Fire giant](Monster-288-fire-giant) | 16 |
-| `p` | [ファイター](Monster-1314-fighter) | ふぁいたー | [Fighter](Monster-1314-fighter) | 23 |
-| `D` | [ファスティトカロン](Monster-704-fastitocalon) | ふぁすてぃとかろん | [Fastitocalon](Monster-704-fastitocalon) | 51 |
-| `h` | [ファルメル](Monster-1222-falmer) | ふぁるめる | [Falmer](Monster-1222-falmer) | 8 |
-| `h` | [ファルメル・ウォーモンガー](Monster-1227-falmer-warmonger) | ふぁるめる・うぉーもんがー | [Falmer warmonger](Monster-1227-falmer-warmonger) | 60 |
-| `h` | [ファルメル・グルームルーカー](Monster-1224-falmer-gloomlurker) | ふぁるめる・ぐるーむるーかー | [Falmer gloomlurker](Monster-1224-falmer-gloomlurker) | 36 |
-| `h` | [ファルメル・シャドウマスター](Monster-1226-falmer-shadowmaster) | ふぁるめる・しゃどうますたー | [Falmer shadowmaster](Monster-1226-falmer-shadowmaster) | 52 |
-| `h` | [ファルメル・スクルカー](Monster-1223-falmer-skulker) | ふぁるめる・すくるかー | [Falmer skulker](Monster-1223-falmer-skulker) | 21 |
-| `h` | [ファルメル・ナイトプロウラー](Monster-1225-falmer-nightprowler) | ふぁるめる・ないとぷろうらー | [Falmer nightprowler](Monster-1225-falmer-nightprowler) | 46 |
-| `w` | [不安定イモムシの大群](Monster-876-unstable-worm-mass) | ふあんていいもむしのたいぐん | [Unstable worm mass](Monster-876-unstable-worm-mass) | 15 |
-| `h` | [フィオナの影の怪物](Monster-201-shadow-creature-of-fiona) | ふぃおなのかげのかいぶつ | [Shadow Creature of Fiona](Monster-201-shadow-creature-of-fiona) | 10 |
-| `g` | [プーケル人](Monster-398-pukelman) | ぷーけるじん | [Pukelman](Monster-398-pukelman) | 25 |
-| `S` | [フェイズ・スパイダー](Monster-331-phase-spider) | ふぇいず・すぱいだー | [Phase spider](Monster-331-phase-spider) | 20 |
-| `#` | [フオルン](Monster-329-huorn) | ふおるん | [Huorn](Monster-329-huorn) | 19 |
-| `~` | [深い水たまり](Monster-944-deep-puddle) | ふかいみずたまり | [Deep puddle](Monster-944-deep-puddle) | 23 |
-| `#` | [不可解な煙霧](Monster-625-weird-fume) | ふかかいなえんむ | [Weird fume](Monster-625-weird-fume) | 40 |
-| `u` | [深き者](Monster-452-deep-one) | ふかきしゃ | [Deep one](Monster-452-deep-one) | 28 |
-| `l` | [フグ](Monster-360-globefish) | ふぐ | [Globefish](Monster-360-globefish) | 21 |
-| `t` | [不潔な病人](Monster-13-mangy-looking-leper) | ふけつなびょうにん | [Mangy looking leper](Monster-13-mangy-looking-leper) | 0 |
-| `L` | [不死なる『カシェイ』](Monster-844-kaschei-the-immortal) | ふしなる『かしぇい』 | [Kaschei the Immortal](Monster-844-kaschei-the-immortal) | 90 |
-| `j` | [不浄の源『アブホース』](Monster-833-abhoth-source-of-uncleanness) | ふじょうのみなもと『あぶほーす』 | [Abhoth, Source of Uncleanness](Monster-833-abhoth-source-of-uncleanness) | 85 |
-| `q` | [二子峠の魔王『赤カブト』](Monster-1027-red-helm-the-king-of-bear) | ふたごとうげのまおう『あかかぶと』 | [Red Helm, the King of Bear](Monster-1027-red-helm-the-king-of-bear) | 25 |
-| `R` | [双子のひわいなるもの『ツァール』](Monster-714-zhar-the-twin-obscenity) | ふたごのひわいなるもの『つぁーる』 | [Zhar the Twin Obscenity](Monster-714-zhar-the-twin-obscenity) | 55 |
-| `g` | [プチモアイ](Monster-1159-small-moai) | ぷちもあい | [Small Moai](Monster-1159-small-moai) | 34 |
-| `G` | [船幽霊](Monster-1389-funayurei) | ふねゆうれい | [Funayurei](Monster-1389-funayurei) | 25 |
-| `e` | [腐敗ビホルダー](Monster-1184-rotten-beholder) | ふはいびほるだー | [Rotten beholder](Monster-1184-rotten-beholder) | 57 |
-| `s` | [浮遊髑髏](Monster-273-flying-skull) | ふゆうしゃれこうべ | [Flying skull](Monster-273-flying-skull) | 15 |
-| `G` | [浮遊霊](Monster-133-lost-soul) | ふゆうれい | [Lost soul](Monster-133-lost-soul) | 7 |
-| `y` | [ブラウン・イーク](Monster-141-brown-yeek) | ぶらうん・いーく | [Brown yeek](Monster-141-brown-yeek) | 8 |
-| `K` | [ブラウン・キラービートル](Monster-236-killer-brown-beetle) | ぶらうん・きらーびーとる | [Killer brown beetle](Monster-236-killer-brown-beetle) | 13 |
-| `m` | [ブラウン・モルド](Monster-113-brown-mold) | ぶらうん・もるど | [Brown mold](Monster-113-brown-mold) | 6 |
-| `Z` | [プラズマ・ハウンド](Monster-726-plasma-hound) | ぷらずま・はうんど | [Plasma hound](Monster-726-plasma-hound) | 51 |
-| `v` | [プラズマ・ボルテックス](Monster-588-plasma-vortex) | ぷらずま・ぼるてっくす | [Plasma vortex](Monster-588-plasma-vortex) | 37 |
-| `j` | [ブラック・ウーズ](Monster-371-black-ooze) | ぶらっく・うーず | [Black ooze](Monster-371-black-ooze) | 23 |
-| `O` | [ブラック・オーガ](Monster-262-black-ogre) | ぶらっく・おーが | [Black ogre](Monster-262-black-ogre) | 15 |
-| `o` | [ブラック・オーク](Monster-244-black-orc) | ぶらっく・おーく | [Black orc](Monster-244-black-orc) | 13 |
-| `d` | [ブラック・ドラゴン](Monster-592-mature-black-dragon) | ぶらっく・どらごん | [Mature black dragon](Monster-592-mature-black-dragon) | 33 |
-| `T` | [ブラック・トロル『ログログ』](Monster-551-rogrog-the-black-troll) | ぶらっく・とろる『ろぐろぐ』 | [Rogrog the Black Troll](Monster-551-rogrog-the-black-troll) | 36 |
-| `n` | [ブラック・ナーガ](Monster-71-black-naga) | ぶらっく・なーが | [Black naga](Monster-71-black-naga) | 3 |
-| `H` | [ブラック・ハーピー](Monster-157-black-harpy) | ぶらっく・はーぴー | [Black harpy](Monster-157-black-harpy) | 9 |
-| `j` | [ブラック・プリン](Monster-585-black-pudding) | ぶらっく・ぷりん | [Black pudding](Monster-585-black-pudding) | 37 |
-| `J` | [ブラック・マンバ](Monster-210-black-mamba) | ぶらっく・まんば | [Black mamba](Monster-210-black-mamba) | 12 |
-| `W` | [ブラック・レイス](Monster-607-black-wraith) | ぶらっく・れいす | [Black wraith](Monster-607-black-wraith) | 38 |
-| `t` | [ブラックマーケットのエージェント](Monster-14-agent-of-black-market) | ぶらっくまーけっとのえーじぇんと | [Agent of black market](Monster-14-agent-of-black-market) | 0 |
-| `p` | [ブラックマーケットの上級エージェント](Monster-1394-master-agent-of-black-market) | ぶらっくまーけっとのじょうきゅうえーじぇんと | [Master agent of black market](Monster-1394-master-agent-of-black-market) | 64 |
-| `p` | [ブラックマーケットの中級エージェント](Monster-1393-mature-agent-of-black-market) | ぶらっくまーけっとのちゅうきゅうえーじぇんと | [Mature agent of black market](Monster-1393-mature-agent-of-black-market) | 32 |
-| `*` | [ブラッジャー](Monster-1334-bludger) | ぶらっじゃー | [Bludger](Monster-1334-bludger) | 24 |
-| `A` | [プラネター](Monster-942-planetar) | ぷらねたー | [Planetar](Monster-942-planetar) | 50 |
-| `Q` | [腐乱クイルスルグ](Monster-633-rotting-quylthulg) | ふらんくいるするぐ | [Rotting quylthulg](Monster-633-rotting-quylthulg) | 40 |
-| `Q` | [腐乱グレーター・クイルスルグ](Monster-802-greater-rotting-quylthulg) | ふらんぐれーたー・くいるするぐ | [Greater rotting quylthulg](Monster-802-greater-rotting-quylthulg) | 71 |
-| `n` | [ブランドの情婦『ジャスラ』](Monster-642-jasra-brand-s-mistress) | ぶらんどのじょうふ『じゃすら』 | [Jasra, Brand's Mistress](Monster-642-jasra-brand-s-mistress) | 40 |
-| `p` | [ブランドの息子『リナルド』](Monster-660-rinaldo-son-of-brand) | ぶらんどのむすこ『りなるど』 | [Rinaldo, Son of Brand](Monster-660-rinaldo-son-of-brand) | 41 |
-| `p` | [プリースト](Monster-225-priest) | ぷりーすと | [Priest](Monster-225-priest) | 12 |
-| `k` | [ブリザード・コボルド](Monster-1117-blizzard-kobold) | ぶりざーど・こぼるど | [Blizzard kobold](Monster-1117-blizzard-kobold) | 23 |
-| `C` | [ブリンク・ドッグ](Monster-312-blink-dog) | ぶりんく・どっぐ | [Blink dog](Monster-312-blink-dog) | 18 |
-| `P` | [フルゥ](Monster-709-hru) | ふるぅ | [Hru](Monster-709-hru) | 56 |
-| `y` | [ブルー・イーク](Monster-52-blue-yeek) | ぶるー・いーく | [Blue yeek](Monster-52-blue-yeek) | 2 |
-| `j` | [ブルー・ウーズ](Monster-99-blue-ooze) | ぶるー・うーず | [Blue ooze](Monster-99-blue-ooze) | 5 |
-| `j` | [ブルー・ゼリー](Monster-84-blue-jelly) | ぶるー・ぜりー | [Blue jelly](Monster-84-blue-jelly) | 4 |
-| `d` | [ブルー・ドラゴン](Monster-560-mature-blue-dragon) | ぶるー・どらごん | [Mature blue dragon](Monster-560-mature-blue-dragon) | 33 |
-| `b` | [ブルー・ドラゴンバット](Monster-351-blue-dragon-bat) | ぶるー・どらごんばっと | [Blue dragon bat](Monster-351-blue-dragon-bat) | 21 |
-| `u` | [ブルー・ホラー](Monster-189-blue-horror) | ぶるー・ほらー | [Blue horror](Monster-189-blue-horror) | 10 |
-| `b` | [フルーツ・コウモリ](Monster-37-fruit-bat) | ふるーつ・こうもり | [Fruit bat](Monster-37-fruit-bat) | 1 |
-| `k` | [フレイム・コボルド](Monster-1116-flame-kobold) | ふれいむ・こぼるど | [Flame kobold](Monster-1116-flame-kobold) | 23 |
-| `e` | [フローティング・アイ](Monster-32-floating-eye) | ふろーてぃんぐ・あい | [Floating eye](Monster-32-floating-eye) | 1 |
-| `C` | [フローラのアイリッシュ犬](Monster-254-irish-wolfhound-of-flora) | ふろーらのあいりっしゅいぬ | [Irish wolfhound of Flora](Monster-254-irish-wolfhound-of-flora) | 14 |
-| `P` | [フロスト・ジャイアント](Monster-278-frost-giant) | ふろすと・じゃいあんと | [Frost giant](Monster-278-frost-giant) | 15 |
-| `p` | [『プロフェッサー・オオツキ』](Monster-1333-professor-ootsuki) | 『ぷろふぇっさー・おおつき』 | [Professor Ootsuki](Monster-1333-professor-ootsuki) | 43 |
-| `d` | [ブロンズ・ドラゴン](Monster-562-mature-bronze-dragon) | ぶろんず・どらごん | [Mature bronze dragon](Monster-562-mature-bronze-dragon) | 36 |
-| `L` | [ブロンズ・リッチ](Monster-1180-bronze-lich) | ぶろんず・りっち | [Bronze lich](Monster-1180-bronze-lich) | 47 |
-| `v` | [分解ボルテックス](Monster-1045-disintegration-vortex) | ぶんかいぼるてっくす | [Disintegration vortex](Monster-1045-disintegration-vortex) | 65 |
-| `a` | [兵隊アリ](Monster-36-soldier-ant) | へいたいあり | [Soldier ant](Monster-36-soldier-ant) | 1 |
-| `q` | [ペガサス](Monster-990-pegasus) | ぺがさす | [Pegasus](Monster-990-pegasus) | 34 |
-| `B` | [『ペットショップ』](Monster-1043-petshop) | 『ぺっとしょっぷ』 | [Petshop](Monster-1043-petshop) | 54 |
-| `p` | [紅衣の高位修行僧](Monster-1280-high-crimson-monk) | べにころものこういしゅぎょうそう | [High crimson monk](Monster-1280-high-crimson-monk) | 41 |
-| `p` | [紅衣の修行僧](Monster-1279-crimson-monk) | べにころものしゅぎょうそう | [Crimson monk](Monster-1279-crimson-monk) | 36 |
-| `p` | [ベネディクトの手下](Monster-414-agent-of-benedict) | べねでぃくとのてした | [Agent of Benedict](Monster-414-agent-of-benedict) | 26 |
-| `d` | [ベビー・グリーン・ドラゴン](Monster-165-baby-green-dragon) | べびー・ぐりーん・どらごん | [Baby green dragon](Monster-165-baby-green-dragon) | 9 |
-| `d` | [ベビー・ブラック・ドラゴン](Monster-166-baby-black-dragon) | べびー・ぶらっく・どらごん | [Baby black dragon](Monster-166-baby-black-dragon) | 9 |
-| `d` | [ベビー・ブルー・ドラゴン](Monster-163-baby-blue-dragon) | べびー・ぶるー・どらごん | [Baby blue dragon](Monster-163-baby-blue-dragon) | 9 |
-| `d` | [ベビー・ホワイト・ドラゴン](Monster-164-baby-white-dragon) | べびー・ほわいと・どらごん | [Baby white dragon](Monster-164-baby-white-dragon) | 9 |
-| `d` | [ベビー・レッド・ドラゴン](Monster-167-baby-red-dragon) | べびー・れっど・どらごん | [Baby red dragon](Monster-167-baby-red-dragon) | 10 |
-| `u` | [ベビーサタン](Monster-1029-demonite) | べびーさたん | [Demonite](Monster-1029-demonite) | 20 |
-| `d` | [ベビー万色ドラゴン](Monster-204-baby-multi-hued-dragon) | べびーまんしょくどらごん | [Baby multi-hued dragon](Monster-204-baby-multi-hued-dragon) | 11 |
-| `H` | [ベヒーモス](Monster-716-behemoth) | べひーもす | [Behemoth](Monster-716-behemoth) | 64 |
-| `R` | [蛇たちの父『イグ』](Monster-814-yig-father-of-serpents) | へびたちのちち『いぐ』 | [Yig, Father of Serpents](Monster-814-yig-father-of-serpents) | 76 |
-| `J` | [蛇人間](Monster-364-serpent-man) | へびにんげん | [Serpent man](Monster-364-serpent-man) | 22 |
-| `D` | [ヘル・ワイアーム](Monster-1192-great-hell-wyrm) | へる・わいあーむ | [Great Hell Wyrm](Monster-1192-great-hell-wyrm) | 55 |
-| `f` | [ヘルキャット](Monster-222-hellcat) | へるきゃっと | [Hellcat](Monster-222-hellcat) | 12 |
-| `h` | [ベルゼバブの四天王『サイアーク』](Monster-1298-saiaak-the-weakest-big-four-of-beelzebub) | べるぜばぶのしてんのう『さいあーく』 | [Saiaak, the Weakest Big Four of Beelzebub](Monster-1298-saiaak-the-weakest-big-four-of-beelzebub) | 2 |
-| `D` | [ヘルドレイク『ニーズホッグ』](Monster-753-nidhogg-the-hel-drake) | へるどれいく『にーずほっぐ』 | [Nidhogg the Hel-Drake](Monster-753-nidhogg-the-hel-drake) | 55 |
-| `\|` | [ヘルブレード](Monster-420-hellblade) | へるぶれーど | [Hellblade](Monster-420-hellblade) | 27 |
-| `B` | [変幻の魔公](Monster-745-lord-of-change) | へんげんのまおおやけ | [Lord of Change](Monster-745-lord-of-change) | 61 |
-| `p` | [遍在する意識『岩倉玲音』](Monster-1139-lain-the-master-of-wired) | へんざいするいしき『いわくられいおん』 | [lain, the Master of Wired](Monster-1139-lain-the-master-of-wired) | 80 |
-| `k` | [ポイズン・コボルド](Monster-1115-poison-kobold) | ぽいずん・こぼるど | [Poison kobold](Monster-1115-poison-kobold) | 14 |
-| `B` | [鳳凰](Monster-988-fenghuang) | ほうおう | [Fenghuang](Monster-988-fenghuang) | 76 |
-| `t` | [放火魔『雄一』](Monster-1148-yu-uichi-the-arsonist) | ほうかま『ゆういち』 | [Yu'uichi, the Arsonist](Monster-1148-yu-uichi-the-arsonist) | 3 |
-| `G` | [亡霊『はらへりじじい』](Monster-1387-hungry-old-man-the-ghost) | ぼうれい『はらへりじじい』 | [Hungry old man, the ghost](Monster-1387-hungry-old-man-the-ghost) | 17 |
-| `p` | [放浪者『グルー』](Monster-1062-groo-the-wanderer) | ほうろうしゃ『ぐるー』 | [Groo the Wanderer](Monster-1062-groo-the-wanderer) | 33 |
-| `g` | [『ボーシン』](Monster-177-the-borshin) | 『ぼーしん』 | [The Borshin](Monster-177-the-borshin) | 10 |
-| `S` | [ボーダイル](Monster-869-boadile) | ぼーだいる | [Boadile](Monster-869-boadile) | 25 |
-| `U` | [撲殺の悪魔](Monster-648-clubber-demon) | ぼくさつのあくま | [Clubber demon](Monster-648-clubber-demon) | 40 |
-| `A` | [撲殺の天使](Monster-1124-dokuro-the-bludgeoning-angel) | ぼくさつのてんし | [Dokuro, the Bludgeoning Angel](Monster-1124-dokuro-the-bludgeoning-angel) | 30 |
-| `p` | [北斗神拳の使い手『ケンシロウ』](Monster-936-kenshirou-the-fist-of-the-north-star) | ほくとしんこぶしのつかいて『けんしろう』 | [Kenshirou the Fist of the North Star](Monster-936-kenshirou-the-fist-of-the-north-star) | 62 |
-| `R` | [『ボクラグ』](Monster-489-bokrug) | 『ぼくらぐ』 | [Bokrug](Monster-489-bokrug) | 33 |
-| `V` | [星の精](Monster-536-star-vampire) | ほしのせい | [Star vampire](Monster-536-star-vampire) | 35 |
-| `u` | [ボダック](Monster-566-bodak) | ぼだっく | [Bodak](Monster-566-bodak) | 36 |
-| `d` | [炎の使者](Monster-576-fire-angel) | ほのおのししゃ | [Fire angel](Monster-576-fire-angel) | 37 |
-| `V` | [炎の精](Monster-613-fire-vampire) | ほのおのせい | [Fire vampire](Monster-613-fire-vampire) | 39 |
-| `E` | [炎の精『ローゲ』](Monster-606-loge-spirit-of-fire) | ほのおのせい『ろーげ』 | [Loge, Spirit of Fire](Monster-606-loge-spirit-of-fire) | 38 |
-| `A` | [炎の天使『ウリエル』](Monster-764-uriel-angel-of-fire) | ほのおのてんし『うりえる』 | [Uriel, Angel of Fire](Monster-764-uriel-angel-of-fire) | 73 |
-| `h` | [ホビット『牛うなり』](Monster-914-bullroarer-the-hobbit) | ほびっと『うしうなり』 | [Bullroarer the Hobbit](Monster-914-bullroarer-the-hobbit) | 5 |
-| `u` | [ホムンクルス](Monster-280-homonculous) | ほむんくるす | [Homonculous](Monster-280-homonculous) | 15 |
-| `t` | [『ボルガ博士』](Monster-1090-dr-volga) | 『ぼるがはかせ』 | [Dr.Volga](Monster-1090-dr-volga) | 0 |
-| `G` | [ポルターガイスト](Monster-65-poltergeist) | ぽるたーがいすと | [Poltergeist](Monster-65-poltergeist) | 3 |
-| `y` | [ボルドールの息子『オルファックス』](Monster-180-orfax-son-of-boldor) | ぼるどーるのむすこ『おるふぁっくす』 | [Orfax, Son of Boldor](Monster-180-orfax-son-of-boldor) | 11 |
-| `p` | [『ボレル公爵』](Monster-573-lord-borel-of-hendrake) | 『ぼれるこうしゃく』 | [Lord Borel of Hendrake](Monster-573-lord-borel-of-hendrake) | 36 |
-| `K` | [ホワイト・キラービートル](Monster-378-killer-white-beetle) | ほわいと・きらーびーとる | [Killer white beetle](Monster-378-killer-white-beetle) | 23 |
-| `j` | [ホワイト・ゼリー](Monster-48-white-jelly) | ほわいと・ぜりー | [White jelly](Monster-48-white-jelly) | 2 |
-| `d` | [ホワイト・ドラゴン](Monster-549-mature-white-dragon) | ほわいと・どらごん | [Mature white dragon](Monster-549-mature-white-dragon) | 33 |
-| `H` | [ホワイト・ハーピー](Monster-51-white-harpy) | ほわいと・はーぴー | [White harpy](Monster-51-white-harpy) | 2 |
-| `W` | [ホワイト・レイス](Monster-416-white-wraith) | ほわいと・れいす | [White wraith](Monster-416-white-wraith) | 26 |
-| `r` | [ポンチャウ](Monster-1331-dependenchau) | ぽんちゃう | [Dependenchau](Monster-1331-dependenchau) | 39 |
+| ID | 記号 / Sym | 名前 / Name | 階層 / Lv | 希少度 / Rar | 速度 / Spd | 体力 / HP | AC | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1237 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-67.svg" width="32" height="46" alt="C" title="C · Light Green"> | [バーゲスト](Monster-1237-barghest)<br>Barghest | 23 | 3 | 115 | 15d23 | 45 | 350 |
+| 293 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-112.svg" width="32" height="46" alt="p" title="p · Brown"> | [バーサーカー](Monster-293-berserker)<br>Berserker | 16 | 3 | 113 | 22d10 | 68 | 50 |
+| 932 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [『バーノール=ルパート』](Monster-932-banor-rupart)<br>Banor=Rupart | 71 | 2 | 130 | 70d100 | 170 | 36000 |
+| 1397 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-121.svg" width="32" height="46" alt="y" title="y · Light Brown"> | [ハーフ・イーク](Monster-1397-half-yeek)<br>Half yeek | 5 | 1 | 110 | 3d7 | 16 | 12 |
+| 1300 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-79.svg" width="32" height="46" alt="O" title="O · Light Green"> | [ハーフオーガ](Monster-1300-half-ogre)<br>Half-ogre | 25 | 2 | 110 | 10d15 | 50 | 200 |
+| 264 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-111.svg" width="32" height="46" alt="o" title="o · Gray"> | [ハーフオーク](Monster-264-half-orc)<br>Half-orc | 15 | 3 | 110 | 16d10 | 40 | 50 |
+| 1301 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-80.svg" width="32" height="46" alt="P" title="P · Brown"> | [ハーフジャイアント](Monster-1301-half-giant)<br>Half-giant | 35 | 3 | 110 | 80d18 | 60 | 1500 |
+| 1302 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-80.svg" width="32" height="46" alt="P" title="P · Light Gray"> | [ハーフタイタン](Monster-1302-half-titan)<br>Half-titan | 49 | 2 | 120 | 100d50 | 110 | 13500 |
+| 491 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-84.svg" width="32" height="46" alt="T" title="T · Orange"> | [ハーフトロル](Monster-491-half-troll)<br>Half-troll | 33 | 2 | 110 | 25d14 | 50 | 300 |
+| 689 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-112.svg" width="32" height="46" alt="p" title="p · White"> | [ハイ・プリースト](Monster-689-high-priest)<br>High priest | 44 | 2 | 120 | 80d10 | 60 | 5000 |
+| 1006 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-104.svg" width="32" height="46" alt="h" title="h · Light Green"> | [ハイ=エルフ・レンジャー](Monster-1006-high-elven-ranger)<br>High-elven ranger | 40 | 3 | 115 | 50d30 | 70 | 500 |
+| 659 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-85.svg" width="32" height="46" alt="U" title="U · Dark Gray"> | [バイアクヘー](Monster-659-byakhee)<br>Byakhee | 41 | 3 | 110 | 45d10 | 40 | 1500 |
+| 772 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [灰色の『ガンダルフ』](Monster-772-gandalf-the-grey)<br>Gandalf the Grey | 60 | 7 | 120 | 49d101 | 100 | 35000 |
+| 694 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-76.svg" width="32" height="46" alt="L" title="L · Dark Gray"> | [灰色の掠奪者](Monster-694-lesser-black-reaver)<br>Lesser black reaver | 45 | 3 | 120 | 25d100 | 120 | 12000 |
+| 851 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-85.svg" width="32" height="46" alt="U" title="U · Red"> | [這いうねる混沌『ナイアルラトホテップ』](Monster-851-nyarlathotep-the-crawling-chaos)<br>Nyarlathotep, the Crawling Chaos | 93 | 3 | 130 | 90d99 | 100 | 98000 |
+| 490 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-80.svg" width="32" height="46" alt="P" title="P · Brown"> | [バイクロプス](Monster-490-biclops)<br>Biclops | 36 | 1 | 120 | 66d12 | 90 | 1200 |
+| 1364 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-106.svg" width="32" height="46" alt="j" title="j · Dark Gray"> | [這いずる粘体](Monster-1364-creeping-ooze)<br>Creeping Ooze | 60 | 3 | 118 | 100d20 | 80 | 8000 |
+| 428 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-90.svg" width="32" height="46" alt="Z" title="Z · Light Brown"> | [バイブレーション・ハウンド](Monster-428-vibration-hound)<br>Vibration hound | 27 | 3 | 110 | 25d10 | 30 | 250 |
+| 1188 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-68.svg" width="32" height="46" alt="D" title="D · Gray"> | [バイル・ワイアーム](Monster-1188-bile-wyrm)<br>Bile Wyrm | 54 | 1 | 120 | 66d50 | 125 | 14000 |
+| 855 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-103.svg" width="32" height="46" alt="g" title="g · Light Gray"> | [『破壊スル者』](Monster-855-the-destroyer)<br>The Destroyer | 94 | 1 | 130 | 170d170 | 200 | 135000 |
+| 1353 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-80.svg" width="32" height="46" alt="P" title="P · White"> | [破壊と憎悪の化身『サルーイン』](Monster-1353-saruin-the-avatar-of-destruction-and-hatred)<br>Saruin, The avatar of destruction and hatred | 79 | 3 | 125 | 90d100 | 175 | 66666 |
+| 1277 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-102.svg" width="32" height="46" alt="f" title="f · Yellow"> | [破壊の怨念『久遠』](Monster-1277-kuwon-the-dream-exchanger)<br>Kuwon, the dream exchanger | 45 | 2 | 120 | 70d30 | 65 | 6500 |
+| 470 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-87.svg" width="32" height="46" alt="W" title="W · Blue"> | [墓ワイト](Monster-470-grave-wight)<br>Grave wight | 30 | 1 | 110 | 12d10 | 50 | 325 |
+| 1173 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-112.svg" width="32" height="46" alt="p" title="p · Light Gray"> | [白衣の高位修行僧](Monster-1173-high-ivory-monk)<br>High ivory monk | 38 | 1 | 120 | 47d17 | 51 | 900 |
+| 492 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-112.svg" width="32" height="46" alt="p" title="p · White"> | [白衣の修行僧](Monster-492-ivory-monk)<br>Ivory monk | 33 | 1 | 115 | 41d14 | 51 | 700 |
+| 1017 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-73.svg" width="32" height="46" alt="I" title="I · Dark Gray"> | [爆弾をとりつけられた蚊](Monster-1017-bomb-mosquito)<br>Bomb mosquito | 1 | 3 | 120 | 1d1 | 50 | 3 |
+| 1355 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-113.svg" width="32" height="46" alt="q" title="q · Violet"> | [バグピエロ『カフモ』](Monster-1355-kaufmo-the-abstracted-clown)<br>Kaufmo, the abstracted clown | 35 | 3 | 120 | 30d40 | 100 | 6000 |
+| 25 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-105.svg" width="32" height="46" alt="i" title="i · White"> | [白ベトベト](Monster-25-white-icky-thing)<br>White icky thing | 1 | 1 | 110 | 2d5 | 7 | 3 |
+| 1337 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-82.svg" width="32" height="46" alt="R" title="R · Green"> | [『パクマン』](Monster-1337-pakuman)<br>Pakuman | 6 | 2 | 115 | 10d8 | 15 | 40 |
+| 251 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-111.svg" width="32" height="46" alt="o" title="o · Light Green"> | [爆裂スナガ](Monster-251-snaga-sapper)<br>Snaga sapper | 14 | 1 | 111 | 8d8 | 32 | 15 |
+| 871 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-106.svg" width="32" height="46" alt="j" title="j · Gray"> | [はぐれメタル](Monster-871-metal-babble)<br>Metal Babble | 80 | 10 | 190 | 3d2 | 10000 | 400000 |
+| 453 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-82.svg" width="32" height="46" alt="R" title="R · Dark Gray"> | [バシリスク](Monster-453-basilisk)<br>Basilisk | 28 | 3 | 120 | 20d30 | 90 | 350 |
+| 896 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-104.svg" width="32" height="46" alt="h" title="h · Light Blue"> | [バズーカ](Monster-896-bazooker)<br>Bazooker | 35 | 2 | 110 | 8d40 | 60 | 1500 |
+| 553 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-71.svg" width="32" height="46" alt="G" title="G · Dark Gray"> | [パターン・ゴースト](Monster-553-pattern-ghost)<br>Pattern ghost | 36 | 3 | 120 | 20d25 | 30 | 400 |
+| 872 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-77.svg" width="32" height="46" alt="M" title="M · Violet"> | [『八岐大蛇』](Monster-872-the-yamata-no-orochi)<br>The Yamata-no-Orochi | 63 | 2 | 123 | 60d100 | 160 | 35000 |
+| 1327 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-35.svg" width="32" height="46" alt="#" title="# · Red"> | [パックンフラワー](Monster-1327-piranha-plant)<br>Piranha Plant | 22 | 2 | 115 | 20d10 | 20 | 300 |
+| 80 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-101.svg" width="32" height="46" alt="e" title="e · Light Red"> | [発光アイ](Monster-80-radiation-eye)<br>Radiation eye | 3 | 1 | 110 | 3d6 | 6 | 7 |
+| 1071 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-113.svg" width="32" height="46" alt="q" title="q · Green"> | [発光カヴー](Monster-1071-radiant-kavu)<br>Radiant Kavu | 15 | 1 | 115 | 30d10 | 60 | 50 |
+| 600 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-118.svg" width="32" height="46" alt="v" title="v · Violet"> | [発光ボルテックス](Monster-600-shimmering-vortex)<br>Shimmering vortex | 38 | 4 | 140 | 6d12 | 30 | 200 |
+| 1083 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-66.svg" width="32" height="46" alt="B" title="B · Violet"> | [鳩『ポッポ』](Monster-1083-hato-poppo)<br>Hato Poppo | 0 | 4 | 111 | 20d20 | 15 | 0 |
+| 299 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-42.svg" width="32" height="46" alt="*" title="* · Red"> | [跳ねる火の玉](Monster-299-jumping-fireball)<br>Jumping fireball | 17 | 1 | 120 | 6d6 | 30 | 50 |
+| 596 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-117.svg" width="32" height="46" alt="u" title="u · Green"> | [母なる『ハイドラ』](Monster-596-mother-hydra)<br>Mother Hydra | 38 | 3 | 120 | 19d99 | 80 | 3250 |
+| 1311 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-113.svg" width="32" height="46" alt="q" title="q · Brown"> | [バファロー](Monster-1311-buffalo)<br>Buffalo | 18 | 2 | 110 | 20d15 | 70 | 180 |
+| 897 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-118.svg" width="32" height="46" alt="v" title="v · Light Brown"> | [破片ボルテックス](Monster-897-shard-vortex)<br>Shard vortex | 35 | 4 | 120 | 24d10 | 28 | 630 |
+| 289 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-73.svg" width="32" height="46" alt="I" title="I · Yellow"> | [ハマーホーン](Monster-289-hummerhorn)<br>Hummerhorn | 16 | 5 | 120 | 2d2 | 14 | 4 |
+| 1146 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-66.svg" width="32" height="46" alt="B" title="B · Green"> | [ハヤブサ](Monster-1146-ki-43-oscar)<br>Ki-43 'Oscar' | 45 | 2 | 115 | 40d25 | 50 | 2000 |
+| 1147 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-66.svg" width="32" height="46" alt="B" title="B · Green"> | [ハヤブサ](Monster-1147-ki-43-oscar)<br>Ki-43 'Oscar' | 45 | 2 | 120 | 25d25 | 50 | 2000 |
+| 96 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-108.svg" width="32" height="46" alt="l" title="l · Blue"> | [バラクーダ](Monster-96-barracuda)<br>Barracuda | 5 | 2 | 120 | 6d12 | 45 | 30 |
+| 1038 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-112.svg" width="32" height="46" alt="p" title="p · White"> | [パラディン](Monster-1038-paladin)<br>Paladin | 20 | 1 | 110 | 15d11 | 40 | 55 |
+| 891 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-122.svg" width="32" height="46" alt="z" title="z · Gray"> | [バラヒアを裏切りし『ゴルリム』](Monster-891-gorlim-betrayer-of-barahir)<br>Gorlim, Betrayer of Barahir | 41 | 3 | 120 | 16d100 | 120 | 7000 |
+| 503 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-100.svg" width="32" height="46" alt="d" title="d · Gray"> | [バランス・ドレイク](Monster-503-balance-drake)<br>Balance drake | 33 | 3 | 110 | 60d10 | 80 | 700 |
+| 785 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-68.svg" width="32" height="46" alt="D" title="D · Gray"> | [バランス・ワイアーム](Monster-785-great-wyrm-of-balance)<br>Great Wyrm of Balance | 72 | 4 | 120 | 49d100 | 170 | 31000 |
+| 1170 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-114.svg" width="32" height="46" alt="r" title="r · Brown"> | [ハリモグラ](Monster-1170-echidna)<br>Echidna | 1 | 3 | 110 | 1d2 | 1 | 6 |
+| 856 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-85.svg" width="32" height="46" alt="U" title="U · Light Red"> | [バルログの長『ゴスモグ』](Monster-856-gothmog-the-high-captain-of-balrogs)<br>Gothmog, the High Captain of Balrogs | 95 | 1 | 130 | 120d100 | 140 | 86000 |
+| 847 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-68.svg" width="32" height="46" alt="D" title="D · Yellow"> | [パワー・ワイアーム](Monster-847-great-wyrm-of-power)<br>Great Wyrm of Power | 90 | 4 | 130 | 111d111 | 111 | 37500 |
+| 497 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> | [反逆パラディン](Monster-497-anti-paladin)<br>Anti-paladin | 33 | 2 | 120 | 30d20 | 50 | 450 |
+| 394 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-71.svg" width="32" height="46" alt="G" title="G · Light Gray"> | [バンシー](Monster-394-banshee)<br>Banshee | 24 | 2 | 120 | 6d8 | 24 | 60 |
+| 72 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-44.svg" width="32" height="46" alt="," title=", · Orange"> | [斑点おばけキノコ](Monster-72-spotted-mushroom-patch)<br>Spotted mushroom patch | 3 | 1 | 110 | 1d1 | 1 | 4 |
+| 233 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-106.svg" width="32" height="46" alt="j" title="j · Gray"> | [斑点ゼリー](Monster-233-spotted-jelly)<br>Spotted jelly | 12 | 3 | 120 | 13d8 | 18 | 33 |
+| 432 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-86.svg" width="32" height="46" alt="V" title="V · Light Gray"> | [バンパイア](Monster-432-vampire)<br>Vampire | 27 | 1 | 110 | 25d12 | 45 | 175 |
+| 391 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-98.svg" width="32" height="46" alt="b" title="b · Dark Gray"> | [バンパイア・バット](Monster-391-vampire-bat)<br>Vampire bat | 24 | 2 | 120 | 9d10 | 40 | 150 |
+| 623 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-86.svg" width="32" height="46" alt="V" title="V · Blue"> | [バンパイア・ロード](Monster-623-vampire-lord)<br>Vampire lord | 39 | 3 | 120 | 16d100 | 70 | 1800 |
+| 950 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-104.svg" width="32" height="46" alt="h" title="h · Green"> | [ハンマーブロス](Monster-950-hammer-brother)<br>Hammer brother | 22 | 2 | 120 | 10d25 | 30 | 300 |
+| 1122 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-111.svg" width="32" height="46" alt="o" title="o · Dark Gray"> | [半魔のオーク](Monster-1122-half-demon-orc)<br>Half-demon orc | 35 | 2 | 120 | 25d10 | 50 | 600 |
+| 1317 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-114.svg" width="32" height="46" alt="r" title="r · Yellow"> | [ピカチャウ](Monster-1317-pikachau)<br>Pikachau | 24 | 2 | 110 | 20d10 | 10 | 200 |
+| 1328 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-114.svg" width="32" height="46" alt="r" title="r · Light Green"> | [ピカチャウ (ルルイエのすがた)](Monster-1328-pikachau-r-lyehian-form)<br>Pikachau (R'lyehian Form) | 80 | 3 | 130 | 80d30 | 90 | 5500 |
+| 808 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-83.svg" width="32" height="46" alt="S" title="S · Dark Gray"> | [光なき闇の大蜘蛛『ウンゴリアント』](Monster-808-ungoliant-the-unlight)<br>Ungoliant, the Unlight | 75 | 1 | 120 | 130d100 | 160 | 30000 |
+| 1106 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-65.svg" width="32" height="46" alt="A" title="A · Blue"> | [光の堕天使『エミリオ・ミハイロフ』](Monster-1106-emilio-michaelov-fallen-angel-of-light)<br>Emilio Michaelov, Fallen Angel of Light | 57 | 5 | 127 | 50d100 | 160 | 30000 |
+| 927 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-112.svg" width="32" height="46" alt="p" title="p · Red"> | [ひげおやじ『マリオ』](Monster-927-mario)<br>Mario | 31 | 4 | 110 | 80d10 | 80 | 2500 |
+| 972 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-68.svg" width="32" height="46" alt="D" title="D · Red"> | [火竜山の魔竜『シューティングスター』](Monster-972-shooting-star-the-red-dragon)<br>Shooting Star the Red Dragon | 60 | 7 | 130 | 65d101 | 150 | 22500 |
+| 922 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-114.svg" width="32" height="46" alt="r" title="r · Yellow"> | [ピチャウ](Monster-922-pichau)<br>Pichau | 14 | 2 | 115 | 10d10 | 10 | 45 |
+| 664 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-101.svg" width="32" height="46" alt="e" title="e · Light Green"> | [ビッグ・ビホルダー](Monster-664-big-beholder)<br>Big beholder | 45 | 4 | 120 | 16d100 | 75 | 4000 |
+| 1268 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-66.svg" width="32" height="46" alt="B" title="B · Light Red"> | [『ビッグキューちゃん』](Monster-1268-raphael-the-big-raven)<br>Raphael, the Big Raven | 37 | 3 | 120 | 40d30 | 60 | 7000 |
+| 207 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-72.svg" width="32" height="46" alt="H" title="H · Light Blue"> | [ヒッポカンポス](Monster-207-hippocampus)<br>Hippocampus | 11 | 1 | 110 | 20d9 | 14 | 30 |
+| 531 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-123.svg" width="32" height="46" alt="{" title="{ · Dark Gray"> | [人々を爆死させてきた左手『シアーハートアタック』](Monster-531-sheer-heart-attack-the-bomb-hand)<br>Sheer Heart Attack, the Bomb Hand | 35 | 2 | 120 | 12d12 | 150 | 200 |
+| 510 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-69.svg" width="32" height="46" alt="E" title="E · Red"> | [火のエレメンタル](Monster-510-fire-elemental)<br>Fire elemental | 33 | 2 | 110 | 30d8 | 50 | 350 |
+| 1074 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-112.svg" width="32" height="46" alt="p" title="p · Light Red"> | [火の神『祝融』](Monster-1074-lady-zhurong-avatar-of-the-flame-spirit)<br>Lady Zhurong, Avatar of the Flame Spirit | 14 | 2 | 115 | 24d11 | 45 | 150 |
+| 837 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-80.svg" width="32" height="46" alt="P" title="P · Red"> | [火の巨人『スルト』](Monster-837-surtur-the-giant-fire-demon)<br>Surtur the Giant Fire Demon | 85 | 2 | 130 | 86d110 | 160 | 90000 |
+| 306 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-69.svg" width="32" height="46" alt="E" title="E · Light Red"> | [火のスピリット](Monster-306-fire-spirit)<br>Fire spirit | 18 | 2 | 120 | 10d9 | 30 | 75 |
+| 743 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-66.svg" width="32" height="46" alt="B" title="B · Red"> | [『火の鳥』](Monster-743-the-phoenix)<br>The Phoenix | 54 | 3 | 120 | 36d100 | 130 | 25000 |
+| 868 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-black-46.svg" width="32" height="46" alt="." title=". · Black"> | [ビハインダー](Monster-868-behinder)<br>Behinder | 30 | 100 | 125 | 30d20 | 45 | 900 |
+| 983 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-89.svg" width="32" height="46" alt="Y" title="Y · Red"> | [ヒバゴン](Monster-983-hibagon)<br>Hibagon | 14 | 10 | 110 | 11d15 | 30 | 30 |
+| 1283 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-73.svg" width="32" height="46" alt="I" title="I · Red"> | [『火蜂』](Monster-1283-hibachi)<br>Hibachi | 88 | 8 | 134 | 8d1111 | 88 | 42541 |
+| 209 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-72.svg" width="32" height="46" alt="H" title="H · Light Brown"> | [ヒポグリフ](Monster-209-hippogriff)<br>Hippogriff | 15 | 1 | 115 | 40d10 | 60 | 50 |
+| 603 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-101.svg" width="32" height="46" alt="e" title="e · Green"> | [ビホルダー](Monster-603-beholder)<br>Beholder | 38 | 4 | 115 | 16d99 | 70 | 4000 |
+| 253 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-106.svg" width="32" height="46" alt="j" title="j · Orange"> | [百目口](Monster-253-gibbering-mouther)<br>Gibbering mouther | 14 | 4 | 110 | 8d6 | 20 | 20 |
+| 1296 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-102.svg" width="32" height="46" alt="f" title="f · Yellow"> | [屏風の虎](Monster-1296-tiger-in-folding-screen)<br>Tiger in folding screen | 17 | 3 | 110 | 20d15 | 20 | 50 |
+| 70 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-108.svg" width="32" height="46" alt="l" title="l · Light Blue"> | [ピラニア](Monster-70-piranha)<br>Piranha | 3 | 1 | 120 | 2d6 | 8 | 9 |
+| 963 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-80.svg" width="32" height="46" alt="P" title="P · Light Brown"> | [ビルダー帝国帝王『ボ帝ビル』](Monster-963-botei-building-the-emperor)<br>Botei-Building, the Emperor | 36 | 2 | 120 | 12d100 | 130 | 2500 |
+| 242 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-117.svg" width="32" height="46" alt="u" title="u · Light Red"> | [ピンク・ホラー](Monster-242-pink-horror)<br>Pink horror | 16 | 3 | 110 | 15d9 | 35 | 64 |
+| 74 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-104.svg" width="32" height="46" alt="h" title="h · Gray"> | [貧弱ホビット](Monster-74-scruffy-looking-hobbit)<br>Scruffy looking hobbit | 3 | 1 | 110 | 3d5 | 8 | 5 |
+| 1111 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-107.svg" width="32" height="46" alt="k" title="k · Light Red"> | [ファイア・コボルド](Monster-1111-fire-kobold)<br>Fire kobold | 12 | 1 | 110 | 12d10 | 35 | 42 |
+| 710 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-68.svg" width="32" height="46" alt="D" title="D · Red"> | [ファイア・ドレイク『イタンガスト』](Monster-710-itangast-the-fire-drake)<br>Itangast the Fire Drake | 47 | 4 | 120 | 22d100 | 100 | 20000 |
+| 899 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-84.svg" width="32" height="46" alt="T" title="T · Red"> | [ファイア・トロル](Monster-899-fire-troll)<br>Fire troll | 25 | 1 | 110 | 23d10 | 50 | 90 |
+| 307 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-90.svg" width="32" height="46" alt="Z" title="Z · Red"> | [ファイア・ハウンド](Monster-307-fire-hound)<br>Fire hound | 18 | 1 | 110 | 10d6 | 30 | 70 |
+| 354 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-118.svg" width="32" height="46" alt="v" title="v · Red"> | [ファイア・ボルテックス](Monster-354-fire-vortex)<br>Fire vortex | 21 | 1 | 110 | 9d9 | 30 | 100 |
+| 288 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-80.svg" width="32" height="46" alt="P" title="P · Red"> | [ファイアー・ジャイアント](Monster-288-fire-giant)<br>Fire giant | 16 | 2 | 110 | 20d8 | 60 | 54 |
+| 1314 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-112.svg" width="32" height="46" alt="p" title="p · Light Gray"> | [ファイター](Monster-1314-fighter)<br>Fighter | 23 | 2 | 110 | 16d21 | 50 | 200 |
+| 704 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-68.svg" width="32" height="46" alt="D" title="D · Green"> | [ファスティトカロン](Monster-704-fastitocalon)<br>Fastitocalon | 51 | 3 | 120 | 45d100 | 150 | 16000 |
+| 1222 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-104.svg" width="32" height="46" alt="h" title="h · Orange"> | [ファルメル](Monster-1222-falmer)<br>Falmer | 8 | 2 | 110 | 11d11 | 15 | 32 |
+| 1227 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-104.svg" width="32" height="46" alt="h" title="h · Light Red"> | [ファルメル・ウォーモンガー](Monster-1227-falmer-warmonger)<br>Falmer warmonger | 60 | 3 | 120 | 100d49 | 120 | 18000 |
+| 1224 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-104.svg" width="32" height="46" alt="h" title="h · Brown"> | [ファルメル・グルームルーカー](Monster-1224-falmer-gloomlurker)<br>Falmer gloomlurker | 36 | 3 | 115 | 30d29 | 65 | 1400 |
+| 1226 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-104.svg" width="32" height="46" alt="h" title="h · Gray"> | [ファルメル・シャドウマスター](Monster-1226-falmer-shadowmaster)<br>Falmer shadowmaster | 52 | 3 | 120 | 75d49 | 100 | 10000 |
+| 1223 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-104.svg" width="32" height="46" alt="h" title="h · Light Brown"> | [ファルメル・スクルカー](Monster-1223-falmer-skulker)<br>Falmer skulker | 21 | 2 | 110 | 21d13 | 45 | 350 |
+| 1225 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-104.svg" width="32" height="46" alt="h" title="h · Light Blue"> | [ファルメル・ナイトプロウラー](Monster-1225-falmer-nightprowler)<br>Falmer nightprowler | 46 | 3 | 120 | 50d49 | 85 | 4200 |
+| 876 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-119.svg" width="32" height="46" alt="w" title="w · Orange"> | [不安定イモムシの大群](Monster-876-unstable-worm-mass)<br>Unstable worm mass | 15 | 4 | 100 | 3d10 | 10 | 7 |
+| 201 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-104.svg" width="32" height="46" alt="h" title="h · Gray"> | [フィオナの影の怪物](Monster-201-shadow-creature-of-fiona)<br>Shadow Creature of Fiona | 10 | 2 | 110 | 9d8 | 12 | 35 |
+| 398 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-103.svg" width="32" height="46" alt="g" title="g · Brown"> | [プーケル人](Monster-398-pukelman)<br>Pukelman | 25 | 3 | 110 | 80d12 | 80 | 600 |
+| 331 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-83.svg" width="32" height="46" alt="S" title="S · Light Blue"> | [フェイズ・スパイダー](Monster-331-phase-spider)<br>Phase spider | 20 | 2 | 120 | 6d8 | 25 | 60 |
+| 329 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-35.svg" width="32" height="46" alt="#" title="# · Green"> | [フオルン](Monster-329-huorn)<br>Huorn | 19 | 1 | 110 | 50d10 | 45 | 75 |
+| 944 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-126.svg" width="32" height="46" alt="~" title="~ · Blue"> | [深い水たまり](Monster-944-deep-puddle)<br>Deep puddle | 23 | 6 | 125 | 17d6 | 40 | 70 |
+| 625 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-35.svg" width="32" height="46" alt="#" title="# · Violet"> | [不可解な煙霧](Monster-625-weird-fume)<br>Weird fume | 40 | 2 | 120 | 35d10 | 40 | 800 |
+| 452 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-117.svg" width="32" height="46" alt="u" title="u · Green"> | [深き者](Monster-452-deep-one)<br>Deep one | 28 | 5 | 120 | 35d12 | 50 | 150 |
+| 360 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-108.svg" width="32" height="46" alt="l" title="l · White"> | [フグ](Monster-360-globefish)<br>Globefish | 21 | 1 | 110 | 20d10 | 30 | 200 |
+| 13 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-116.svg" width="32" height="46" alt="t" title="t · Brown"> | [不潔な病人](Monster-13-mangy-looking-leper)<br>Mangy looking leper | 0 | 1 | 110 | 1d1 | 1 | 0 |
+| 844 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-76.svg" width="32" height="46" alt="L" title="L · Violet"> | [不死なる『カシェイ』](Monster-844-kaschei-the-immortal)<br>Kaschei the Immortal | 90 | 3 | 130 | 60d100 | 100 | 90000 |
+| 833 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-106.svg" width="32" height="46" alt="j" title="j · Light Green"> | [不浄の源『アブホース』](Monster-833-abhoth-source-of-uncleanness)<br>Abhoth, Source of Uncleanness | 85 | 3 | 130 | 80d105 | 150 | 80000 |
+| 1027 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-113.svg" width="32" height="46" alt="q" title="q · Red"> | [二子峠の魔王『赤カブト』](Monster-1027-red-helm-the-king-of-bear)<br>Red Helm, the King of Bear | 25 | 2 | 120 | 100d10 | 100 | 1200 |
+| 714 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-82.svg" width="32" height="46" alt="R" title="R · Dark Gray"> | [双子のひわいなるもの『ツァール』](Monster-714-zhar-the-twin-obscenity)<br>Zhar the Twin Obscenity | 55 | 3 | 120 | 50d100 | 120 | 15000 |
+| 1159 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-103.svg" width="32" height="46" alt="g" title="g · Gray"> | [プチモアイ](Monster-1159-small-moai)<br>Small Moai | 34 | 50 | 120 | 10d10 | 50 | 250 |
+| 1389 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-71.svg" width="32" height="46" alt="G" title="G · Blue"> | [船幽霊](Monster-1389-funayurei)<br>Funayurei | 25 | 2 | 120 | 10d10 | 20 | 100 |
+| 1184 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-101.svg" width="32" height="46" alt="e" title="e · Violet"> | [腐敗ビホルダー](Monster-1184-rotten-beholder)<br>Rotten beholder | 57 | 4 | 120 | 27d100 | 80 | 6000 |
+| 273 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-115.svg" width="32" height="46" alt="s" title="s · Gray"> | [浮遊髑髏](Monster-273-flying-skull)<br>Flying skull | 15 | 3 | 110 | 10d10 | 30 | 50 |
+| 133 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-71.svg" width="32" height="46" alt="G" title="G · Brown"> | [浮遊霊](Monster-133-lost-soul)<br>Lost soul | 7 | 2 | 110 | 2d8 | 10 | 18 |
+| 141 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-121.svg" width="32" height="46" alt="y" title="y · Brown"> | [ブラウン・イーク](Monster-141-brown-yeek)<br>Brown yeek | 8 | 1 | 110 | 4d8 | 18 | 11 |
+| 236 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-75.svg" width="32" height="46" alt="K" title="K · Brown"> | [ブラウン・キラービートル](Monster-236-killer-brown-beetle)<br>Killer brown beetle | 13 | 2 | 110 | 13d8 | 40 | 38 |
+| 113 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-109.svg" width="32" height="46" alt="m" title="m · Brown"> | [ブラウン・モルド](Monster-113-brown-mold)<br>Brown mold | 6 | 1 | 110 | 15d8 | 12 | 20 |
+| 726 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-90.svg" width="32" height="46" alt="Z" title="Z · Light Red"> | [プラズマ・ハウンド](Monster-726-plasma-hound)<br>Plasma hound | 51 | 2 | 120 | 60d10 | 100 | 5000 |
+| 588 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-118.svg" width="32" height="46" alt="v" title="v · Light Red"> | [プラズマ・ボルテックス](Monster-588-plasma-vortex)<br>Plasma vortex | 37 | 1 | 120 | 32d10 | 40 | 800 |
+| 371 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-106.svg" width="32" height="46" alt="j" title="j · Dark Gray"> | [ブラック・ウーズ](Monster-371-black-ooze)<br>Black ooze | 23 | 1 | 90 | 6d8 | 6 | 7 |
+| 262 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-79.svg" width="32" height="46" alt="O" title="O · Dark Gray"> | [ブラック・オーガ](Monster-262-black-ogre)<br>Black ogre | 15 | 2 | 110 | 20d9 | 33 | 75 |
+| 244 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-111.svg" width="32" height="46" alt="o" title="o · Dark Gray"> | [ブラック・オーク](Monster-244-black-orc)<br>Black orc | 13 | 2 | 110 | 12d10 | 36 | 45 |
+| 592 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-100.svg" width="32" height="46" alt="d" title="d · Dark Gray"> | [ブラック・ドラゴン](Monster-592-mature-black-dragon)<br>Mature black dragon | 33 | 1 | 115 | 40d10 | 70 | 1200 |
+| 551 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-84.svg" width="32" height="46" alt="T" title="T · Dark Gray"> | [ブラック・トロル『ログログ』](Monster-551-rogrog-the-black-troll)<br>Rogrog the Black Troll | 36 | 5 | 120 | 15d100 | 70 | 5000 |
+| 71 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-110.svg" width="32" height="46" alt="n" title="n · Dark Gray"> | [ブラック・ナーガ](Monster-71-black-naga)<br>Black naga | 3 | 1 | 110 | 6d8 | 40 | 22 |
+| 157 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-72.svg" width="32" height="46" alt="H" title="H · Dark Gray"> | [ブラック・ハーピー](Monster-157-black-harpy)<br>Black harpy | 9 | 1 | 120 | 3d8 | 22 | 19 |
+| 585 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-106.svg" width="32" height="46" alt="j" title="j · Dark Gray"> | [ブラック・プリン](Monster-585-black-pudding)<br>Black pudding | 37 | 5 | 110 | 40d10 | 18 | 36 |
+| 210 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-74.svg" width="32" height="46" alt="J" title="J · Dark Gray"> | [ブラック・マンバ](Monster-210-black-mamba)<br>Black mamba | 12 | 3 | 120 | 10d8 | 32 | 40 |
+| 607 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-87.svg" width="32" height="46" alt="W" title="W · Dark Gray"> | [ブラック・レイス](Monster-607-black-wraith)<br>Black wraith | 38 | 2 | 120 | 50d10 | 55 | 1700 |
+| 14 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-116.svg" width="32" height="46" alt="t" title="t · Dark Gray"> | [ブラックマーケットのエージェント](Monster-14-agent-of-black-market)<br>Agent of black market | 0 | 1 | 110 | 2d8 | 8 | 0 |
+| 1394 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> | [ブラックマーケットの上級エージェント](Monster-1394-master-agent-of-black-market)<br>Master agent of black market | 64 | 8 | 130 | 50d20 | 150 | 5000 |
+| 1393 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> | [ブラックマーケットの中級エージェント](Monster-1393-mature-agent-of-black-market)<br>Mature agent of black market | 32 | 4 | 130 | 15d10 | 100 | 350 |
+| 1334 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-42.svg" width="32" height="46" alt="*" title="* · Dark Gray"> | [ブラッジャー](Monster-1334-bludger)<br>Bludger | 24 | 4 | 120 | 60d10 | 80 | 600 |
+| 942 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-65.svg" width="32" height="46" alt="A" title="A · Red"> | [プラネター](Monster-942-planetar)<br>Planetar | 50 | 6 | 130 | 22d100 | 150 | 10000 |
+| 633 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-81.svg" width="32" height="46" alt="Q" title="Q · Light Brown"> | [腐乱クイルスルグ](Monster-633-rotting-quylthulg)<br>Rotting quylthulg | 40 | 1 | 120 | 16d10 | 1 | 1500 |
+| 802 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-81.svg" width="32" height="46" alt="Q" title="Q · Brown"> | [腐乱グレーター・クイルスルグ](Monster-802-greater-rotting-quylthulg)<br>Greater rotting quylthulg | 71 | 3 | 120 | 15d100 | 1 | 10500 |
+| 642 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-110.svg" width="32" height="46" alt="n" title="n · Violet"> | [ブランドの情婦『ジャスラ』](Monster-642-jasra-brand-s-mistress)<br>Jasra, Brand's Mistress | 40 | 3 | 120 | 24d100 | 100 | 9000 |
+| 660 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-112.svg" width="32" height="46" alt="p" title="p · White"> | [ブランドの息子『リナルド』](Monster-660-rinaldo-son-of-brand)<br>Rinaldo, Son of Brand | 41 | 3 | 120 | 16d100 | 120 | 7000 |
+| 225 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-112.svg" width="32" height="46" alt="p" title="p · Light Blue"> | [プリースト](Monster-225-priest)<br>Priest | 12 | 1 | 110 | 12d8 | 22 | 36 |
+| 1117 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-107.svg" width="32" height="46" alt="k" title="k · White"> | [ブリザード・コボルド](Monster-1117-blizzard-kobold)<br>Blizzard kobold | 23 | 1 | 110 | 20d10 | 40 | 240 |
+| 312 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-67.svg" width="32" height="46" alt="C" title="C · Light Blue"> | [ブリンク・ドッグ](Monster-312-blink-dog)<br>Blink dog | 18 | 2 | 120 | 8d8 | 20 | 50 |
+| 709 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-80.svg" width="32" height="46" alt="P" title="P · Gray"> | [フルゥ](Monster-709-hru)<br>Hru | 56 | 3 | 120 | 40d100 | 150 | 17500 |
+| 52 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-121.svg" width="32" height="46" alt="y" title="y · Blue"> | [ブルー・イーク](Monster-52-blue-yeek)<br>Blue yeek | 2 | 1 | 110 | 2d6 | 14 | 6 |
+| 99 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-106.svg" width="32" height="46" alt="j" title="j · Blue"> | [ブルー・ウーズ](Monster-99-blue-ooze)<br>Blue ooze | 5 | 1 | 110 | 3d4 | 16 | 7 |
+| 84 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-106.svg" width="32" height="46" alt="j" title="j · Blue"> | [ブルー・ゼリー](Monster-84-blue-jelly)<br>Blue jelly | 4 | 1 | 110 | 12d8 | 1 | 14 |
+| 560 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-100.svg" width="32" height="46" alt="d" title="d · Blue"> | [ブルー・ドラゴン](Monster-560-mature-blue-dragon)<br>Mature blue dragon | 33 | 1 | 115 | 40d10 | 70 | 1200 |
+| 351 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-98.svg" width="32" height="46" alt="b" title="b · Light Blue"> | [ブルー・ドラゴンバット](Monster-351-blue-dragon-bat)<br>Blue dragon bat | 21 | 1 | 130 | 4d4 | 26 | 54 |
+| 189 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-117.svg" width="32" height="46" alt="u" title="u · Light Blue"> | [ブルー・ホラー](Monster-189-blue-horror)<br>Blue horror | 10 | 3 | 110 | 14d9 | 35 | 25 |
+| 37 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-98.svg" width="32" height="46" alt="b" title="b · Violet"> | [フルーツ・コウモリ](Monster-37-fruit-bat)<br>Fruit bat | 1 | 1 | 120 | 1d6 | 3 | 3 |
+| 1116 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-107.svg" width="32" height="46" alt="k" title="k · Red"> | [フレイム・コボルド](Monster-1116-flame-kobold)<br>Flame kobold | 23 | 1 | 110 | 20d10 | 40 | 240 |
+| 32 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-101.svg" width="32" height="46" alt="e" title="e · Blue"> | [フローティング・アイ](Monster-32-floating-eye)<br>Floating eye | 1 | 1 | 110 | 3d6 | 6 | 3 |
+| 254 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-67.svg" width="32" height="46" alt="C" title="C · Gray"> | [フローラのアイリッシュ犬](Monster-254-irish-wolfhound-of-flora)<br>Irish wolfhound of Flora | 14 | 2 | 120 | 9d9 | 20 | 40 |
+| 278 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-80.svg" width="32" height="46" alt="P" title="P · White"> | [フロスト・ジャイアント](Monster-278-frost-giant)<br>Frost giant | 15 | 1 | 110 | 17d10 | 50 | 75 |
+| 1333 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-112.svg" width="32" height="46" alt="p" title="p · Light Red"> | [『プロフェッサー・オオツキ』](Monster-1333-professor-ootsuki)<br>Professor Ootsuki | 43 | 2 | 124 | 22d88 | 100 | 7000 |
+| 562 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-100.svg" width="32" height="46" alt="d" title="d · Light Brown"> | [ブロンズ・ドラゴン](Monster-562-mature-bronze-dragon)<br>Mature bronze dragon | 36 | 2 | 110 | 44d10 | 70 | 1300 |
+| 1180 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-76.svg" width="32" height="46" alt="L" title="L · Light Blue"> | [ブロンズ・リッチ](Monster-1180-bronze-lich)<br>Bronze lich | 47 | 3 | 120 | 95d20 | 85 | 14000 |
+| 1045 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-118.svg" width="32" height="46" alt="v" title="v · Gray"> | [分解ボルテックス](Monster-1045-disintegration-vortex)<br>Disintegration vortex | 65 | 6 | 140 | 32d20 | 80 | 5000 |
+| 36 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-97.svg" width="32" height="46" alt="a" title="a · Brown"> | [兵隊アリ](Monster-36-soldier-ant)<br>Soldier ant | 1 | 1 | 110 | 2d5 | 3 | 6 |
+| 990 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-113.svg" width="32" height="46" alt="q" title="q · White"> | [ペガサス](Monster-990-pegasus)<br>Pegasus | 34 | 6 | 115 | 30d20 | 100 | 700 |
+| 1043 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-66.svg" width="32" height="46" alt="B" title="B · Light Red"> | [『ペットショップ』](Monster-1043-petshop)<br>Petshop | 54 | 3 | 120 | 36d100 | 130 | 25000 |
+| 1280 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-112.svg" width="32" height="46" alt="p" title="p · Red"> | [紅衣の高位修行僧](Monster-1280-high-crimson-monk)<br>High crimson monk | 41 | 3 | 120 | 56d12 | 59 | 1100 |
+| 1279 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-112.svg" width="32" height="46" alt="p" title="p · Light Red"> | [紅衣の修行僧](Monster-1279-crimson-monk)<br>Crimson monk | 36 | 2 | 115 | 55d11 | 49 | 800 |
+| 414 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-112.svg" width="32" height="46" alt="p" title="p · Light Gray"> | [ベネディクトの手下](Monster-414-agent-of-benedict)<br>Agent of Benedict | 26 | 3 | 110 | 20d8 | 54 | 100 |
+| 165 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-100.svg" width="32" height="46" alt="d" title="d · Light Green"> | [ベビー・グリーン・ドラゴン](Monster-165-baby-green-dragon)<br>Baby green dragon | 9 | 1 | 110 | 10d10 | 30 | 35 |
+| 166 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-100.svg" width="32" height="46" alt="d" title="d · Gray"> | [ベビー・ブラック・ドラゴン](Monster-166-baby-black-dragon)<br>Baby black dragon | 9 | 1 | 110 | 10d10 | 30 | 35 |
+| 163 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-100.svg" width="32" height="46" alt="d" title="d · Light Blue"> | [ベビー・ブルー・ドラゴン](Monster-163-baby-blue-dragon)<br>Baby blue dragon | 9 | 1 | 110 | 10d10 | 30 | 35 |
+| 164 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-100.svg" width="32" height="46" alt="d" title="d · Light Gray"> | [ベビー・ホワイト・ドラゴン](Monster-164-baby-white-dragon)<br>Baby white dragon | 9 | 1 | 110 | 10d10 | 30 | 35 |
+| 167 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-100.svg" width="32" height="46" alt="d" title="d · Light Red"> | [ベビー・レッド・ドラゴン](Monster-167-baby-red-dragon)<br>Baby red dragon | 10 | 1 | 110 | 23d5 | 30 | 40 |
+| 1029 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-117.svg" width="32" height="46" alt="u" title="u · Violet"> | [ベビーサタン](Monster-1029-demonite)<br>Demonite | 20 | 2 | 115 | 20d10 | 50 | 250 |
+| 204 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-100.svg" width="32" height="46" alt="d" title="d · Violet"> | [ベビー万色ドラゴン](Monster-204-baby-multi-hued-dragon)<br>Baby multi-hued dragon | 11 | 2 | 110 | 13d10 | 30 | 45 |
+| 716 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-72.svg" width="32" height="46" alt="H" title="H · Green"> | [ベヒーモス](Monster-716-behemoth)<br>Behemoth | 64 | 3 | 125 | 50d100 | 180 | 24000 |
+| 814 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-82.svg" width="32" height="46" alt="R" title="R · Green"> | [蛇たちの父『イグ』](Monster-814-yig-father-of-serpents)<br>Yig, Father of Serpents | 76 | 1 | 130 | 222d30 | 123 | 37500 |
+| 364 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-74.svg" width="32" height="46" alt="J" title="J · Green"> | [蛇人間](Monster-364-serpent-man)<br>Serpent man | 22 | 3 | 115 | 15d10 | 40 | 75 |
+| 1192 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-68.svg" width="32" height="46" alt="D" title="D · Light Red"> | [ヘル・ワイアーム](Monster-1192-great-hell-wyrm)<br>Great Hell Wyrm | 55 | 1 | 120 | 76d50 | 130 | 16000 |
+| 222 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-102.svg" width="32" height="46" alt="f" title="f · Light Red"> | [ヘルキャット](Monster-222-hellcat)<br>Hellcat | 12 | 1 | 120 | 9d8 | 30 | 40 |
+| 1298 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-104.svg" width="32" height="46" alt="h" title="h · Brown"> | [ベルゼバブの四天王『サイアーク』](Monster-1298-saiaak-the-weakest-big-four-of-beelzebub)<br>Saiaak, the Weakest Big Four of Beelzebub | 2 | 1 | 110 | 1d1 | 0 | 35 |
+| 753 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-68.svg" width="32" height="46" alt="D" title="D · Dark Gray"> | [ヘルドレイク『ニーズホッグ』](Monster-753-nidhogg-the-hel-drake)<br>Nidhogg the Hel-Drake | 55 | 2 | 120 | 39d111 | 133 | 25000 |
+| 420 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-124.svg" width="32" height="46" alt="&#124;" title="&#124; · Violet"> | [ヘルブレード](Monster-420-hellblade)<br>Hellblade | 27 | 2 | 120 | 13d13 | 40 | 130 |
+| 745 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-66.svg" width="32" height="46" alt="B" title="B · Violet"> | [変幻の魔公](Monster-745-lord-of-change)<br>Lord of Change | 61 | 3 | 130 | 50d70 | 150 | 17000 |
+| 1139 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-112.svg" width="32" height="46" alt="p" title="p · Brown"> | [遍在する意識『岩倉玲音』](Monster-1139-lain-the-master-of-wired)<br>lain, the Master of Wired | 80 | 3 | 130 | 130d50 | 100 | 90000 |
+| 1115 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-107.svg" width="32" height="46" alt="k" title="k · Light Green"> | [ポイズン・コボルド](Monster-1115-poison-kobold)<br>Poison kobold | 14 | 1 | 115 | 13d11 | 45 | 55 |
+| 988 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-66.svg" width="32" height="46" alt="B" title="B · Light Red"> | [鳳凰](Monster-988-fenghuang)<br>Fenghuang | 76 | 5 | 130 | 50d80 | 190 | 30000 |
+| 1148 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-116.svg" width="32" height="46" alt="t" title="t · Light Brown"> | [放火魔『雄一』](Monster-1148-yu-uichi-the-arsonist)<br>Yu'uichi, the Arsonist | 3 | 1 | 109 | 7d5 | 15 | 30 |
+| 1387 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-71.svg" width="32" height="46" alt="G" title="G · Orange"> | [亡霊『はらへりじじい』](Monster-1387-hungry-old-man-the-ghost)<br>Hungry old man, the ghost | 17 | 3 | 110 | 33d10 | 35 | 220 |
+| 1062 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-112.svg" width="32" height="46" alt="p" title="p · Orange"> | [放浪者『グルー』](Monster-1062-groo-the-wanderer)<br>Groo the Wanderer | 33 | 255 | 120 | 13d113 | 70 | 2000 |
+| 177 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-103.svg" width="32" height="46" alt="g" title="g · White"> | [『ボーシン』](Monster-177-the-borshin)<br>The Borshin | 10 | 2 | 110 | 10d20 | 30 | 45 |
+| 869 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-83.svg" width="32" height="46" alt="S" title="S · Green"> | [ボーダイル](Monster-869-boadile)<br>Boadile | 25 | 40 | 120 | 30d10 | 25 | 300 |
+| 648 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-85.svg" width="32" height="46" alt="U" title="U · Gray"> | [撲殺の悪魔](Monster-648-clubber-demon)<br>Clubber demon | 40 | 2 | 110 | 40d10 | 50 | 1000 |
+| 1124 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-65.svg" width="32" height="46" alt="A" title="A · Light Blue"> | [撲殺の天使](Monster-1124-dokuro-the-bludgeoning-angel)<br>Dokuro, the Bludgeoning Angel | 30 | 2 | 115 | 30d30 | 60 | 1300 |
+| 936 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-112.svg" width="32" height="46" alt="p" title="p · Light Gray"> | [北斗神拳の使い手『ケンシロウ』](Monster-936-kenshirou-the-fist-of-the-north-star)<br>Kenshirou the Fist of the North Star | 62 | 2 | 123 | 60d100 | 170 | 30000 |
+| 489 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-82.svg" width="32" height="46" alt="R" title="R · Green"> | [『ボクラグ』](Monster-489-bokrug)<br>Bokrug | 33 | 7 | 110 | 11d90 | 70 | 1600 |
+| 536 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-86.svg" width="32" height="46" alt="V" title="V · Red"> | [星の精](Monster-536-star-vampire)<br>Star vampire | 35 | 2 | 120 | 30d25 | 40 | 700 |
+| 566 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-117.svg" width="32" height="46" alt="u" title="u · Dark Gray"> | [ボダック](Monster-566-bodak)<br>Bodak | 36 | 2 | 110 | 35d10 | 68 | 750 |
+| 576 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-100.svg" width="32" height="46" alt="d" title="d · Yellow"> | [炎の使者](Monster-576-fire-angel)<br>Fire angel | 37 | 3 | 120 | 50d10 | 100 | 1500 |
+| 613 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-86.svg" width="32" height="46" alt="V" title="V · Red"> | [炎の精](Monster-613-fire-vampire)<br>Fire vampire | 39 | 4 | 120 | 52d12 | 133 | 1200 |
+| 606 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-69.svg" width="32" height="46" alt="E" title="E · Light Red"> | [炎の精『ローゲ』](Monster-606-loge-spirit-of-fire)<br>Loge, Spirit of Fire | 38 | 3 | 120 | 15d100 | 50 | 3000 |
+| 764 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-65.svg" width="32" height="46" alt="A" title="A · Light Red"> | [炎の天使『ウリエル』](Monster-764-uriel-angel-of-fire)<br>Uriel, Angel of Fire | 73 | 3 | 130 | 60d100 | 180 | 30000 |
+| 914 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-104.svg" width="32" height="46" alt="h" title="h · Blue"> | [ホビット『牛うなり』](Monster-914-bullroarer-the-hobbit)<br>Bullroarer the Hobbit | 5 | 3 | 120 | 6d10 | 8 | 90 |
+| 280 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-117.svg" width="32" height="46" alt="u" title="u · Light Brown"> | [ホムンクルス](Monster-280-homonculous)<br>Homonculous | 15 | 3 | 110 | 8d8 | 32 | 40 |
+| 1090 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-116.svg" width="32" height="46" alt="t" title="t · White"> | [『ボルガ博士』](Monster-1090-dr-volga)<br>Dr.Volga | 0 | 10 | 109 | 3d10 | 150 | 200 |
+| 65 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-71.svg" width="32" height="46" alt="G" title="G · Gray"> | [ポルターガイスト](Monster-65-poltergeist)<br>Poltergeist | 3 | 1 | 130 | 2d5 | 15 | 9 |
+| 180 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-121.svg" width="32" height="46" alt="y" title="y · Light Blue"> | [ボルドールの息子『オルファックス』](Monster-180-orfax-son-of-boldor)<br>Orfax, Son of Boldor | 11 | 2 | 120 | 12d11 | 20 | 100 |
+| 573 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [『ボレル公爵』](Monster-573-lord-borel-of-hendrake)<br>Lord Borel of Hendrake | 36 | 2 | 120 | 18d100 | 100 | 1200 |
+| 378 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-75.svg" width="32" height="46" alt="K" title="K · White"> | [ホワイト・キラービートル](Monster-378-killer-white-beetle)<br>Killer white beetle | 23 | 1 | 110 | 20d8 | 55 | 85 |
+| 48 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-106.svg" width="32" height="46" alt="j" title="j · White"> | [ホワイト・ゼリー](Monster-48-white-jelly)<br>White jelly | 2 | 1 | 120 | 8d8 | 1 | 12 |
+| 549 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-100.svg" width="32" height="46" alt="d" title="d · White"> | [ホワイト・ドラゴン](Monster-549-mature-white-dragon)<br>Mature white dragon | 33 | 1 | 115 | 40d10 | 70 | 1200 |
+| 51 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-72.svg" width="32" height="46" alt="H" title="H · White"> | [ホワイト・ハーピー](Monster-51-white-harpy)<br>White harpy | 2 | 1 | 110 | 2d5 | 17 | 7 |
+| 416 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-87.svg" width="32" height="46" alt="W" title="W · White"> | [ホワイト・レイス](Monster-416-white-wraith)<br>White wraith | 26 | 1 | 110 | 15d8 | 40 | 175 |
+| 1331 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-114.svg" width="32" height="46" alt="r" title="r · Yellow"> | [ポンチャウ](Monster-1331-dependenchau)<br>Dependenchau | 39 | 4 | 130 | 38d20 | 10 | 450 |
 
 <a name="name-ma"></a>
 
 ## ま行（114）
 
-| 記号 / Sym | 名前 / Name | よみ / Reading | 英名 / Name (EN) | Lv |
-| --- | --- | --- | --- | --- |
-| `h` | [マインド・フレイヤー](Monster-450-mind-flayer) | まいんど・ふれいやー | [Mind flayer](Monster-450-mind-flayer) | 28 |
-| `w` | [マインドワーム](Monster-1085-mind-worm) | まいんどわーむ | [Mind Worm](Monster-1085-mind-worm) | 56 |
-| `H` | [マウロタウロス](Monster-723-maulotaur) | まうろたうろす | [Maulotaur](Monster-723-maulotaur) | 50 |
-| `U` | [魔王の使い](Monster-1288-demon-at-arms) | まおうのつかい | [Demon at arms](Monster-1288-demon-at-arms) | 60 |
-| `U` | [魔界の一匹狼『クラウス・ローゼンバーグ』](Monster-1278-claus-rosenberg-the-maverick-of-demon-s-world) | まかいのいっぴきおおかみ『くらうす・ろーぜんばーぐ』 | [Claus Rosenberg, the maverick of demon's world](Monster-1278-claus-rosenberg-the-maverick-of-demon-s-world) | 40 |
-| `E` | [マグマのエレメンタル](Monster-584-magma-elemental) | まぐまのえれめんたる | [Magma elemental](Monster-584-magma-elemental) | 37 |
-| `p` | [魔人『ウォーケン』](Monster-1069-walken) | まじん『うぉーけん』 | [Walken](Monster-1069-walken) | 55 |
-| `t` | [貧しげな傭兵](Monster-17-mean-looking-mercenary) | まずしげなようへい | [Mean looking mercenary](Monster-17-mean-looking-mercenary) | 0 |
-| `y` | [マスター・イーク](Monster-224-master-yeek) | ますたー・いーく | [Master yeek](Monster-224-master-yeek) | 12 |
-| `Q` | [マスター・クイルスルグ](Monster-800-master-quylthulg) | ますたー・くいるするぐ | [Master quylthulg](Monster-800-master-quylthulg) | 71 |
-| `V` | [マスター・バンパイア](Monster-520-master-vampire) | ますたー・ばんぱいあ | [Master vampire](Monster-520-master-vampire) | 34 |
-| `L` | [マスターリッチ](Monster-658-master-lich) | ますたーりっち | [Master lich](Monster-658-master-lich) | 41 |
-| `k` | [『マダム・デビ』](Monster-1032-madame-debby) | 『まだむ・でび』 | [Madame Debby](Monster-1032-madame-debby) | 51 |
-| `g` | [『マニマニのあくま』](Monster-1293-evil-mani-mani) | 『まにまにのあくま』 | [Evil Mani-Mani](Monster-1293-evil-mani-mani) | 45 |
-| `f` | [招き猫](Monster-1263-beckoning-cat) | まねきねこ | [Beckoning cat](Monster-1263-beckoning-cat) | 22 |
-| `,` | [魔法おばけキノコ](Monster-267-magic-mushroom-patch) | まほうおばけきのこ | [Magic mushroom patch](Monster-267-magic-mushroom-patch) | 15 |
-| `l` | [幻の鯨『イッカク』](Monster-1042-narwhal) | まぼろしのくじら『いっかく』 | [Narwhal](Monster-1042-narwhal) | 40 |
-| `J` | [マムシ](Monster-106-copperhead-snake) | まむし | [Copperhead snake](Monster-106-copperhead-snake) | 5 |
-| `P` | [マリード](Monster-994-marid) | まりーど | [Marid](Monster-994-marid) | 45 |
-| `Z` | [魔力ハウンド](Monster-887-mana-hound) | まりょくはうんど | [Mana hound](Monster-887-mana-hound) | 51 |
-| `g` | [まわるポリゴン](Monster-1386-polygon-spin) | まわるぽりごん | [Polygon Spin](Monster-1386-polygon-spin) | 15 |
-| `U` | [マンキュバス](Monster-1349-mancubus) | まんきゅばす | [Mancubus](Monster-1349-mancubus) | 39 |
-| `D` | [万色デイドラ・ドラゴン](Monster-790-daedra-dragon-of-many-colours) | まんしょくでいどら・どらごん | [Daedra Dragon of Many Colours](Monster-790-daedra-dragon-of-many-colours) | 50 |
-| `d` | [万色ドラゴン](Monster-593-mature-multi-hued-dragon) | まんしょくどらごん | [Mature multi-hued dragon](Monster-593-mature-multi-hued-dragon) | 35 |
-| `p` | [万色の『サルマン』](Monster-771-saruman-of-many-colours) | まんしょくの『さるまん』 | [Saruman of Many Colours](Monster-771-saruman-of-many-colours) | 60 |
-| `Z` | [万色ハウンド](Monster-513-multi-hued-hound) | まんしょくはうんど | [Multi-hued hound](Monster-513-multi-hued-hound) | 33 |
-| `D` | [万色ワイアーム](Monster-1198-wyrm-of-many-colours) | まんしょくわいあーむ | [Wyrm of Many Colours](Monster-1198-wyrm-of-many-colours) | 60 |
-| `H` | [マンティコア](Monster-472-manticore) | まんてぃこあ | [Manticore](Monster-472-manticore) | 30 |
-| `I` | [ミ=ゴウ](Monster-274-mi-go) | み=ごう | [Mi-Go](Monster-274-mi-go) | 15 |
-| `z` | [ミイラ](Monster-390-mummified-human) | みいら | [Mummified human](Monster-390-mummified-human) | 24 |
-| `z` | [ミイラ・オーク](Monster-362-mummified-orc) | みいら・おーく | [Mummified orc](Monster-362-mummified-orc) | 21 |
-| `z` | [ミイラ・トロル](Monster-575-mummified-troll) | みいら・とろる | [Mummified troll](Monster-575-mummified-troll) | 37 |
-| `q` | [『見えざるピンクのユニコーン』](Monster-1079-invisible-pink-unicorn) | 『みえざるぴんくのゆにこーん』 | [Invisible Pink Unicorn](Monster-1079-invisible-pink-unicorn) | 67 |
-| `c` | [三上山の『大ムカデ』](Monster-1088-great-centipede-of-mt-mikamisan) | みかみやまの『だいむかで』 | [Great Centipede of Mt. Mikamisan](Monster-1088-great-centipede-of-mt-mikamisan) | 46 |
-| `T` | [水トロル](Monster-509-water-troll) | みずとろる | [Water troll](Monster-509-water-troll) | 33 |
-| `E` | [水のエレメンタル](Monster-512-water-elemental) | みずのえれめんたる | [Water elemental](Monster-512-water-elemental) | 33 |
-| `O` | [水の鬼](Monster-1132-water-ogre) | みずのおに | [Water ogre](Monster-1132-water-ogre) | 45 |
-| `E` | [水のスピリット](Monster-303-water-spirit) | みずのすぴりっと | [Water spirit](Monster-303-water-spirit) | 17 |
-| `C` | [みすぼらしい子犬](Monster-7-scruffy-little-dog) | みすぼらしいこいぬ | [Scruffy little dog](Monster-7-scruffy-little-dog) | 0 |
-| `D` | [水竜『エイブラ』](Monster-969-eibra-the-water-dragon) | みずりゅう『えいぶら』 | [Eibra the Water Dragon](Monster-969-eibra-the-water-dragon) | 60 |
-| `g` | [ミスリル・ゴーレム](Monster-464-mithril-golem) | みすりる・ごーれむ | [Mithril golem](Monster-464-mithril-golem) | 30 |
-| `$` | [ミスリルのクリーピングコイン](Monster-239-creeping-mithril-coins) | みすりるのくりーぴんぐこいん | [Creeping mithril coins](Monster-239-creeping-mithril-coins) | 40 |
-| `P` | [ミッド・タイタン](Monster-702-middle-titan) | みっど・たいたん | [Middle titan](Monster-702-middle-titan) | 49 |
-| `J` | [ミドガルドの大蛇『ヨルムンガンド』](Monster-854-jormungand-the-midgard-serpent) | みどがるどのだいじゃ『よるむんがんど』 | [Jormungand the Midgard Serpent](Monster-854-jormungand-the-midgard-serpent) | 75 |
-| `w` | [緑イモムシの大群](Monster-58-green-worm-mass) | みどりいもむしのたいぐん | [Green worm mass](Monster-58-green-worm-mass) | 2 |
-| `O` | [緑鬼](Monster-1127-green-ogre) | みどりおに | [Green ogre](Monster-1127-green-ogre) | 36 |
-| `p` | [緑衣の高位修行僧](Monster-1172-high-jade-monk) | みどりころものこういしゅぎょうそう | [High jade monk](Monster-1172-high-jade-monk) | 35 |
-| `p` | [緑衣の修行僧](Monster-370-jade-monk) | みどりころものしゅぎょうそう | [Jade monk](Monster-370-jade-monk) | 30 |
-| `G` | [緑の食いしん坊ゴースト](Monster-100-green-glutton-ghost) | みどりのくいしんぼうごーすと | [Green glutton ghost](Monster-100-green-glutton-ghost) | 5 |
-| `j` | [緑ぷよ](Monster-961-green-puyo) | みどりぷよ | [Green puyo](Monster-961-green-puyo) | 25 |
-| `i` | [緑ベトベト](Monster-132-green-icky-thing) | みどりべとべと | [Green icky thing](Monster-132-green-icky-thing) | 7 |
-| `p` | [見習アーチャー](Monster-116-novice-archer) | みならいあーちゃー | [Novice archer](Monster-116-novice-archer) | 6 |
-| `p` | [見習戦士](Monster-43-novice-warrior) | みならいせんし | [Novice warrior](Monster-43-novice-warrior) | 2 |
-| `p` | [見習戦士](Monster-110-novice-warrior) | みならいせんし | [Novice warrior](Monster-110-novice-warrior) | 6 |
-| `p` | [見習超能力者](Monster-1053-novice-mindcrafter) | みならいちょうのうりょくしゃ | [Novice mindcrafter](Monster-1053-novice-mindcrafter) | 4 |
-| `p` | [見習超能力者](Monster-1054-novice-mindcrafter) | みならいちょうのうりょくしゃ | [Novice mindcrafter](Monster-1054-novice-mindcrafter) | 8 |
-| `p` | [見習盗賊](Monster-44-novice-rogue) | みならいとうぞく | [Novice rogue](Monster-44-novice-rogue) | 2 |
-| `p` | [見習パラディン](Monster-97-novice-paladin) | みならいぱらでぃん | [Novice paladin](Monster-97-novice-paladin) | 4 |
-| `p` | [見習パラディン](Monster-147-novice-paladin) | みならいぱらでぃん | [Novice paladin](Monster-147-novice-paladin) | 8 |
-| `p` | [見習プリースト](Monster-45-novice-priest) | みならいぷりーすと | [Novice priest](Monster-45-novice-priest) | 2 |
-| `p` | [見習プリースト](Monster-109-novice-priest) | みならいぷりーすと | [Novice priest](Monster-109-novice-priest) | 6 |
-| `p` | [見習メイジ](Monster-46-novice-mage) | みならいめいじ | [Novice mage](Monster-46-novice-mage) | 2 |
-| `p` | [見習メイジ](Monster-93-novice-mage) | みならいめいじ | [Novice mage](Monster-93-novice-mage) | 5 |
-| `p` | [見習レンジャー](Monster-83-novice-ranger) | みならいれんじゃー | [Novice ranger](Monster-83-novice-ranger) | 4 |
-| `p` | [見習レンジャー](Monster-142-novice-ranger) | みならいれんじゃー | [Novice ranger](Monster-142-novice-ranger) | 8 |
-| `t` | [醜い浮浪者](Monster-10-hobo) | みにくいふろうしゃ | [Hobo](Monster-10-hobo) | 0 |
-| `H` | [ミノタウロス](Monster-641-minotaur) | みのたうろす | [Minotaur](Monster-641-minotaur) | 40 |
-| `H` | [ミノタウロスの王『バフォメット』](Monster-730-baphomet-the-minotaur-lord) | みのたうろすのおう『ばふぉめっと』 | [Baphomet the Minotaur Lord](Monster-730-baphomet-the-minotaur-lord) | 51 |
-| `+` | [ミミック(ドア)](Monster-311-door-mimic) | みみっく(どあ) | [Door mimic](Monster-311-door-mimic) | 18 |
-| `&` | [ミミック(箱)](Monster-353-chest-mimic) | みみっく(ばこ) | [Chest mimic](Monster-353-chest-mimic) | 21 |
-| `?` | [ミミック(巻物)](Monster-352-scroll-mimic) | みみっく(まきもの) | [Scroll mimic](Monster-352-scroll-mimic) | 21 |
-| `` ` `` | [ミミック(ミミック(箱)の像)](Monster-965-statue-of-chest-mimic-mimic) | みみっく(みみっく(ばこ)のぞう) | [Statue of Chest mimic mimic](Monster-965-statue-of-chest-mimic-mimic) | 21 |
-| `` ` `` | [ミミック(ミミック(ミミック(箱)の像)の像)](Monster-1338-statue-of-chest-mimic-mimic-mimic) | みみっく(みみっく(みみっく(ばこ)のぞう)のぞう) | [Statue of Chest mimic mimic mimic](Monster-1338-statue-of-chest-mimic-mimic-mimic) | 26 |
-| `` ` `` | [ミミック(ミミック(ミミック(ミミック(箱)の像)の像)の像)](Monster-1339-statue-of-chest-mimic-mimic-mimic-mimic-mimic) | みみっく(みみっく(みみっく(みみっく(ばこ)のぞう)のぞう)のぞう) | [Statue of Chest mimic mimic mimic mimic mimic](Monster-1339-statue-of-chest-mimic-mimic-mimic-mimic-mimic) | 31 |
-| `` ` `` | [ミミック(ミミック(ミミック(ミミック(ミミック(ミミック(ミミック(ミミック(ミミック(ミミック(ミミック(箱)の像)の像)の像)の像)の像)の像)の像)の像)の像)の像)](Monster-1340-statue-of-chest-mimic-mimic-mimic-mimic-mimic-mimic-mimic-mimic-) | みみっく(みみっく(みみっく(みみっく(みみっく(みみっく(みみっく(みみっく(みみっく(みみっく(みみっく(ばこ)のぞう)のぞう)のぞう)のぞう)のぞう)のぞう)のぞう)のぞう)のぞう)のぞう) | [Statue of Chest mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic](Monster-1340-statue-of-chest-mimic-mimic-mimic-mimic-mimic-mimic-mimic-mimic-) | 41 |
-| `!` | [ミミック(薬)](Monster-310-potion-mimic) | みみっく(やく) | [Potion mimic](Monster-310-potion-mimic) | 18 |
-| `=` | [ミミック(指輪)](Monster-457-ring-mimic) | みみっく(ゆびわ) | [Ring mimic](Monster-457-ring-mimic) | 29 |
-| `p` | [ミラークの信者](Monster-1210-follower-of-miraak) | みらーくのしんじゃ | [Follower of Miraak](Monster-1210-follower-of-miraak) | 50 |
-| `p` | [ミラークの信者](Monster-1211-follower-of-miraak) | みらーくのしんじゃ | [Follower of Miraak](Monster-1211-follower-of-miraak) | 50 |
-| `q` | [ムーマク](Monster-547-mumak) | むーまく | [Mumak](Monster-547-mumak) | 35 |
-| `q` | [ムーマク](Monster-673-mumak) | むーまく | [Mumak](Monster-673-mumak) | 43 |
-| `c` | [百足龍虫](Monster-1257-dragon-centipede) | むかでりゅうちゅう | [Dragon centipede](Monster-1257-dragon-centipede) | 61 |
-| `E` | [麦畑の魔物](Monster-1310-beast-in-wheat-fields) | むぎばたけのまもの | [Beast in wheat fields](Monster-1310-beast-in-wheat-fields) | 20 |
-| `I` | [蟲の大群](Monster-38-insect-swarm) | むしのたいぐん | [Insect swarm](Monster-38-insect-swarm) | 1 |
-| `I` | [無敵の恐れ知らずの官能的なる不可思議なる魅惑の頑健なる勤勉なる圧倒的なる華麗なる情熱の恐るべき美しき強力なる灰色の王子『強靭なるゾート』](Monster-1259-tough-zote-the-invincible-fearless-sensual-mysterious-enchanting) | むてきのおそれしらずのかんのうてきなるふかしぎなるみわくのがんけんなるきんべんなるあっとうてきなるかれいなるじょうねつのおそれるべきうつくしききょうりょくなるはいいろのおうじ『きょうじんなるぞーと』 | [TOUGH ZOTE, the INVINCIBLE FEARLESS SENSUAL MYSTERIOUS ENCHANTING VIGOROUS DILIGENT OVERWHELMING GORGEOUS PASSIONATE TERRIFYING BEAUTIFUL POWERFUL GREY PRINCE](Monster-1259-tough-zote-the-invincible-fearless-sensual-mysterious-enchanting) | 76 |
-| `p` | [無法者『ロビン・フッド』](Monster-138-robin-hood-the-outlaw) | むほうもの『ろびん・ふっど』 | [Robin Hood, the Outlaw](Monster-138-robin-hood-the-outlaw) | 8 |
-| `,` | [紫おばけキノコ](Monster-108-purple-mushroom-patch) | むらさきおばけきのこ | [Purple mushroom patch](Monster-108-purple-mushroom-patch) | 6 |
-| `j` | [紫ぷよ](Monster-1101-purple-puyo) | むらさきぷよ | [Purple puyo](Monster-1101-purple-puyo) | 25 |
-| `P` | [冥王『モルゴス』](Monster-861-morgoth-lord-of-darkness) | めいおう『もるごす』 | [Morgoth, Lord of Darkness](Monster-861-morgoth-lord-of-darkness) | 100 |
-| `w` | [冥界イモムシの大群](Monster-213-nether-worm-mass) | めいかいいもむしのたいぐん | [Nether worm mass](Monster-213-nether-worm-mass) | 12 |
-| `O` | [冥界オーガ](Monster-1130-styx-ogre) | めいかいおーが | [Styx ogre](Monster-1130-styx-ogre) | 44 |
-| `O` | [冥界の裁判長『閻魔大王』](Monster-1134-yama-the-judge-of-the-afterlife) | めいかいのさいばんちょう『閻まだいおう』 | [Yama, the Judge of the afterlife](Monster-1134-yama-the-judge-of-the-afterlife) | 57 |
-| `D` | [冥界の支配者『ダーネヴィール』](Monster-1208-durnehviir-the-governor-of-soul-cairn) | めいかいのしはいしゃ『だーねゔぃーる』 | [Durnehviir, the governor of Soul Cairn](Monster-1208-durnehviir-the-governor-of-soul-cairn) | 51 |
-| `Z` | [冥界ハウンド](Monster-724-nether-hound) | めいかいはうんど | [Nether hound](Monster-724-nether-hound) | 51 |
-| `W` | [冥界レイス](Monster-612-nether-wraith) | めいかいれいす | [Nether wraith](Monster-612-nether-wraith) | 39 |
-| `H` | [『迷宮のミノタウロス』](Monster-1034-the-minotaur-of-the-labyrinth) | 『めいきゅうのみのたうろす』 | [The Minotaur of the Labyrinth](Monster-1034-the-minotaur-of-the-labyrinth) | 18 |
-| `p` | [メイジ](Monster-449-mage) | めいじ | [Mage](Monster-449-mage) | 28 |
-| `H` | [名状しがたきもの『ハスター』](Monster-757-hastur-the-unspeakable) | めいじょうしがたきもの『はすたー』 | [Hastur the Unspeakable](Monster-757-hastur-the-unspeakable) | 55 |
-| `j` | [迷路の神『アイホート』](Monster-734-eihort-the-thing-in-the-labyrinth) | めいろのかみ『あいほーと』 | [Eihort, the Thing in the Labyrinth](Monster-734-eihort-the-thing-in-the-labyrinth) | 53 |
-| `D` | [『メガ・フレイム・ドラゴン』](Monster-1361-great-fire-dragon) | 『めが・ふれいむ・どらごん』 | [Great Fire Dragon](Monster-1361-great-fire-dragon) | 55 |
-| `l` | [メカジキ](Monster-88-swordfish) | めかじき | [Swordfish](Monster-88-swordfish) | 4 |
-| `u` | [メッツォデーモン](Monster-568-mezzodaemon) | めっつぉでーもん | [Mezzodaemon](Monster-568-mezzodaemon) | 36 |
-| `R` | [メット](Monster-951-buzzy-beetle) | めっと | [Buzzy beetle](Monster-951-buzzy-beetle) | 15 |
-| `s` | [目のドルジ](Monster-749-eye-druj) | めのどるじ | [Eye druj](Monster-749-eye-druj) | 55 |
-| `l` | [メメクラゲ](Monster-1335-jellyfish) | めめくらげ | [Jellyfish](Monster-1335-jellyfish) | 20 |
-| `q` | [メンデスの山羊](Monster-721-goat-of-mendes) | めんですのやぎ | [Goat of Mendes](Monster-721-goat-of-mendes) | 50 |
-| `g` | [モアイ](Monster-1160-moai) | もあい | [Moai](Monster-1160-moai) | 40 |
-| `g` | [モアイの総大将『ヴァイフ』](Monster-1162-vaif-the-general-of-moais) | もあいのそうたいしょう『ゔぁいふ』 | [Vaif, the general of Moais](Monster-1162-vaif-the-general-of-moais) | 49 |
-| `l` | [盲目のもの](Monster-580-flying-polyp) | もうもくのもの | [Flying polyp](Monster-580-flying-polyp) | 37 |
-| `S` | [森蜘蛛](Monster-127-wood-spider) | もりくも | [Wood spider](Monster-127-wood-spider) | 7 |
-| `T` | [森トロル](Monster-297-forest-troll) | もりとろる | [Forest troll](Monster-297-forest-troll) | 17 |
-| `T` | [『森トロル』](Monster-1060-mori-troll) | 『もりとろる』 | [Mori Troll](Monster-1060-mori-troll) | 0 |
-| `U` | [森の黒山羊『シュブ=ニグラス』](Monster-848-shub-niggurath-black-goat-of-the-woods) | もりのくろやぎ『しゅぶ=にぐらす』 | [Shub-Niggurath, Black Goat of the Woods](Monster-848-shub-niggurath-black-goat-of-the-woods) | 91 |
-| `b` | [モングバット](Monster-235-mongbat) | もんぐばっと | [Mongbat](Monster-235-mongbat) | 13 |
+| ID | 記号 / Sym | 名前 / Name | 階層 / Lv | 希少度 / Rar | 速度 / Spd | 体力 / HP | AC | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 450 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-104.svg" width="32" height="46" alt="h" title="h · Violet"> | [マインド・フレイヤー](Monster-450-mind-flayer)<br>Mind flayer | 28 | 1 | 110 | 15d10 | 60 | 200 |
+| 1085 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-119.svg" width="32" height="46" alt="w" title="w · Light Brown"> | [マインドワーム](Monster-1085-mind-worm)<br>Mind Worm | 56 | 3 | 125 | 120d10 | 80 | 4000 |
+| 723 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-72.svg" width="32" height="46" alt="H" title="H · Brown"> | [マウロタウロス](Monster-723-maulotaur)<br>Maulotaur | 50 | 2 | 130 | 250d13 | 50 | 4500 |
+| 1288 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-85.svg" width="32" height="46" alt="U" title="U · Violet"> | [魔王の使い](Monster-1288-demon-at-arms)<br>Demon at arms | 60 | 3 | 120 | 15d100 | 230 | 20000 |
+| 1278 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-85.svg" width="32" height="46" alt="U" title="U · Light Gray"> | [魔界の一匹狼『クラウス・ローゼンバーグ』](Monster-1278-claus-rosenberg-the-maverick-of-demon-s-world)<br>Claus Rosenberg, the maverick of demon's world | 40 | 2 | 120 | 45d40 | 100 | 4949 |
+| 584 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-69.svg" width="32" height="46" alt="E" title="E · Orange"> | [マグマのエレメンタル](Monster-584-magma-elemental)<br>Magma elemental | 37 | 2 | 110 | 35d10 | 70 | 950 |
+| 1069 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-112.svg" width="32" height="46" alt="p" title="p · Orange"> | [魔人『ウォーケン』](Monster-1069-walken)<br>Walken | 55 | 7 | 125 | 40d100 | 140 | 15000 |
+| 17 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-116.svg" width="32" height="46" alt="t" title="t · Light Red"> | [貧しげな傭兵](Monster-17-mean-looking-mercenary)<br>Mean looking mercenary | 0 | 1 | 110 | 5d8 | 20 | 0 |
+| 224 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-121.svg" width="32" height="46" alt="y" title="y · Green"> | [マスター・イーク](Monster-224-master-yeek)<br>Master yeek | 12 | 2 | 110 | 12d9 | 24 | 28 |
+| 800 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-81.svg" width="32" height="46" alt="Q" title="Q · Blue"> | [マスター・クイルスルグ](Monster-800-master-quylthulg)<br>Master quylthulg | 71 | 3 | 120 | 20d100 | 1 | 12000 |
+| 520 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-86.svg" width="32" height="46" alt="V" title="V · Gray"> | [マスター・バンパイア](Monster-520-master-vampire)<br>Master vampire | 34 | 3 | 110 | 34d10 | 60 | 750 |
+| 658 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-76.svg" width="32" height="46" alt="L" title="L · Light Gray"> | [マスターリッチ](Monster-658-master-lich)<br>Master lich | 41 | 2 | 120 | 18d100 | 80 | 10000 |
+| 1032 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-107.svg" width="32" height="46" alt="k" title="k · Violet"> | [『マダム・デビ』](Monster-1032-madame-debby)<br>Madame Debby | 51 | 3 | 120 | 24d100 | 100 | 16000 |
+| 1293 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-103.svg" width="32" height="46" alt="g" title="g · Yellow"> | [『マニマニのあくま』](Monster-1293-evil-mani-mani)<br>Evil Mani-Mani | 45 | 3 | 120 | 258d10 | 100 | 15000 |
+| 1263 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-102.svg" width="32" height="46" alt="f" title="f · Gray"> | [招き猫](Monster-1263-beckoning-cat)<br>Beckoning cat | 22 | 2 | 112 | 37d6 | 22 | 22 |
+| 267 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-44.svg" width="32" height="46" alt="," title=", · Light Blue"> | [魔法おばけキノコ](Monster-267-magic-mushroom-patch)<br>Magic mushroom patch | 15 | 2 | 130 | 1d1 | 10 | 10 |
+| 1042 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-108.svg" width="32" height="46" alt="l" title="l · White"> | [幻の鯨『イッカク』](Monster-1042-narwhal)<br>Narwhal | 40 | 20 | 130 | 25d100 | 100 | 6000 |
+| 106 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-74.svg" width="32" height="46" alt="J" title="J · Orange"> | [マムシ](Monster-106-copperhead-snake)<br>Copperhead snake | 5 | 1 | 110 | 4d6 | 20 | 15 |
+| 994 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-80.svg" width="32" height="46" alt="P" title="P · Green"> | [マリード](Monster-994-marid)<br>Marid | 45 | 6 | 120 | 75d15 | 75 | 2000 |
+| 887 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-90.svg" width="32" height="46" alt="Z" title="Z · Light Blue"> | [魔力ハウンド](Monster-887-mana-hound)<br>Mana hound | 51 | 4 | 125 | 60d10 | 100 | 4000 |
+| 1386 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-103.svg" width="32" height="46" alt="g" title="g · Light Brown"> | [まわるポリゴン](Monster-1386-polygon-spin)<br>Polygon Spin | 15 | 3 | 110 | 33d8 | 40 | 70 |
+| 1349 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-85.svg" width="32" height="46" alt="U" title="U · Light Brown"> | [マンキュバス](Monster-1349-mancubus)<br>Mancubus | 39 | 2 | 105 | 35d40 | 90 | 2500 |
+| 790 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-68.svg" width="32" height="46" alt="D" title="D · Violet"> | [万色デイドラ・ドラゴン](Monster-790-daedra-dragon-of-many-colours)<br>Daedra Dragon of Many Colours | 50 | 2 | 120 | 60d50 | 125 | 18000 |
+| 593 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-100.svg" width="32" height="46" alt="d" title="d · Violet"> | [万色ドラゴン](Monster-593-mature-multi-hued-dragon)<br>Mature multi-hued dragon | 35 | 2 | 115 | 64d10 | 65 | 1700 |
+| 771 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [万色の『サルマン』](Monster-771-saruman-of-many-colours)<br>Saruman of Many Colours | 60 | 1 | 120 | 50d100 | 100 | 35000 |
+| 513 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-90.svg" width="32" height="46" alt="Z" title="Z · Violet"> | [万色ハウンド](Monster-513-multi-hued-hound)<br>Multi-hued hound | 33 | 2 | 115 | 30d10 | 40 | 600 |
+| 1198 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-68.svg" width="32" height="46" alt="D" title="D · Violet"> | [万色ワイアーム](Monster-1198-wyrm-of-many-colours)<br>Wyrm of Many Colours | 60 | 2 | 120 | 100d48 | 140 | 28000 |
+| 472 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-72.svg" width="32" height="46" alt="H" title="H · Orange"> | [マンティコア](Monster-472-manticore)<br>Manticore | 30 | 2 | 120 | 25d10 | 15 | 300 |
+| 274 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-73.svg" width="32" height="46" alt="I" title="I · Light Red"> | [ミ=ゴウ](Monster-274-mi-go)<br>Mi-Go | 15 | 2 | 120 | 13d8 | 30 | 80 |
+| 390 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-122.svg" width="32" height="46" alt="z" title="z · Light Brown"> | [ミイラ](Monster-390-mummified-human)<br>Mummified human | 24 | 1 | 110 | 17d9 | 34 | 70 |
+| 362 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-122.svg" width="32" height="46" alt="z" title="z · Brown"> | [ミイラ・オーク](Monster-362-mummified-orc)<br>Mummified orc | 21 | 1 | 110 | 15d8 | 28 | 56 |
+| 575 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-122.svg" width="32" height="46" alt="z" title="z · White"> | [ミイラ・トロル](Monster-575-mummified-troll)<br>Mummified troll | 37 | 1 | 110 | 19d10 | 50 | 420 |
+| 1079 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-113.svg" width="32" height="46" alt="q" title="q · Violet"> | [『見えざるピンクのユニコーン』](Monster-1079-invisible-pink-unicorn)<br>Invisible Pink Unicorn | 67 | 3 | 140 | 67d89 | 123 | 34567 |
+| 1088 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-99.svg" width="32" height="46" alt="c" title="c · Dark Gray"> | [三上山の『大ムカデ』](Monster-1088-great-centipede-of-mt-mikamisan)<br>Great Centipede of Mt. Mikamisan | 46 | 3 | 120 | 50d100 | 150 | 15000 |
+| 509 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-84.svg" width="32" height="46" alt="T" title="T · Light Blue"> | [水トロル](Monster-509-water-troll)<br>Water troll | 33 | 1 | 110 | 36d10 | 50 | 420 |
+| 512 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-69.svg" width="32" height="46" alt="E" title="E · Blue"> | [水のエレメンタル](Monster-512-water-elemental)<br>Water elemental | 33 | 2 | 110 | 25d8 | 40 | 325 |
+| 1132 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-79.svg" width="32" height="46" alt="O" title="O · Light Blue"> | [水の鬼](Monster-1132-water-ogre)<br>Water ogre | 45 | 2 | 115 | 40d20 | 80 | 1100 |
+| 303 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-69.svg" width="32" height="46" alt="E" title="E · Blue"> | [水のスピリット](Monster-303-water-spirit)<br>Water spirit | 17 | 1 | 120 | 9d8 | 28 | 58 |
+| 7 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-67.svg" width="32" height="46" alt="C" title="C · Light Brown"> | [みすぼらしい子犬](Monster-7-scruffy-little-dog)<br>Scruffy little dog | 0 | 3 | 110 | 1d3 | 1 | 0 |
+| 969 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-68.svg" width="32" height="46" alt="D" title="D · Blue"> | [水竜『エイブラ』](Monster-969-eibra-the-water-dragon)<br>Eibra the Water Dragon | 60 | 7 | 125 | 50d101 | 150 | 22500 |
+| 464 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-103.svg" width="32" height="46" alt="g" title="g · Light Blue"> | [ミスリル・ゴーレム](Monster-464-mithril-golem)<br>Mithril golem | 30 | 4 | 110 | 80d15 | 100 | 500 |
+| 239 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-36.svg" width="32" height="46" alt="$" title="$ · Light Blue"> | [ミスリルのクリーピングコイン](Monster-239-creeping-mithril-coins)<br>Creeping mithril coins | 40 | 6 | 120 | 40d12 | 90 | 500 |
+| 702 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-80.svg" width="32" height="46" alt="P" title="P · Orange"> | [ミッド・タイタン](Monster-702-middle-titan)<br>Middle titan | 49 | 1 | 120 | 50d50 | 110 | 13500 |
+| 854 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-74.svg" width="32" height="46" alt="J" title="J · Green"> | [ミドガルドの大蛇『ヨルムンガンド』](Monster-854-jormungand-the-midgard-serpent)<br>Jormungand the Midgard Serpent | 75 | 1 | 135 | 156d100 | 160 | 30000 |
+| 58 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-119.svg" width="32" height="46" alt="w" title="w · Green"> | [緑イモムシの大群](Monster-58-green-worm-mass)<br>Green worm mass | 2 | 1 | 100 | 6d4 | 3 | 5 |
+| 1127 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-79.svg" width="32" height="46" alt="O" title="O · Light Green"> | [緑鬼](Monster-1127-green-ogre)<br>Green ogre | 36 | 1 | 110 | 20d18 | 65 | 800 |
+| 1172 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-112.svg" width="32" height="46" alt="p" title="p · Green"> | [緑衣の高位修行僧](Monster-1172-high-jade-monk)<br>High jade monk | 35 | 2 | 120 | 54d12 | 46 | 800 |
+| 370 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-112.svg" width="32" height="46" alt="p" title="p · Light Green"> | [緑衣の修行僧](Monster-370-jade-monk)<br>Jade monk | 30 | 2 | 115 | 44d12 | 46 | 600 |
+| 100 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-71.svg" width="32" height="46" alt="G" title="G · Green"> | [緑の食いしん坊ゴースト](Monster-100-green-glutton-ghost)<br>Green glutton ghost | 5 | 1 | 130 | 3d4 | 20 | 15 |
+| 961 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-106.svg" width="32" height="46" alt="j" title="j · Green"> | [緑ぷよ](Monster-961-green-puyo)<br>Green puyo | 25 | 8 | 120 | 3d1 | 20 | 50 |
+| 132 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-105.svg" width="32" height="46" alt="i" title="i · Light Green"> | [緑ベトベト](Monster-132-green-icky-thing)<br>Green icky thing | 7 | 2 | 110 | 5d8 | 12 | 18 |
+| 116 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-112.svg" width="32" height="46" alt="p" title="p · Light Green"> | [見習アーチャー](Monster-116-novice-archer)<br>Novice archer | 6 | 2 | 120 | 6d8 | 10 | 20 |
+| 43 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-112.svg" width="32" height="46" alt="p" title="p · Light Brown"> | [見習戦士](Monster-43-novice-warrior)<br>Novice warrior | 2 | 1 | 110 | 9d4 | 16 | 8 |
+| 110 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-112.svg" width="32" height="46" alt="p" title="p · Light Brown"> | [見習戦士](Monster-110-novice-warrior)<br>Novice warrior | 6 | 2 | 110 | 9d4 | 16 | 6 |
+| 1053 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-112.svg" width="32" height="46" alt="p" title="p · Yellow"> | [見習超能力者](Monster-1053-novice-mindcrafter)<br>Novice mindcrafter | 4 | 1 | 110 | 6d8 | 10 | 18 |
+| 1054 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-112.svg" width="32" height="46" alt="p" title="p · Yellow"> | [見習超能力者](Monster-1054-novice-mindcrafter)<br>Novice mindcrafter | 8 | 1 | 110 | 6d8 | 10 | 18 |
+| 44 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> | [見習盗賊](Monster-44-novice-rogue)<br>Novice rogue | 2 | 1 | 110 | 8d4 | 12 | 8 |
+| 97 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-112.svg" width="32" height="46" alt="p" title="p · White"> | [見習パラディン](Monster-97-novice-paladin)<br>Novice paladin | 4 | 1 | 110 | 6d8 | 16 | 20 |
+| 147 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-112.svg" width="32" height="46" alt="p" title="p · White"> | [見習パラディン](Monster-147-novice-paladin)<br>Novice paladin | 8 | 2 | 110 | 6d8 | 16 | 20 |
+| 45 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-112.svg" width="32" height="46" alt="p" title="p · Light Blue"> | [見習プリースト](Monster-45-novice-priest)<br>Novice priest | 2 | 1 | 110 | 7d4 | 10 | 9 |
+| 109 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-112.svg" width="32" height="46" alt="p" title="p · Light Blue"> | [見習プリースト](Monster-109-novice-priest)<br>Novice priest | 6 | 2 | 110 | 7d4 | 10 | 7 |
+| 46 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-112.svg" width="32" height="46" alt="p" title="p · Light Red"> | [見習メイジ](Monster-46-novice-mage)<br>Novice mage | 2 | 1 | 110 | 6d4 | 6 | 9 |
+| 93 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-112.svg" width="32" height="46" alt="p" title="p · Light Red"> | [見習メイジ](Monster-93-novice-mage)<br>Novice mage | 5 | 2 | 110 | 6d4 | 6 | 7 |
+| 83 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-112.svg" width="32" height="46" alt="p" title="p · Green"> | [見習レンジャー](Monster-83-novice-ranger)<br>Novice ranger | 4 | 1 | 110 | 6d8 | 6 | 18 |
+| 142 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-112.svg" width="32" height="46" alt="p" title="p · Green"> | [見習レンジャー](Monster-142-novice-ranger)<br>Novice ranger | 8 | 1 | 110 | 6d8 | 6 | 18 |
+| 10 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-116.svg" width="32" height="46" alt="t" title="t · Green"> | [醜い浮浪者](Monster-10-hobo)<br>Hobo | 0 | 1 | 110 | 1d2 | 1 | 0 |
+| 641 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-72.svg" width="32" height="46" alt="H" title="H · Light Brown"> | [ミノタウロス](Monster-641-minotaur)<br>Minotaur | 40 | 2 | 130 | 100d10 | 25 | 2100 |
+| 730 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-72.svg" width="32" height="46" alt="H" title="H · Dark Gray"> | [ミノタウロスの王『バフォメット』](Monster-730-baphomet-the-minotaur-lord)<br>Baphomet the Minotaur Lord | 51 | 4 | 130 | 35d100 | 120 | 18000 |
+| 311 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-43.svg" width="32" height="46" alt="+" title="+ · Light Brown"> | [ミミック(ドア)](Monster-311-door-mimic)<br>Door mimic | 18 | 6 | 110 | 10d10 | 30 | 70 |
+| 353 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Light Gray"> | [ミミック(箱)](Monster-353-chest-mimic)<br>Chest mimic | 21 | 6 | 110 | 10d14 | 40 | 70 |
+| 352 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-63.svg" width="32" height="46" alt="?" title="? · White"> | [ミミック(巻物)](Monster-352-scroll-mimic)<br>Scroll mimic | 21 | 3 | 110 | 10d14 | 40 | 60 |
+| 965 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-96.svg" width="32" height="46" alt="`" title="` · Light Gray"> | [ミミック(ミミック(箱)の像)](Monster-965-statue-of-chest-mimic-mimic)<br>Statue of Chest mimic mimic | 21 | 6 | 110 | 10d14 | 40 | 70 |
+| 1338 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-96.svg" width="32" height="46" alt="`" title="` · Light Gray"> | [ミミック(ミミック(ミミック(箱)の像)の像)](Monster-1338-statue-of-chest-mimic-mimic-mimic)<br>Statue of Chest mimic mimic mimic | 26 | 6 | 110 | 20d14 | 40 | 280 |
+| 1339 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-96.svg" width="32" height="46" alt="`" title="` · Light Gray"> | [ミミック(ミミック(ミミック(ミミック(箱)の像)の像)の像)](Monster-1339-statue-of-chest-mimic-mimic-mimic-mimic-mimic)<br>Statue of Chest mimic mimic mimic mimic mimic | 31 | 6 | 110 | 30d14 | 40 | 560 |
+| 1340 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-96.svg" width="32" height="46" alt="`" title="` · Light Gray"> | [ミミック(ミミック(ミミック(ミミック(ミミック(ミミック(ミミック(ミミック(ミミック(ミミック(ミミック(箱)の像)の像)の像)の像)の像)の像)の像)の像)の像)の像)](Monster-1340-statue-of-chest-mimic-mimic-mimic-mimic-mimic-mimic-mimic-mimic-)<br>Statue of Chest mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic mimic | 41 | 6 | 110 | 60d14 | 40 | 1750 |
+| 310 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-33.svg" width="32" height="46" alt="!" title="! · White"> | [ミミック(薬)](Monster-310-potion-mimic)<br>Potion mimic | 18 | 3 | 110 | 10d10 | 30 | 60 |
+| 457 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-61.svg" width="32" height="46" alt="=" title="= · White"> | [ミミック(指輪)](Monster-457-ring-mimic)<br>Ring mimic | 29 | 4 | 120 | 10d35 | 60 | 200 |
+| 1210 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-112.svg" width="32" height="46" alt="p" title="p · Light Brown"> | [ミラークの信者](Monster-1210-follower-of-miraak)<br>Follower of Miraak | 50 | 5 | 120 | 40d40 | 80 | 1600 |
+| 1211 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-112.svg" width="32" height="46" alt="p" title="p · Brown"> | [ミラークの信者](Monster-1211-follower-of-miraak)<br>Follower of Miraak | 50 | 5 | 120 | 40d40 | 80 | 1600 |
+| 547 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-113.svg" width="32" height="46" alt="q" title="q · Gray"> | [ムーマク](Monster-547-mumak)<br>Mumak | 35 | 3 | 110 | 90d10 | 55 | 2100 |
+| 673 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-113.svg" width="32" height="46" alt="q" title="q · Gray"> | [ムーマク](Monster-673-mumak)<br>Mumak | 43 | 2 | 110 | 90d10 | 55 | 2100 |
+| 1257 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-99.svg" width="32" height="46" alt="c" title="c · Violet"> | [百足龍虫](Monster-1257-dragon-centipede)<br>Dragon centipede | 61 | 2 | 120 | 100d20 | 150 | 8500 |
+| 1310 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-69.svg" width="32" height="46" alt="E" title="E · White"> | [麦畑の魔物](Monster-1310-beast-in-wheat-fields)<br>Beast in wheat fields | 20 | 4 | 120 | 15d15 | 35 | 200 |
+| 38 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-73.svg" width="32" height="46" alt="I" title="I · Brown"> | [蟲の大群](Monster-38-insect-swarm)<br>Insect swarm | 1 | 1 | 120 | 2d2 | 4 | 3 |
+| 1259 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-73.svg" width="32" height="46" alt="I" title="I · Gray"> | [無敵の恐れ知らずの官能的なる不可思議なる魅惑の頑健なる勤勉なる圧倒的なる華麗なる情熱の恐るべき美しき強力なる灰色の王子『強靭なるゾート』](Monster-1259-tough-zote-the-invincible-fearless-sensual-mysterious-enchanting)<br>TOUGH ZOTE, the INVINCIBLE FEARLESS SENSUAL MYSTERIOUS ENCHANTING VIGOROUS DILIGENT OVERWHELMING GORGEOUS PASSIONATE TERRIFYING BEAUTIFUL POWERFUL GREY PRINCE | 76 | 3 | 130 | 70d100 | 170 | 36500 |
+| 138 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-112.svg" width="32" height="46" alt="p" title="p · Light Green"> | [無法者『ロビン・フッド』](Monster-138-robin-hood-the-outlaw)<br>Robin Hood, the Outlaw | 8 | 2 | 120 | 14d12 | 30 | 150 |
+| 108 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-44.svg" width="32" height="46" alt="," title=", · Violet"> | [紫おばけキノコ](Monster-108-purple-mushroom-patch)<br>Purple mushroom patch | 6 | 2 | 110 | 1d1 | 1 | 15 |
+| 1101 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-106.svg" width="32" height="46" alt="j" title="j · Violet"> | [紫ぷよ](Monster-1101-purple-puyo)<br>Purple puyo | 25 | 10 | 120 | 3d1 | 20 | 50 |
+| 861 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-80.svg" width="32" height="46" alt="P" title="P · Dark Gray"> | [冥王『モルゴス』](Monster-861-morgoth-lord-of-darkness)<br>Morgoth, Lord of Darkness | 100 | 1 | 140 | 200d100 | 150 | 120000 |
+| 213 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-119.svg" width="32" height="46" alt="w" title="w · Dark Gray"> | [冥界イモムシの大群](Monster-213-nether-worm-mass)<br>Nether worm mass | 12 | 4 | 100 | 5d8 | 15 | 6 |
+| 1130 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-79.svg" width="32" height="46" alt="O" title="O · Gray"> | [冥界オーガ](Monster-1130-styx-ogre)<br>Styx ogre | 44 | 1 | 115 | 35d20 | 75 | 1000 |
+| 1134 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-79.svg" width="32" height="46" alt="O" title="O · Violet"> | [冥界の裁判長『閻魔大王』](Monster-1134-yama-the-judge-of-the-afterlife)<br>Yama, the Judge of the afterlife | 57 | 2 | 120 | 55d60 | 100 | 24000 |
+| 1208 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-68.svg" width="32" height="46" alt="D" title="D · Violet"> | [冥界の支配者『ダーネヴィール』](Monster-1208-durnehviir-the-governor-of-soul-cairn)<br>Durnehviir, the governor of Soul Cairn | 51 | 2 | 120 | 50d60 | 130 | 22000 |
+| 724 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-90.svg" width="32" height="46" alt="Z" title="Z · Dark Gray"> | [冥界ハウンド](Monster-724-nether-hound)<br>Nether hound | 51 | 2 | 120 | 60d10 | 100 | 5000 |
+| 612 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-87.svg" width="32" height="46" alt="W" title="W · Light Red"> | [冥界レイス](Monster-612-nether-wraith)<br>Nether wraith | 39 | 2 | 120 | 48d10 | 55 | 1700 |
+| 1034 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-72.svg" width="32" height="46" alt="H" title="H · Light Brown"> | [『迷宮のミノタウロス』](Monster-1034-the-minotaur-of-the-labyrinth)<br>The Minotaur of the Labyrinth | 18 | 3 | 125 | 33d10 | 25 | 600 |
+| 449 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-112.svg" width="32" height="46" alt="p" title="p · Red"> | [メイジ](Monster-449-mage)<br>Mage | 28 | 1 | 110 | 15d8 | 40 | 150 |
+| 757 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-72.svg" width="32" height="46" alt="H" title="H · Blue"> | [名状しがたきもの『ハスター』](Monster-757-hastur-the-unspeakable)<br>Hastur the Unspeakable | 55 | 4 | 120 | 55d95 | 150 | 23000 |
+| 734 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-106.svg" width="32" height="46" alt="j" title="j · Light Red"> | [迷路の神『アイホート』](Monster-734-eihort-the-thing-in-the-labyrinth)<br>Eihort, the Thing in the Labyrinth | 53 | 3 | 120 | 33d100 | 90 | 25000 |
+| 1361 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-68.svg" width="32" height="46" alt="D" title="D · Red"> | [『メガ・フレイム・ドラゴン』](Monster-1361-great-fire-dragon)<br>Great Fire Dragon | 55 | 4 | 120 | 70d50 | 130 | 20000 |
+| 88 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-108.svg" width="32" height="46" alt="l" title="l · Light Gray"> | [メカジキ](Monster-88-swordfish)<br>Swordfish | 4 | 2 | 120 | 5d12 | 10 | 15 |
+| 568 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-117.svg" width="32" height="46" alt="u" title="u · Orange"> | [メッツォデーモン](Monster-568-mezzodaemon)<br>Mezzodaemon | 36 | 2 | 110 | 40d13 | 68 | 750 |
+| 951 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-82.svg" width="32" height="46" alt="R" title="R · Dark Gray"> | [メット](Monster-951-buzzy-beetle)<br>Buzzy beetle | 15 | 4 | 100 | 15d15 | 90 | 60 |
+| 749 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-115.svg" width="32" height="46" alt="s" title="s · Red"> | [目のドルジ](Monster-749-eye-druj)<br>Eye druj | 55 | 4 | 130 | 10d100 | 90 | 12000 |
+| 1335 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-108.svg" width="32" height="46" alt="l" title="l · Light Blue"> | [メメクラゲ](Monster-1335-jellyfish)<br>Jellyfish | 20 | 4 | 110 | 12d12 | 40 | 100 |
+| 721 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-113.svg" width="32" height="46" alt="q" title="q · Dark Gray"> | [メンデスの山羊](Monster-721-goat-of-mendes)<br>Goat of Mendes | 50 | 3 | 120 | 18d111 | 66 | 6666 |
+| 1160 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-103.svg" width="32" height="46" alt="g" title="g · Light Brown"> | [モアイ](Monster-1160-moai)<br>Moai | 40 | 2 | 105 | 30d25 | 85 | 700 |
+| 1162 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-103.svg" width="32" height="46" alt="g" title="g · Dark Gray"> | [モアイの総大将『ヴァイフ』](Monster-1162-vaif-the-general-of-moais)<br>Vaif, the general of Moais | 49 | 2 | 120 | 60d50 | 100 | 11000 |
+| 580 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-108.svg" width="32" height="46" alt="l" title="l · Light Red"> | [盲目のもの](Monster-580-flying-polyp)<br>Flying polyp | 37 | 2 | 120 | 35d10 | 70 | 1000 |
+| 127 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-83.svg" width="32" height="46" alt="S" title="S · Light Brown"> | [森蜘蛛](Monster-127-wood-spider)<br>Wood spider | 7 | 3 | 120 | 3d6 | 16 | 15 |
+| 297 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-84.svg" width="32" height="46" alt="T" title="T · Light Green"> | [森トロル](Monster-297-forest-troll)<br>Forest troll | 17 | 1 | 110 | 20d10 | 50 | 70 |
+| 1060 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-84.svg" width="32" height="46" alt="T" title="T · Light Green"> | [『森トロル』](Monster-1060-mori-troll)<br>Mori Troll | 0 | 255 | 109 | 35d20 | 15 | 0 |
+| 848 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-85.svg" width="32" height="46" alt="U" title="U · Dark Gray"> | [森の黒山羊『シュブ=ニグラス』](Monster-848-shub-niggurath-black-goat-of-the-woods)<br>Shub-Niggurath, Black Goat of the Woods | 91 | 3 | 130 | 65d99 | 100 | 95000 |
+| 235 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-98.svg" width="32" height="46" alt="b" title="b · Light Brown"> | [モングバット](Monster-235-mongbat)<br>Mongbat | 13 | 3 | 113 | 11d11 | 80 | 65 |
 
 <a name="name-ya"></a>
 
 ## や行（41）
 
-| 記号 / Sym | 名前 / Name | よみ / Reading | 英名 / Name (EN) | Lv |
-| --- | --- | --- | --- | --- |
-| `q` | [やせこけた馬](Monster-955-scrawny-horse) | やせこけたうま | [Scrawny horse](Monster-955-scrawny-horse) | 0 |
-| `f` | [やせこけた猫](Monster-2-scrawny-cat) | やせこけたねこ | [Scrawny cat](Monster-2-scrawny-cat) | 0 |
-| `,` | [矢筒スロット](Monster-185-quiver-slot) | やづつすろっと | [Quiver slot](Monster-185-quiver-slot) | 10 |
-| `#` | [『柳じじい』](Monster-206-old-man-willow) | 『やなぎじじい』 | [Old Man Willow](Monster-206-old-man-willow) | 22 |
-| `f` | [山猫](Monster-62-wild-cat) | やまねこ | [Wild cat](Monster-62-wild-cat) | 2 |
-| `V` | [闇貴公子『ヴラド』](Monster-780-vlad-dracula-prince-of-darkness) | やみきこうし『ゔらど』 | [Vlad Dracula, Prince of Darkness](Monster-780-vlad-dracula-prince-of-darkness) | 63 |
-| `h` | [闇のエルフの影](Monster-886-dark-elven-shade) | やみのえるふのかげ | [Dark elven shade](Monster-886-dark-elven-shade) | 51 |
-| `p` | [闇の格闘王『ベガ』](Monster-1014-m-bison) | やみのかくとうおう『べが』 | [M. Bison](Monster-1014-m-bison) | 40 |
-| `S` | [闇の蜘蛛『シェロブ』](Monster-481-shelob-spider-of-darkness) | やみのくも『しぇろぶ』 | [Shelob, Spider of Darkness](Monster-481-shelob-spider-of-darkness) | 32 |
-| `W` | [闇の審判『デス』](Monster-686-judge-death) | やみのしんぱん『です』 | [Judge Death](Monster-686-judge-death) | 44 |
-| `s` | [闇の審判『ファイア』](Monster-654-judge-fire) | やみのしんぱん『ふぁいあ』 | [Judge Fire](Monster-654-judge-fire) | 41 |
-| `W` | [闇の審判『フィアー』](Monster-674-judge-fear) | やみのしんぱん『ふぃあー』 | [Judge Fear](Monster-674-judge-fear) | 41 |
-| `z` | [闇の審判『モーティス』](Monster-656-judge-mortis) | やみのしんぱん『もーてぃす』 | [Judge Mortis](Monster-656-judge-mortis) | 41 |
-| `p` | [闇の帝王『ヴォルデモート』](Monster-1330-voldemort-the-dark-lord) | やみのていおう『ゔぉるでもーと』 | [Voldemort, the Dark Lord](Monster-1330-voldemort-the-dark-lord) | 61 |
-| `S` | [闇の森蜘蛛](Monster-277-mirkwood-spider) | やみのもりくも | [Mirkwood spider](Monster-277-mirkwood-spider) | 15 |
-| `j` | [やや大きな泡](Monster-1152-medium-aqua-illusion) | ややおおきなあわ | [Medium aqua illusion](Monster-1152-medium-aqua-illusion) | 18 |
-| `d` | [ヤング・クイックシルバー・ドラゴン](Monster-1097-young-quicksilver-dragon) | やんぐ・くいっくしるばー・どらごん | [Young quicksilver dragon](Monster-1097-young-quicksilver-dragon) | 33 |
-| `d` | [ヤング・グリーン・ドラゴン](Monster-461-young-green-dragon) | やんぐ・ぐりーん・どらごん | [Young green dragon](Monster-461-young-green-dragon) | 25 |
-| `d` | [ヤング・ゴールド・ドラゴン](Monster-559-young-gold-dragon) | やんぐ・ごーるど・どらごん | [Young gold dragon](Monster-559-young-gold-dragon) | 36 |
-| `d` | [ヤング・ブラック・ドラゴン](Monster-546-young-black-dragon) | やんぐ・ぶらっく・どらごん | [Young black dragon](Monster-546-young-black-dragon) | 25 |
-| `d` | [ヤング・ブルー・ドラゴン](Monster-459-young-blue-dragon) | やんぐ・ぶるー・どらごん | [Young blue dragon](Monster-459-young-blue-dragon) | 25 |
-| `d` | [ヤング・ブロンズ・ドラゴン](Monster-462-young-bronze-dragon) | やんぐ・ぶろんず・どらごん | [Young bronze dragon](Monster-462-young-bronze-dragon) | 29 |
-| `d` | [ヤング・ホワイト・ドラゴン](Monster-460-young-white-dragon) | やんぐ・ほわいと・どらごん | [Young white dragon](Monster-460-young-white-dragon) | 25 |
-| `d` | [ヤング・レッド・ドラゴン](Monster-563-young-red-dragon) | やんぐ・れっど・どらごん | [Young red dragon](Monster-563-young-red-dragon) | 26 |
-| `d` | [ヤング万色ドラゴン](Monster-556-young-multi-hued-dragon) | やんぐまんしょくどらごん | [Young multi-hued dragon](Monster-556-young-multi-hued-dragon) | 30 |
-| `p` | [勇者『イケタ』](Monster-949-iketa-the-brave) | ゆうしゃ『いけた』 | [Iketa, the Brave](Monster-949-iketa-the-brave) | 70 |
-| `#` | [有毒ガス](Monster-884-noxious-fume) | ゆうどくがす | [Noxious fume](Monster-884-noxious-fume) | 20 |
-| `p` | [雪女](Monster-923-yukionna) | ゆきおんな | [Yukionna](Monster-923-yukionna) | 27 |
-| `T` | [雪トロル](Monster-454-ice-troll) | ゆきとろる | [Ice troll](Monster-454-ice-troll) | 28 |
-| `q` | [ユニコーン](Monster-985-unicorn) | ゆにこーん | [Unicorn](Monster-985-unicorn) | 39 |
-| `g` | [溶岩ゴーレム](Monster-906-lava-golem) | ようがんごーれむ | [Lava golem](Monster-906-lava-golem) | 22 |
-| `~` | [溶岩の怪物『ヨガン』](Monster-1322-magman-lava-monster) | ようがんのかいぶつ『よがん』 | [Magman, Lava monster](Monster-1322-magman-lava-monster) | 50 |
-| `%` | [溶岩の壁](Monster-902-magma-intrusion) | ようがんのかべ | [Magma intrusion](Monster-902-magma-intrusion) | 25 |
-| `h` | [陽気なレプラコーン](Monster-258-cheerful-leprechaun) | ようきなれぷらこーん | [Cheerful leprechaun](Monster-258-cheerful-leprechaun) | 14 |
-| `p` | [妖術師『サウロン』](Monster-858-sauron-the-sorcerer) | ようじゅつし『さうろん』 | [Sauron, the Sorcerer](Monster-858-sauron-the-sorcerer) | 98 |
-| `U` | [ヨグ=ソトートの落とし子](Monster-1303-spawn-of-yog-sothoth) | よぐ=そとーとのおとしこ | [Spawn of Yog-Sothoth](Monster-1303-spawn-of-yog-sothoth) | 32 |
-| `B` | [邪舞邪舞鳥](Monster-640-jubjub-bird) | よこしままいよこしままいとり | [Jubjub bird](Monster-640-jubjub-bird) | 40 |
-| `D` | [邪竜『ナース』](Monster-970-narse-the-black-dragon) | よこしまりゅう『なーす』 | [Narse the Black Dragon](Monster-970-narse-the-black-dragon) | 60 |
-| `U` | [夜鬼](Monster-608-nightgaunt) | よるおに | [Nightgaunt](Monster-608-nightgaunt) | 38 |
-| `#` | [よろめき歩く塊](Monster-316-shambling-mound) | よろめきあるくかたまり | [Shambling mound](Monster-316-shambling-mound) | 18 |
-| `M` | [四首ヒドラ](Monster-387-4-headed-hydra) | よんしゅひどら | [4-headed hydra](Monster-387-4-headed-hydra) | 24 |
+| ID | 記号 / Sym | 名前 / Name | 階層 / Lv | 希少度 / Rar | 速度 / Spd | 体力 / HP | AC | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 955 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-113.svg" width="32" height="46" alt="q" title="q · Orange"> | [やせこけた馬](Monster-955-scrawny-horse)<br>Scrawny horse | 0 | 1 | 110 | 4d5 | 5 | 0 |
+| 2 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-102.svg" width="32" height="46" alt="f" title="f · Light Brown"> | [やせこけた猫](Monster-2-scrawny-cat)<br>Scrawny cat | 0 | 3 | 110 | 1d2 | 1 | 0 |
+| 185 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-44.svg" width="32" height="46" alt="," title=", · Light Brown"> | [矢筒スロット](Monster-185-quiver-slot)<br>Quiver slot | 10 | 2 | 120 | 1d1 | 1 | 3 |
+| 206 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-35.svg" width="32" height="46" alt="#" title="# · Gray"> | [『柳じじい』](Monster-206-old-man-willow)<br>Old Man Willow | 22 | 5 | 110 | 23d23 | 20 | 150 |
+| 62 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-102.svg" width="32" height="46" alt="f" title="f · Light Brown"> | [山猫](Monster-62-wild-cat)<br>Wild cat | 2 | 2 | 120 | 3d5 | 12 | 10 |
+| 780 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-86.svg" width="32" height="46" alt="V" title="V · Blue"> | [闇貴公子『ヴラド』](Monster-780-vlad-dracula-prince-of-darkness)<br>Vlad Dracula, Prince of Darkness | 63 | 4 | 130 | 50d100 | 166 | 33333 |
+| 886 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-104.svg" width="32" height="46" alt="h" title="h · White"> | [闇のエルフの影](Monster-886-dark-elven-shade)<br>Dark elven shade | 51 | 2 | 130 | 48d18 | 50 | 6000 |
+| 1014 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-112.svg" width="32" height="46" alt="p" title="p · Green"> | [闇の格闘王『ベガ』](Monster-1014-m-bison)<br>M. Bison | 40 | 4 | 120 | 20d100 | 110 | 7000 |
+| 481 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-83.svg" width="32" height="46" alt="S" title="S · Dark Gray"> | [闇の蜘蛛『シェロブ』](Monster-481-shelob-spider-of-darkness)<br>Shelob, Spider of Darkness | 32 | 3 | 115 | 16d100 | 80 | 1500 |
+| 686 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-87.svg" width="32" height="46" alt="W" title="W · Dark Gray"> | [闇の審判『デス』](Monster-686-judge-death)<br>Judge Death | 44 | 3 | 120 | 45d50 | 90 | 14000 |
+| 654 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-115.svg" width="32" height="46" alt="s" title="s · Red"> | [闇の審判『ファイア』](Monster-654-judge-fire)<br>Judge Fire | 41 | 3 | 120 | 18d100 | 70 | 12000 |
+| 674 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-87.svg" width="32" height="46" alt="W" title="W · Dark Gray"> | [闇の審判『フィアー』](Monster-674-judge-fear)<br>Judge Fear | 41 | 4 | 120 | 18d100 | 70 | 12000 |
+| 656 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-122.svg" width="32" height="46" alt="z" title="z · Light Green"> | [闇の審判『モーティス』](Monster-656-judge-mortis)<br>Judge Mortis | 41 | 3 | 120 | 18d100 | 70 | 13000 |
+| 1330 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> | [闇の帝王『ヴォルデモート』](Monster-1330-voldemort-the-dark-lord)<br>Voldemort, the Dark Lord | 61 | 4 | 120 | 50d100 | 100 | 30000 |
+| 277 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-83.svg" width="32" height="46" alt="S" title="S · Brown"> | [闇の森蜘蛛](Monster-277-mirkwood-spider)<br>Mirkwood spider | 15 | 2 | 120 | 9d8 | 25 | 25 |
+| 1152 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-106.svg" width="32" height="46" alt="j" title="j · Light Blue"> | [やや大きな泡](Monster-1152-medium-aqua-illusion)<br>Medium aqua illusion | 18 | 2 | 110 | 12d12 | 30 | 100 |
+| 1097 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-100.svg" width="32" height="46" alt="d" title="d · Gray"> | [ヤング・クイックシルバー・ドラゴン](Monster-1097-young-quicksilver-dragon)<br>Young quicksilver dragon | 33 | 2 | 115 | 38d10 | 90 | 900 |
+| 461 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-100.svg" width="32" height="46" alt="d" title="d · Green"> | [ヤング・グリーン・ドラゴン](Monster-461-young-green-dragon)<br>Young green dragon | 25 | 1 | 110 | 30d10 | 50 | 325 |
+| 559 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-100.svg" width="32" height="46" alt="d" title="d · Yellow"> | [ヤング・ゴールド・ドラゴン](Monster-559-young-gold-dragon)<br>Young gold dragon | 36 | 2 | 110 | 30d10 | 63 | 950 |
+| 546 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-100.svg" width="32" height="46" alt="d" title="d · Dark Gray"> | [ヤング・ブラック・ドラゴン](Monster-546-young-black-dragon)<br>Young black dragon | 25 | 1 | 110 | 30d10 | 50 | 325 |
+| 459 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-100.svg" width="32" height="46" alt="d" title="d · Blue"> | [ヤング・ブルー・ドラゴン](Monster-459-young-blue-dragon)<br>Young blue dragon | 25 | 1 | 110 | 30d10 | 50 | 325 |
+| 462 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-100.svg" width="32" height="46" alt="d" title="d · Light Brown"> | [ヤング・ブロンズ・ドラゴン](Monster-462-young-bronze-dragon)<br>Young bronze dragon | 29 | 3 | 110 | 33d10 | 65 | 350 |
+| 460 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-100.svg" width="32" height="46" alt="d" title="d · White"> | [ヤング・ホワイト・ドラゴン](Monster-460-young-white-dragon)<br>Young white dragon | 25 | 1 | 110 | 30d10 | 50 | 325 |
+| 563 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-100.svg" width="32" height="46" alt="d" title="d · Red"> | [ヤング・レッド・ドラゴン](Monster-563-young-red-dragon)<br>Young red dragon | 26 | 1 | 110 | 23d15 | 60 | 400 |
+| 556 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-100.svg" width="32" height="46" alt="d" title="d · Violet"> | [ヤング万色ドラゴン](Monster-556-young-multi-hued-dragon)<br>Young multi-hued dragon | 30 | 1 | 110 | 42d10 | 60 | 1320 |
+| 949 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-112.svg" width="32" height="46" alt="p" title="p · Light Blue"> | [勇者『イケタ』](Monster-949-iketa-the-brave)<br>Iketa, the Brave | 70 | 2 | 130 | 50d100 | 170 | 30000 |
+| 884 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-35.svg" width="32" height="46" alt="#" title="# · Yellow"> | [有毒ガス](Monster-884-noxious-fume)<br>Noxious fume | 20 | 4 | 90 | 3d3 | 37 | 15 |
+| 923 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-112.svg" width="32" height="46" alt="p" title="p · White"> | [雪女](Monster-923-yukionna)<br>Yukionna | 27 | 2 | 110 | 30d10 | 20 | 300 |
+| 454 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-84.svg" width="32" height="46" alt="T" title="T · White"> | [雪トロル](Monster-454-ice-troll)<br>Ice troll | 28 | 1 | 110 | 24d10 | 56 | 160 |
+| 985 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-113.svg" width="32" height="46" alt="q" title="q · Light Gray"> | [ユニコーン](Monster-985-unicorn)<br>Unicorn | 39 | 6 | 120 | 30d50 | 100 | 2000 |
+| 906 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-103.svg" width="32" height="46" alt="g" title="g · Red"> | [溶岩ゴーレム](Monster-906-lava-golem)<br>Lava golem | 22 | 2 | 90 | 25d15 | 40 | 120 |
+| 1322 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-126.svg" width="32" height="46" alt="~" title="~ · Light Red"> | [溶岩の怪物『ヨガン』](Monster-1322-magman-lava-monster)<br>Magman, Lava monster | 50 | 4 | 107 | 30d100 | 110 | 15000 |
+| 902 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-37.svg" width="32" height="46" alt="%" title="% · Dark Gray"> | [溶岩の壁](Monster-902-magma-intrusion)<br>Magma intrusion | 25 | 2 | 100 | 15d25 | 120 | 100 |
+| 258 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-104.svg" width="32" height="46" alt="h" title="h · Light Green"> | [陽気なレプラコーン](Monster-258-cheerful-leprechaun)<br>Cheerful leprechaun | 14 | 2 | 120 | 2d5 | 6 | 23 |
+| 858 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-112.svg" width="32" height="46" alt="p" title="p · Orange"> | [妖術師『サウロン』](Monster-858-sauron-the-sorcerer)<br>Sauron, the Sorcerer | 98 | 1 | 130 | 105d100 | 160 | 100000 |
+| 1303 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-85.svg" width="32" height="46" alt="U" title="U · Gray"> | [ヨグ=ソトートの落とし子](Monster-1303-spawn-of-yog-sothoth)<br>Spawn of Yog-Sothoth | 32 | 2 | 112 | 40d15 | 75 | 65 |
+| 640 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-66.svg" width="32" height="46" alt="B" title="B · Brown"> | [邪舞邪舞鳥](Monster-640-jubjub-bird)<br>Jubjub bird | 40 | 3 | 110 | 80d13 | 70 | 1000 |
+| 970 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-68.svg" width="32" height="46" alt="D" title="D · Gray"> | [邪竜『ナース』](Monster-970-narse-the-black-dragon)<br>Narse the Black Dragon | 60 | 7 | 125 | 50d101 | 150 | 22500 |
+| 608 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-85.svg" width="32" height="46" alt="U" title="U · Dark Gray"> | [夜鬼](Monster-608-nightgaunt)<br>Nightgaunt | 38 | 2 | 110 | 24d10 | 50 | 1000 |
+| 316 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-35.svg" width="32" height="46" alt="#" title="# · Green"> | [よろめき歩く塊](Monster-316-shambling-mound)<br>Shambling mound | 18 | 2 | 110 | 20d6 | 16 | 75 |
+| 387 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-77.svg" width="32" height="46" alt="M" title="M · Light Brown"> | [四首ヒドラ](Monster-387-4-headed-hydra)<br>4-headed hydra | 24 | 2 | 120 | 100d6 | 70 | 350 |
 
 <a name="name-ra"></a>
 
 ## ら行（68）
 
-| 記号 / Sym | 名前 / Name | よみ / Reading | 英名 / Name (EN) | Lv |
-| --- | --- | --- | --- | --- |
-| `.` | [ラーカー](Monster-247-lurker) | らーかー | [Lurker](Monster-247-lurker) | 14 |
-| `k` | [ラージ・コボルド](Monster-102-large-kobold) | らーじ・こぼるど | [Large kobold](Monster-102-large-kobold) | 5 |
-| `?` | [ラアルの破壊集大成](Monster-557-raal-s-tome-of-destruction) | らあるのはかいしゅうたいせい | [Raal's Tome of Destruction](Monster-557-raal-s-tome-of-destruction) | 36 |
-| `S` | [『ラーン=テゴス』](Monster-797-rhan-tegoth) | 『らーん=てごす』 | [Rhan-Tegoth](Monster-797-rhan-tegoth) | 70 |
-| `f` | [ライオン](Monster-1316-lion) | らいおん | [Lion](Monster-1316-lion) | 23 |
-| `f` | [『らいおんはーと』](Monster-19-lion-heart) | 『らいおんはーと』 | [Lion Heart](Monster-19-lion-heart) | 0 |
-| `Z` | [ライト・ハウンド](Monster-271-light-hound) | らいと・はうんど | [Light hound](Monster-271-light-hound) | 15 |
-| `v` | [ライト・ボルテックス](Monster-1376-light-vortex) | らいと・ぼるてっくす | [Light vortex](Monster-1376-light-vortex) | 25 |
-| `k` | [ライトニング・コボルド](Monster-1118-lightning-kobold) | らいとにんぐ・こぼるど | [Lightning kobold](Monster-1118-lightning-kobold) | 23 |
-| `q` | [ラオウの愛馬『黒王号』](Monster-1019-kokuo-raou-s-steed) | らおうのあいば『くろおうごう』 | [Kokuo, Raou's Steed](Monster-1019-kokuo-raou-s-steed) | 40 |
-| `O` | [羅生門の鬼](Monster-1133-ogre-in-rajoumon) | らしょうもんのおに | [Ogre in Rajoumon](Monster-1133-ogre-in-rajoumon) | 46 |
-| `r` | [ラット・オウガ](Monster-1102-rat-ogre) | らっと・おうが | [Rat ogre](Monster-1102-rat-ogre) | 22 |
-| `g` | [ラフィーII](Monster-1356-laffey-ii) | らふぃーII | [Laffey II](Monster-1356-laffey-ii) | 63 |
-| `d` | [『ラムフォリンクス』](Monster-1289-babywyrm) | 『らむふぉりんくす』 | [BabyWyrm](Monster-1289-babywyrm) | 10 |
-| `I` | [ランゴスタ](Monster-1252-vespoid) | らんごすた | [Vespoid](Monster-1252-vespoid) | 17 |
-| `D` | [リヴァイアサン](Monster-782-leviathan) | りゔぁいあさん | [Leviathan](Monster-782-leviathan) | 76 |
-| `h` | [リザードキング](Monster-332-lizard-king) | りざーどきんぐ | [Lizard king](Monster-332-lizard-king) | 20 |
-| `h` | [リザードマン](Monster-290-lizardman) | りざーどまん | [Lizardman](Monster-290-lizardman) | 16 |
-| `p` | [理想の戦士『ベネディクト』](Monster-824-benedict-the-ideal-warrior) | りそうのせんし『べねでぃくと』 | [Benedict, the Ideal Warrior](Monster-824-benedict-the-ideal-warrior) | 79 |
-| `L` | [リッチ](Monster-518-lich) | りっち | [Lich](Monster-518-lich) | 34 |
-| `L` | [リッチの修行僧](Monster-611-monastic-lich) | りっちのしゅぎょうそう | [Monastic lich](Monster-611-monastic-lich) | 39 |
-| `L` | [リッチの上級修行僧](Monster-1176-high-monastic-lich) | りっちのじょうきゅうしゅぎょうそう | [High monastic lich](Monster-1176-high-monastic-lich) | 44 |
-| `L` | [リッチの破戒僧](Monster-1182-depraved-monk-lich) | りっちのはかいそう | [Depraved monk lich](Monster-1182-depraved-monk-lich) | 46 |
-| `[` | [リビングアーマー](Monster-1035-living-armor) | りびんぐあーまー | [Living armor](Monster-1035-living-armor) | 26 |
-| `p` | [竜殺しの始祖『ミラーク』](Monster-1212-miraak-the-first-dragon-soul-taker) | りゅうごろしのしそ『みらーく』 | [Miraak, the first Dragon-soul Taker](Monster-1212-miraak-the-first-dragon-soul-taker) | 73 |
-| `c` | [龍虫](Monster-1256-dragon-worm) | りゅうちゅう | [Dragon worm](Monster-1256-dragon-worm) | 61 |
-| `D` | [竜の『ファフナー』](Monster-712-fafner-the-dragon) | りゅうの『ふぁふなー』 | [Fafner the Dragon](Monster-712-fafner-the-dragon) | 47 |
-| `H` | [『リュキアのキマイラ』](Monster-1249-the-lycian-chimaera) | 『りゅきあのきまいら』 | [The Lycian Chimaera](Monster-1249-the-lycian-chimaera) | 65 |
-| `,` | [量子ドット](Monster-863-quantum-dot) | りょうしどっと | [Quantum dot](Monster-863-quantum-dot) | 35 |
-| `E` | [緑色の火焔『トゥールスチャ』](Monster-842-tulzscha-the-green-flame) | りょくしょくのかえん『とぅーるすちゃ』 | [Tulzscha, the Green Flame](Monster-842-tulzscha-the-green-flame) | 89 |
-| `p` | [リンゴ嫌い『ブル・ゲイツ』](Monster-732-bull-gates-the-applephobe) | りんごぎらい『ぶる・げいつ』 | [Bull Gates, the applephobe](Monster-732-bull-gates-the-applephobe) | 52 |
-| `p` | [『ルパート将軍』](Monster-934-rupart-the-general) | 『るぱーとしょうぐん』 | [Rupart the General](Monster-934-rupart-the-general) | 71 |
-| `g` | [ルビー・ゴーレム](Monster-1374-ruby-golem) | るびー・ごーれむ | [Ruby golem](Monster-1374-ruby-golem) | 26 |
-| `w` | [レアおたずねものムシ](Monster-1360-master-criminal-worm) | れあおたずねものむし | [Master Criminal Worm](Monster-1360-master-criminal-worm) | 37 |
-| `W` | [レヴナント](Monster-555-revenant) | れゔなんと | [Revenant](Monster-555-revenant) | 36 |
-| `e` | [劣化アイ](Monster-104-disenchanter-eye) | れっかあい | [Disenchanter eye](Monster-104-disenchanter-eye) | 5 |
-| `w` | [劣化イモムシの大群](Monster-632-disenchanter-worm-mass) | れっかいもむしのたいぐん | [Disenchanter worm mass](Monster-632-disenchanter-worm-mass) | 40 |
-| `q` | [劣化ビースト](Monster-399-disenchanter-beast) | れっかびーすと | [Disenchanter beast](Monster-399-disenchanter-beast) | 25 |
-| `m` | [劣化モルド](Monster-192-disenchanter-mold) | れっかもるど | [Disenchanter mold](Monster-192-disenchanter-mold) | 10 |
-| `#` | [レッサー・ウォールモンスター](Monster-448-lesser-wall-monster) | れっさー・うぉーるもんすたー | [Lesser wall monster](Monster-448-lesser-wall-monster) | 28 |
-| `l` | [レッサー・クラーケン](Monster-740-lesser-kraken) | れっさー・くらーけん | [Lesser kraken](Monster-740-lesser-kraken) | 54 |
-| `P` | [レッサー・タイタン](Monster-634-lesser-titan) | れっさー・たいたん | [Lesser titan](Monster-634-lesser-titan) | 46 |
-| `U` | [レッサー・バルログ](Monster-940-lesser-balrog) | れっさー・ばるろぐ | [Lesser Balrog](Monster-940-lesser-balrog) | 44 |
-| `U` | [レッサー・ヘル=ビースト](Monster-388-lesser-hell-beast) | れっさー・へる=びーすと | [Lesser hell-beast](Monster-388-lesser-hell-beast) | 24 |
-| `y` | [レッド・イーク](Monster-1396-red-yeek) | れっど・いーく | [Red yeek](Monster-1396-red-yeek) | 6 |
-| `K` | [レッド・キラービートル](Monster-421-killer-red-beetle) | れっど・きらーびーとる | [Killer red beetle](Monster-421-killer-red-beetle) | 27 |
-| `j` | [レッド・ゼリー](Monster-131-red-jelly) | れっど・ぜりー | [Red jelly](Monster-131-red-jelly) | 7 |
-| `d` | [レッド・ドラゴン](Monster-589-mature-red-dragon) | れっど・どらごん | [Mature red dragon](Monster-589-mature-red-dragon) | 34 |
-| `b` | [レッド・ドラゴンバット](Monster-377-red-dragon-bat) | れっど・どらごんばっと | [Red dragon bat](Monster-377-red-dragon-bat) | 23 |
-| `n` | [レッド・ナーガ](Monster-130-red-naga) | れっど・なーが | [Red naga](Monster-130-red-naga) | 7 |
-| `m` | [レッド・モルド](Monster-324-red-mold) | れっど・もるど | [Red mold](Monster-324-red-mold) | 19 |
-| `E` | [レブマの女王『モイア』](Monster-615-moire-queen-of-rebma) | れぶまのじょおう『もいあ』 | [Moire, Queen of Rebma](Monster-615-moire-queen-of-rebma) | 39 |
-| `u` | [レムレース](Monster-148-lemure) | れむれーす | [Lemure](Monster-148-lemure) | 8 |
-| `M` | [『レルニアン・ヒドラ』](Monster-754-the-lernean-hydra) | 『れるにあん・ひどら』 | [The Lernean Hydra](Monster-754-the-lernean-hydra) | 55 |
-| `p` | [レンジャー](Monster-1039-ranger) | れんじゃー | [Ranger](Monster-1039-ranger) | 20 |
-| `S` | [レンの蜘蛛](Monster-535-leng-spider) | れんのくも | [Leng spider](Monster-535-leng-spider) | 35 |
-| `v` | [ロイガー](Monster-682-lloigor) | ろいがー | [Lloigor](Monster-682-lloigor) | 44 |
-| `p` | [老ソーサラー](Monster-1026-old-sorcerer) | ろうそーさらー | [Old sorcerer](Monster-1026-old-sorcerer) | 69 |
-| `S` | [ロゥフ](Monster-865-lourph) | ろぅふ | [Lourph](Monster-865-lourph) | 79 |
-| `d` | [ロー・ドレイク](Monster-502-law-drake) | ろー・どれいく | [Law drake](Monster-502-law-drake) | 33 |
-| `D` | [ロー・ワイアーム](Monster-784-great-wyrm-of-law) | ろー・わいあーむ | [Great Wyrm of Law](Monster-784-great-wyrm-of-law) | 67 |
-| `#` | [ローパー](Monster-426-roper) | ろーぱー | [Roper](Monster-426-roper) | 27 |
-| `G` | [ログルス・ゴースト](Monster-507-logrus-ghost) | ろぐるす・ごーすと | [Logrus ghost](Monster-507-logrus-ghost) | 33 |
-| `p` | [ログルス使い](Monster-498-logrus-master) | ろぐるすづかい | [Logrus master](Monster-498-logrus-master) | 33 |
-| `p` | [ログルスの達人『マンドール』](Monster-598-mandor-master-of-the-logrus) | ろぐるすのたつじん『まんどーる』 | [Mandor, Master of the Logrus](Monster-598-mandor-master-of-the-logrus) | 38 |
-| `p` | [『ロストリンギル大佐』](Monster-1299-the-colonel-lostringil) | 『ろすとりんぎるたいさ』 | [The Colonel Lostringil](Monster-1299-the-colonel-lostringil) | 60 |
-| `g` | [『ロボ・ガンダルフ』](Monster-1258-robo-gandalf) | 『ろぼ・がんだるふ』 | [Robo-Gandalf](Monster-1258-robo-gandalf) | 52 |
-| `p` | [『ロレント』](Monster-1013-rolento) | 『ろれんと』 | [Rolento](Monster-1013-rolento) | 38 |
+| ID | 記号 / Sym | 名前 / Name | 階層 / Lv | 希少度 / Rar | 速度 / Spd | 体力 / HP | AC | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 247 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-46.svg" width="32" height="46" alt="." title=". · White"> | [ラーカー](Monster-247-lurker)<br>Lurker | 14 | 3 | 110 | 20d10 | 25 | 80 |
+| 102 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-107.svg" width="32" height="46" alt="k" title="k · White"> | [ラージ・コボルド](Monster-102-large-kobold)<br>Large kobold | 5 | 1 | 110 | 13d9 | 32 | 25 |
+| 557 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-63.svg" width="32" height="46" alt="?" title="? · Red"> | [ラアルの破壊集大成](Monster-557-raal-s-tome-of-destruction)<br>Raal's Tome of Destruction | 36 | 4 | 120 | 50d10 | 150 | 1500 |
+| 797 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-83.svg" width="32" height="46" alt="S" title="S · Blue"> | [『ラーン=テゴス』](Monster-797-rhan-tegoth)<br>Rhan-Tegoth | 70 | 4 | 130 | 90d100 | 125 | 37500 |
+| 1316 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-102.svg" width="32" height="46" alt="f" title="f · White"> | [ライオン](Monster-1316-lion)<br>Lion | 23 | 2 | 120 | 16d15 | 55 | 160 |
+| 19 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-102.svg" width="32" height="46" alt="f" title="f · Gray"> | [『らいおんはーと』](Monster-19-lion-heart)<br>Lion Heart | 0 | 255 | 111 | 20d20 | 15 | 0 |
+| 271 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-90.svg" width="32" height="46" alt="Z" title="Z · Orange"> | [ライト・ハウンド](Monster-271-light-hound)<br>Light hound | 15 | 1 | 110 | 6d6 | 30 | 50 |
+| 1376 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-118.svg" width="32" height="46" alt="v" title="v · Orange"> | [ライト・ボルテックス](Monster-1376-light-vortex)<br>Light vortex | 25 | 1 | 110 | 12d12 | 30 | 200 |
+| 1118 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-107.svg" width="32" height="46" alt="k" title="k · Blue"> | [ライトニング・コボルド](Monster-1118-lightning-kobold)<br>Lightning kobold | 23 | 1 | 110 | 20d10 | 40 | 240 |
+| 1019 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-113.svg" width="32" height="46" alt="q" title="q · Dark Gray"> | [ラオウの愛馬『黒王号』](Monster-1019-kokuo-raou-s-steed)<br>Kokuo, Raou's Steed | 40 | 3 | 130 | 30d100 | 100 | 2000 |
+| 1133 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-79.svg" width="32" height="46" alt="O" title="O · Violet"> | [羅生門の鬼](Monster-1133-ogre-in-rajoumon)<br>Ogre in Rajoumon | 46 | 2 | 115 | 90d10 | 85 | 1400 |
+| 1102 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-114.svg" width="32" height="46" alt="r" title="r · Light Brown"> | [ラット・オウガ](Monster-1102-rat-ogre)<br>Rat ogre | 22 | 2 | 115 | 25d11 | 65 | 300 |
+| 1356 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-103.svg" width="32" height="46" alt="g" title="g · White"> | [ラフィーII](Monster-1356-laffey-ii)<br>Laffey II | 63 | 3 | 125 | 50d40 | 180 | 35000 |
+| 1289 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-100.svg" width="32" height="46" alt="d" title="d · Light Green"> | [『ラムフォリンクス』](Monster-1289-babywyrm)<br>BabyWyrm | 10 | 2 | 119 | 9d9 | 8 | 45 |
+| 1252 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-73.svg" width="32" height="46" alt="I" title="I · Light Brown"> | [ランゴスタ](Monster-1252-vespoid)<br>Vespoid | 17 | 2 | 120 | 50d3 | 15 | 50 |
+| 782 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-68.svg" width="32" height="46" alt="D" title="D · Blue"> | [リヴァイアサン](Monster-782-leviathan)<br>Leviathan | 76 | 3 | 125 | 60d100 | 180 | 28000 |
+| 332 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-104.svg" width="32" height="46" alt="h" title="h · Light Red"> | [リザードキング](Monster-332-lizard-king)<br>Lizard king | 20 | 3 | 120 | 18d11 | 40 | 150 |
+| 290 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-104.svg" width="32" height="46" alt="h" title="h · Light Red"> | [リザードマン](Monster-290-lizardman)<br>Lizardman | 16 | 3 | 110 | 16d10 | 40 | 55 |
+| 824 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-112.svg" width="32" height="46" alt="p" title="p · Light Gray"> | [理想の戦士『ベネディクト』](Monster-824-benedict-the-ideal-warrior)<br>Benedict, the Ideal Warrior | 79 | 1 | 130 | 69d100 | 100 | 38500 |
+| 518 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-76.svg" width="32" height="46" alt="L" title="L · White"> | [リッチ](Monster-518-lich)<br>Lich | 34 | 3 | 110 | 30d10 | 60 | 800 |
+| 611 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-76.svg" width="32" height="46" alt="L" title="L · Brown"> | [リッチの修行僧](Monster-611-monastic-lich)<br>Monastic lich | 39 | 2 | 115 | 12d80 | 80 | 2500 |
+| 1176 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-76.svg" width="32" height="46" alt="L" title="L · Light Brown"> | [リッチの上級修行僧](Monster-1176-high-monastic-lich)<br>High monastic lich | 44 | 2 | 120 | 12d100 | 80 | 5000 |
+| 1182 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-76.svg" width="32" height="46" alt="L" title="L · Red"> | [リッチの破戒僧](Monster-1182-depraved-monk-lich)<br>Depraved monk lich | 46 | 3 | 120 | 70d39 | 80 | 10000 |
+| 1035 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-91.svg" width="32" height="46" alt="[" title="[ · White"> | [リビングアーマー](Monster-1035-living-armor)<br>Living armor | 26 | 5 | 105 | 10d50 | 120 | 200 |
+| 1212 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [竜殺しの始祖『ミラーク』](Monster-1212-miraak-the-first-dragon-soul-taker)<br>Miraak, the first Dragon-soul Taker | 73 | 3 | 125 | 100d90 | 125 | 39000 |
+| 1256 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-99.svg" width="32" height="46" alt="c" title="c · Violet"> | [龍虫](Monster-1256-dragon-worm)<br>Dragon worm | 61 | 255 | 120 | 50d20 | 150 | 5500 |
+| 712 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-68.svg" width="32" height="46" alt="D" title="D · Light Green"> | [竜の『ファフナー』](Monster-712-fafner-the-dragon)<br>Fafner the Dragon | 47 | 4 | 120 | 25d110 | 100 | 25000 |
+| 1249 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-72.svg" width="32" height="46" alt="H" title="H · Light Brown"> | [『リュキアのキマイラ』](Monster-1249-the-lycian-chimaera)<br>The Lycian Chimaera | 65 | 2 | 125 | 45d70 | 200 | 20000 |
+| 863 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-44.svg" width="32" height="46" alt="," title=", · Violet"> | [量子ドット](Monster-863-quantum-dot)<br>Quantum dot | 35 | 5 | 110 | 4d2 | 100 | 50 |
+| 842 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-69.svg" width="32" height="46" alt="E" title="E · Light Green"> | [緑色の火焔『トゥールスチャ』](Monster-842-tulzscha-the-green-flame)<br>Tulzscha, the Green Flame | 89 | 4 | 130 | 100d100 | 100 | 90000 |
+| 732 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> | [リンゴ嫌い『ブル・ゲイツ』](Monster-732-bull-gates-the-applephobe)<br>Bull Gates, the applephobe | 52 | 3 | 140 | 25d100 | 90 | 18000 |
+| 934 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-112.svg" width="32" height="46" alt="p" title="p · Red"> | [『ルパート将軍』](Monster-934-rupart-the-general)<br>Rupart the General | 71 | 255 | 130 | 35d100 | 170 | 18000 |
+| 1374 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-103.svg" width="32" height="46" alt="g" title="g · Light Red"> | [ルビー・ゴーレム](Monster-1374-ruby-golem)<br>Ruby golem | 26 | 4 | 110 | 80d12 | 90 | 500 |
+| 1360 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-119.svg" width="32" height="46" alt="w" title="w · Light Red"> | [レアおたずねものムシ](Monster-1360-master-criminal-worm)<br>Master Criminal Worm | 37 | 15 | 120 | 30d20 | 50 | 25000 |
+| 555 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-87.svg" width="32" height="46" alt="W" title="W · Brown"> | [レヴナント](Monster-555-revenant)<br>Revenant | 36 | 1 | 125 | 111d2 | 70 | 800 |
+| 104 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-101.svg" width="32" height="46" alt="e" title="e · Violet"> | [劣化アイ](Monster-104-disenchanter-eye)<br>Disenchanter eye | 5 | 2 | 100 | 7d8 | 10 | 20 |
+| 632 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-119.svg" width="32" height="46" alt="w" title="w · Violet"> | [劣化イモムシの大群](Monster-632-disenchanter-worm-mass)<br>Disenchanter worm mass | 40 | 3 | 100 | 10d8 | 5 | 30 |
+| 399 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-113.svg" width="32" height="46" alt="q" title="q · White"> | [劣化ビースト](Monster-399-disenchanter-beast)<br>Disenchanter beast | 25 | 2 | 110 | 30d30 | 60 | 250 |
+| 192 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-109.svg" width="32" height="46" alt="m" title="m · Violet"> | [劣化モルド](Monster-192-disenchanter-mold)<br>Disenchanter mold | 10 | 2 | 110 | 16d8 | 20 | 40 |
+| 448 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-35.svg" width="32" height="46" alt="#" title="# · Light Gray"> | [レッサー・ウォールモンスター](Monster-448-lesser-wall-monster)<br>Lesser wall monster | 28 | 4 | 110 | 13d8 | 75 | 60 |
+| 740 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-108.svg" width="32" height="46" alt="l" title="l · Light Green"> | [レッサー・クラーケン](Monster-740-lesser-kraken)<br>Lesser kraken | 54 | 2 | 120 | 150d22 | 150 | 20000 |
+| 634 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-80.svg" width="32" height="46" alt="P" title="P · Yellow"> | [レッサー・タイタン](Monster-634-lesser-titan)<br>Lesser titan | 46 | 1 | 120 | 30d50 | 80 | 5500 |
+| 940 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-85.svg" width="32" height="46" alt="U" title="U · Light Red"> | [レッサー・バルログ](Monster-940-lesser-balrog)<br>Lesser Balrog | 44 | 3 | 120 | 18d100 | 50 | 8000 |
+| 388 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-85.svg" width="32" height="46" alt="U" title="U · Gray"> | [レッサー・ヘル=ビースト](Monster-388-lesser-hell-beast)<br>Lesser hell-beast | 24 | 4 | 115 | 15d100 | 100 | 400 |
+| 1396 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-121.svg" width="32" height="46" alt="y" title="y · Light Red"> | [レッド・イーク](Monster-1396-red-yeek)<br>Red yeek | 6 | 1 | 110 | 3d8 | 16 | 15 |
+| 421 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-75.svg" width="32" height="46" alt="K" title="K · Red"> | [レッド・キラービートル](Monster-421-killer-red-beetle)<br>Killer red beetle | 27 | 1 | 110 | 13d8 | 45 | 95 |
+| 131 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-106.svg" width="32" height="46" alt="j" title="j · Light Red"> | [レッド・ゼリー](Monster-131-red-jelly)<br>Red jelly | 7 | 1 | 110 | 26d8 | 1 | 26 |
+| 589 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-100.svg" width="32" height="46" alt="d" title="d · Red"> | [レッド・ドラゴン](Monster-589-mature-red-dragon)<br>Mature red dragon | 34 | 1 | 115 | 46d10 | 75 | 1400 |
+| 377 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-98.svg" width="32" height="46" alt="b" title="b · Red"> | [レッド・ドラゴンバット](Monster-377-red-dragon-bat)<br>Red dragon bat | 23 | 1 | 130 | 3d8 | 28 | 60 |
+| 130 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-110.svg" width="32" height="46" alt="n" title="n · Light Red"> | [レッド・ナーガ](Monster-130-red-naga)<br>Red naga | 7 | 2 | 110 | 11d8 | 40 | 40 |
+| 324 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-109.svg" width="32" height="46" alt="m" title="m · Red"> | [レッド・モルド](Monster-324-red-mold)<br>Red mold | 19 | 1 | 110 | 17d8 | 16 | 64 |
+| 615 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-69.svg" width="32" height="46" alt="E" title="E · Blue"> | [レブマの女王『モイア』](Monster-615-moire-queen-of-rebma)<br>Moire, Queen of Rebma | 39 | 3 | 120 | 20d100 | 40 | 3250 |
+| 148 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-117.svg" width="32" height="46" alt="u" title="u · Orange"> | [レムレース](Monster-148-lemure)<br>Lemure | 8 | 3 | 110 | 13d9 | 32 | 16 |
+| 754 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-77.svg" width="32" height="46" alt="M" title="M · Light Green"> | [『レルニアン・ヒドラ』](Monster-754-the-lernean-hydra)<br>The Lernean Hydra | 55 | 2 | 120 | 45d100 | 140 | 20000 |
+| 1039 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-112.svg" width="32" height="46" alt="p" title="p · Green"> | [レンジャー](Monster-1039-ranger)<br>Ranger | 20 | 1 | 110 | 15d11 | 40 | 55 |
+| 535 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-83.svg" width="32" height="46" alt="S" title="S · Violet"> | [レンの蜘蛛](Monster-535-leng-spider)<br>Leng spider | 35 | 4 | 120 | 26d20 | 50 | 250 |
+| 682 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-118.svg" width="32" height="46" alt="v" title="v · Light Blue"> | [ロイガー](Monster-682-lloigor)<br>Lloigor | 44 | 2 | 120 | 100d15 | 100 | 6000 |
+| 1026 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [老ソーサラー](Monster-1026-old-sorcerer)<br>Old sorcerer | 69 | 3 | 130 | 52d25 | 60 | 5000 |
+| 865 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-83.svg" width="32" height="46" alt="S" title="S · Brown"> | [ロゥフ](Monster-865-lourph)<br>Lourph | 79 | 7 | 140 | 23d7 | 110 | 3333 |
+| 502 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-100.svg" width="32" height="46" alt="d" title="d · Light Gray"> | [ロー・ドレイク](Monster-502-law-drake)<br>Law drake | 33 | 3 | 110 | 55d10 | 80 | 850 |
+| 784 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-68.svg" width="32" height="46" alt="D" title="D · Light Gray"> | [ロー・ワイアーム](Monster-784-great-wyrm-of-law)<br>Great Wyrm of Law | 67 | 2 | 120 | 45d100 | 170 | 25000 |
+| 426 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-35.svg" width="32" height="46" alt="#" title="# · Dark Gray"> | [ローパー](Monster-426-roper)<br>Roper | 27 | 5 | 115 | 70d12 | 60 | 235 |
+| 507 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-71.svg" width="32" height="46" alt="G" title="G · Red"> | [ログルス・ゴースト](Monster-507-logrus-ghost)<br>Logrus ghost | 33 | 3 | 120 | 14d20 | 30 | 350 |
+| 498 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [ログルス使い](Monster-498-logrus-master)<br>Logrus master | 33 | 3 | 120 | 30d10 | 50 | 550 |
+| 598 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [ログルスの達人『マンドール』](Monster-598-mandor-master-of-the-logrus)<br>Mandor, Master of the Logrus | 38 | 5 | 120 | 88d11 | 90 | 1600 |
+| 1299 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> | [『ロストリンギル大佐』](Monster-1299-the-colonel-lostringil)<br>The Colonel Lostringil | 60 | 5 | 115 | 40d100 | 150 | 20000 |
+| 1258 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-103.svg" width="32" height="46" alt="g" title="g · Gray"> | [『ロボ・ガンダルフ』](Monster-1258-robo-gandalf)<br>Robo-Gandalf | 52 | 3 | 120 | 55d50 | 140 | 15000 |
+| 1013 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-112.svg" width="32" height="46" alt="p" title="p · Brown"> | [『ロレント』](Monster-1013-rolento)<br>Rolento | 38 | 4 | 150 | 90d10 | 150 | 4000 |
 
 <a name="name-wa"></a>
 
 ## わ行（11）
 
-| 記号 / Sym | 名前 / Name | よみ / Reading | 英名 / Name (EN) | Lv |
-| --- | --- | --- | --- | --- |
-| `C` | [ワーウルフ](Monster-347-werewolf) | わーうるふ | [Werewolf](Monster-347-werewolf) | 20 |
-| `C` | [ワーグ](Monster-257-warg) | わーぐ | [Warg](Monster-257-warg) | 14 |
-| `U` | [ワープ・デーモン](Monster-812-warp-demon) | わーぷ・でーもん | [Warp demon](Monster-812-warp-demon) | 76 |
-| `r` | [ワーラット](Monster-270-wererat) | わーらっと | [Wererat](Monster-270-wererat) | 15 |
-| `d` | [ワイバーン](Monster-334-wyvern) | わいばーん | [Wyvern](Monster-334-wyvern) | 22 |
-| `j` | [惑星生命体『ソラリス』](Monster-1239-solaris-the-planet-life) | わくせいせいめいたい『そらりす』 | [Solaris, the planet life](Monster-1239-solaris-the-planet-life) | 70 |
-| `B` | [鷲](Monster-172-eagle) | わし | [Eagle](Monster-172-eagle) | 9 |
-| `B` | [ワタリガラス](Monster-68-raven) | わたりがらす | [Raven](Monster-68-raven) | 3 |
-| `t` | [わめくキチガイ](Monster-11-raving-lunatic) | わめくきちがい | [Raving lunatic](Monster-11-raving-lunatic) | 0 |
-| `H` | [『ヰ=ゴロゥナク』](Monster-810-y-golonac) | 『ゐ=ごろぅなく』 | [Y'golonac](Monster-810-y-golonac) | 75 |
-| `r` | [ン・カイに眠るもの『ツァトゥグァ』](Monster-806-tsathoggua-the-sleeper-of-n-kai) | ん・かいにねむるもの『つぁとぅぐぁ』 | [Tsathoggua, the Sleeper of N'kai](Monster-806-tsathoggua-the-sleeper-of-n-kai) | 74 |
+| ID | 記号 / Sym | 名前 / Name | 階層 / Lv | 希少度 / Rar | 速度 / Spd | 体力 / HP | AC | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 347 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-67.svg" width="32" height="46" alt="C" title="C · Dark Gray"> | [ワーウルフ](Monster-347-werewolf)<br>Werewolf | 20 | 2 | 110 | 20d22 | 30 | 150 |
+| 257 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-67.svg" width="32" height="46" alt="C" title="C · Dark Gray"> | [ワーグ](Monster-257-warg)<br>Warg | 14 | 2 | 120 | 8d8 | 20 | 40 |
+| 812 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-85.svg" width="32" height="46" alt="U" title="U · Orange"> | [ワープ・デーモン](Monster-812-warp-demon)<br>Warp demon | 76 | 1 | 120 | 30d100 | 100 | 15000 |
+| 270 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-114.svg" width="32" height="46" alt="r" title="r · Dark Gray"> | [ワーラット](Monster-270-wererat)<br>Wererat | 15 | 2 | 110 | 20d8 | 10 | 55 |
+| 334 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-100.svg" width="32" height="46" alt="d" title="d · Light Green"> | [ワイバーン](Monster-334-wyvern)<br>Wyvern | 22 | 2 | 120 | 100d5 | 65 | 400 |
+| 1239 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-106.svg" width="32" height="46" alt="j" title="j · Light Green"> | [惑星生命体『ソラリス』](Monster-1239-solaris-the-planet-life)<br>Solaris, the planet life | 70 | 4 | 125 | 60d100 | 90 | 36000 |
+| 172 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-66.svg" width="32" height="46" alt="B" title="B · Brown"> | [鷲](Monster-172-eagle)<br>Eagle | 9 | 2 | 120 | 9d9 | 25 | 22 |
+| 68 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-66.svg" width="32" height="46" alt="B" title="B · Dark Gray"> | [ワタリガラス](Monster-68-raven)<br>Raven | 3 | 2 | 120 | 4d5 | 12 | 9 |
+| 11 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-116.svg" width="32" height="46" alt="t" title="t · Light Green"> | [わめくキチガイ](Monster-11-raving-lunatic)<br>Raving lunatic | 0 | 1 | 120 | 4d4 | 1 | 0 |
+| 810 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-72.svg" width="32" height="46" alt="H" title="H · Light Red"> | [『ヰ=ゴロゥナク』](Monster-810-y-golonac)<br>Y'golonac | 75 | 1 | 120 | 130d99 | 160 | 32500 |
+| 806 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-114.svg" width="32" height="46" alt="r" title="r · Dark Gray"> | [ン・カイに眠るもの『ツァトゥグァ』](Monster-806-tsathoggua-the-sleeper-of-n-kai)<br>Tsathoggua, the Sleeper of N'kai | 74 | 4 | 130 | 66d100 | 80 | 16500 |
 
 <a name="name-other"></a>
 
 ## 他（漢字・記号・英字 / other）（1）
 
-| 記号 / Sym | 名前 / Name | よみ / Reading | 英名 / Name (EN) | Lv |
-| --- | --- | --- | --- | --- |
-| `b` | [『That @$^%& Black Bat』](Monster-975-that-black-bat) | 『That @$^%& Black Bat』 | [That @$^%& Black Bat](Monster-975-that-black-bat) | 33 |
+| ID | 記号 / Sym | 名前 / Name | 階層 / Lv | 希少度 / Rar | 速度 / Spd | 体力 / HP | AC | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 975 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-98.svg" width="32" height="46" alt="b" title="b · Blue"> | [『That @$^%& Black Bat』](Monster-975-that-black-bat)<br>That @$^%& Black Bat | 33 | 4 | 130 | 30d10 | 75 | 1000 |
 
 ---
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:28 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

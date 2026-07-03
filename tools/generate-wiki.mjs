@@ -673,16 +673,8 @@ function buildMonsterByName() {
   for (const r of rows) {
     const g = groups.get(r);
     const heading = r === "other" ? "他（漢字・記号・英字 / other）" : `${g.label}行`;
-    body += `\n<a name="name-${r}"></a>\n\n## ${heading}（${g.list.length}）\n\n`;
-    const headers = ["記号 / Sym", "名前 / Name", "よみ / Reading", "英名 / Name (EN)", "Lv"];
-    const trows = g.list.map((m) => [
-      codeChar(m.symbol && m.symbol.character != null ? m.symbol.character : "?"),
-      `[${esc(m.name.ja)}](${monTarget(m)})`,
-      esc(readingOf(m)),
-      `[${esc(m.name.en)}](${monTarget(m)})`,
-      esc(m.level),
-    ]);
-    body += mdTable(headers, trows) + "\n";
+    // Same column layout as the by-symbol / level-band lists (monListTable).
+    body += `\n<a name="name-${r}"></a>\n\n## ${heading}（${g.list.length}）\n\n` + monListTable(g.list) + "\n";
   }
   return [{ file: "Monsters-by-Name.md", content: body + footer("Monster") }];
 }
