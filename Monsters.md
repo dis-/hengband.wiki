@@ -7,6 +7,13 @@ Definition data for every monster race in Hengband. Each entry describes one kin
 全 1407 種。一覧表は主要ステータスのみを表示します。各モンスター名から個別の詳細ページ（全打撃・全フラグ・発動能力・進化・護衛・ドロップ・解説）へリンクします。
 1407 entries. The list tables show key stats only — click a monster's name for its full detail page.
 
+### 探す / Find a monster
+
+- 🔤 **[記号から探す / Browse by symbol](Monsters-by-Symbol)** — 表示記号ごとにモンスターを一覧 / group monsters by their on-screen symbol
+- 🔎 **[名前で検索 / Search by name](Monsters-by-Name)** — 全モンスター名の索引（Ctrl+F で日英どちらも検索可）/ full name index, searchable with Ctrl+F in either language
+
+### 階層帯別 / By level band
+
 | 階層帯 / Level band | 種数 / Count |
 | --- | --- |
 | [Lv00-04](Monsters-Lv00-04) | 114 |
@@ -253,4 +260,4 @@ Definition data for every monster race in Hengband. Each entry describes one kin
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:09 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-03 23:16 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

@@ -1,0 +1,54 @@
+# 記号 `U` のモンスター / Monsters with symbol `U`
+
+画面上で `U` と表示されるモンスター（39 種）。
+
+Monsters displayed as `U` on screen (39).
+
+[← 記号から探す / Browse by symbol](Monsters-by-Symbol) · [モンスター索引 / Index](Monsters)
+
+| ID | 記号 / Sym | 名前 / Name | 階層 / Lv | 希少度 / Rar | 速度 / Spd | 体力 / HP | AC | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 39 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-85.svg" width="32" height="46" alt="U" title="U · Gray"> | [『グレーター・ヘル=ビースト』](Monster-39-greater-hell-beast)<br>Greater Hell-Beast | 1 | 6 | 115 | 15d100 | 100 | 250 |
+| 388 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-85.svg" width="32" height="46" alt="U" title="U · Gray"> | [レッサー・ヘル=ビースト](Monster-388-lesser-hell-beast)<br>Lesser hell-beast | 24 | 4 | 115 | 15d100 | 100 | 400 |
+| 1303 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-85.svg" width="32" height="46" alt="U" title="U · Gray"> | [ヨグ=ソトートの落とし子](Monster-1303-spawn-of-yog-sothoth)<br>Spawn of Yog-Sothoth | 32 | 2 | 112 | 40d15 | 75 | 65 |
+| 523 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-85.svg" width="32" height="46" alt="U" title="U · Red"> | [<コーン>の血戮悪魔](Monster-523-bloodletter-of-khorne)<br>Bloodletter of Khorne | 34 | 1 | 110 | 30d8 | 40 | 450 |
+| 608 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-85.svg" width="32" height="46" alt="U" title="U · Dark Gray"> | [夜鬼](Monster-608-nightgaunt)<br>Nightgaunt | 38 | 2 | 110 | 24d10 | 50 | 1000 |
+| 609 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-85.svg" width="32" height="46" alt="U" title="U · Light Brown"> | [地獄の男爵](Monster-609-baron-of-hell)<br>Baron of hell | 38 | 3 | 110 | 100d12 | 130 | 3000 |
+| 1349 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-85.svg" width="32" height="46" alt="U" title="U · Light Brown"> | [マンキュバス](Monster-1349-mancubus)<br>Mancubus | 39 | 2 | 105 | 35d40 | 90 | 2500 |
+| 648 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-85.svg" width="32" height="46" alt="U" title="U · Gray"> | [撲殺の悪魔](Monster-648-clubber-demon)<br>Clubber demon | 40 | 2 | 110 | 40d10 | 50 | 1000 |
+| 1278 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-85.svg" width="32" height="46" alt="U" title="U · Light Gray"> | [魔界の一匹狼『クラウス・ローゼンバーグ』](Monster-1278-claus-rosenberg-the-maverick-of-demon-s-world)<br>Claus Rosenberg, the maverick of demon's world | 40 | 2 | 120 | 45d40 | 100 | 4949 |
+| 651 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-85.svg" width="32" height="46" alt="U" title="U · Light Gray"> | [『ストリガルドワー』](Monster-651-strygalldwir)<br>Strygalldwir | 41 | 3 | 120 | 12d100 | 60 | 8000 |
+| 659 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-85.svg" width="32" height="46" alt="U" title="U · Dark Gray"> | [バイアクヘー](Monster-659-byakhee)<br>Byakhee | 41 | 3 | 110 | 45d10 | 40 | 1500 |
+| 662 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-85.svg" width="32" height="46" alt="U" title="U · Dark Gray"> | [ツァトゥグァの落とし子](Monster-662-formless-spawn-of-tsathoggua)<br>Formless spawn of Tsathoggua | 41 | 2 | 110 | 22d20 | 50 | 1850 |
+| 663 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-85.svg" width="32" height="46" alt="U" title="U · Dark Gray"> | [忌まわしき狩人](Monster-663-hunting-horror)<br>Hunting horror | 42 | 2 | 110 | 30d17 | 90 | 2300 |
+| 1244 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-85.svg" width="32" height="46" alt="U" title="U · Brown"> | [地獄の公爵](Monster-1244-duke-of-hell)<br>Duke of hell | 43 | 3 | 110 | 150d12 | 130 | 6000 |
+| 940 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-85.svg" width="32" height="46" alt="U" title="U · Light Red"> | [レッサー・バルログ](Monster-940-lesser-balrog)<br>Lesser Balrog | 44 | 3 | 120 | 18d100 | 50 | 8000 |
+| 1103 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-85.svg" width="32" height="46" alt="U" title="U · Gray"> | [拡散の尖兵](Monster-1103-vanguard-of-diffusion)<br>Vanguard of diffusion | 45 | 4 | 110 | 32d100 | 90 | 5000 |
+| 719 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-85.svg" width="32" height="46" alt="U" title="U · Orange"> | [ニカデーモン](Monster-719-nycadaemon)<br>Nycadaemon | 50 | 3 | 120 | 31d99 | 80 | 10000 |
+| 720 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-85.svg" width="32" height="46" alt="U" title="U · Light Red"> | [グレーター・バルログ](Monster-720-greater-balrog)<br>Greater Balrog | 50 | 3 | 120 | 30d100 | 80 | 13000 |
+| 758 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-85.svg" width="32" height="46" alt="U" title="U · Red"> | [<コーン>の渇血悪魔](Monster-758-bloodthirster)<br>Bloodthirster | 55 | 3 | 144 | 60d70 | 180 | 19500 |
+| 767 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-85.svg" width="32" height="46" alt="U" title="U · Gray"> | [ヴェールを与えるもの『ダオロス』](Monster-767-daoloth-the-render-of-the-veils)<br>Daoloth, the Render of the Veils | 58 | 3 | 120 | 72d100 | 125 | 27500 |
+| 1288 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-85.svg" width="32" height="46" alt="U" title="U · Violet"> | [魔王の使い](Monster-1288-demon-at-arms)<br>Demon at arms | 60 | 3 | 120 | 15d100 | 230 | 20000 |
+| 736 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-85.svg" width="32" height="46" alt="U" title="U · Green"> | [偉大なる不浄](Monster-736-great-unclean-one)<br>Great unclean one | 63 | 3 | 120 | 165d40 | 150 | 24000 |
+| 946 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-85.svg" width="32" height="46" alt="U" title="U · Light Blue"> | [静の魔王『氷のジシスル』](Monster-946-jisisl-of-ice)<br>Jisisl of Ice | 67 | 2 | 125 | 60d100 | 120 | 30000 |
+| 1171 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-85.svg" width="32" height="46" alt="U" title="U · White"> | [虚界の魔獣『ジェノサイバー』](Monster-1171-genocyber-the-vajura-beast)<br>Genocyber, the Vajura Beast | 72 | 3 | 132 | 70d100 | 160 | 27500 |
+| 945 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-85.svg" width="32" height="46" alt="U" title="U · Red"> | [怒りの魔王『炎のバイケタル』](Monster-945-biketal-of-fire)<br>Biketal of Fire | 73 | 2 | 125 | 70d100 | 160 | 32000 |
+| 920 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-85.svg" width="32" height="46" alt="U" title="U · Brown"> | [『デモゴルゴン』](Monster-920-the-demogorgon)<br>The Demogorgon | 75 | 2 | 125 | 65d100 | 140 | 37000 |
+| 812 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-85.svg" width="32" height="46" alt="U" title="U · Orange"> | [ワープ・デーモン](Monster-812-warp-demon)<br>Warp demon | 76 | 1 | 120 | 30d100 | 100 | 15000 |
+| 816 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-85.svg" width="32" height="46" alt="U" title="U · Brown"> | [サイバーデーモン](Monster-816-cyberdemon)<br>Cyberdemon | 77 | 4 | 120 | 70d101 | 90 | 30000 |
+| 1341 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-85.svg" width="32" height="46" alt="U" title="U · Light Gray"> | [第一の乗り手『ペスティレンス』](Monster-1341-pestilence-the-first-rider)<br>Pestilence, the first rider | 80 | 16 | 130 | 100d80 | 75 | 60000 |
+| 1342 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-85.svg" width="32" height="46" alt="U" title="U · Dark Gray"> | [第三の乗り手『フェミン』](Monster-1342-famine-the-third-rider)<br>Famine, the third rider | 80 | 16 | 130 | 100d80 | 75 | 60000 |
+| 1343 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-85.svg" width="32" height="46" alt="U" title="U · Blue"> | [第四の乗り手『デス』](Monster-1343-death-the-fourth-rider)<br>Death, the fourth rider | 80 | 16 | 130 | 100d80 | 75 | 60000 |
+| 831 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-85.svg" width="32" height="46" alt="U" title="U · Red"> | [地獄の王『メフィストフェレス』](Monster-831-mephistopheles-lord-of-hell)<br>Mephistopheles, Lord of Hell | 84 | 2 | 140 | 30d222 | 150 | 85000 |
+| 839 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-85.svg" width="32" height="46" alt="U" title="U · White"> | [白炎のバルログ『ルンゴルシン』](Monster-839-lungorthin-the-balrog-of-white-fire)<br>Lungorthin, the Balrog of White Fire | 85 | 2 | 130 | 80d100 | 125 | 74000 |
+| 836 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-85.svg" width="32" height="46" alt="U" title="U · Light Green"> | [クトゥルフの落とし子](Monster-836-star-spawn-of-cthulhu)<br>Star-spawn of Cthulhu | 86 | 2 | 130 | 75d100 | 90 | 34000 |
+| 843 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-85.svg" width="32" height="46" alt="U" title="U · Brown"> | [サイバーデーモンの王『Oremorj』](Monster-843-oremorj-the-cyberdemon-lord)<br>Oremorj the Cyberdemon Lord | 89 | 4 | 130 | 90d100 | 90 | 100000 |
+| 848 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-85.svg" width="32" height="46" alt="U" title="U · Dark Gray"> | [森の黒山羊『シュブ=ニグラス』](Monster-848-shub-niggurath-black-goat-of-the-woods)<br>Shub-Niggurath, Black Goat of the Woods | 91 | 3 | 130 | 65d99 | 100 | 95000 |
+| 851 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-85.svg" width="32" height="46" alt="U" title="U · Red"> | [這いうねる混沌『ナイアルラトホテップ』](Monster-851-nyarlathotep-the-crawling-chaos)<br>Nyarlathotep, the Crawling Chaos | 93 | 3 | 130 | 90d99 | 100 | 98000 |
+| 856 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-85.svg" width="32" height="46" alt="U" title="U · Light Red"> | [バルログの長『ゴスモグ』](Monster-856-gothmog-the-high-captain-of-balrogs)<br>Gothmog, the High Captain of Balrogs | 95 | 1 | 130 | 120d100 | 140 | 86000 |
+| 857 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-85.svg" width="32" height="46" alt="U" title="U · Green"> | [『偉大なるクトゥルフ』](Monster-857-great-cthulhu)<br>Great Cthulhu | 96 | 2 | 135 | 130d100 | 140 | 125000 |
+---
+
+> 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
+> This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
+> 生成 / Generated: 2026-07-03 23:16 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

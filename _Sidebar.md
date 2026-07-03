@@ -2,6 +2,8 @@
 
 - [🏠 ホーム / Home](Home)
 - [👹 モンスター / Monsters](Monsters)
+  - [🔤 記号から / By symbol](Monsters-by-Symbol)
+  - [🔎 名前で検索 / By name](Monsters-by-Name)
 - [🗡️ アイテム / Items](Items)
 - [💎 アーティファクト / Artifacts](Artifacts)
 - [🏰 ダンジョン / Dungeons](Dungeons)

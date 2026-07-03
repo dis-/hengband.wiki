@@ -1,0 +1,59 @@
+# 記号 `j` のモンスター / Monsters with symbol `j`
+
+画面上で `j` と表示されるモンスター（44 種）。
+
+Monsters displayed as `j` on screen (44).
+
+[← 記号から探す / Browse by symbol](Monsters-by-Symbol) · [モンスター索引 / Index](Monsters)
+
+| ID | 記号 / Sym | 名前 / Name | 階層 / Lv | 希少度 / Rar | 速度 / Spd | 体力 / HP | AC | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 48 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-106.svg" width="32" height="46" alt="j" title="j · White"> | [ホワイト・ゼリー](Monster-48-white-jelly)<br>White jelly | 2 | 1 | 120 | 8d8 | 1 | 12 |
+| 64 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-106.svg" width="32" height="46" alt="j" title="j · Green"> | [グリーン・ウーズ](Monster-64-green-ooze)<br>Green ooze | 3 | 2 | 120 | 3d4 | 16 | 5 |
+| 66 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-106.svg" width="32" height="46" alt="j" title="j · Yellow"> | [イエロー・ゼリー](Monster-66-yellow-jelly)<br>Yellow jelly | 3 | 1 | 120 | 10d8 | 1 | 13 |
+| 73 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-106.svg" width="32" height="46" alt="j" title="j · Light Gray"> | [シルバー・ゼリー](Monster-73-silver-jelly)<br>Silver jelly | 3 | 2 | 120 | 10d8 | 1 | 14 |
+| 84 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-106.svg" width="32" height="46" alt="j" title="j · Blue"> | [ブルー・ゼリー](Monster-84-blue-jelly)<br>Blue jelly | 4 | 1 | 110 | 12d8 | 1 | 14 |
+| 1273 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-106.svg" width="32" height="46" alt="j" title="j · Gray"> | [『スーパー・グレート・シルバー・ゼリー』](Monster-1273-the-super-great-silver-jelly)<br>The Super Great Silver Jelly | 4 | 1 | 120 | 15d4 | 1 | 80 |
+| 99 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-106.svg" width="32" height="46" alt="j" title="j · Blue"> | [ブルー・ウーズ](Monster-99-blue-ooze)<br>Blue ooze | 5 | 1 | 110 | 3d4 | 16 | 7 |
+| 101 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-106.svg" width="32" height="46" alt="j" title="j · Green"> | [グリーン・ゼリー](Monster-101-green-jelly)<br>Green jelly | 5 | 1 | 120 | 22d8 | 1 | 18 |
+| 131 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-106.svg" width="32" height="46" alt="j" title="j · Light Red"> | [レッド・ゼリー](Monster-131-red-jelly)<br>Red jelly | 7 | 1 | 110 | 26d8 | 1 | 26 |
+| 160 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-106.svg" width="32" height="46" alt="j" title="j · Violet"> | [カツオノエボシ](Monster-160-portuguese-man-o-war)<br>Portuguese man-o-war | 9 | 2 | 110 | 10d10 | 30 | 25 |
+| 202 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-106.svg" width="32" height="46" alt="j" title="j · Brown"> | [死体の塊](Monster-202-undead-mass)<br>Undead mass | 10 | 2 | 110 | 8d8 | 12 | 33 |
+| 212 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-106.svg" width="32" height="46" alt="j" title="j · Violet"> | [グレープ・ゼリー](Monster-212-grape-jelly)<br>Grape jelly | 12 | 3 | 110 | 52d8 | 1 | 60 |
+| 233 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-106.svg" width="32" height="46" alt="j" title="j · Gray"> | [斑点ゼリー](Monster-233-spotted-jelly)<br>Spotted jelly | 12 | 3 | 120 | 13d8 | 18 | 33 |
+| 245 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-106.svg" width="32" height="46" alt="j" title="j · Yellow"> | [オーカー・ゼリー](Monster-245-ochre-jelly)<br>Ochre jelly | 13 | 3 | 120 | 13d8 | 18 | 40 |
+| 253 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-106.svg" width="32" height="46" alt="j" title="j · Orange"> | [百目口](Monster-253-gibbering-mouther)<br>Gibbering mouther | 14 | 4 | 110 | 8d6 | 20 | 20 |
+| 1151 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-106.svg" width="32" height="46" alt="j" title="j · Light Blue"> | [小さな泡](Monster-1151-small-aqua-illusion)<br>Small aqua illusion | 15 | 2 | 110 | 12d12 | 30 | 50 |
+| 286 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-106.svg" width="32" height="46" alt="j" title="j · Light Blue"> | [ゼラチナス・キューブ](Monster-286-gelatinous-cube)<br>Gelatinous cube | 16 | 4 | 110 | 36d10 | 18 | 80 |
+| 1152 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-106.svg" width="32" height="46" alt="j" title="j · Light Blue"> | [やや大きな泡](Monster-1152-medium-aqua-illusion)<br>Medium aqua illusion | 18 | 2 | 110 | 12d12 | 30 | 100 |
+| 1153 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-106.svg" width="32" height="46" alt="j" title="j · Light Blue"> | [大きな泡](Monster-1153-large-aqua-illusion)<br>Large aqua illusion | 21 | 2 | 110 | 18d18 | 30 | 200 |
+| 371 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-106.svg" width="32" height="46" alt="j" title="j · Dark Gray"> | [ブラック・ウーズ](Monster-371-black-ooze)<br>Black ooze | 23 | 1 | 90 | 6d8 | 6 | 7 |
+| 1154 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-106.svg" width="32" height="46" alt="j" title="j · Light Blue"> | [特大の泡](Monster-1154-extra-large-aqua-illusion)<br>Extra large aqua illusion | 24 | 3 | 110 | 18d18 | 30 | 400 |
+| 402 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-black-106.svg" width="32" height="46" alt="j" title="j · Black"> | [黒](Monster-402-black)<br>Black | 25 | 3 | 111 | 14d14 | 65 | 50 |
+| 958 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-106.svg" width="32" height="46" alt="j" title="j · Red"> | [赤ぷよ](Monster-958-red-puyo)<br>Red puyo | 25 | 8 | 120 | 3d1 | 20 | 50 |
+| 959 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-106.svg" width="32" height="46" alt="j" title="j · Blue"> | [青ぷよ](Monster-959-blue-puyo)<br>Blue puyo | 25 | 8 | 120 | 3d1 | 20 | 50 |
+| 960 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-106.svg" width="32" height="46" alt="j" title="j · Yellow"> | [黄ぷよ](Monster-960-yellow-puyo)<br>Yellow puyo | 25 | 8 | 120 | 3d1 | 20 | 50 |
+| 961 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-106.svg" width="32" height="46" alt="j" title="j · Green"> | [緑ぷよ](Monster-961-green-puyo)<br>Green puyo | 25 | 8 | 120 | 3d1 | 20 | 50 |
+| 1101 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-106.svg" width="32" height="46" alt="j" title="j · Violet"> | [紫ぷよ](Monster-1101-purple-puyo)<br>Purple puyo | 25 | 10 | 120 | 3d1 | 20 | 50 |
+| 1104 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-106.svg" width="32" height="46" alt="j" title="j · Light Blue"> | [おじゃまぷよ](Monster-1104-hindrance-puyo)<br>Hindrance puyo | 30 | 10 | 108 | 30d6 | 60 | 50 |
+| 1155 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-106.svg" width="32" height="46" alt="j" title="j · Blue"> | [二周目の小さな泡](Monster-1155-small-aqua-illusion-in-2nd-lap)<br>Small aqua illusion in 2nd lap | 30 | 2 | 120 | 20d20 | 50 | 125 |
+| 1156 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-106.svg" width="32" height="46" alt="j" title="j · Blue"> | [二周目のやや大きな泡](Monster-1156-medium-aqua-illusion-in-2nd-lap)<br>Medium aqua illusion in 2nd lap | 33 | 2 | 120 | 20d20 | 50 | 250 |
+| 541 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-106.svg" width="32" height="46" alt="j" title="j · Light Green"> | [酸性細胞](Monster-541-acidic-cytoplasm)<br>Acidic cytoplasm | 35 | 5 | 120 | 40d10 | 18 | 36 |
+| 1157 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-106.svg" width="32" height="46" alt="j" title="j · Blue"> | [二周目の大きな泡](Monster-1157-large-aqua-illusion-in-2nd-lap)<br>Large aqua illusion in 2nd lap | 36 | 2 | 120 | 25d25 | 50 | 500 |
+| 585 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-106.svg" width="32" height="46" alt="j" title="j · Dark Gray"> | [ブラック・プリン](Monster-585-black-pudding)<br>Black pudding | 37 | 5 | 110 | 40d10 | 18 | 36 |
+| 1158 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-106.svg" width="32" height="46" alt="j" title="j · Blue"> | [二周目の特大の泡](Monster-1158-extra-large-aqua-illusion-in-2nd-lap)<br>Extra large aqua illusion in 2nd lap | 39 | 3 | 120 | 25d25 | 50 | 1000 |
+| 626 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-106.svg" width="32" height="46" alt="j" title="j · Violet"> | [ウボ=サスラの落とし子](Monster-626-spawn-of-ubbo-sathla)<br>Spawn of Ubbo-Sathla | 40 | 5 | 115 | 30d10 | 40 | 150 |
+| 655 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-106.svg" width="32" height="46" alt="j" title="j · Light Gray"> | [自存する源『ウボ=サスラ』](Monster-655-ubbo-sathla-the-unbegotten-source)<br>Ubbo-Sathla, the Unbegotten Source | 41 | 3 | 120 | 20d100 | 80 | 13500 |
+| 685 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-106.svg" width="32" height="46" alt="j" title="j · Dark Gray"> | [ショゴス](Monster-685-shoggoth)<br>Shoggoth | 44 | 2 | 140 | 50d20 | 80 | 2500 |
+| 734 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-106.svg" width="32" height="46" alt="j" title="j · Light Red"> | [迷路の神『アイホート』](Monster-734-eihort-the-thing-in-the-labyrinth)<br>Eihort, the Thing in the Labyrinth | 53 | 3 | 120 | 33d100 | 90 | 25000 |
+| 760 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-106.svg" width="32" height="46" alt="j" title="j · Dark Gray"> | [ありうべからざるもの『ニョグタ』](Monster-760-nyogtha-the-thing-that-should-not-be)<br>Nyogtha, the Thing that Should not Be | 56 | 2 | 130 | 55d99 | 120 | 20000 |
+| 1364 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-106.svg" width="32" height="46" alt="j" title="j · Dark Gray"> | [這いずる粘体](Monster-1364-creeping-ooze)<br>Creeping Ooze | 60 | 3 | 118 | 100d20 | 80 | 8000 |
+| 1239 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-106.svg" width="32" height="46" alt="j" title="j · Light Green"> | [惑星生命体『ソラリス』](Monster-1239-solaris-the-planet-life)<br>Solaris, the planet life | 70 | 4 | 125 | 60d100 | 90 | 36000 |
+| 871 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-106.svg" width="32" height="46" alt="j" title="j · Gray"> | [はぐれメタル](Monster-871-metal-babble)<br>Metal Babble | 80 | 10 | 190 | 3d2 | 10000 | 400000 |
+| 833 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-106.svg" width="32" height="46" alt="j" title="j · Light Green"> | [不浄の源『アブホース』](Monster-833-abhoth-source-of-uncleanness)<br>Abhoth, Source of Uncleanness | 85 | 3 | 130 | 80d105 | 150 | 80000 |
+| 845 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-106.svg" width="32" height="46" alt="j" title="j · Violet"> | [全てにして一つのもの『ヨグ=ソトート』](Monster-845-yog-sothoth-the-all-in-one)<br>Yog-Sothoth, the All-in-One | 90 | 3 | 130 | 66d99 | 100 | 90000 |
+---
+
+> 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
+> This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
+> 生成 / Generated: 2026-07-03 23:16 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

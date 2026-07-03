@@ -41,4 +41,4 @@ RAND_25, DROP_60, DROP_90, 冷血/Cold Blood, 扉を開ける/Open Door, 扉を�
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:09 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-03 23:16 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

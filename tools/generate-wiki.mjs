@@ -534,6 +534,10 @@ function buildMonster() {
       pageHead("モンスター一覧", "Monster List", SPEC.Monster.pageIntroJa, SPEC.Monster.pageIntroEn) +
       `\n全 ${all.length} 種。一覧表は主要ステータスのみを表示します。各モンスター名から個別の詳細ページ（全打撃・全フラグ・発動能力・進化・護衛・ドロップ・解説）へリンクします。\n` +
       `${all.length} entries. The list tables show key stats only — click a monster's name for its full detail page.\n\n` +
+      `### 探す / Find a monster\n\n` +
+      `- 🔤 **[記号から探す / Browse by symbol](Monsters-by-Symbol)** — 表示記号ごとにモンスターを一覧 / group monsters by their on-screen symbol\n` +
+      `- 🔎 **[名前で検索 / Search by name](Monsters-by-Name)** — 全モンスター名の索引（Ctrl+F で日英どちらも検索可）/ full name index, searchable with Ctrl+F in either language\n\n` +
+      `### 階層帯別 / By level band\n\n` +
       `| 階層帯 / Level band | 種数 / Count |\n| --- | --- |\n${idxRows}\n| [ユニーク / Uniques](Monsters-Uniques) | ${uniques.length} |\n` +
       legendBlocks("Monster") +
       footer("Monster"),
@@ -544,6 +548,116 @@ function buildMonster() {
 function buildMonsterDetails() {
   const L = legends("Monster");
   return D.Monster.filter((m) => m.id !== 0).map((m) => ({ file: `${monTarget(m)}.md`, content: monDetail(m, L) }));
+}
+
+// ---- discovery: browse-by-symbol and search-by-name ----
+
+const symTarget = (cp) => `Monsters-Symbol-${cp}`;
+function codeChar(ch) {
+  if (ch === " ") return "`(space)`";
+  if (ch === "`") return "`` ` ``";
+  return `\`${ch === "|" ? "\\|" : ch}\``;
+}
+function bestColor(list) {
+  const cc = new Map();
+  for (const m of list) { const c = (m.symbol && m.symbol.color) || "White"; cc.set(c, (cc.get(c) || 0) + 1); }
+  let best = "White", bn = -1;
+  for (const [c, n] of cc) if (n > bn) { bn = n; best = c; }
+  return best;
+}
+
+function buildMonsterBySymbol() {
+  const all = D.Monster.filter((m) => m.id !== 0);
+  const groups = new Map();
+  for (const m of all) {
+    const ch = m.symbol && m.symbol.character != null && m.symbol.character !== "" ? m.symbol.character : "?";
+    if (!groups.has(ch)) groups.set(ch, []);
+    groups.get(ch).push(m);
+  }
+  const syms = [...groups.keys()].sort((a, b) => a.codePointAt(0) - b.codePointAt(0));
+  const files = [];
+  for (const ch of syms) {
+    const cp = ch.codePointAt(0);
+    const list = groups.get(ch).sort((a, b) => (a.level - b.level) || (a.id - b.id));
+    files.push({
+      file: `${symTarget(cp)}.md`,
+      content:
+        pageHead(
+          `記号 ${codeChar(ch)} のモンスター`,
+          `Monsters with symbol ${codeChar(ch)}`,
+          `画面上で ${codeChar(ch)} と表示されるモンスター（${list.length} 種）。`,
+          `Monsters displayed as ${codeChar(ch)} on screen (${list.length}).`
+        ) +
+        `\n[← 記号から探す / Browse by symbol](Monsters-by-Symbol) · [モンスター索引 / Index](Monsters)\n\n` +
+        monListTable(list) +
+        footer("Monster"),
+    });
+  }
+  const picker = syms
+    .map((ch) => {
+      const cp = ch.codePointAt(0);
+      const tile = symbolCell({ symbol: { character: ch, color: bestColor(groups.get(ch)) } });
+      return `<a href="${symTarget(cp)}" title="${attrEsc(ch)} ×${groups.get(ch).length}">${tile}</a>`;
+    })
+    .join(" ");
+  const rows = syms
+    .map((ch) => {
+      const cp = ch.codePointAt(0);
+      const tile = symbolCell({ symbol: { character: ch, color: bestColor(groups.get(ch)) } });
+      return `| <a href="${symTarget(cp)}">${tile}</a> | ${codeChar(ch)} | [${groups.get(ch).length}](${symTarget(cp)}) |`;
+    })
+    .join("\n");
+  files.push({
+    file: "Monsters-by-Symbol.md",
+    content:
+      pageHead(
+        "記号から探す",
+        "Browse Monsters by Symbol",
+        "モンスターは画面上の表示記号（アルファベットや記号）で大まかに種別されます。探したい記号をクリックすると、その記号で表示されるモンスターの一覧へ移動します。",
+        "Monsters are broadly grouped by the symbol they display on screen. Click a symbol to see every monster drawn with it."
+      ) +
+      `\n${picker}\n\n---\n\n| 記号 / Symbol | 文字 / Char | 種数 / Count |\n| --- | --- | --- |\n${rows}\n` +
+      footer("Monster"),
+  });
+  return files;
+}
+
+function buildMonsterByName() {
+  const all = D.Monster.filter((m) => m.id !== 0)
+    .slice()
+    .sort((a, b) => (a.name.en || "").toLowerCase().localeCompare((b.name.en || "").toLowerCase()) || a.id - b.id);
+  const groups = new Map();
+  const letterOf = (m) => {
+    const c = (m.name.en || "").trim().charAt(0).toUpperCase();
+    return /[A-Z]/.test(c) ? c : "#";
+  };
+  for (const m of all) {
+    const k = letterOf(m);
+    if (!groups.has(k)) groups.set(k, []);
+    groups.get(k).push(m);
+  }
+  const letters = [...groups.keys()].sort((a, b) => (a === "#" ? 1 : b === "#" ? -1 : a.localeCompare(b)));
+  const anchorOf = (L) => (L === "#" ? "0" : L.toLowerCase());
+  const nav = letters.map((L) => `[${L}](#name-${anchorOf(L)})`).join(" · ");
+  let body =
+    pageHead(
+      "名前で検索",
+      "Search Monsters by Name",
+      "全モンスターを英名のアルファベット順に並べた索引です。ブラウザの検索（Ctrl+F / ⌘F）を使えば、日本語名・英語名のどちらでも1ページ内で探せます。名前をクリックすると詳細ページへ移動します。",
+      "Every monster ordered by English name. Use your browser's find (Ctrl+F / ⌘F) to search this single page by Japanese or English name. Click a name to open its detail page."
+    ) + `\n[記号から探す / Browse by symbol](Monsters-by-Symbol) · [モンスター索引 / Index](Monsters)\n\n${nav}\n`;
+  for (const L of letters) {
+    body += `\n<a name="name-${anchorOf(L)}"></a>\n\n## ${L}\n\n`;
+    const headers = ["記号 / Sym", "名前 / Name (JA)", "Name (EN)", "階層 / Lv"];
+    const trows = groups.get(L).map((m) => [
+      codeChar(m.symbol && m.symbol.character != null ? m.symbol.character : "?"),
+      `[${esc(m.name.ja)}](${monTarget(m)})`,
+      `[${esc(m.name.en)}](${monTarget(m)})`,
+      esc(m.level),
+    ]);
+    body += mdTable(headers, trows) + "\n";
+  }
+  return [{ file: "Monsters-by-Name.md", content: body + footer("Monster") }];
 }
 
 function buildBaseitem() {
@@ -716,6 +830,8 @@ function buildSidebar() {
     `### 📖 データ仕様 / Data Reference\n\n` +
     `- [🏠 ホーム / Home](Home)\n` +
     `- [👹 モンスター / Monsters](Monsters)\n` +
+    `  - [🔤 記号から / By symbol](Monsters-by-Symbol)\n` +
+    `  - [🔎 名前で検索 / By name](Monsters-by-Name)\n` +
     `- [🗡️ アイテム / Items](Items)\n` +
     `- [💎 アーティファクト / Artifacts](Artifacts)\n` +
     `- [🏰 ダンジョン / Dungeons](Dungeons)\n` +
@@ -730,6 +846,8 @@ function buildSidebar() {
 const outputs = [
   ...buildMonster(),
   ...buildMonsterDetails(),
+  ...buildMonsterBySymbol(),
+  ...buildMonsterByName(),
   ...buildBaseitem(),
   ...buildFlatSingle("Artifact", "Artifacts.md", "アーティファクト一覧", "Artifact List"),
   ...buildFlatSingle("Dungeon", "Dungeons.md", "ダンジョン一覧", "Dungeon List"),
