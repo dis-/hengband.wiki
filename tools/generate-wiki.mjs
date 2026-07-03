@@ -7,7 +7,7 @@
 // The tables themselves are produced deterministically from the data (no hand
 // entry), so re-running after a data change refreshes every page.
 
-import { readFileSync, writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve, join } from "node:path";
 import { execSync } from "node:child_process";
@@ -30,6 +30,16 @@ try {
   /* not a git checkout; leave blank */
 }
 const STAMP = new Date().toISOString().replace("T", " ").slice(0, 16) + " UTC";
+
+// Base URL for raw wiki-hosted assets (symbol SVGs), derived from the wiki's origin.
+let RAW_WIKI = "https://raw.githubusercontent.com/wiki/dis-/hengband/";
+try {
+  const url = execSync(`git -C "${OUT}" remote get-url origin`, { encoding: "utf8" }).trim();
+  const m = url.match(/github\.com[/:]([^/]+)\/([^/]+?)(?:\.wiki)?(?:\.git)?$/i);
+  if (m) RAW_WIKI = `https://raw.githubusercontent.com/wiki/${m[1]}/${m[2]}/`;
+} catch {
+  /* keep default */
+}
 
 const load = (rel) => parseJsonc(readFileSync(join(SRC, rel), "utf8"));
 const D = {
@@ -85,21 +95,47 @@ const bothOf = (L, name, tok) => {
   return h ? `${h.ja}/${h.en}` : String(tok);
 };
 
-const COLOR_EMOJI = {
-  Black: "⚫", White: "⚪", Gray: "⚪", Orange: "🟠", Red: "🔴", Green: "🟢",
-  Blue: "🔵", Brown: "🟤", "Dark Gray": "⚫", "Light Gray": "⚪", Violet: "🟣",
-  Yellow: "🟡", "Light Red": "🔴", "Light Green": "🟢", "Light Blue": "🔵",
-  "Light Brown": "🟤",
+// Exact in-game palette (src/term/gameterm.cpp angband_color_table -> RGB).
+const COLOR_HEX = {
+  Black: "#000000", White: "#FFFFFF", Gray: "#808080", Orange: "#FF8000",
+  Red: "#C00000", Green: "#008040", Blue: "#0080FF", Brown: "#804000",
+  "Dark Gray": "#404040", "Light Gray": "#C0C0C0", Violet: "#FF00FF", Yellow: "#FFFF00",
+  "Light Red": "#FF0000", "Light Green": "#00FF00", "Light Blue": "#00FFFF", "Light Brown": "#C08040",
 };
+
+// Symbols render as tiny SVG "terminal tiles": the glyph in its exact TERM_COLOR on
+// a black background, matching the in-game display. GitHub strips inline CSS and inline
+// <svg>/data: URIs, but DOES render <img> pointing at files committed to the wiki repo
+// (served from raw.githubusercontent.com/wiki/<owner>/<repo>/...). One SVG per (char,color).
+const SYM_ASSETS = new Map(); // filename -> svg text
+const colorSlug = (c) => c.toLowerCase().replace(/[^a-z]+/g, "-").replace(/^-|-$/g, "");
+const svgName = (color, ch) => `glyph-${colorSlug(color)}-${ch.codePointAt(0)}.svg`;
+const xmlText = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const attrEsc = (s) =>
+  s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/\|/g, "&#124;");
+
+function svgFor(color, ch) {
+  const hex = COLOR_HEX[color] || "#FFFFFF";
+  const glyph = ch === " " ? "" : xmlText(ch);
+  return (
+    `<svg xmlns="http://www.w3.org/2000/svg" width="10" height="16" viewBox="0 0 10 16">` +
+    `<rect width="10" height="16" fill="#000000"/>` +
+    (glyph
+      ? `<text x="5" y="12.5" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="14" fill="${hex}" text-anchor="middle">${glyph}</text>`
+      : "") +
+    `</svg>\n`
+  );
+}
 
 function symbolCell(e) {
   const s = e.symbol;
   if (!s) return "";
-  const em = COLOR_EMOJI[s.color] || "";
-  // Double-backtick code span with padding so a backtick glyph (`) renders too;
-  // pipe must still be escaped even inside code spans within a GFM table.
-  const ch = (s.character ?? "").replace(/\|/g, "\\|") || " ";
-  return `${em} \`\` ${ch} \`\``;
+  const color = s.color || "White";
+  const ch = (s.character ?? "") === "" ? " " : s.character;
+  const name = svgName(color, ch);
+  if (!SYM_ASSETS.has(name)) SYM_ASSETS.set(name, svgFor(color, ch));
+  const a = attrEsc(ch);
+  return `<img src="${RAW_WIKI}images/${name}" width="10" height="16" alt="${a}" title="${a} · ${attrEsc(color)}">`;
 }
 
 const stripEn = (s) => (s || "").replace(/[&~]/g, "").replace(/\s+/g, " ").trim();
@@ -697,8 +733,10 @@ const outputs = [
   ...buildSidebar(),
 ];
 
+mkdirSync(join(OUT, "images"), { recursive: true });
+for (const [name, svg] of SYM_ASSETS) writeFileSync(join(OUT, "images", name), svg, "utf8");
 for (const { file, content } of outputs) {
   writeFileSync(join(OUT, file), content.replace(/\r?\n/g, "\n"), "utf8");
 }
-console.log(`Wrote ${outputs.length} pages to ${OUT}`);
+console.log(`Wrote ${SYM_ASSETS.size} symbol SVGs + ${outputs.length} pages to ${OUT}`);
 for (const o of outputs) console.log(`  ${o.file.padEnd(26)} ${o.content.length} bytes`);
