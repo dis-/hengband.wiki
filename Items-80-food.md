@@ -6,35 +6,35 @@ Base items of type 食料 / Food (tval 80) — 27 entries.
 
 [← アイテム種別一覧 / All item types](Items) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 記号 / Sym | 名前 / Name | 種別 / Type | 副種別 / Sub | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 15 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-44.svg" width="32" height="46" alt="," title=", · Red"> | 毒<br>Poison | 食料/Food | 0 | 5 | 5:1, 5:1 | 1 | 0 | 4d4 | 0 |  | 500 |  |  | 赤い<br>Red |
-| 1 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-44.svg" width="32" height="46" alt="," title=", · Blue"> | 盲目<br>Blindness | 食料/Food | 1 | 5 | 5:1 | 1 | 0 |  |  |  | 500 |  |  | 青い<br>Blue |
-| 2 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-44.svg" width="32" height="46" alt="," title=", · Dark Gray"> | 恐怖<br>Paranoia | 食料/Food | 2 | 5 | 5:1 | 1 | 0 |  |  |  | 500 |  |  | 黒い<br>Black |
-| 3 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-44.svg" width="32" height="46" alt="," title=", · Dark Gray"> | 混乱<br>Confusion | 食料/Food | 3 | 5 | 5:1 | 1 | 0 |  |  |  | 500 |  |  | 黒斑の<br>Black Spotted |
-| 4 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-44.svg" width="32" height="46" alt="," title=", · Brown"> | 幻覚<br>Hallucination | 食料/Food | 4 | 10 | 10:1 | 1 | 0 |  |  |  | 500 |  |  | 茶色の<br>Brown |
-| 17 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-44.svg" width="32" height="46" alt="," title=", · Light Brown"> | 麻痺<br>Paralysis | 食料/Food | 5 | 20 | 20:1 | 1 | 0 |  |  |  | 500 |  |  | 黄褐色の<br>Tan |
-| 9 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-44.svg" width="32" height="46" alt="," title=", · Light Gray"> | 脆弱<br>Weakness | 食料/Food | 6 | 10 | 10:1 | 1 | 0 | 5d5 | 0 |  | 500 |  |  | 苔むした<br>Furry |
-| 16 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-44.svg" width="32" height="46" alt="," title=", · Gray"> | 病気<br>Sickness | 食料/Food | 7 | 10 | 10:1 | 1 | 0 | 4d4 | 0 |  | 500 |  |  | ねばねばした<br>Slimy |
-| 13 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-44.svg" width="32" height="46" alt="," title=", · Light Green"> | 無知<br>Stupidity | 食料/Food | 8 | 15 | 15:1 | 1 | 0 |  |  |  | 500 |  |  | 黄緑の<br>Light Green |
-| 14 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-44.svg" width="32" height="46" alt="," title=", · Violet"> | 愚鈍<br>Naivety | 食料/Food | 9 | 15 | 15:1 | 1 | 0 |  |  |  | 500 |  |  | スミレ色の<br>Violet |
-| 10 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-44.svg" width="32" height="46" alt="," title=", · Green"> | 病弱<br>Unhealth | 食料/Food | 10 | 15 | 15:1 | 1 | 50 | 10d10 | 0 |  | 500 |  |  | 緑の<br>Green |
-| 19 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-44.svg" width="32" height="46" alt="," title=", · White"> | 疾病<br>Disease | 食料/Food | 11 | 20 | 20:1 | 1 | 50 | 10d10 | 0 |  | 500 |  |  | 白斑の<br>White Spotted |
-| 5 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-44.svg" width="32" height="46" alt="," title=", · Blue"> | 毒消し<br>Cure Poison | 食料/Food | 12 | 10 | 10:1 | 1 | 60 |  |  |  | 500 |  |  | 群青の<br>Dark Blue |
-| 6 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-44.svg" width="32" height="46" alt="," title=", · Green"> | 盲目治癒<br>Cure Blindness | 食料/Food | 13 | 10 | 10:1 | 1 | 50 |  |  |  | 500 |  |  | 深緑の<br>Dark Green |
-| 7 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-44.svg" width="32" height="46" alt="," title=", · Red"> | 恐怖除去<br>Cure Paranoia | 食料/Food | 14 | 10 | 10:1 | 1 | 25 |  |  |  | 500 |  |  | 紅色の<br>Dark Red |
-| 8 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-44.svg" width="32" height="46" alt="," title=", · Yellow"> | 混乱脱出<br>Cure Confusion | 食料/Food | 15 | 10 | 10:1 | 1 | 50 |  |  |  | 500 |  |  | 黄色い<br>Yellow |
-| 20 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-44.svg" width="32" height="46" alt="," title=", · Brown"> | 重傷の治癒<br>Cure Serious Wounds | 食料/Food | 16 | 15 | 15:1 | 2 | 75 |  |  |  | 500 |  |  | しわしわの<br>Wrinkled |
-| 18 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-44.svg" width="32" height="46" alt="," title=", · White"> | 腕力復活<br>Restore Strength | 食料/Food | 17 | 20 | 20:1 | 1 | 350 |  |  |  | 500 |  |  | 白い<br>White |
-| 11 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-44.svg" width="32" height="46" alt="," title=", · Gray"> | 耐久力復活<br>Restore Constitution | 食料/Food | 18 | 20 | 20:1 | 1 | 350 |  |  |  | 500 |  |  | グレーの<br>Grey |
-| 12 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-44.svg" width="32" height="46" alt="," title=", · Light Blue"> | 全復活<br>Restoring | 食料/Food | 19 | 20 | 20:8, 30:4, 40:1 | 1 | 1000 |  |  |  | 500 |  |  | 空色の<br>Light Blue |
-| 22 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-44.svg" width="32" height="46" alt="," title=", · Light Brown"> | ビスケット<br>Hard Biscuit | 食料/Food | 32 | 0 |  | 2 | 1 |  |  |  | 500 |  |  |  |
-| 23 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-44.svg" width="32" height="46" alt="," title=", · Brown"> | 乾し肉<br>Strip of Venison | 食料/Food | 33 | 0 |  | 2 | 2 |  |  |  | 1500 |  |  |  |
-| 21 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-44.svg" width="32" height="46" alt="," title=", · Light Brown"> | 食料<br>Ration of Food | 食料/Food | 35 | 0 | 0:1, 5:1, 10:1, 20:1 | 10 | 3 |  |  |  | 5000 |  |  |  |
-| 24 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-44.svg" width="32" height="46" alt="," title=", · Green"> | スライムモルド<br>Slime Mold | 食料/Food | 36 | 1 | 1:1 | 5 | 2 |  |  |  | 3000 |  |  |  |
-| 25 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-44.svg" width="32" height="46" alt="," title=", · Light Blue"> | エルフの行糧<br>Piece of Elvish Waybread | 食料/Food | 37 | 5 | 5:1, 10:1 | 3 | 30 |  |  |  | 7500 |  |  |  |
-| 26 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-44.svg" width="32" height="46" alt="," title=", · Yellow"> | 高級エール<br>Pint of Fine Ale | 食料/Food | 38 | 0 |  | 5 | 1 |  |  |  | 500 |  |  |  |
-| 27 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-44.svg" width="32" height="46" alt="," title=", · Red"> | 高級ワイン<br>Pint of Fine Wine | 食料/Food | 39 | 0 |  | 10 | 2 |  |  |  | 1000 |  |  |  |
+| ID / ID | 記号 / Sym | 名前 / Name | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 15 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-44.svg" width="32" height="46" alt="," title=", · Red"> | 毒<br>Poison | 5 | 5:1, 5:1 | 1 | 0 | 4d4 | 0 |  | 500 |  |  | 赤い<br>Red |
+| 1 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-44.svg" width="32" height="46" alt="," title=", · Blue"> | 盲目<br>Blindness | 5 | 5:1 | 1 | 0 |  |  |  | 500 |  |  | 青い<br>Blue |
+| 2 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-44.svg" width="32" height="46" alt="," title=", · Dark Gray"> | 恐怖<br>Paranoia | 5 | 5:1 | 1 | 0 |  |  |  | 500 |  |  | 黒い<br>Black |
+| 3 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-44.svg" width="32" height="46" alt="," title=", · Dark Gray"> | 混乱<br>Confusion | 5 | 5:1 | 1 | 0 |  |  |  | 500 |  |  | 黒斑の<br>Black Spotted |
+| 4 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-44.svg" width="32" height="46" alt="," title=", · Brown"> | 幻覚<br>Hallucination | 10 | 10:1 | 1 | 0 |  |  |  | 500 |  |  | 茶色の<br>Brown |
+| 17 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-44.svg" width="32" height="46" alt="," title=", · Light Brown"> | 麻痺<br>Paralysis | 20 | 20:1 | 1 | 0 |  |  |  | 500 |  |  | 黄褐色の<br>Tan |
+| 9 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-44.svg" width="32" height="46" alt="," title=", · Light Gray"> | 脆弱<br>Weakness | 10 | 10:1 | 1 | 0 | 5d5 | 0 |  | 500 |  |  | 苔むした<br>Furry |
+| 16 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-44.svg" width="32" height="46" alt="," title=", · Gray"> | 病気<br>Sickness | 10 | 10:1 | 1 | 0 | 4d4 | 0 |  | 500 |  |  | ねばねばした<br>Slimy |
+| 13 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-44.svg" width="32" height="46" alt="," title=", · Light Green"> | 無知<br>Stupidity | 15 | 15:1 | 1 | 0 |  |  |  | 500 |  |  | 黄緑の<br>Light Green |
+| 14 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-44.svg" width="32" height="46" alt="," title=", · Violet"> | 愚鈍<br>Naivety | 15 | 15:1 | 1 | 0 |  |  |  | 500 |  |  | スミレ色の<br>Violet |
+| 10 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-44.svg" width="32" height="46" alt="," title=", · Green"> | 病弱<br>Unhealth | 15 | 15:1 | 1 | 50 | 10d10 | 0 |  | 500 |  |  | 緑の<br>Green |
+| 19 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-44.svg" width="32" height="46" alt="," title=", · White"> | 疾病<br>Disease | 20 | 20:1 | 1 | 50 | 10d10 | 0 |  | 500 |  |  | 白斑の<br>White Spotted |
+| 5 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-44.svg" width="32" height="46" alt="," title=", · Blue"> | 毒消し<br>Cure Poison | 10 | 10:1 | 1 | 60 |  |  |  | 500 |  |  | 群青の<br>Dark Blue |
+| 6 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-44.svg" width="32" height="46" alt="," title=", · Green"> | 盲目治癒<br>Cure Blindness | 10 | 10:1 | 1 | 50 |  |  |  | 500 |  |  | 深緑の<br>Dark Green |
+| 7 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-44.svg" width="32" height="46" alt="," title=", · Red"> | 恐怖除去<br>Cure Paranoia | 10 | 10:1 | 1 | 25 |  |  |  | 500 |  |  | 紅色の<br>Dark Red |
+| 8 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-44.svg" width="32" height="46" alt="," title=", · Yellow"> | 混乱脱出<br>Cure Confusion | 10 | 10:1 | 1 | 50 |  |  |  | 500 |  |  | 黄色い<br>Yellow |
+| 20 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-44.svg" width="32" height="46" alt="," title=", · Brown"> | 重傷の治癒<br>Cure Serious Wounds | 15 | 15:1 | 2 | 75 |  |  |  | 500 |  |  | しわしわの<br>Wrinkled |
+| 18 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-44.svg" width="32" height="46" alt="," title=", · White"> | 腕力復活<br>Restore Strength | 20 | 20:1 | 1 | 350 |  |  |  | 500 |  |  | 白い<br>White |
+| 11 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-44.svg" width="32" height="46" alt="," title=", · Gray"> | 耐久力復活<br>Restore Constitution | 20 | 20:1 | 1 | 350 |  |  |  | 500 |  |  | グレーの<br>Grey |
+| 12 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-44.svg" width="32" height="46" alt="," title=", · Light Blue"> | 全復活<br>Restoring | 20 | 20:8, 30:4, 40:1 | 1 | 1000 |  |  |  | 500 |  |  | 空色の<br>Light Blue |
+| 22 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-44.svg" width="32" height="46" alt="," title=", · Light Brown"> | ビスケット<br>Hard Biscuit | 0 |  | 2 | 1 |  |  |  | 500 |  |  |  |
+| 23 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-44.svg" width="32" height="46" alt="," title=", · Brown"> | 乾し肉<br>Strip of Venison | 0 |  | 2 | 2 |  |  |  | 1500 |  |  |  |
+| 21 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-44.svg" width="32" height="46" alt="," title=", · Light Brown"> | 食料<br>Ration of Food | 0 | 0:1, 5:1, 10:1, 20:1 | 10 | 3 |  |  |  | 5000 |  |  |  |
+| 24 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-44.svg" width="32" height="46" alt="," title=", · Green"> | スライムモルド<br>Slime Mold | 1 | 1:1 | 5 | 2 |  |  |  | 3000 |  |  |  |
+| 25 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-44.svg" width="32" height="46" alt="," title=", · Light Blue"> | エルフの行糧<br>Piece of Elvish Waybread | 5 | 5:1, 10:1 | 3 | 30 |  |  |  | 7500 |  |  |  |
+| 26 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-44.svg" width="32" height="46" alt="," title=", · Yellow"> | 高級エール<br>Pint of Fine Ale | 0 |  | 5 | 1 |  |  |  | 500 |  |  |  |
+| 27 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-44.svg" width="32" height="46" alt="," title=", · Red"> | 高級ワイン<br>Pint of Fine Wine | 0 |  | 10 | 2 |  |  |  | 1000 |  |  |  |
 ---
 
 ### 凡例 / Legend
@@ -223,4 +223,4 @@ Base items of type 食料 / Food (tval 80) — 27 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

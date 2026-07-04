@@ -6,14 +6,14 @@ Base items of type クローク / Cloak (tval 35) — 6 entries.
 
 [← アイテム種別一覧 / All item types](Items) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 記号 / Sym | 名前 / Name | 種別 / Type | 副種別 / Sub | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 123 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-40.svg" width="32" height="46" alt="(" title="( · Green"> | クローク<br>Cloak | クローク/Cloak | 1 | 1 | 1:1, 20:1 | 10 | 3 |  | 1 |  | 0 |  |  |  |
-| 90 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-40.svg" width="32" height="46" alt="(" title="( · Light Green"> | エルフのクローク<br>Elven Cloak | クローク/Cloak | 2 | 30 | 30:4 | 5 | 1500 |  | 4 | [+4] | 1 | 酸で劣化しない, 冷気で劣化しない, 火炎で劣化しない, 電撃で劣化しない, STEALTH, 探索 |  |  |
-| 531 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-40.svg" width="32" height="46" alt="(" title="( · Light Gray"> | 毛皮のクローク<br>Fur Cloak | クローク/Cloak | 3 | 20 | 20:2, 30:2 | 30 | 200 |  | 3 |  | 0 |  |  |  |
-| 672 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-40.svg" width="32" height="46" alt="(" title="( · Gray"> | 魔法を防ぐクローク<br>Cloak of Magic Resistance | クローク/Cloak | 4 | 20 | 20:4, 50:4 | 10 | 2500 |  | 1 |  | 0 | RES_CURSE |  |  |
-| 611 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-40.svg" width="32" height="46" alt="(" title="( · Light Gray"> | 天上のクローク<br>Ethereal Cloak | クローク/Cloak | 5 | 50 | 25:8, 50:4 | 0 | 2500 |  | 0 | [+10] | 0 | LEVITATION, 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
-| 124 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-40.svg" width="32" height="46" alt="(" title="( · Dark Gray"> | 影のクローク<br>Shadow Cloak | クローク/Cloak | 6 | 60 | 30:5, 60:5 | 5 | 7500 |  | 6 | [+4] | 0 | 耐暗黒, 耐閃光 |  |  |
+| ID / ID | 記号 / Sym | 名前 / Name | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 123 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-40.svg" width="32" height="46" alt="(" title="( · Green"> | クローク<br>Cloak | 1 | 1:1, 20:1 | 10 | 3 |  | 1 |  | 0 |  |  |  |
+| 90 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-40.svg" width="32" height="46" alt="(" title="( · Light Green"> | エルフのクローク<br>Elven Cloak | 30 | 30:4 | 5 | 1500 |  | 4 | [+4] | 1 | 酸で劣化しない, 冷気で劣化しない, 火炎で劣化しない, 電撃で劣化しない, STEALTH, 探索 |  |  |
+| 531 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-40.svg" width="32" height="46" alt="(" title="( · Light Gray"> | 毛皮のクローク<br>Fur Cloak | 20 | 20:2, 30:2 | 30 | 200 |  | 3 |  | 0 |  |  |  |
+| 672 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-40.svg" width="32" height="46" alt="(" title="( · Gray"> | 魔法を防ぐクローク<br>Cloak of Magic Resistance | 20 | 20:4, 50:4 | 10 | 2500 |  | 1 |  | 0 | RES_CURSE |  |  |
+| 611 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-40.svg" width="32" height="46" alt="(" title="( · Light Gray"> | 天上のクローク<br>Ethereal Cloak | 50 | 25:8, 50:4 | 0 | 2500 |  | 0 | [+10] | 0 | LEVITATION, 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
+| 124 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-40.svg" width="32" height="46" alt="(" title="( · Dark Gray"> | 影のクローク<br>Shadow Cloak | 60 | 30:5, 60:5 | 5 | 7500 |  | 6 | [+4] | 0 | 耐暗黒, 耐閃光 |  |  |
 ---
 
 ### 凡例 / Legend
@@ -202,4 +202,4 @@ Base items of type クローク / Cloak (tval 35) — 6 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

@@ -6,9 +6,9 @@ Fixed artifacts whose base item is エクスプレスカード / Express Card (t
 
 [← アーティファクト種別一覧 / All artifact types](Artifacts) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 名前 / Name | 種別 / Type | サブ種別 / Subtype | 階層 / Depth | 希少度 / Rarity | 重量 / Weight | 売値 / Cost | pval / pval | ダイス / Dice | AC / AC | 発動 / Activation | 能力フラグ / Flags | フレーバー / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 141 | プラチナイェンダー印エクスプレスカード<br>Platinum Yendorian Express Card | エクスプレスカード/Express Card | 0 | 127 | 1 | 2 | 1000000 | 3 |  | 0 [+25] | RECHARGE_XTRA | 腕力+, 知能+, 賢さ+, 器用+, 耐久+, 魅力+, 加速, 隠密, 経験値維持, 麻痺知らず, 透明視認, テレパシー, 浮遊, 遅消化, 急回復, 探索, 永遠の光源, 警告, 瞬間生成, QUESTITEM, FULL_NAME | 金色に光り輝くイェンダー印のプラチナカードだ。まるで億万長者になった気分がする。限度額まで使い込もう。<br>Yaaaaaaaaay! Platinum card of Yendorian Express!!!  Wait a minute, you can not pay any more with this card.  You must think of another way of using it. |
+| ID / ID | 名前 / Name | 階層 / Depth | 希少度 / Rarity | 重量 / Weight | 売値 / Cost | pval / pval | ダイス / Dice | AC / AC | 発動 / Activation | 能力フラグ / Flags | フレーバー / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 141 | プラチナイェンダー印エクスプレスカード<br>Platinum Yendorian Express Card | 127 | 1 | 2 | 1000000 | 3 |  | 0 [+25] | RECHARGE_XTRA | 腕力+, 知能+, 賢さ+, 器用+, 耐久+, 魅力+, 加速, 隠密, 経験値維持, 麻痺知らず, 透明視認, テレパシー, 浮遊, 遅消化, 急回復, 探索, 永遠の光源, 警告, 瞬間生成, QUESTITEM, FULL_NAME | 金色に光り輝くイェンダー印のプラチナカードだ。まるで億万長者になった気分がする。限度額まで使い込もう。<br>Yaaaaaaaaay! Platinum card of Yendorian Express!!!  Wait a minute, you can not pay any more with this card.  You must think of another way of using it. |
 ---
 
 ### 凡例 / Legend
@@ -186,4 +186,4 @@ Fixed artifacts whose base item is エクスプレスカード / Express Card (t
 
 > 🤖 このページは `lib/edit/ArtifactDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ArtifactDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

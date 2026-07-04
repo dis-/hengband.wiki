@@ -6,16 +6,16 @@ Fixed artifacts whose base item is 盾 / Shield (tval 34) — 8 entries.
 
 [← アーティファクト種別一覧 / All artifact types](Artifacts) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 名前 / Name | 種別 / Type | サブ種別 / Subtype | 階層 / Depth | 希少度 / Rarity | 重量 / Weight | 売値 / Cost | pval / pval | ダイス / Dice | AC / AC | 発動 / Activation | 能力フラグ / Flags | フレーバー / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 30 | トーリン王の<br>of Thorin | 盾/Shield | 3 | 40 | 12 | 65 | 120000 | 4 |  | 5 [+21] |  | 腕力+, 耐久+, 麻痺知らず, 酸免疫, 耐轟音, 耐カオス, 追加上位耐性 | 山の下の王トーリン・オーケンシールドの強さと頑丈さを受け継いだこの小さな金属の盾は、地のエレメントに対する完全な防御を可能にする。<br>Invoking the strength and endurance of Thorin, King under the Mountain, this little metal shield is proof against the Element of Earth. |
-| 31 | 金髪のケレゴルムの<br>of Celegorm | 盾/Shield | 4 | 30 | 3 | 60 | 30000 |  |  | 6 [+20] |  | 耐酸, 耐電, 耐火, 耐冷, 耐光, 耐暗黒, 追加上位耐性 | いまでは見られなくなった数々の伝説の生き物の装飾が施されたこの盾は、かつてヒムラドの王ケレゴルムを守っていた。地水火風のエレメントのせめぎ合いを内包し、それらの神秘的なバランスを保っている。<br>This shield, emblazoned with a multitude of creatures not seen for ages, once protected Celegorm, lord of Himlad; around it, a mystic balance lies containing the conflicts of the elements. |
-| 32 | アナリオンの<br>of Anarion | 盾/Shield | 5 | 40 | 9 | 120 | 160000 |  | 1d3 | 8 [+18] |  | 耐酸, 耐電, 耐火, 耐冷, 腕力維持, 知能維持, 賢さ維持, 器用維持, 耐久維持, 魅力維持, 追加上位耐性 | かつてサウロンと勇敢に戦ったエレンディルの息子アナリオンの金属の盾だ。<br>The great metal-bound shield of Anarion, son of Elendil, who Sauron found himself powerless to wither or diminish. |
-| 138 | 上級王ギル=ガラドの<br>of Gil-Galad | 盾/Shield | 10 | 70 | 2 | 100 | 65000 | 4 |  | 10 [+20] | 眩しい光/Blinding light | LITE_2, 魅力+, 反射, 耐電, 耐酸, 耐火, 耐冷, 耐光, 賢さ維持, 魅力維持 | ノルドールの最後の上級王、ギル=ガラドの伝説の盾だ。彼はバラド=ドゥアの門まで敵を討ち破って進み、ゴルゴロスの地にさえ光をもたらした。「天が広野の無数の星は、その銀の盾に、映りたり。」<br>The legendary shield of Gil-Galad, who fought his way to the gates of the Dark Tower, and with whom came light even to Gorgoroth. |
-| 151 | 八咫<br>'Yata-no-Kagami' | 盾/Shield | 50 | 65 | 65 | 50 | 150000 | 3 |  | 0 [+18] | 邪悪退散 (x5)/Dispel evil (x5) | 瞬間生成, 透明視認, 反射, 永遠の光源, 赤外線視力, 知能+, 賢さ+, テレパシー, 経験値維持 |  |
-| 186 | 航海者エアレンディルの<br>of Earendil | 盾/Shield | 7 | 50 | 3 | 160 | 90000 |  |  | 10 [+20] | CURING | 耐盲目, 耐暗黒, 耐地獄, 耐電, 耐火, RES_WATER, ESP_GOOD, 光源半径+3, RES_CURSE | かつて偉大なる船乗りエアレンディルが身に付けていた輝く盾だ。「輝く盾にはあらゆる危害や傷害をさけるルーン文字を刻み込んだ。」(J.R.R.トールキン、瀬田貞二・田中明子訳 新版指輪物語)<br>A shining shield, once borne by the great mariner Earendil, "scored with runes to keep all wounds and harm from him". |
-| 197 | ペルセウスの<br>of Perseus | 盾/Shield | 3 | 30 | 10 | 65 | 45000 | 2 |  | 5 [+15] |  | 腕力+, 腕力維持, 耐酸, 耐冷, 耐毒, 耐恐怖, 反射, 麻痺知らず, LITE_2, 追加上位耐性 | 蛇の髪を持つメドゥーサの石化の睨みも、この反射の盾の前には効果がなかった。<br>Perseus evaded the snake-haired Medusa's petrifying gaze with this reflective shield in hand. |
-| 265 | 賢者マーリンの魔法の<br>of the Wizard, Merlin | 盾/Shield | 50 | 65 | 90 | 50 | 50000 | 3 |  | 0 [+15] |  | 知能+, 賢さ+, 瞬間生成, RES_CURSE, 耐盲目, テレパシー, DEC_MANA, 反射, 祝福 | 賢者マーリンの魔法の鏡だ。鏡を通じて賢者の助けを得ることができるだろう。<br>It is the magic mirror of the sage, Merlin.  You will be able to get the help of the wise man through the mirror. |
+| ID / ID | 名前 / Name | 階層 / Depth | 希少度 / Rarity | 重量 / Weight | 売値 / Cost | pval / pval | ダイス / Dice | AC / AC | 発動 / Activation | 能力フラグ / Flags | フレーバー / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 30 | トーリン王の<br>of Thorin | 40 | 12 | 65 | 120000 | 4 |  | 5 [+21] |  | 腕力+, 耐久+, 麻痺知らず, 酸免疫, 耐轟音, 耐カオス, 追加上位耐性 | 山の下の王トーリン・オーケンシールドの強さと頑丈さを受け継いだこの小さな金属の盾は、地のエレメントに対する完全な防御を可能にする。<br>Invoking the strength and endurance of Thorin, King under the Mountain, this little metal shield is proof against the Element of Earth. |
+| 31 | 金髪のケレゴルムの<br>of Celegorm | 30 | 3 | 60 | 30000 |  |  | 6 [+20] |  | 耐酸, 耐電, 耐火, 耐冷, 耐光, 耐暗黒, 追加上位耐性 | いまでは見られなくなった数々の伝説の生き物の装飾が施されたこの盾は、かつてヒムラドの王ケレゴルムを守っていた。地水火風のエレメントのせめぎ合いを内包し、それらの神秘的なバランスを保っている。<br>This shield, emblazoned with a multitude of creatures not seen for ages, once protected Celegorm, lord of Himlad; around it, a mystic balance lies containing the conflicts of the elements. |
+| 32 | アナリオンの<br>of Anarion | 40 | 9 | 120 | 160000 |  | 1d3 | 8 [+18] |  | 耐酸, 耐電, 耐火, 耐冷, 腕力維持, 知能維持, 賢さ維持, 器用維持, 耐久維持, 魅力維持, 追加上位耐性 | かつてサウロンと勇敢に戦ったエレンディルの息子アナリオンの金属の盾だ。<br>The great metal-bound shield of Anarion, son of Elendil, who Sauron found himself powerless to wither or diminish. |
+| 138 | 上級王ギル=ガラドの<br>of Gil-Galad | 70 | 2 | 100 | 65000 | 4 |  | 10 [+20] | 眩しい光/Blinding light | LITE_2, 魅力+, 反射, 耐電, 耐酸, 耐火, 耐冷, 耐光, 賢さ維持, 魅力維持 | ノルドールの最後の上級王、ギル=ガラドの伝説の盾だ。彼はバラド=ドゥアの門まで敵を討ち破って進み、ゴルゴロスの地にさえ光をもたらした。「天が広野の無数の星は、その銀の盾に、映りたり。」<br>The legendary shield of Gil-Galad, who fought his way to the gates of the Dark Tower, and with whom came light even to Gorgoroth. |
+| 151 | 八咫<br>'Yata-no-Kagami' | 65 | 65 | 50 | 150000 | 3 |  | 0 [+18] | 邪悪退散 (x5)/Dispel evil (x5) | 瞬間生成, 透明視認, 反射, 永遠の光源, 赤外線視力, 知能+, 賢さ+, テレパシー, 経験値維持 |  |
+| 186 | 航海者エアレンディルの<br>of Earendil | 50 | 3 | 160 | 90000 |  |  | 10 [+20] | CURING | 耐盲目, 耐暗黒, 耐地獄, 耐電, 耐火, RES_WATER, ESP_GOOD, 光源半径+3, RES_CURSE | かつて偉大なる船乗りエアレンディルが身に付けていた輝く盾だ。「輝く盾にはあらゆる危害や傷害をさけるルーン文字を刻み込んだ。」(J.R.R.トールキン、瀬田貞二・田中明子訳 新版指輪物語)<br>A shining shield, once borne by the great mariner Earendil, "scored with runes to keep all wounds and harm from him". |
+| 197 | ペルセウスの<br>of Perseus | 30 | 10 | 65 | 45000 | 2 |  | 5 [+15] |  | 腕力+, 腕力維持, 耐酸, 耐冷, 耐毒, 耐恐怖, 反射, 麻痺知らず, LITE_2, 追加上位耐性 | 蛇の髪を持つメドゥーサの石化の睨みも、この反射の盾の前には効果がなかった。<br>Perseus evaded the snake-haired Medusa's petrifying gaze with this reflective shield in hand. |
+| 265 | 賢者マーリンの魔法の<br>of the Wizard, Merlin | 65 | 90 | 50 | 50000 | 3 |  | 0 [+15] |  | 知能+, 賢さ+, 瞬間生成, RES_CURSE, 耐盲目, テレパシー, DEC_MANA, 反射, 祝福 | 賢者マーリンの魔法の鏡だ。鏡を通じて賢者の助けを得ることができるだろう。<br>It is the magic mirror of the sage, Merlin.  You will be able to get the help of the wise man through the mirror. |
 ---
 
 ### 凡例 / Legend
@@ -193,4 +193,4 @@ Fixed artifacts whose base item is 盾 / Shield (tval 34) — 8 entries.
 
 > 🤖 このページは `lib/edit/ArtifactDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ArtifactDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

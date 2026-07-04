@@ -6,16 +6,16 @@ Base items of type 箱 / Chest (tval 7) — 8 entries.
 
 [← アイテム種別一覧 / All item types](Items) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 記号 / Sym | 名前 / Name | 種別 / Type | 副種別 / Sub | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 344 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Brown"> | あばかれた箱<br>Ruined chest | 箱/Chest | 0 | 0 | 75:2 | 250 | 0 |  |  |  | 0 |  |  |  |
-| 338 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Orange"> | 小さな木の箱<br>Small wooden chest | 箱/Chest | 1 | 5 | 5:2 | 250 | 20 | 2d3 | 0 |  | 0 |  |  |  |
-| 340 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Dark Gray"> | 小さな鉄の箱<br>Small iron chest | 箱/Chest | 2 | 25 | 25:2 | 300 | 100 | 2d4 | 0 |  | 0 |  |  |  |
-| 342 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Gray"> | 小さな鋼鉄の箱<br>Small steel chest | 箱/Chest | 3 | 45 | 45:2 | 500 | 200 | 2d4 | 0 |  | 0 |  |  |  |
-| 339 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Light Brown"> | 大きな木の箱<br>Large wooden chest | 箱/Chest | 5 | 15 | 15:2 | 500 | 60 | 2d5 | 0 |  | 0 |  |  |  |
-| 341 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Gray"> | 大きな鉄の箱<br>Large iron chest | 箱/Chest | 6 | 35 | 35:2 | 1000 | 150 | 2d6 | 0 |  | 0 |  |  |  |
-| 343 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Light Gray"> | 大きな鋼鉄の箱<br>Large steel chest | 箱/Chest | 7 | 55 | 55:2 | 1000 | 250 | 2d6 | 0 |  | 0 |  |  |  |
-| 620 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Yellow"> | おもちゃのカンヅメ<br>Can of Toys | 箱/Chest | 50 | 1 | 1:255 | 50 | 500000 |  |  |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
+| ID / ID | 記号 / Sym | 名前 / Name | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 344 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Brown"> | あばかれた箱<br>Ruined chest | 0 | 75:2 | 250 | 0 |  |  |  | 0 |  |  |  |
+| 338 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Orange"> | 小さな木の箱<br>Small wooden chest | 5 | 5:2 | 250 | 20 | 2d3 | 0 |  | 0 |  |  |  |
+| 340 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Dark Gray"> | 小さな鉄の箱<br>Small iron chest | 25 | 25:2 | 300 | 100 | 2d4 | 0 |  | 0 |  |  |  |
+| 342 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Gray"> | 小さな鋼鉄の箱<br>Small steel chest | 45 | 45:2 | 500 | 200 | 2d4 | 0 |  | 0 |  |  |  |
+| 339 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Light Brown"> | 大きな木の箱<br>Large wooden chest | 15 | 15:2 | 500 | 60 | 2d5 | 0 |  | 0 |  |  |  |
+| 341 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Gray"> | 大きな鉄の箱<br>Large iron chest | 35 | 35:2 | 1000 | 150 | 2d6 | 0 |  | 0 |  |  |  |
+| 343 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Light Gray"> | 大きな鋼鉄の箱<br>Large steel chest | 55 | 55:2 | 1000 | 250 | 2d6 | 0 |  | 0 |  |  |  |
+| 620 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Yellow"> | おもちゃのカンヅメ<br>Can of Toys | 1 | 1:255 | 50 | 500000 |  |  |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
 ---
 
 ### 凡例 / Legend
@@ -204,4 +204,4 @@ Base items of type 箱 / Chest (tval 7) — 8 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

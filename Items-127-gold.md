@@ -6,27 +6,27 @@ Base items of type 金塊 / Gold (tval 127) — 19 entries.
 
 [← アイテム種別一覧 / All item types](Items) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 記号 / Sym | 名前 / Name | 種別 / Type | 副種別 / Sub | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 480 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-36.svg" width="32" height="46" alt="$" title="$ · Brown"> | 銅塊<br>copper | 金塊/Gold | 1 | 1 | 1:1, 1:1 | 0 | 5 |  |  |  | 0 |  |  |  |
-| 481 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-36.svg" width="32" height="46" alt="$" title="$ · Brown"> | 銅塊<br>copper | 金塊/Gold | 2 | 1 | 1:1, 1:1 | 0 | 6 |  |  |  | 0 |  |  |  |
-| 482 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-36.svg" width="32" height="46" alt="$" title="$ · Brown"> | 銅塊<br>copper | 金塊/Gold | 3 | 1 | 1:1, 1:1 | 0 | 7 |  |  |  | 0 |  |  |  |
-| 483 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-36.svg" width="32" height="46" alt="$" title="$ · Gray"> | 銀塊<br>silver | 金塊/Gold | 4 | 1 | 1:3, 5:2, 6:1 | 0 | 9 |  |  |  | 0 |  |  |  |
-| 484 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-36.svg" width="32" height="46" alt="$" title="$ · Gray"> | 銀塊<br>silver | 金塊/Gold | 5 | 1 | 1:3, 5:2, 8:1 | 0 | 10 |  |  |  | 0 |  |  |  |
-| 485 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-36.svg" width="32" height="46" alt="$" title="$ · Gray"> | 銀塊<br>silver | 金塊/Gold | 6 | 1 | 1:3, 5:2, 10:1 | 0 | 11 |  |  |  | 0 |  |  |  |
-| 486 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-36.svg" width="32" height="46" alt="$" title="$ · Red"> | ガーネット<br>garnets | 金塊/Gold | 7 | 1 | 1:12, 5:10, 10:8, 12:5 | 0 | 22 |  |  |  | 0 |  |  |  |
-| 487 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-36.svg" width="32" height="46" alt="$" title="$ · Red"> | ガーネット<br>garnets | 金塊/Gold | 8 | 1 | 1:12, 5:10, 10:8, 14:5 | 0 | 24 |  |  |  | 0 |  |  |  |
-| 488 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-36.svg" width="32" height="46" alt="$" title="$ · Yellow"> | 金塊<br>gold | 金塊/Gold | 9 | 1 | 1:10, 5:3, 10:2, 16:1 | 0 | 15 |  |  |  | 0 |  |  |  |
-| 489 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-36.svg" width="32" height="46" alt="$" title="$ · Yellow"> | 金塊<br>gold | 金塊/Gold | 10 | 1 | 1:10, 5:3, 10:2, 18:1 | 0 | 16 |  |  |  | 0 |  |  |  |
-| 490 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-36.svg" width="32" height="46" alt="$" title="$ · Yellow"> | 金塊<br>gold | 金塊/Gold | 11 | 1 | 1:10, 5:3, 10:2, 20:1 | 0 | 17 |  |  |  | 0 |  |  |  |
-| 491 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-36.svg" width="32" height="46" alt="$" title="$ · Light Gray"> | オパール<br>opals | 金塊/Gold | 12 | 1 | 1:15, 10:10, 20:6, 22:5 | 0 | 40 |  |  |  | 0 |  |  |  |
-| 492 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-36.svg" width="32" height="46" alt="$" title="$ · Blue"> | サファイア<br>sapphires | 金塊/Gold | 13 | 1 | 1:15, 10:10, 20:6, 24:5 | 0 | 48 |  |  |  | 0 |  |  |  |
-| 493 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-36.svg" width="32" height="46" alt="$" title="$ · Red"> | ルビー<br>rubies | 金塊/Gold | 14 | 1 | 1:15, 10:12, 20:8, 26:6 | 0 | 52 |  |  |  | 0 |  |  |  |
-| 494 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-36.svg" width="32" height="46" alt="$" title="$ · White"> | ダイヤモンド<br>diamonds | 金塊/Gold | 15 | 1 | 1:15, 10:12, 20:8, 28:6 | 0 | 56 |  |  |  | 0 |  |  |  |
-| 495 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-36.svg" width="32" height="46" alt="$" title="$ · Green"> | エメラルド<br>emeralds | 金塊/Gold | 16 | 1 | 1:15, 10:12, 20:8, 30:6 | 0 | 64 |  |  |  | 0 |  |  |  |
-| 496 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-36.svg" width="32" height="46" alt="$" title="$ · Light Blue"> | ミスリル<br>mithril | 金塊/Gold | 17 | 1 | 1:25, 10:16, 25:12, 40:8 | 0 | 120 |  |  |  | 0 |  |  |  |
-| 497 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-36.svg" width="32" height="46" alt="$" title="$ · Light Green"> | アダマンタイト<br>adamantite | 金塊/Gold | 18 | 1 | 1:25, 10:16, 25:12, 50:8 | 0 | 160 |  |  |  | 0 |  |  |  |
-| 682 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-36.svg" width="32" height="46" alt="$" title="$ · Dark Gray"> | 黒曜石<br>obsidians | 金塊/Gold | 19 | 1 | 1:12, 5:10, 10:8, 12:5 | 0 | 20 |  |  |  | 0 |  |  |  |
+| ID / ID | 記号 / Sym | 名前 / Name | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 480 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-36.svg" width="32" height="46" alt="$" title="$ · Brown"> | 銅塊<br>copper | 1 | 1:1, 1:1 | 0 | 5 |  |  |  | 0 |  |  |  |
+| 481 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-36.svg" width="32" height="46" alt="$" title="$ · Brown"> | 銅塊<br>copper | 1 | 1:1, 1:1 | 0 | 6 |  |  |  | 0 |  |  |  |
+| 482 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-36.svg" width="32" height="46" alt="$" title="$ · Brown"> | 銅塊<br>copper | 1 | 1:1, 1:1 | 0 | 7 |  |  |  | 0 |  |  |  |
+| 483 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-36.svg" width="32" height="46" alt="$" title="$ · Gray"> | 銀塊<br>silver | 1 | 1:3, 5:2, 6:1 | 0 | 9 |  |  |  | 0 |  |  |  |
+| 484 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-36.svg" width="32" height="46" alt="$" title="$ · Gray"> | 銀塊<br>silver | 1 | 1:3, 5:2, 8:1 | 0 | 10 |  |  |  | 0 |  |  |  |
+| 485 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-36.svg" width="32" height="46" alt="$" title="$ · Gray"> | 銀塊<br>silver | 1 | 1:3, 5:2, 10:1 | 0 | 11 |  |  |  | 0 |  |  |  |
+| 486 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-36.svg" width="32" height="46" alt="$" title="$ · Red"> | ガーネット<br>garnets | 1 | 1:12, 5:10, 10:8, 12:5 | 0 | 22 |  |  |  | 0 |  |  |  |
+| 487 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-36.svg" width="32" height="46" alt="$" title="$ · Red"> | ガーネット<br>garnets | 1 | 1:12, 5:10, 10:8, 14:5 | 0 | 24 |  |  |  | 0 |  |  |  |
+| 488 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-36.svg" width="32" height="46" alt="$" title="$ · Yellow"> | 金塊<br>gold | 1 | 1:10, 5:3, 10:2, 16:1 | 0 | 15 |  |  |  | 0 |  |  |  |
+| 489 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-36.svg" width="32" height="46" alt="$" title="$ · Yellow"> | 金塊<br>gold | 1 | 1:10, 5:3, 10:2, 18:1 | 0 | 16 |  |  |  | 0 |  |  |  |
+| 490 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-36.svg" width="32" height="46" alt="$" title="$ · Yellow"> | 金塊<br>gold | 1 | 1:10, 5:3, 10:2, 20:1 | 0 | 17 |  |  |  | 0 |  |  |  |
+| 491 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-36.svg" width="32" height="46" alt="$" title="$ · Light Gray"> | オパール<br>opals | 1 | 1:15, 10:10, 20:6, 22:5 | 0 | 40 |  |  |  | 0 |  |  |  |
+| 492 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-36.svg" width="32" height="46" alt="$" title="$ · Blue"> | サファイア<br>sapphires | 1 | 1:15, 10:10, 20:6, 24:5 | 0 | 48 |  |  |  | 0 |  |  |  |
+| 493 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-36.svg" width="32" height="46" alt="$" title="$ · Red"> | ルビー<br>rubies | 1 | 1:15, 10:12, 20:8, 26:6 | 0 | 52 |  |  |  | 0 |  |  |  |
+| 494 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-36.svg" width="32" height="46" alt="$" title="$ · White"> | ダイヤモンド<br>diamonds | 1 | 1:15, 10:12, 20:8, 28:6 | 0 | 56 |  |  |  | 0 |  |  |  |
+| 495 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-36.svg" width="32" height="46" alt="$" title="$ · Green"> | エメラルド<br>emeralds | 1 | 1:15, 10:12, 20:8, 30:6 | 0 | 64 |  |  |  | 0 |  |  |  |
+| 496 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-36.svg" width="32" height="46" alt="$" title="$ · Light Blue"> | ミスリル<br>mithril | 1 | 1:25, 10:16, 25:12, 40:8 | 0 | 120 |  |  |  | 0 |  |  |  |
+| 497 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-36.svg" width="32" height="46" alt="$" title="$ · Light Green"> | アダマンタイト<br>adamantite | 1 | 1:25, 10:16, 25:12, 50:8 | 0 | 160 |  |  |  | 0 |  |  |  |
+| 682 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-36.svg" width="32" height="46" alt="$" title="$ · Dark Gray"> | 黒曜石<br>obsidians | 1 | 1:12, 5:10, 10:8, 12:5 | 0 | 20 |  |  |  | 0 |  |  |  |
 ---
 
 ### 凡例 / Legend
@@ -215,4 +215,4 @@ Base items of type 金塊 / Gold (tval 127) — 19 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

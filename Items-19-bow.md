@@ -6,16 +6,16 @@ Base items of type 弓 / Bow (tval 19) — 8 entries.
 
 [← アイテム種別一覧 / All item types](Items) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 記号 / Sym | 名前 / Name | 種別 / Type | 副種別 / Sub | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 77 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-125.svg" width="32" height="46" alt="}" title="} · Brown"> | スリング<br>Sling | 弓/Bow | 2 | 1 | 1:1 | 5 | 5 |  |  |  | 0 |  |  |  |
-| 73 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-125.svg" width="32" height="46" alt="}" title="} · Light Brown"> | ショート・ボウ<br>Short Bow | 弓/Bow | 12 | 3 | 3:1 | 30 | 50 |  |  |  | 0 |  |  |  |
-| 74 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-125.svg" width="32" height="46" alt="}" title="} · Light Brown"> | ロング・ボウ<br>Long Bow | 弓/Bow | 13 | 30 | 30:2, 40:2 | 40 | 400 |  |  |  | 0 |  |  |  |
-| 75 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-125.svg" width="32" height="46" alt="}" title="} · Gray"> | ライト・クロスボウ<br>Light Crossbow | 弓/Bow | 23 | 10 | 10:1 | 110 | 140 |  |  |  | 0 |  |  |  |
-| 76 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-125.svg" width="32" height="46" alt="}" title="} · Gray"> | ヘヴィ・クロスボウ<br>Heavy Crossbow | 弓/Bow | 24 | 30 | 30:2, 40:2 | 200 | 500 |  |  |  | 0 |  |  |  |
-| 588 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-125.svg" width="32" height="46" alt="}" title="} · Red"> | 進化する銃<br>Gun | 弓/Bow | 50 | 15 |  | 100 | 1000 |  |  |  | 0 | 即アーティファクト化 |  |  |
-| 671 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-125.svg" width="32" height="46" alt="}" title="} · Light Blue"> | ハープ<br>Harp | 弓/Bow | 51 | 20 |  | 0 | 2000 |  |  |  | 0 | 即アーティファクト化 |  |  |
-| 622 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-125.svg" width="32" height="46" alt="}" title="} · Yellow"> | 弓<br>Yumi | 弓/Bow | 63 | 1 |  | 50 | 1000000 |  |  |  | 0 | 即アーティファクト化 |  |  |
+| ID / ID | 記号 / Sym | 名前 / Name | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 77 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-125.svg" width="32" height="46" alt="}" title="} · Brown"> | スリング<br>Sling | 1 | 1:1 | 5 | 5 |  |  |  | 0 |  |  |  |
+| 73 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-125.svg" width="32" height="46" alt="}" title="} · Light Brown"> | ショート・ボウ<br>Short Bow | 3 | 3:1 | 30 | 50 |  |  |  | 0 |  |  |  |
+| 74 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-125.svg" width="32" height="46" alt="}" title="} · Light Brown"> | ロング・ボウ<br>Long Bow | 30 | 30:2, 40:2 | 40 | 400 |  |  |  | 0 |  |  |  |
+| 75 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-125.svg" width="32" height="46" alt="}" title="} · Gray"> | ライト・クロスボウ<br>Light Crossbow | 10 | 10:1 | 110 | 140 |  |  |  | 0 |  |  |  |
+| 76 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-125.svg" width="32" height="46" alt="}" title="} · Gray"> | ヘヴィ・クロスボウ<br>Heavy Crossbow | 30 | 30:2, 40:2 | 200 | 500 |  |  |  | 0 |  |  |  |
+| 588 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-125.svg" width="32" height="46" alt="}" title="} · Red"> | 進化する銃<br>Gun | 15 |  | 100 | 1000 |  |  |  | 0 | 即アーティファクト化 |  |  |
+| 671 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-125.svg" width="32" height="46" alt="}" title="} · Light Blue"> | ハープ<br>Harp | 20 |  | 0 | 2000 |  |  |  | 0 | 即アーティファクト化 |  |  |
+| 622 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-125.svg" width="32" height="46" alt="}" title="} · Yellow"> | 弓<br>Yumi | 1 |  | 50 | 1000000 |  |  |  | 0 | 即アーティファクト化 |  |  |
 ---
 
 ### 凡例 / Legend
@@ -204,4 +204,4 @@ Base items of type 弓 / Bow (tval 19) — 8 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

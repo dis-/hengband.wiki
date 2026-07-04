@@ -6,26 +6,26 @@ Base items of type 軽鎧 / Soft Armor (tval 36) — 18 entries.
 
 [← アイテム種別一覧 / All item types](Items) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 記号 / Sym | 名前 / Name | 種別 / Type | 副種別 / Sub | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 580 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-126.svg" width="32" height="46" alt="~" title="~ · White"> | Ｔシャツ<br>T-shirt | 軽鎧/Soft Armor | 0 | 1 | 1:255 | 10 | 0 | 1d1 | 1 |  | 0 |  |  |  |
-| 102 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-40.svg" width="32" height="46" alt="(" title="( · Dark Gray"> | 汚れたボロ服<br>Filthy Rag | 軽鎧/Soft Armor | 1 | 0 | 0:1 | 20 | 1 |  | 1 | [-1] | 0 |  |  |  |
-| 101 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-40.svg" width="32" height="46" alt="(" title="( · Blue"> | ローブ<br>Robe | 軽鎧/Soft Armor | 2 | 1 | 1:1, 50:1 | 20 | 4 |  | 2 |  | 0 |  |  |  |
-| 558 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-40.svg" width="32" height="46" alt="(" title="( · White"> | 紙甲<br>Paper Armour | 軽鎧/Soft Armor | 3 | 5 | 7:2 | 30 | 50 | 1d1 | 4 |  | 0 |  |  |  |
-| 103 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-40.svg" width="32" height="46" alt="(" title="( · Light Brown"> | 軟革よろい<br>Soft Leather Armour | 軽鎧/Soft Armor | 4 | 3 | 3:1 | 80 | 18 |  | 4 |  | 0 |  |  |  |
-| 104 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-40.svg" width="32" height="46" alt="(" title="( · Light Brown"> | 鋲付軟革よろい<br>Soft Studded Leather | 軽鎧/Soft Armor | 5 | 3 | 3:1 | 90 | 35 | 1d1 | 5 |  | 0 |  |  |  |
-| 105 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-40.svg" width="32" height="46" alt="(" title="( · Light Brown"> | 硬革よろい<br>Hard Leather Armour | 軽鎧/Soft Armor | 6 | 5 | 5:1 | 100 | 150 | 1d1 | 6 | (-1,+0) | 0 |  |  |  |
-| 106 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-40.svg" width="32" height="46" alt="(" title="( · Light Brown"> | 鋲付硬革よろい<br>Hard Studded Leather | 軽鎧/Soft Armor | 7 | 10 | 10:1 | 110 | 200 | 1d2 | 7 | (-1,+0) | 0 |  |  |  |
-| 535 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-40.svg" width="32" height="46" alt="(" title="( · Gray"> | サイ皮よろい<br>Rhino Hide Armour | 軽鎧/Soft Armor | 8 | 15 | 15:1 | 110 | 400 | 1d1 | 8 | (-1,+0) | 0 |  |  |  |
-| 557 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-40.svg" width="32" height="46" alt="(" title="( · Yellow"> | 防護服<br>Cord Armour | 軽鎧/Soft Armor | 9 | 5 | 7:1 | 80 | 200 | 1d1 | 6 |  | 0 |  |  |  |
-| 559 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-40.svg" width="32" height="46" alt="(" title="( · Yellow"> | 厚布よろい<br>Padded Armour | 軽鎧/Soft Armor | 10 | 2 | 5:1 | 60 | 50 | 1d1 | 5 |  | 0 |  |  |  |
-| 107 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-40.svg" width="32" height="46" alt="(" title="( · Light Brown"> | 革製スケイル・メイル<br>Leather Scale Mail | 軽鎧/Soft Armor | 11 | 15 | 15:1 | 140 | 450 | 1d1 | 11 | (-1,+0) | 0 |  |  |  |
-| 536 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-40.svg" width="32" height="46" alt="(" title="( · Light Brown"> | 皮ジャケット<br>Leather Jacket | 軽鎧/Soft Armor | 12 | 20 | 15:3 | 130 | 700 | 1d2 | 12 | (-1,+0) | 0 |  |  |  |
-| 653 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-40.svg" width="32" height="46" alt="(" title="( · Dark Gray"> | 黒装束<br>Black Clothes | 軽鎧/Soft Armor | 13 | 15 | 40:4 | 80 | 5000 | 1d1 | 4 | [+12] | 1 | STEALTH, 火炎で劣化しない |  |  |
-| 561 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-40.svg" width="32" height="46" alt="(" title="( · Light Brown"> | 皮石よろい<br>Stone and Hide Armour | 軽鎧/Soft Armor | 15 | 15 | 15:7 | 200 | 1000 | 1d1 | 15 | (-1,+0) | 0 |  |  |  |
-| 614 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-40.svg" width="32" height="46" alt="(" title="( · Violet"> | 危ない水着<br>Sexy Swimsuit | 軽鎧/Soft Armor | 50 | 30 | 30:20, 50:8 | 2 | 78000 |  | 0 |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない, AGGRAVATE |  |  |
-| 645 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-40.svg" width="32" height="46" alt="(" title="( · Dark Gray"> | ローブ<br>Robe | 軽鎧/Soft Armor | 60 | 1 | 1:255 | 20 | 4 |  | 0 |  | 0 |  |  |  |
-| 623 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-40.svg" width="32" height="46" alt="(" title="( · Yellow"> | 服<br>Clothes | 軽鎧/Soft Armor | 63 | 1 |  | 10 | 1000000 |  |  |  | 0 | 即アーティファクト化 |  |  |
+| ID / ID | 記号 / Sym | 名前 / Name | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 580 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-126.svg" width="32" height="46" alt="~" title="~ · White"> | Ｔシャツ<br>T-shirt | 1 | 1:255 | 10 | 0 | 1d1 | 1 |  | 0 |  |  |  |
+| 102 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-40.svg" width="32" height="46" alt="(" title="( · Dark Gray"> | 汚れたボロ服<br>Filthy Rag | 0 | 0:1 | 20 | 1 |  | 1 | [-1] | 0 |  |  |  |
+| 101 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-40.svg" width="32" height="46" alt="(" title="( · Blue"> | ローブ<br>Robe | 1 | 1:1, 50:1 | 20 | 4 |  | 2 |  | 0 |  |  |  |
+| 558 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-40.svg" width="32" height="46" alt="(" title="( · White"> | 紙甲<br>Paper Armour | 5 | 7:2 | 30 | 50 | 1d1 | 4 |  | 0 |  |  |  |
+| 103 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-40.svg" width="32" height="46" alt="(" title="( · Light Brown"> | 軟革よろい<br>Soft Leather Armour | 3 | 3:1 | 80 | 18 |  | 4 |  | 0 |  |  |  |
+| 104 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-40.svg" width="32" height="46" alt="(" title="( · Light Brown"> | 鋲付軟革よろい<br>Soft Studded Leather | 3 | 3:1 | 90 | 35 | 1d1 | 5 |  | 0 |  |  |  |
+| 105 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-40.svg" width="32" height="46" alt="(" title="( · Light Brown"> | 硬革よろい<br>Hard Leather Armour | 5 | 5:1 | 100 | 150 | 1d1 | 6 | (-1,+0) | 0 |  |  |  |
+| 106 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-40.svg" width="32" height="46" alt="(" title="( · Light Brown"> | 鋲付硬革よろい<br>Hard Studded Leather | 10 | 10:1 | 110 | 200 | 1d2 | 7 | (-1,+0) | 0 |  |  |  |
+| 535 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-40.svg" width="32" height="46" alt="(" title="( · Gray"> | サイ皮よろい<br>Rhino Hide Armour | 15 | 15:1 | 110 | 400 | 1d1 | 8 | (-1,+0) | 0 |  |  |  |
+| 557 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-40.svg" width="32" height="46" alt="(" title="( · Yellow"> | 防護服<br>Cord Armour | 5 | 7:1 | 80 | 200 | 1d1 | 6 |  | 0 |  |  |  |
+| 559 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-40.svg" width="32" height="46" alt="(" title="( · Yellow"> | 厚布よろい<br>Padded Armour | 2 | 5:1 | 60 | 50 | 1d1 | 5 |  | 0 |  |  |  |
+| 107 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-40.svg" width="32" height="46" alt="(" title="( · Light Brown"> | 革製スケイル・メイル<br>Leather Scale Mail | 15 | 15:1 | 140 | 450 | 1d1 | 11 | (-1,+0) | 0 |  |  |  |
+| 536 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-40.svg" width="32" height="46" alt="(" title="( · Light Brown"> | 皮ジャケット<br>Leather Jacket | 20 | 15:3 | 130 | 700 | 1d2 | 12 | (-1,+0) | 0 |  |  |  |
+| 653 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-40.svg" width="32" height="46" alt="(" title="( · Dark Gray"> | 黒装束<br>Black Clothes | 15 | 40:4 | 80 | 5000 | 1d1 | 4 | [+12] | 1 | STEALTH, 火炎で劣化しない |  |  |
+| 561 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-40.svg" width="32" height="46" alt="(" title="( · Light Brown"> | 皮石よろい<br>Stone and Hide Armour | 15 | 15:7 | 200 | 1000 | 1d1 | 15 | (-1,+0) | 0 |  |  |  |
+| 614 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-40.svg" width="32" height="46" alt="(" title="( · Violet"> | 危ない水着<br>Sexy Swimsuit | 30 | 30:20, 50:8 | 2 | 78000 |  | 0 |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない, AGGRAVATE |  |  |
+| 645 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-40.svg" width="32" height="46" alt="(" title="( · Dark Gray"> | ローブ<br>Robe | 1 | 1:255 | 20 | 4 |  | 0 |  | 0 |  |  |  |
+| 623 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-40.svg" width="32" height="46" alt="(" title="( · Yellow"> | 服<br>Clothes | 1 |  | 10 | 1000000 |  |  |  | 0 | 即アーティファクト化 |  |  |
 ---
 
 ### 凡例 / Legend
@@ -214,4 +214,4 @@ Base items of type 軽鎧 / Soft Armor (tval 36) — 18 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

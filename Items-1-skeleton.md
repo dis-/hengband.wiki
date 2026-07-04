@@ -6,16 +6,16 @@ Base items of type 骨 / Skeleton (tval 1) — 8 entries.
 
 [← アイテム種別一覧 / All item types](Items) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 記号 / Sym | 名前 / Name | 種別 / Type | 副種別 / Sub | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 391 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-126.svg" width="32" height="46" alt="~" title="~ · White"> | 頭蓋骨の破片<br>Broken Skull | 骨/Skeleton | 1 | 0 | 0:1 | 1 | 0 | 1d1 | 0 |  | 0 |  |  |  |
-| 392 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-126.svg" width="32" height="46" alt="~" title="~ · White"> | 骨の破片<br>Broken Bone | 骨/Skeleton | 2 | 0 | 0:1 | 2 | 0 | 1d1 | 0 |  | 0 |  |  |  |
-| 394 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-126.svg" width="32" height="46" alt="~" title="~ · White"> | ネズミの骨<br>Rodent Skeleton | 骨/Skeleton | 3 | 1 | 1:1 | 10 | 0 | 1d1 | 0 |  | 0 |  |  |  |
-| 393 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-126.svg" width="32" height="46" alt="~" title="~ · White"> | 犬の骨<br>Canine Skeleton | 骨/Skeleton | 4 | 1 | 1:1 | 10 | 0 | 1d1 | 0 |  | 0 |  |  |  |
-| 398 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-126.svg" width="32" height="46" alt="~" title="~ · White"> | ノームの骨<br>Gnome Skeleton | 骨/Skeleton | 5 | 5 | 5:1 | 30 | 0 | 1d2 | 0 |  | 0 |  |  |  |
-| 397 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-126.svg" width="32" height="46" alt="~" title="~ · White"> | エルフの骨<br>Elf Skeleton | 骨/Skeleton | 6 | 5 | 5:1 | 40 | 0 | 1d2 | 0 |  | 0 |  |  |  |
-| 396 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-126.svg" width="32" height="46" alt="~" title="~ · White"> | ドワーフの骨<br>Dwarf Skeleton | 骨/Skeleton | 7 | 5 | 5:1 | 50 | 0 | 1d2 | 0 |  | 0 |  |  |  |
-| 395 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-126.svg" width="32" height="46" alt="~" title="~ · White"> | 人間の骨<br>Human Skeleton | 骨/Skeleton | 8 | 5 | 5:1 | 60 | 0 | 1d2 | 0 |  | 0 |  |  |  |
+| ID / ID | 記号 / Sym | 名前 / Name | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 391 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-126.svg" width="32" height="46" alt="~" title="~ · White"> | 頭蓋骨の破片<br>Broken Skull | 0 | 0:1 | 1 | 0 | 1d1 | 0 |  | 0 |  |  |  |
+| 392 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-126.svg" width="32" height="46" alt="~" title="~ · White"> | 骨の破片<br>Broken Bone | 0 | 0:1 | 2 | 0 | 1d1 | 0 |  | 0 |  |  |  |
+| 394 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-126.svg" width="32" height="46" alt="~" title="~ · White"> | ネズミの骨<br>Rodent Skeleton | 1 | 1:1 | 10 | 0 | 1d1 | 0 |  | 0 |  |  |  |
+| 393 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-126.svg" width="32" height="46" alt="~" title="~ · White"> | 犬の骨<br>Canine Skeleton | 1 | 1:1 | 10 | 0 | 1d1 | 0 |  | 0 |  |  |  |
+| 398 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-126.svg" width="32" height="46" alt="~" title="~ · White"> | ノームの骨<br>Gnome Skeleton | 5 | 5:1 | 30 | 0 | 1d2 | 0 |  | 0 |  |  |  |
+| 397 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-126.svg" width="32" height="46" alt="~" title="~ · White"> | エルフの骨<br>Elf Skeleton | 5 | 5:1 | 40 | 0 | 1d2 | 0 |  | 0 |  |  |  |
+| 396 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-126.svg" width="32" height="46" alt="~" title="~ · White"> | ドワーフの骨<br>Dwarf Skeleton | 5 | 5:1 | 50 | 0 | 1d2 | 0 |  | 0 |  |  |  |
+| 395 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-126.svg" width="32" height="46" alt="~" title="~ · White"> | 人間の骨<br>Human Skeleton | 5 | 5:1 | 60 | 0 | 1d2 | 0 |  | 0 |  |  |  |
 ---
 
 ### 凡例 / Legend
@@ -204,4 +204,4 @@ Base items of type 骨 / Skeleton (tval 1) — 8 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

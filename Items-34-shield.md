@@ -6,16 +6,16 @@ Base items of type 盾 / Shield (tval 34) — 8 entries.
 
 [← アイテム種別一覧 / All item types](Items) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 記号 / Sym | 名前 / Name | 種別 / Type | 副種別 / Sub | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 128 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-41.svg" width="32" height="46" alt=")" title=") · Light Brown"> | 革製スモール・シールド<br>Small Leather Shield | 盾/Shield | 2 | 3 | 3:1 | 50 | 15 | 1d1 | 3 |  | 0 |  |  |  |
-| 130 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-41.svg" width="32" height="46" alt=")" title=") · Gray"> | 金属製スモール・シールド<br>Small Metal Shield | 盾/Shield | 3 | 10 | 10:1 | 65 | 40 | 1d2 | 5 |  | 0 |  |  |  |
-| 129 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-41.svg" width="32" height="46" alt=")" title=") · Light Brown"> | 革製ラージ・シールド<br>Large Leather Shield | 盾/Shield | 4 | 15 | 15:1 | 100 | 100 | 1d2 | 6 |  | 0 |  |  |  |
-| 131 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-41.svg" width="32" height="46" alt=")" title=") · Gray"> | 金属製ラージ・シールド<br>Large Metal Shield | 盾/Shield | 5 | 20 | 20:1 | 120 | 200 | 1d3 | 8 |  | 0 |  |  |  |
-| 414 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-91.svg" width="32" height="46" alt="[" title="[ · Light Green"> | ドラゴン・シールド<br>Dragon Shield | 盾/Shield | 6 | 60 | 40:5, 60:5 | 100 | 10000 | 1d3 | 8 | [+10] | 0 | 酸で劣化しない, 火炎で劣化しない, 電撃で劣化しない, 冷気で劣化しない |  |  |
-| 627 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-41.svg" width="32" height="46" alt=")" title=") · Light Gray"> | ナイト・シールド<br>Knight's Shield | 盾/Shield | 7 | 40 | 25:2 | 160 | 250 | 1d6 | 10 |  | 0 |  |  |  |
-| 122 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-91.svg" width="32" height="46" alt="[" title="[ · Light Blue"> | ミラー・シールド<br>Mirror Shield | 盾/Shield | 10 | 70 | 40:8 | 100 | 10000 | 1d1 | 10 | [+10] | 0 | 酸で劣化しない, 反射 |  |  |
-| 612 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-42.svg" width="32" height="46" alt="*" title="* · Blue"> | 鏡<br>Mirror | 盾/Shield | 50 | 65 |  | 50 | 10000 | 1d1 | 0 | [+10] | 0 | 酸で劣化しない, 反射, 即アーティファクト化 |  |  |
+| ID / ID | 記号 / Sym | 名前 / Name | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 128 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-41.svg" width="32" height="46" alt=")" title=") · Light Brown"> | 革製スモール・シールド<br>Small Leather Shield | 3 | 3:1 | 50 | 15 | 1d1 | 3 |  | 0 |  |  |  |
+| 130 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-41.svg" width="32" height="46" alt=")" title=") · Gray"> | 金属製スモール・シールド<br>Small Metal Shield | 10 | 10:1 | 65 | 40 | 1d2 | 5 |  | 0 |  |  |  |
+| 129 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-41.svg" width="32" height="46" alt=")" title=") · Light Brown"> | 革製ラージ・シールド<br>Large Leather Shield | 15 | 15:1 | 100 | 100 | 1d2 | 6 |  | 0 |  |  |  |
+| 131 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-41.svg" width="32" height="46" alt=")" title=") · Gray"> | 金属製ラージ・シールド<br>Large Metal Shield | 20 | 20:1 | 120 | 200 | 1d3 | 8 |  | 0 |  |  |  |
+| 414 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-91.svg" width="32" height="46" alt="[" title="[ · Light Green"> | ドラゴン・シールド<br>Dragon Shield | 60 | 40:5, 60:5 | 100 | 10000 | 1d3 | 8 | [+10] | 0 | 酸で劣化しない, 火炎で劣化しない, 電撃で劣化しない, 冷気で劣化しない |  |  |
+| 627 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-41.svg" width="32" height="46" alt=")" title=") · Light Gray"> | ナイト・シールド<br>Knight's Shield | 40 | 25:2 | 160 | 250 | 1d6 | 10 |  | 0 |  |  |  |
+| 122 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-91.svg" width="32" height="46" alt="[" title="[ · Light Blue"> | ミラー・シールド<br>Mirror Shield | 70 | 40:8 | 100 | 10000 | 1d1 | 10 | [+10] | 0 | 酸で劣化しない, 反射 |  |  |
+| 612 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-42.svg" width="32" height="46" alt="*" title="* · Blue"> | 鏡<br>Mirror | 65 |  | 50 | 10000 | 1d1 | 0 | [+10] | 0 | 酸で劣化しない, 反射, 即アーティファクト化 |  |  |
 ---
 
 ### 凡例 / Legend
@@ -204,4 +204,4 @@ Base items of type 盾 / Shield (tval 34) — 8 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

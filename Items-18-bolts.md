@@ -6,11 +6,11 @@ Base items of type クロスボウの矢 / Bolts (tval 18) — 3 entries.
 
 [← アイテム種別一覧 / All item types](Items) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 記号 / Sym | 名前 / Name | 種別 / Type | 副種別 / Sub | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 80 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-123.svg" width="32" height="46" alt="{" title="{ · Gray"> | クロスボウの矢<br>Bolt | クロスボウの矢/Bolts | 1 | 3 | 3:1, 25:1 | 3 | 2 | 1d5 | 0 |  | 0 |  |  |  |
-| 81 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-123.svg" width="32" height="46" alt="{" title="{ · Light Blue"> | 追尾クロスボウの矢<br>Seeker Bolt | クロスボウの矢/Bolts | 2 | 65 | 65:4 | 3 | 25 | 6d5 | 0 |  | 0 | 酸で劣化しない, 冷気で劣化しない, 火炎で劣化しない, 電撃で劣化しない |  |  |
-| 619 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-123.svg" width="32" height="46" alt="{" title="{ · White"> | 鋼鉄のクロスボウの矢<br>Steel Bolt | クロスボウの矢/Bolts | 3 | 10 | 25:4, 50:2, 60:2 | 4 | 10 | 3d5 | 0 |  | 0 |  |  |  |
+| ID / ID | 記号 / Sym | 名前 / Name | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 80 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-123.svg" width="32" height="46" alt="{" title="{ · Gray"> | クロスボウの矢<br>Bolt | 3 | 3:1, 25:1 | 3 | 2 | 1d5 | 0 |  | 0 |  |  |  |
+| 81 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-123.svg" width="32" height="46" alt="{" title="{ · Light Blue"> | 追尾クロスボウの矢<br>Seeker Bolt | 65 | 65:4 | 3 | 25 | 6d5 | 0 |  | 0 | 酸で劣化しない, 冷気で劣化しない, 火炎で劣化しない, 電撃で劣化しない |  |  |
+| 619 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-123.svg" width="32" height="46" alt="{" title="{ · White"> | 鋼鉄のクロスボウの矢<br>Steel Bolt | 10 | 25:4, 50:2, 60:2 | 4 | 10 | 3d5 | 0 |  | 0 |  |  |  |
 ---
 
 ### 凡例 / Legend
@@ -199,4 +199,4 @@ Base items of type クロスボウの矢 / Bolts (tval 18) — 3 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

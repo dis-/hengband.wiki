@@ -6,15 +6,15 @@ Base items of type 兜 / Helm (tval 32) — 7 entries.
 
 [← アイテム種別一覧 / All item types](Items) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 記号 / Sym | 名前 / Name | 種別 / Type | 副種別 / Sub | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 94 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-93.svg" width="32" height="46" alt="]" title="] · Brown"> | 硬革帽子<br>Hard Leather Cap | 兜/Helm | 2 | 3 | 3:1 | 15 | 12 |  | 2 |  | 0 |  |  |  |
-| 95 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-93.svg" width="32" height="46" alt="]" title="] · Gray"> | 金属帽子<br>Metal Cap | 兜/Helm | 3 | 10 | 10:1 | 20 | 30 | 1d1 | 3 |  | 0 |  |  |  |
-| 562 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-93.svg" width="32" height="46" alt="]" title="] · Gray"> | 陣笠<br>Jingasa | 兜/Helm | 4 | 15 | 15:2 | 30 | 60 | 1d2 | 4 |  | 0 |  |  |  |
-| 96 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-93.svg" width="32" height="46" alt="]" title="] · Gray"> | 鉄ヘルメット<br>Iron Helm | 兜/Helm | 5 | 20 | 15:1 | 75 | 75 | 1d3 | 5 |  | 0 |  |  |  |
-| 97 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-93.svg" width="32" height="46" alt="]" title="] · Light Gray"> | 鋼鉄ヘルメット<br>Steel Helm | 兜/Helm | 6 | 40 | 20:1 | 60 | 200 | 1d3 | 6 |  | 0 |  |  |  |
-| 413 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-93.svg" width="32" height="46" alt="]" title="] · Light Green"> | ドラゴン・ヘルム<br>Dragon Helm | 兜/Helm | 7 | 60 | 40:5, 60:5 | 50 | 10000 | 1d3 | 8 | [+10] | 0 | 酸で劣化しない, 火炎で劣化しない, 電撃で劣化しない, 冷気で劣化しない |  |  |
-| 560 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-93.svg" width="32" height="46" alt="]" title="] · Dark Gray"> | 星兜<br>Kabuto | 兜/Helm | 8 | 35 | 20:3 | 80 | 300 | 1d2 | 7 |  | 0 |  |  |  |
+| ID / ID | 記号 / Sym | 名前 / Name | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 94 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-93.svg" width="32" height="46" alt="]" title="] · Brown"> | 硬革帽子<br>Hard Leather Cap | 3 | 3:1 | 15 | 12 |  | 2 |  | 0 |  |  |  |
+| 95 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-93.svg" width="32" height="46" alt="]" title="] · Gray"> | 金属帽子<br>Metal Cap | 10 | 10:1 | 20 | 30 | 1d1 | 3 |  | 0 |  |  |  |
+| 562 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-93.svg" width="32" height="46" alt="]" title="] · Gray"> | 陣笠<br>Jingasa | 15 | 15:2 | 30 | 60 | 1d2 | 4 |  | 0 |  |  |  |
+| 96 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-93.svg" width="32" height="46" alt="]" title="] · Gray"> | 鉄ヘルメット<br>Iron Helm | 20 | 15:1 | 75 | 75 | 1d3 | 5 |  | 0 |  |  |  |
+| 97 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-93.svg" width="32" height="46" alt="]" title="] · Light Gray"> | 鋼鉄ヘルメット<br>Steel Helm | 40 | 20:1 | 60 | 200 | 1d3 | 6 |  | 0 |  |  |  |
+| 413 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-93.svg" width="32" height="46" alt="]" title="] · Light Green"> | ドラゴン・ヘルム<br>Dragon Helm | 60 | 40:5, 60:5 | 50 | 10000 | 1d3 | 8 | [+10] | 0 | 酸で劣化しない, 火炎で劣化しない, 電撃で劣化しない, 冷気で劣化しない |  |  |
+| 560 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-93.svg" width="32" height="46" alt="]" title="] · Dark Gray"> | 星兜<br>Kabuto | 35 | 20:3 | 80 | 300 | 1d2 | 7 |  | 0 |  |  |  |
 ---
 
 ### 凡例 / Legend
@@ -203,4 +203,4 @@ Base items of type 兜 / Helm (tval 32) — 7 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

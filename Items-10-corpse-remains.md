@@ -6,10 +6,10 @@ Base items of type 死体 / Corpse/Remains (tval 10) — 2 entries.
 
 [← アイテム種別一覧 / All item types](Items) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 記号 / Sym | 名前 / Name | 種別 / Type | 副種別 / Sub | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 578 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-126.svg" width="32" height="46" alt="~" title="~ · White"> | の骨<br>Skeleton | 死体/Corpse/Remains | 0 | 1 | 1:2 | 20 | 0 | 1d1 | 0 |  | 0 |  |  |  |
-| 579 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-black-126.svg" width="32" height="46" alt="~" title="~ · Black"> | の死体<br>Corpse | 死体/Corpse/Remains | 1 | 1 | 1:2 | 40 | 0 | 1d1 | 0 |  | 0 |  |  |  |
+| ID / ID | 記号 / Sym | 名前 / Name | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 578 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-126.svg" width="32" height="46" alt="~" title="~ · White"> | の骨<br>Skeleton | 1 | 1:2 | 20 | 0 | 1d1 | 0 |  | 0 |  |  |  |
+| 579 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-black-126.svg" width="32" height="46" alt="~" title="~ · Black"> | の死体<br>Corpse | 1 | 1:2 | 40 | 0 | 1d1 | 0 |  | 0 |  |  |  |
 ---
 
 ### 凡例 / Legend
@@ -198,4 +198,4 @@ Base items of type 死体 / Corpse/Remains (tval 10) — 2 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

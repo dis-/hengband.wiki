@@ -6,12 +6,12 @@ Base items of type トランプの魔法書 / Trump Spellbook (tval 95) — 4 en
 
 [← アイテム種別一覧 / All item types](Items) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 記号 / Sym | 名前 / Name | 種別 / Type | 副種別 / Sub | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 512 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-63.svg" width="32" height="46" alt="?" title="? · Orange"> | [召喚と奇術]<br>[Conjurings Tricks] | トランプの魔法書/Trump Spellbook | 0 | 10 | 10:1 | 30 | 100 | 1d1 | 0 |  | 0 |  |  |  |
-| 513 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-63.svg" width="32" height="46" alt="?" title="? · Orange"> | [万物のデッキ]<br>[Deck of Many Things] | トランプの魔法書/Trump Spellbook | 1 | 20 | 20:1 | 30 | 1000 | 1d1 | 0 |  | 0 |  |  |  |
-| 514 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-63.svg" width="32" height="46" alt="?" title="? · Brown"> | [運命の切札]<br>[Trumps of Doom] | トランプの魔法書/Trump Spellbook | 2 | 50 | 50:1 | 30 | 25000 | 1d1 | 0 |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
-| 515 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-63.svg" width="32" height="46" alt="?" title="? · Brown"> | [ファイブ・エース]<br>[Five Aces] | トランプの魔法書/Trump Spellbook | 3 | 90 | 90:3 | 30 | 100000 | 1d1 | 0 |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
+| ID / ID | 記号 / Sym | 名前 / Name | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 512 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-63.svg" width="32" height="46" alt="?" title="? · Orange"> | [召喚と奇術]<br>[Conjurings Tricks] | 10 | 10:1 | 30 | 100 | 1d1 | 0 |  | 0 |  |  |  |
+| 513 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-63.svg" width="32" height="46" alt="?" title="? · Orange"> | [万物のデッキ]<br>[Deck of Many Things] | 20 | 20:1 | 30 | 1000 | 1d1 | 0 |  | 0 |  |  |  |
+| 514 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-63.svg" width="32" height="46" alt="?" title="? · Brown"> | [運命の切札]<br>[Trumps of Doom] | 50 | 50:1 | 30 | 25000 | 1d1 | 0 |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
+| 515 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-63.svg" width="32" height="46" alt="?" title="? · Brown"> | [ファイブ・エース]<br>[Five Aces] | 90 | 90:3 | 30 | 100000 | 1d1 | 0 |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
 ---
 
 ### 凡例 / Legend
@@ -200,4 +200,4 @@ Base items of type トランプの魔法書 / Trump Spellbook (tval 95) — 4 en
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

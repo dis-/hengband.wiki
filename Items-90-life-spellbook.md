@@ -6,12 +6,12 @@ Base items of type 生命の魔法書 / Life Spellbook (tval 90) — 4 entries.
 
 [← アイテム種別一覧 / All item types](Items) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 記号 / Sym | 名前 / Name | 種別 / Type | 副種別 / Sub | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 330 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-63.svg" width="32" height="46" alt="?" title="? · Light Gray"> | [一般祈祷]<br>[Book of Common Prayer] | 生命の魔法書/Life Spellbook | 0 | 10 | 10:1 | 30 | 100 | 1d1 | 0 |  | 0 |  |  |  |
-| 331 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-63.svg" width="32" height="46" alt="?" title="? · Light Gray"> | [上級祈祷]<br>[High Mass] | 生命の魔法書/Life Spellbook | 1 | 20 | 20:1 | 30 | 1000 | 1d1 | 0 |  | 0 |  |  |  |
-| 332 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-63.svg" width="32" height="46" alt="?" title="? · White"> | [一角獣の書]<br>[Book of the Unicorn] | 生命の魔法書/Life Spellbook | 2 | 50 | 50:1 | 30 | 25000 | 1d1 | 0 |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
-| 333 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-63.svg" width="32" height="46" alt="?" title="? · White"> | [聖杯の加護]<br>[Blessings of the Grail] | 生命の魔法書/Life Spellbook | 3 | 90 | 90:3 | 30 | 100000 | 1d1 | 0 |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
+| ID / ID | 記号 / Sym | 名前 / Name | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 330 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-63.svg" width="32" height="46" alt="?" title="? · Light Gray"> | [一般祈祷]<br>[Book of Common Prayer] | 10 | 10:1 | 30 | 100 | 1d1 | 0 |  | 0 |  |  |  |
+| 331 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-63.svg" width="32" height="46" alt="?" title="? · Light Gray"> | [上級祈祷]<br>[High Mass] | 20 | 20:1 | 30 | 1000 | 1d1 | 0 |  | 0 |  |  |  |
+| 332 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-63.svg" width="32" height="46" alt="?" title="? · White"> | [一角獣の書]<br>[Book of the Unicorn] | 50 | 50:1 | 30 | 25000 | 1d1 | 0 |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
+| 333 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-63.svg" width="32" height="46" alt="?" title="? · White"> | [聖杯の加護]<br>[Blessings of the Grail] | 90 | 90:3 | 30 | 100000 | 1d1 | 0 |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
 ---
 
 ### 凡例 / Legend
@@ -200,4 +200,4 @@ Base items of type 生命の魔法書 / Life Spellbook (tval 90) — 4 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

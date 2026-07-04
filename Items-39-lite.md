@@ -6,19 +6,19 @@ Base items of type 光源 / Lite (tval 39) — 11 entries.
 
 [← アイテム種別一覧 / All item types](Items) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 記号 / Sym | 名前 / Name | 種別 / Type | 副種別 / Sub | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 346 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-126.svg" width="32" height="46" alt="~" title="~ · Brown"> | 松明<br>Wooden Torch | 光源/Lite | 0 | 1 | 1:1 | 30 | 2 | 1d1 | 0 |  | 0 | LITE, LITE_FUEL |  |  |
-| 347 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-126.svg" width="32" height="46" alt="~" title="~ · Light Brown"> | 真鍮のランタン<br>Brass Lantern | 光源/Lite | 1 | 3 | 3:1 | 50 | 35 | 1d1 | 0 |  | 0 | 火炎で劣化しない, LITE_2, LITE_FUEL |  |  |
-| 582 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-126.svg" width="32" height="46" alt="~" title="~ · Orange"> | フェアノールのランプ<br>Feanorian Lamp | 光源/Lite | 2 | 15 | 15:1 | 60 | 450 | 1d1 | 0 |  | 0 | 火炎で劣化しない, LITE_2 |  |  |
-| 564 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-33.svg" width="32" height="46" alt="!" title="! · Yellow"> | 白熱灯<br>Incandescent Light | 光源/Lite | 3 | 20 |  | 5 | 20000 | 1d1 | 0 |  | 0 | 即アーティファクト化 |  |  |
-| 500 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-33.svg" width="32" height="46" alt="!" title="! · Yellow"> | 玻璃瓶<br>Phial | 光源/Lite | 4 | 30 |  | 10 | 10000 | 1d1 | 0 |  | 0 | 即アーティファクト化 |  |  |
-| 501 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-42.svg" width="32" height="46" alt="*" title="* · Yellow"> | 星<br>Star | 光源/Lite | 5 | 50 |  | 5 | 25000 | 1d1 | 0 |  | 0 | 即アーティファクト化 |  |  |
-| 502 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-42.svg" width="32" height="46" alt="*" title="* · Light Red"> | 宝石<br>Jewel | 光源/Lite | 6 | 70 |  | 5 | 60000 | 1d1 | 0 |  | 0 | 即アーティファクト化 |  |  |
-| 590 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-42.svg" width="32" height="46" alt="*" title="* · Light Red"> | 石<br>Stone | 光源/Lite | 7 | 15 |  | 5 | 60000 | 1d1 | 0 |  | 0 | 即アーティファクト化 |  |  |
-| 589 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-42.svg" width="32" height="46" alt="*" title="* · Yellow"> | 石<br>Crystal Ball | 光源/Lite | 8 | 60 |  | 10 | 60000 | 1d1 | 0 |  | 0 | 即アーティファクト化 |  |  |
-| 609 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-42.svg" width="32" height="46" alt="*" title="* · Light Blue"> | 石<br>Levitation Stone | 光源/Lite | 9 | 60 |  | 10 | 60000 | 1d1 | 0 |  | 0 | 即アーティファクト化 |  |  |
-| 669 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-42.svg" width="32" height="46" alt="*" title="* · Light Gray"> | オーブ<br>Orb | 光源/Lite | 10 | 60 |  | 10 | 55000 | 1d1 | 0 |  | 0 | 即アーティファクト化 |  |  |
+| ID / ID | 記号 / Sym | 名前 / Name | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 346 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-126.svg" width="32" height="46" alt="~" title="~ · Brown"> | 松明<br>Wooden Torch | 1 | 1:1 | 30 | 2 | 1d1 | 0 |  | 0 | LITE, LITE_FUEL |  |  |
+| 347 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-126.svg" width="32" height="46" alt="~" title="~ · Light Brown"> | 真鍮のランタン<br>Brass Lantern | 3 | 3:1 | 50 | 35 | 1d1 | 0 |  | 0 | 火炎で劣化しない, LITE_2, LITE_FUEL |  |  |
+| 582 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-126.svg" width="32" height="46" alt="~" title="~ · Orange"> | フェアノールのランプ<br>Feanorian Lamp | 15 | 15:1 | 60 | 450 | 1d1 | 0 |  | 0 | 火炎で劣化しない, LITE_2 |  |  |
+| 564 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-33.svg" width="32" height="46" alt="!" title="! · Yellow"> | 白熱灯<br>Incandescent Light | 20 |  | 5 | 20000 | 1d1 | 0 |  | 0 | 即アーティファクト化 |  |  |
+| 500 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-33.svg" width="32" height="46" alt="!" title="! · Yellow"> | 玻璃瓶<br>Phial | 30 |  | 10 | 10000 | 1d1 | 0 |  | 0 | 即アーティファクト化 |  |  |
+| 501 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-42.svg" width="32" height="46" alt="*" title="* · Yellow"> | 星<br>Star | 50 |  | 5 | 25000 | 1d1 | 0 |  | 0 | 即アーティファクト化 |  |  |
+| 502 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-42.svg" width="32" height="46" alt="*" title="* · Light Red"> | 宝石<br>Jewel | 70 |  | 5 | 60000 | 1d1 | 0 |  | 0 | 即アーティファクト化 |  |  |
+| 590 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-42.svg" width="32" height="46" alt="*" title="* · Light Red"> | 石<br>Stone | 15 |  | 5 | 60000 | 1d1 | 0 |  | 0 | 即アーティファクト化 |  |  |
+| 589 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-42.svg" width="32" height="46" alt="*" title="* · Yellow"> | 石<br>Crystal Ball | 60 |  | 10 | 60000 | 1d1 | 0 |  | 0 | 即アーティファクト化 |  |  |
+| 609 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-42.svg" width="32" height="46" alt="*" title="* · Light Blue"> | 石<br>Levitation Stone | 60 |  | 10 | 60000 | 1d1 | 0 |  | 0 | 即アーティファクト化 |  |  |
+| 669 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-42.svg" width="32" height="46" alt="*" title="* · Light Gray"> | オーブ<br>Orb | 60 |  | 10 | 55000 | 1d1 | 0 |  | 0 | 即アーティファクト化 |  |  |
 ---
 
 ### 凡例 / Legend
@@ -207,4 +207,4 @@ Base items of type 光源 / Lite (tval 39) — 11 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

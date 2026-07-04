@@ -353,7 +353,13 @@ function renderCell(cat, col, e, L) {
   }
 }
 
-const DROP = { Monster: new Set(["vision", "alertness", "evolve.to", "flavor.ja"]) };
+// Columns dropped from the rendered tables. Baseitem/Artifact tables now live on
+// per-type (per-tval) pages, so the Type/Subtype columns are constant/low-value per row.
+const DROP = {
+  Monster: new Set(["vision", "alertness", "evolve.to", "flavor.ja"]),
+  Baseitem: new Set(["itemkind.type_value", "itemkind.subtype_value"]),
+  Artifact: new Set(["base_item.type_value", "base_item.subtype_value"]),
+};
 const colsFor = (cat) => SPEC[cat].columns.filter((c) => !(DROP[cat] && DROP[cat].has(c.field)));
 
 function renderTable(cat, cols, entries, L) {

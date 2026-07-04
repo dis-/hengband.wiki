@@ -6,12 +6,12 @@ Base items of type 秘術の魔法書 / Arcane Spellbook (tval 96) — 4 entries
 
 [← アイテム種別一覧 / All item types](Items) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 記号 / Sym | 名前 / Name | 種別 / Type | 副種別 / Sub | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 516 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-63.svg" width="32" height="46" alt="?" title="? · Gray"> | [初心者教本]<br>[Cantrips for Beginners] | 秘術の魔法書/Arcane Spellbook | 0 | 10 | 10:1 | 30 | 100 | 1d1 | 0 |  | 0 |  |  |  |
-| 517 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-63.svg" width="32" height="46" alt="?" title="? · Gray"> | [小秘術]<br>[Minor Arcana] | 秘術の魔法書/Arcane Spellbook | 1 | 15 | 15:1 | 30 | 250 | 1d1 | 0 |  | 0 |  |  |  |
-| 518 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-63.svg" width="32" height="46" alt="?" title="? · Gray"> | [大秘術]<br>[Major Arcana] | 秘術の魔法書/Arcane Spellbook | 2 | 20 | 20:1 | 30 | 1000 | 1d1 | 0 |  | 0 |  |  |  |
-| 519 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-63.svg" width="32" height="46" alt="?" title="? · Gray"> | [秘術大全]<br>[Manual of Mastery] | 秘術の魔法書/Arcane Spellbook | 3 | 25 | 25:1 | 30 | 2500 | 1d1 | 0 |  | 0 |  |  |  |
+| ID / ID | 記号 / Sym | 名前 / Name | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 516 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-63.svg" width="32" height="46" alt="?" title="? · Gray"> | [初心者教本]<br>[Cantrips for Beginners] | 10 | 10:1 | 30 | 100 | 1d1 | 0 |  | 0 |  |  |  |
+| 517 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-63.svg" width="32" height="46" alt="?" title="? · Gray"> | [小秘術]<br>[Minor Arcana] | 15 | 15:1 | 30 | 250 | 1d1 | 0 |  | 0 |  |  |  |
+| 518 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-63.svg" width="32" height="46" alt="?" title="? · Gray"> | [大秘術]<br>[Major Arcana] | 20 | 20:1 | 30 | 1000 | 1d1 | 0 |  | 0 |  |  |  |
+| 519 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-63.svg" width="32" height="46" alt="?" title="? · Gray"> | [秘術大全]<br>[Manual of Mastery] | 25 | 25:1 | 30 | 2500 | 1d1 | 0 |  | 0 |  |  |  |
 ---
 
 ### 凡例 / Legend
@@ -200,4 +200,4 @@ Base items of type 秘術の魔法書 / Arcane Spellbook (tval 96) — 4 entries
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

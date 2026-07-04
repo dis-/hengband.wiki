@@ -6,12 +6,12 @@ Base items of type 靴 / Boots (tval 30) — 4 entries.
 
 [← アイテム種別一覧 / All item types](Items) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 記号 / Sym | 名前 / Name | 種別 / Type | 副種別 / Sub | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 91 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-93.svg" width="32" height="46" alt="]" title="] · Light Brown"> | 軟革ブーツ<br>Pair of Soft Leather Boots | 靴/Boots | 2 | 3 | 3:1 | 20 | 7 | 1d1 | 2 |  | 0 |  |  |  |
-| 92 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-93.svg" width="32" height="46" alt="]" title="] · Light Brown"> | 硬革ブーツ<br>Pair of Hard Leather Boots | 靴/Boots | 3 | 5 | 5:1 | 40 | 12 | 1d1 | 3 |  | 0 |  |  |  |
-| 585 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-93.svg" width="32" height="46" alt="]" title="] · Light Green"> | ドラゴン・ブーツ<br>Pair of Dragon Boots | 靴/Boots | 4 | 60 | 40:5, 60:5 | 60 | 10000 | 1d3 | 5 | [+10] | 0 | 酸で劣化しない, 火炎で劣化しない, 電撃で劣化しない, 冷気で劣化しない |  |  |
-| 93 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-93.svg" width="32" height="46" alt="]" title="] · Gray"> | 鉄鋲底の靴<br>Pair of Metal Shod Boots | 靴/Boots | 6 | 20 | 15:1 | 80 | 50 | 1d1 | 6 |  | 0 |  |  |  |
+| ID / ID | 記号 / Sym | 名前 / Name | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 91 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-93.svg" width="32" height="46" alt="]" title="] · Light Brown"> | 軟革ブーツ<br>Pair of Soft Leather Boots | 3 | 3:1 | 20 | 7 | 1d1 | 2 |  | 0 |  |  |  |
+| 92 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-93.svg" width="32" height="46" alt="]" title="] · Light Brown"> | 硬革ブーツ<br>Pair of Hard Leather Boots | 5 | 5:1 | 40 | 12 | 1d1 | 3 |  | 0 |  |  |  |
+| 585 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-93.svg" width="32" height="46" alt="]" title="] · Light Green"> | ドラゴン・ブーツ<br>Pair of Dragon Boots | 60 | 40:5, 60:5 | 60 | 10000 | 1d3 | 5 | [+10] | 0 | 酸で劣化しない, 火炎で劣化しない, 電撃で劣化しない, 冷気で劣化しない |  |  |
+| 93 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-93.svg" width="32" height="46" alt="]" title="] · Gray"> | 鉄鋲底の靴<br>Pair of Metal Shod Boots | 20 | 15:1 | 80 | 50 | 1d1 | 6 |  | 0 |  |  |  |
 ---
 
 ### 凡例 / Legend
@@ -200,4 +200,4 @@ Base items of type 靴 / Boots (tval 30) — 4 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

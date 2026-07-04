@@ -6,13 +6,13 @@ Base items of type 矢 / Arrows (tval 17) — 5 entries.
 
 [← アイテム種別一覧 / All item types](Items) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 記号 / Sym | 名前 / Name | 種別 / Type | 副種別 / Sub | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 78 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-123.svg" width="32" height="46" alt="{" title="{ · Light Brown"> | 矢<br>Arrow | 矢/Arrows | 1 | 3 | 3:1, 15:1 | 2 | 1 | 1d4 | 0 |  | 0 |  |  |  |
-| 79 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-123.svg" width="32" height="46" alt="{" title="{ · Light Green"> | 追尾の矢<br>Seeker Arrow | 矢/Arrows | 2 | 55 | 55:3 | 2 | 20 | 6d4 | 0 |  | 0 | 酸で劣化しない, 冷気で劣化しない, 火炎で劣化しない, 電撃で劣化しない |  |  |
-| 195 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-123.svg" width="32" height="46" alt="{" title="{ · Orange"> | 束矢<br>Sheaf Arrow | 矢/Arrows | 3 | 10 | 20:4, 40:2, 50:2 | 4 | 3 | 2d4 | 0 |  | 0 |  |  |  |
-| 293 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-123.svg" width="32" height="46" alt="{" title="{ · Yellow"> | 細矢<br>Flight Arrow | 矢/Arrows | 4 | 3 | 3:2 | 1 | 1 | 1d3 | 0 |  | 0 |  |  |  |
-| 613 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-123.svg" width="32" height="46" alt="{" title="{ · Light Brown"> | 矢<br>Black Arrow | 矢/Arrows | 10 | 35 |  | 2 | 1 | 1d4 | 0 |  | 0 | 即アーティファクト化 |  |  |
+| ID / ID | 記号 / Sym | 名前 / Name | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 78 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-123.svg" width="32" height="46" alt="{" title="{ · Light Brown"> | 矢<br>Arrow | 3 | 3:1, 15:1 | 2 | 1 | 1d4 | 0 |  | 0 |  |  |  |
+| 79 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-123.svg" width="32" height="46" alt="{" title="{ · Light Green"> | 追尾の矢<br>Seeker Arrow | 55 | 55:3 | 2 | 20 | 6d4 | 0 |  | 0 | 酸で劣化しない, 冷気で劣化しない, 火炎で劣化しない, 電撃で劣化しない |  |  |
+| 195 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-123.svg" width="32" height="46" alt="{" title="{ · Orange"> | 束矢<br>Sheaf Arrow | 10 | 20:4, 40:2, 50:2 | 4 | 3 | 2d4 | 0 |  | 0 |  |  |  |
+| 293 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-123.svg" width="32" height="46" alt="{" title="{ · Yellow"> | 細矢<br>Flight Arrow | 3 | 3:2 | 1 | 1 | 1d3 | 0 |  | 0 |  |  |  |
+| 613 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-123.svg" width="32" height="46" alt="{" title="{ · Light Brown"> | 矢<br>Black Arrow | 35 |  | 2 | 1 | 1d4 | 0 |  | 0 | 即アーティファクト化 |  |  |
 ---
 
 ### 凡例 / Legend
@@ -201,4 +201,4 @@ Base items of type 矢 / Arrows (tval 17) — 5 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

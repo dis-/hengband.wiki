@@ -6,15 +6,15 @@ Base items of type シャベル/つるはし / Digger (tval 20) — 7 entries.
 
 [← アイテム種別一覧 / All item types](Items) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 記号 / Sym | 名前 / Name | 種別 / Type | 副種別 / Sub | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 84 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-92.svg" width="32" height="46" alt="\" title="\ · Gray"> | シャベル<br>Shovel | シャベル/つるはし/Digger | 1 | 1 | 5:16 | 60 | 10 | 1d2 | 0 |  | 1 | 採掘 |  |  |
-| 85 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-92.svg" width="32" height="46" alt="\" title="\ · Light Green"> | ノームのシャベル<br>Gnomish Shovel | シャベル/つるはし/Digger | 2 | 20 | 15:4 | 60 | 100 | 1d2 | 0 |  | 2 | 採掘 |  |  |
-| 86 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-92.svg" width="32" height="46" alt="\" title="\ · Light Blue"> | ドワーフのシャベル<br>Dwarven Shovel | シャベル/つるはし/Digger | 3 | 40 | 20:1 | 120 | 200 | 1d3 | 0 |  | 3 | 採掘 |  |  |
-| 87 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-92.svg" width="32" height="46" alt="\" title="\ · Gray"> | つるはし<br>Pick | シャベル/つるはし/Digger | 4 | 5 | 10:16 | 150 | 50 | 1d3 | 0 |  | 1 | 採掘 |  |  |
-| 88 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-92.svg" width="32" height="46" alt="\" title="\ · Green"> | オークのつるはし<br>Orcish Pick | シャベル/つるはし/Digger | 5 | 30 | 15:4 | 150 | 300 | 1d3 | 0 |  | 2 | 採掘 |  |  |
-| 89 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-92.svg" width="32" height="46" alt="\" title="\ · Blue"> | ドワーフのつるはし<br>Dwarven Pick | シャベル/つるはし/Digger | 6 | 50 | 20:1 | 200 | 600 | 1d4 | 0 |  | 3 | 採掘 |  |  |
-| 28 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-92.svg" width="32" height="46" alt="\" title="\ · Dark Gray"> | 戦闘用つるはし<br>Mattock | シャベル/つるはし/Digger | 7 | 50 | 30:1 | 250 | 700 | 1d8 | 0 |  | 2 | 採掘 |  |  |
+| ID / ID | 記号 / Sym | 名前 / Name | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 84 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-92.svg" width="32" height="46" alt="\" title="\ · Gray"> | シャベル<br>Shovel | 1 | 5:16 | 60 | 10 | 1d2 | 0 |  | 1 | 採掘 |  |  |
+| 85 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-92.svg" width="32" height="46" alt="\" title="\ · Light Green"> | ノームのシャベル<br>Gnomish Shovel | 20 | 15:4 | 60 | 100 | 1d2 | 0 |  | 2 | 採掘 |  |  |
+| 86 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-92.svg" width="32" height="46" alt="\" title="\ · Light Blue"> | ドワーフのシャベル<br>Dwarven Shovel | 40 | 20:1 | 120 | 200 | 1d3 | 0 |  | 3 | 採掘 |  |  |
+| 87 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-92.svg" width="32" height="46" alt="\" title="\ · Gray"> | つるはし<br>Pick | 5 | 10:16 | 150 | 50 | 1d3 | 0 |  | 1 | 採掘 |  |  |
+| 88 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-92.svg" width="32" height="46" alt="\" title="\ · Green"> | オークのつるはし<br>Orcish Pick | 30 | 15:4 | 150 | 300 | 1d3 | 0 |  | 2 | 採掘 |  |  |
+| 89 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-92.svg" width="32" height="46" alt="\" title="\ · Blue"> | ドワーフのつるはし<br>Dwarven Pick | 50 | 20:1 | 200 | 600 | 1d4 | 0 |  | 3 | 採掘 |  |  |
+| 28 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-92.svg" width="32" height="46" alt="\" title="\ · Dark Gray"> | 戦闘用つるはし<br>Mattock | 50 | 30:1 | 250 | 700 | 1d8 | 0 |  | 2 | 採掘 |  |  |
 ---
 
 ### 凡例 / Legend
@@ -203,4 +203,4 @@ Base items of type シャベル/つるはし / Digger (tval 20) — 7 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

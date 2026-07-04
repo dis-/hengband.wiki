@@ -6,28 +6,28 @@ Base items of type 鈍器 / Hafted Weapon (tval 21) — 20 entries.
 
 [← アイテム種別一覧 / All item types](Items) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 記号 / Sym | 名前 / Name | 種別 / Type | 副種別 / Sub | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 542 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-92.svg" width="32" height="46" alt="\" title="\ · Brown"> | 棍棒<br>Club | 鈍器/Hafted Weapon | 1 | 0 | 0:1 | 100 | 3 | 1d4 | 0 |  | 0 |  |  |  |
-| 49 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-92.svg" width="32" height="46" alt="\" title="\ · Dark Gray"> | ムチ<br>Whip | 鈍器/Hafted Weapon | 2 | 3 | 3:1 | 30 | 30 | 1d6 | 0 |  | 0 |  |  |  |
-| 54 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-92.svg" width="32" height="46" alt="\" title="\ · Light Brown"> | クォータースタッフ<br>Quarterstaff | 鈍器/Hafted Weapon | 3 | 10 | 10:1 | 150 | 200 | 1d9 | 0 |  | 0 |  |  |  |
-| 539 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-92.svg" width="32" height="46" alt="\" title="\ · Brown"> | ヌンチャク<br>Nunchaku | 鈍器/Hafted Weapon | 4 | 10 | 10:2 | 60 | 120 | 2d3 | 0 |  | 0 |  |  |  |
-| 53 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-92.svg" width="32" height="46" alt="\" title="\ · Dark Gray"> | メイス<br>Mace | 鈍器/Hafted Weapon | 5 | 5 | 5:1 | 120 | 130 | 2d4 | 0 |  | 0 |  |  |  |
-| 48 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-92.svg" width="32" height="46" alt="\" title="\ · Dark Gray"> | 鎖つき鉄球<br>Ball-and-Chain | 鈍器/Hafted Weapon | 6 | 10 | 10:1 | 150 | 200 | 2d4 | 0 |  | 0 | 騎乗武器 |  |  |
-| 541 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-92.svg" width="32" height="46" alt="\" title="\ · Light Brown"> | 錫杖<br>Jo Staff | 鈍器/Hafted Weapon | 7 | 10 | 10:2 | 70 | 200 | 1d7 | 0 |  | 0 |  |  |  |
-| 55 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-92.svg" width="32" height="46" alt="\" title="\ · Dark Gray"> | ウォー・ハンマー<br>War Hammer | 鈍器/Hafted Weapon | 8 | 5 | 5:1 | 120 | 225 | 3d3 | 0 |  | 0 | 騎乗武器 |  |  |
-| 529 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-92.svg" width="32" height="46" alt="\" title="\ · Brown"> | 三節棍<br>Three Piece Rod | 鈍器/Hafted Weapon | 11 | 15 | 15:3 | 120 | 350 | 3d3 | 0 |  | 0 |  |  |  |
-| 52 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-92.svg" width="32" height="46" alt="\" title="\ · Dark Gray"> | モーニング・スター<br>Morning Star | 鈍器/Hafted Weapon | 12 | 10 | 10:1 | 150 | 396 | 2d6 | 0 |  | 0 |  |  |  |
-| 50 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-92.svg" width="32" height="46" alt="\" title="\ · Dark Gray"> | フレイル<br>Flail | 鈍器/Hafted Weapon | 13 | 10 | 10:1 | 150 | 353 | 2d6 | 0 |  | 0 | 騎乗武器 |  |  |
-| 540 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-92.svg" width="32" height="46" alt="\" title="\ · Light Brown"> | 六尺棒<br>Bo Staff | 鈍器/Hafted Weapon | 14 | 15 | 15:1 | 160 | 310 | 1d11 | 0 |  | 0 |  |  |  |
-| 56 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-92.svg" width="32" height="46" alt="\" title="\ · Dark Gray"> | 鉛詰めメイス<br>Lead-Filled Mace | 鈍器/Hafted Weapon | 15 | 15 | 15:1 | 180 | 502 | 3d4 | 0 |  | 0 |  |  |  |
-| 538 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-92.svg" width="32" height="46" alt="\" title="\ · Brown"> | 鉄棒<br>Tetsubo | 鈍器/Hafted Weapon | 16 | 25 | 15:2 | 190 | 570 | 2d7 | 0 |  | 0 |  |  |  |
-| 51 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-92.svg" width="32" height="46" alt="\" title="\ · Yellow"> | ヘヴィ・フレイル<br>Two-Handed Flail | 鈍器/Hafted Weapon | 18 | 45 | 20:1 | 280 | 590 | 3d6 | 0 |  | 0 |  |  |  |
-| 399 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-92.svg" width="32" height="46" alt="\" title="\ · Dark Gray"> | グレート・ハンマー<br>Great Hammer | 鈍器/Hafted Weapon | 19 | 45 | 30:3 | 300 | 350 | 4d6 | 0 |  | 0 |  |  |  |
-| 57 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-92.svg" width="32" height="46" alt="\" title="\ · Violet"> | 粉砕のメイス<br>Mace of Disruption | 鈍器/Hafted Weapon | 20 | 80 | 80:8 | 400 | 4300 | 5d8 | 0 |  | 0 | SLAY_UNDEAD |  |  |
-| 581 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-92.svg" width="32" height="46" alt="\" title="\ · Yellow"> | 魔術師の杖<br>Wizardstaff | 鈍器/Hafted Weapon | 21 | 25 | 25:4, 50:4 | 40 | 4000 | 1d2 | 0 |  | 0 | DEC_MANA |  |  |
-| 498 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-92.svg" width="32" height="46" alt="\" title="\ · Dark Gray"> | 冥界の大鉄杖<br>Mighty Hammer | 鈍器/Hafted Weapon | 50 | 15 |  | 200 | 1000 | 3d9 | 0 |  | 0 | 即アーティファクト化, 騎乗武器 |  |  |
-| 621 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-92.svg" width="32" height="46" alt="\" title="\ · Yellow"> | 棒<br>Stick | 鈍器/Hafted Weapon | 63 | 1 |  | 333 | 1000000 |  |  |  | 0 | 即アーティファクト化 |  |  |
+| ID / ID | 記号 / Sym | 名前 / Name | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 542 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-92.svg" width="32" height="46" alt="\" title="\ · Brown"> | 棍棒<br>Club | 0 | 0:1 | 100 | 3 | 1d4 | 0 |  | 0 |  |  |  |
+| 49 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-92.svg" width="32" height="46" alt="\" title="\ · Dark Gray"> | ムチ<br>Whip | 3 | 3:1 | 30 | 30 | 1d6 | 0 |  | 0 |  |  |  |
+| 54 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-92.svg" width="32" height="46" alt="\" title="\ · Light Brown"> | クォータースタッフ<br>Quarterstaff | 10 | 10:1 | 150 | 200 | 1d9 | 0 |  | 0 |  |  |  |
+| 539 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-92.svg" width="32" height="46" alt="\" title="\ · Brown"> | ヌンチャク<br>Nunchaku | 10 | 10:2 | 60 | 120 | 2d3 | 0 |  | 0 |  |  |  |
+| 53 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-92.svg" width="32" height="46" alt="\" title="\ · Dark Gray"> | メイス<br>Mace | 5 | 5:1 | 120 | 130 | 2d4 | 0 |  | 0 |  |  |  |
+| 48 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-92.svg" width="32" height="46" alt="\" title="\ · Dark Gray"> | 鎖つき鉄球<br>Ball-and-Chain | 10 | 10:1 | 150 | 200 | 2d4 | 0 |  | 0 | 騎乗武器 |  |  |
+| 541 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-92.svg" width="32" height="46" alt="\" title="\ · Light Brown"> | 錫杖<br>Jo Staff | 10 | 10:2 | 70 | 200 | 1d7 | 0 |  | 0 |  |  |  |
+| 55 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-92.svg" width="32" height="46" alt="\" title="\ · Dark Gray"> | ウォー・ハンマー<br>War Hammer | 5 | 5:1 | 120 | 225 | 3d3 | 0 |  | 0 | 騎乗武器 |  |  |
+| 529 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-92.svg" width="32" height="46" alt="\" title="\ · Brown"> | 三節棍<br>Three Piece Rod | 15 | 15:3 | 120 | 350 | 3d3 | 0 |  | 0 |  |  |  |
+| 52 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-92.svg" width="32" height="46" alt="\" title="\ · Dark Gray"> | モーニング・スター<br>Morning Star | 10 | 10:1 | 150 | 396 | 2d6 | 0 |  | 0 |  |  |  |
+| 50 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-92.svg" width="32" height="46" alt="\" title="\ · Dark Gray"> | フレイル<br>Flail | 10 | 10:1 | 150 | 353 | 2d6 | 0 |  | 0 | 騎乗武器 |  |  |
+| 540 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-92.svg" width="32" height="46" alt="\" title="\ · Light Brown"> | 六尺棒<br>Bo Staff | 15 | 15:1 | 160 | 310 | 1d11 | 0 |  | 0 |  |  |  |
+| 56 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-92.svg" width="32" height="46" alt="\" title="\ · Dark Gray"> | 鉛詰めメイス<br>Lead-Filled Mace | 15 | 15:1 | 180 | 502 | 3d4 | 0 |  | 0 |  |  |  |
+| 538 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-92.svg" width="32" height="46" alt="\" title="\ · Brown"> | 鉄棒<br>Tetsubo | 25 | 15:2 | 190 | 570 | 2d7 | 0 |  | 0 |  |  |  |
+| 51 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-92.svg" width="32" height="46" alt="\" title="\ · Yellow"> | ヘヴィ・フレイル<br>Two-Handed Flail | 45 | 20:1 | 280 | 590 | 3d6 | 0 |  | 0 |  |  |  |
+| 399 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-92.svg" width="32" height="46" alt="\" title="\ · Dark Gray"> | グレート・ハンマー<br>Great Hammer | 45 | 30:3 | 300 | 350 | 4d6 | 0 |  | 0 |  |  |  |
+| 57 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-92.svg" width="32" height="46" alt="\" title="\ · Violet"> | 粉砕のメイス<br>Mace of Disruption | 80 | 80:8 | 400 | 4300 | 5d8 | 0 |  | 0 | SLAY_UNDEAD |  |  |
+| 581 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-92.svg" width="32" height="46" alt="\" title="\ · Yellow"> | 魔術師の杖<br>Wizardstaff | 25 | 25:4, 50:4 | 40 | 4000 | 1d2 | 0 |  | 0 | DEC_MANA |  |  |
+| 498 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-92.svg" width="32" height="46" alt="\" title="\ · Dark Gray"> | 冥界の大鉄杖<br>Mighty Hammer | 15 |  | 200 | 1000 | 3d9 | 0 |  | 0 | 即アーティファクト化, 騎乗武器 |  |  |
+| 621 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-92.svg" width="32" height="46" alt="\" title="\ · Yellow"> | 棒<br>Stick | 1 |  | 333 | 1000000 |  |  |  | 0 | 即アーティファクト化 |  |  |
 ---
 
 ### 凡例 / Legend
@@ -216,4 +216,4 @@ Base items of type 鈍器 / Hafted Weapon (tval 21) — 20 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

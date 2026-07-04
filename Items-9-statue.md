@@ -6,19 +6,19 @@ Base items of type 像 / Statue (tval 9) — 11 entries.
 
 [← アイテム種別一覧 / All item types](Items) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 記号 / Sym | 名前 / Name | 種別 / Type | 副種別 / Sub | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 568 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-96.svg" width="32" height="46" alt="`" title="` · Brown"> | #の木の像<br>Wooden Statue of # | 像/Statue | 0 | 5 | 5:3 | 200 | 75 | 1d1 | 0 |  | 0 |  |  |  |
-| 569 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-96.svg" width="32" height="46" alt="`" title="` · Light Brown"> | #の粘土像<br>Clay Statue of # | 像/Statue | 1 | 10 | 10:3 | 500 | 50 | 1d1 | 0 |  | 0 |  |  |  |
-| 570 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-96.svg" width="32" height="46" alt="`" title="` · Gray"> | #の石像<br>Stone Statue of # | 像/Statue | 2 | 15 | 15:3 | 500 | 100 | 1d1 | 0 |  | 0 |  |  |  |
-| 571 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-96.svg" width="32" height="46" alt="`" title="` · Dark Gray"> | #の鉄の像<br>Iron Statue of # | 像/Statue | 3 | 20 | 20:3 | 500 | 200 | 1d1 | 0 |  | 0 |  |  |  |
-| 572 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-96.svg" width="32" height="46" alt="`" title="` · Orange"> | #の銅像<br>Copper Statue of # | 像/Statue | 4 | 25 | 25:3 | 500 | 500 | 1d1 | 0 |  | 0 |  |  |  |
-| 573 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-96.svg" width="32" height="46" alt="`" title="` · Light Gray"> | #の銀の像<br>Silver Statue of # | 像/Statue | 5 | 30 | 30:3 | 500 | 1000 | 1d1 | 0 |  | 0 |  |  |  |
-| 574 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-96.svg" width="32" height="46" alt="`" title="` · Yellow"> | #の金の像<br>Golden Statue of # | 像/Statue | 6 | 40 | 40:3 | 500 | 2500 | 1d1 | 0 |  | 0 |  |  |  |
-| 575 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-96.svg" width="32" height="46" alt="`" title="` · White"> | #の象牙の像<br>Ivory Statue of # | 像/Statue | 7 | 45 | 45:3 | 500 | 2000 | 1d1 | 0 |  | 0 |  |  |  |
-| 576 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-96.svg" width="32" height="46" alt="`" title="` · Light Blue"> | #のミスリル像<br>Mithril Statue of # | 像/Statue | 8 | 80 | 80:3 | 500 | 10000 | 1d1 | 0 |  | 0 |  |  |  |
-| 577 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-96.svg" width="32" height="46" alt="`" title="` · Violet"> | #の装飾された像<br>Ornate Statue of # | 像/Statue | 9 | 50 | 50:3 | 500 | 5000 | 1d1 | 0 |  | 0 |  |  |  |
-| 643 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-126.svg" width="32" height="46" alt="~" title="~ · Gray"> | #の写真<br>Photograph of # | 像/Statue | 50 | 0 | 0:255 | 1 | 0 | 1d1 | 0 |  | 0 |  |  |  |
+| ID / ID | 記号 / Sym | 名前 / Name | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 568 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-96.svg" width="32" height="46" alt="`" title="` · Brown"> | #の木の像<br>Wooden Statue of # | 5 | 5:3 | 200 | 75 | 1d1 | 0 |  | 0 |  |  |  |
+| 569 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-96.svg" width="32" height="46" alt="`" title="` · Light Brown"> | #の粘土像<br>Clay Statue of # | 10 | 10:3 | 500 | 50 | 1d1 | 0 |  | 0 |  |  |  |
+| 570 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-96.svg" width="32" height="46" alt="`" title="` · Gray"> | #の石像<br>Stone Statue of # | 15 | 15:3 | 500 | 100 | 1d1 | 0 |  | 0 |  |  |  |
+| 571 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-96.svg" width="32" height="46" alt="`" title="` · Dark Gray"> | #の鉄の像<br>Iron Statue of # | 20 | 20:3 | 500 | 200 | 1d1 | 0 |  | 0 |  |  |  |
+| 572 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-96.svg" width="32" height="46" alt="`" title="` · Orange"> | #の銅像<br>Copper Statue of # | 25 | 25:3 | 500 | 500 | 1d1 | 0 |  | 0 |  |  |  |
+| 573 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-96.svg" width="32" height="46" alt="`" title="` · Light Gray"> | #の銀の像<br>Silver Statue of # | 30 | 30:3 | 500 | 1000 | 1d1 | 0 |  | 0 |  |  |  |
+| 574 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-96.svg" width="32" height="46" alt="`" title="` · Yellow"> | #の金の像<br>Golden Statue of # | 40 | 40:3 | 500 | 2500 | 1d1 | 0 |  | 0 |  |  |  |
+| 575 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-96.svg" width="32" height="46" alt="`" title="` · White"> | #の象牙の像<br>Ivory Statue of # | 45 | 45:3 | 500 | 2000 | 1d1 | 0 |  | 0 |  |  |  |
+| 576 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-96.svg" width="32" height="46" alt="`" title="` · Light Blue"> | #のミスリル像<br>Mithril Statue of # | 80 | 80:3 | 500 | 10000 | 1d1 | 0 |  | 0 |  |  |  |
+| 577 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-96.svg" width="32" height="46" alt="`" title="` · Violet"> | #の装飾された像<br>Ornate Statue of # | 50 | 50:3 | 500 | 5000 | 1d1 | 0 |  | 0 |  |  |  |
+| 643 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-126.svg" width="32" height="46" alt="~" title="~ · Gray"> | #の写真<br>Photograph of # | 0 | 0:255 | 1 | 0 | 1d1 | 0 |  | 0 |  |  |  |
 ---
 
 ### 凡例 / Legend
@@ -207,4 +207,4 @@ Base items of type 像 / Statue (tval 9) — 11 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

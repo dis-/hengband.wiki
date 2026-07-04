@@ -6,17 +6,17 @@ Fixed artifacts whose base item is 籠手 / Gloves (tval 31) — 9 entries.
 
 [← アーティファクト種別一覧 / All artifact types](Artifacts) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 名前 / Name | 種別 / Type | サブ種別 / Subtype | 階層 / Depth | 希少度 / Rarity | 重量 / Weight | 売値 / Cost | pval / pval | ダイス / Dice | AC / AC | 発動 / Activation | 能力フラグ / Flags | フレーバー / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 52 | 『カンベレグ』<br>'Cambeleg' | 籠手/Gloves | 1 | 10 | 6 | 5 | 36000 | 2 |  | 1 [+15] |  | 腕力+, 耐久+, 麻痺知らず | 「剛き掌」を意味する名を持つ、この英雄の手甲は、戦いにおける偉大なる武勇をもたらす。<br>A hero's handgear that lends great prowess in battle. |
-| 53 | 『カンミスリム』<br>'Cammithrim' | 籠手/Gloves | 1 | 10 | 3 | 5 | 30000 |  |  | 1 [+10] | BO_MISS_1 | 麻痺知らず, 耐光, 耐久維持, 光源半径+3, EASY_SPELL | この篭手は使用者の道を照らすほど明るく輝き、非常に短い周期で魔法の矢を放つことができる。<br>These gloves glow so brightly as to light the way for their owner and cast magical bolts with great frequency. |
-| 54 | 『パウアハッハ』<br>'Paurhach' | 籠手/Gloves | 2 | 10 | 10 | 25 | 15000 | 2 |  | 2 [+15] | BO_FIRE_1 | 腕力+, 耐火, 耐轟音, 魔道具支配 | シンダール語で「跳ねる炎の拳」の名を持つこの篭手は炎に包まれており、身に付ける者は火の球を撃ち出すことも出来る。<br>A fiery set of gauntlets that can even shoot fire from the user's hands. |
-| 55 | アヴァロンの主コーウィンの<br>of Corwin | 籠手/Gloves | 2 | 10 | 40 | 25 | 43000 | 4 |  | 2 [+15] |  | 耐久維持, 耐久+, 急回復, 耐冷, 麻痺知らず | 並外れた強靭さを持つアンバーの王子コーウィンのガントレットだ。<br>These gauntlets belonged to Prince Corwin of Amber and are imbued with his extraordinary toughness. |
-| 56 | 『パウラエゲン』<br>'Pauraegen' | 籠手/Gloves | 2 | 10 | 10 | 25 | 11000 | 2 |  | 2 [+15] | BO_ELEC_1 | 器用+, 耐電, 耐暗黒, 永遠の光源 | シンダール語で「鋭き拳」を意味する名を持つこの籠手は常に火花を散らしていて、電撃の矢を放つことができる。<br>A set of handgear with sparks surrounding it, able to fire bolts of electricity. |
-| 57 | 『パウアネン』<br>'Paurnen' | 籠手/Gloves | 2 | 10 | 10 | 25 | 12000 | 2 |  | 2 [+15] | BO_ACID_1 | 賢さ+, 耐酸, 耐劣化, 麻痺知らず | シンダール語で「水の拳」を意味する名を持つこの籠手は常に酸でてかっていて、酸の矢を放つことができる。<br>A set of handgear so corrosive that it may fire bolts of acid. |
-| 58 | サノスの<br>of Thanos | 籠手/Gloves | 2 | 10 | 20 | 25 | 0 | 2 |  | 2 |  | 腕力+, 器用+, 耐劣化, 耐因果混乱, 火炎免疫, 経験値維持, 耐地獄, 耐混乱, 耐カオス, 耐毒, 冷気免疫, 反感, 呪い, 強い呪い, 太古の怨念, TELEPORT, RANDOM_CURSE1 |  |
-| 59 | 上級王フィンゴルフィンの<br>of Fingolfin | 籠手/Gloves | 5 | 40 | 15 | 40 | 110000 | 4 |  | 5 [+20] | 魔法の矢 (150)/Magic arrow (150) | 器用+, 麻痺知らず, 耐酸, XTRA_POWER | フェアノール亡き後中つ国のノルドールを率いて冥王と戦った上級王フィンゴルフィンの篭手だ。彼はただ一人でモルゴスに戦いを挑み、その体に永遠に痛み続ける八つの傷を刻みつけた。<br>The hand-sheathing of Fingolfin, warrior-king of Elves and Men, who gave Morgoth seven mighty wounds and pain that will last forever. |
-| 185 | 『パウアニンメン』<br>'Paurnimmen' | 籠手/Gloves | 2 | 10 | 20 | 25 | 13000 | 2 |  | 2 [+15] | BO_COLD_1 | 知能+, 耐冷, 耐破片, EASY_SPELL | シンダール語で「白き拳」を意味する名を持つこの籠手は常に冷たく輝き、氷の矢を放つことができる。<br>A set of handgear so icy as to be able to fire frost bolts. |
+| ID / ID | 名前 / Name | 階層 / Depth | 希少度 / Rarity | 重量 / Weight | 売値 / Cost | pval / pval | ダイス / Dice | AC / AC | 発動 / Activation | 能力フラグ / Flags | フレーバー / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 52 | 『カンベレグ』<br>'Cambeleg' | 10 | 6 | 5 | 36000 | 2 |  | 1 [+15] |  | 腕力+, 耐久+, 麻痺知らず | 「剛き掌」を意味する名を持つ、この英雄の手甲は、戦いにおける偉大なる武勇をもたらす。<br>A hero's handgear that lends great prowess in battle. |
+| 53 | 『カンミスリム』<br>'Cammithrim' | 10 | 3 | 5 | 30000 |  |  | 1 [+10] | BO_MISS_1 | 麻痺知らず, 耐光, 耐久維持, 光源半径+3, EASY_SPELL | この篭手は使用者の道を照らすほど明るく輝き、非常に短い周期で魔法の矢を放つことができる。<br>These gloves glow so brightly as to light the way for their owner and cast magical bolts with great frequency. |
+| 54 | 『パウアハッハ』<br>'Paurhach' | 10 | 10 | 25 | 15000 | 2 |  | 2 [+15] | BO_FIRE_1 | 腕力+, 耐火, 耐轟音, 魔道具支配 | シンダール語で「跳ねる炎の拳」の名を持つこの篭手は炎に包まれており、身に付ける者は火の球を撃ち出すことも出来る。<br>A fiery set of gauntlets that can even shoot fire from the user's hands. |
+| 55 | アヴァロンの主コーウィンの<br>of Corwin | 10 | 40 | 25 | 43000 | 4 |  | 2 [+15] |  | 耐久維持, 耐久+, 急回復, 耐冷, 麻痺知らず | 並外れた強靭さを持つアンバーの王子コーウィンのガントレットだ。<br>These gauntlets belonged to Prince Corwin of Amber and are imbued with his extraordinary toughness. |
+| 56 | 『パウラエゲン』<br>'Pauraegen' | 10 | 10 | 25 | 11000 | 2 |  | 2 [+15] | BO_ELEC_1 | 器用+, 耐電, 耐暗黒, 永遠の光源 | シンダール語で「鋭き拳」を意味する名を持つこの籠手は常に火花を散らしていて、電撃の矢を放つことができる。<br>A set of handgear with sparks surrounding it, able to fire bolts of electricity. |
+| 57 | 『パウアネン』<br>'Paurnen' | 10 | 10 | 25 | 12000 | 2 |  | 2 [+15] | BO_ACID_1 | 賢さ+, 耐酸, 耐劣化, 麻痺知らず | シンダール語で「水の拳」を意味する名を持つこの籠手は常に酸でてかっていて、酸の矢を放つことができる。<br>A set of handgear so corrosive that it may fire bolts of acid. |
+| 58 | サノスの<br>of Thanos | 10 | 20 | 25 | 0 | 2 |  | 2 |  | 腕力+, 器用+, 耐劣化, 耐因果混乱, 火炎免疫, 経験値維持, 耐地獄, 耐混乱, 耐カオス, 耐毒, 冷気免疫, 反感, 呪い, 強い呪い, 太古の怨念, TELEPORT, RANDOM_CURSE1 |  |
+| 59 | 上級王フィンゴルフィンの<br>of Fingolfin | 40 | 15 | 40 | 110000 | 4 |  | 5 [+20] | 魔法の矢 (150)/Magic arrow (150) | 器用+, 麻痺知らず, 耐酸, XTRA_POWER | フェアノール亡き後中つ国のノルドールを率いて冥王と戦った上級王フィンゴルフィンの篭手だ。彼はただ一人でモルゴスに戦いを挑み、その体に永遠に痛み続ける八つの傷を刻みつけた。<br>The hand-sheathing of Fingolfin, warrior-king of Elves and Men, who gave Morgoth seven mighty wounds and pain that will last forever. |
+| 185 | 『パウアニンメン』<br>'Paurnimmen' | 10 | 20 | 25 | 13000 | 2 |  | 2 [+15] | BO_COLD_1 | 知能+, 耐冷, 耐破片, EASY_SPELL | シンダール語で「白き拳」を意味する名を持つこの籠手は常に冷たく輝き、氷の矢を放つことができる。<br>A set of handgear so icy as to be able to fire frost bolts. |
 ---
 
 ### 凡例 / Legend
@@ -194,4 +194,4 @@ Fixed artifacts whose base item is 籠手 / Gloves (tval 31) — 9 entries.
 
 > 🤖 このページは `lib/edit/ArtifactDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ArtifactDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

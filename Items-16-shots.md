@@ -6,11 +6,11 @@ Base items of type 弾 / Shots (tval 16) — 3 entries.
 
 [← アイテム種別一覧 / All item types](Items) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 記号 / Sym | 名前 / Name | 種別 / Type | 副種別 / Sub | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 82 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-123.svg" width="32" height="46" alt="{" title="{ · Gray"> | 丸い小石<br>Rounded Pebble | 弾/Shots | 0 | 0 | 0:1 | 4 | 1 | 1d2 | 0 |  | 0 |  |  |  |
-| 83 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-123.svg" width="32" height="46" alt="{" title="{ · Gray"> | 鉄弾<br>Iron Shot | 弾/Shots | 1 | 3 | 3:1 | 5 | 2 | 1d3 | 0 |  | 0 |  |  |  |
-| 196 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-123.svg" width="32" height="46" alt="{" title="{ · Light Blue"> | ミスリルの弾<br>Mithril Shot | 弾/Shots | 2 | 25 | 30:3 | 5 | 15 | 4d3 | 0 |  | 0 | 酸で劣化しない, 冷気で劣化しない, 火炎で劣化しない, 電撃で劣化しない |  |  |
+| ID / ID | 記号 / Sym | 名前 / Name | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 82 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-123.svg" width="32" height="46" alt="{" title="{ · Gray"> | 丸い小石<br>Rounded Pebble | 0 | 0:1 | 4 | 1 | 1d2 | 0 |  | 0 |  |  |  |
+| 83 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-123.svg" width="32" height="46" alt="{" title="{ · Gray"> | 鉄弾<br>Iron Shot | 3 | 3:1 | 5 | 2 | 1d3 | 0 |  | 0 |  |  |  |
+| 196 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-123.svg" width="32" height="46" alt="{" title="{ · Light Blue"> | ミスリルの弾<br>Mithril Shot | 25 | 30:3 | 5 | 15 | 4d3 | 0 |  | 0 | 酸で劣化しない, 冷気で劣化しない, 火炎で劣化しない, 電撃で劣化しない |  |  |
 ---
 
 ### 凡例 / Legend
@@ -199,4 +199,4 @@ Base items of type 弾 / Shots (tval 16) — 3 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

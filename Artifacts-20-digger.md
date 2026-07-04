@@ -6,9 +6,9 @@ Fixed artifacts whose base item is シャベル/つるはし / Digger (tval 20) 
 
 [← アーティファクト種別一覧 / All artifact types](Artifacts) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 名前 / Name | 種別 / Type | サブ種別 / Subtype | 階層 / Depth | 希少度 / Rarity | 重量 / Weight | 売値 / Cost | pval / pval | ダイス / Dice | AC / AC | 発動 / Activation | 能力フラグ / Flags | フレーバー / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 211 | ナインの<br>of Nain | シャベル/つるはし/Digger | 7 | 60 | 5 | 250 | 80000 | 6 | 3d8 (+12,+18) |  | 岩石溶解/Stone to mud | 採掘, 赤外線視力, 探索, 腕力+, オーク倍打, トロル倍打, 巨人倍打, 竜倍打, 溶解属性, 耐酸, 耐暗黒, 耐劣化 | アザヌルビザールの戦いにおいて、スロール王の仇を討つためアゾグに決闘を挑んだナインが使っていたつるはしだ。「するとその時、くろがね連山の一族がやって来て、遂に戦局を一変させたのである。戦場に遅れて新たに到着したグロールの息子ナインの率いる、鎖かたびらに身を固めた戦士たちは『アゾグ！アゾグ！』と呼ばわり、前に立ちはだかる者があればつるはしで当たるをさいわい斬り倒しながら、オークたちの間をモリアの入口に向かって突進していった。」<br>Wielded by Nain of the Iron Hills at the Battle of Azanulbizar, this great mattock brought victory to the Dwarves over Azog's Orcs - though Nain himself fell at the last, even with victory already assured. |
+| ID / ID | 名前 / Name | 階層 / Depth | 希少度 / Rarity | 重量 / Weight | 売値 / Cost | pval / pval | ダイス / Dice | AC / AC | 発動 / Activation | 能力フラグ / Flags | フレーバー / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 211 | ナインの<br>of Nain | 60 | 5 | 250 | 80000 | 6 | 3d8 (+12,+18) |  | 岩石溶解/Stone to mud | 採掘, 赤外線視力, 探索, 腕力+, オーク倍打, トロル倍打, 巨人倍打, 竜倍打, 溶解属性, 耐酸, 耐暗黒, 耐劣化 | アザヌルビザールの戦いにおいて、スロール王の仇を討つためアゾグに決闘を挑んだナインが使っていたつるはしだ。「するとその時、くろがね連山の一族がやって来て、遂に戦局を一変させたのである。戦場に遅れて新たに到着したグロールの息子ナインの率いる、鎖かたびらに身を固めた戦士たちは『アゾグ！アゾグ！』と呼ばわり、前に立ちはだかる者があればつるはしで当たるをさいわい斬り倒しながら、オークたちの間をモリアの入口に向かって突進していった。」<br>Wielded by Nain of the Iron Hills at the Battle of Azanulbizar, this great mattock brought victory to the Dwarves over Azog's Orcs - though Nain himself fell at the last, even with victory already assured. |
 ---
 
 ### 凡例 / Legend
@@ -186,4 +186,4 @@ Fixed artifacts whose base item is シャベル/つるはし / Digger (tval 20) 
 
 > 🤖 このページは `lib/edit/ArtifactDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ArtifactDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

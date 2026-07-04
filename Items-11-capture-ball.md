@@ -6,9 +6,9 @@ Base items of type モンスター・ボール / Capture Ball (tval 11) — 1 en
 
 [← アイテム種別一覧 / All item types](Items) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 記号 / Sym | 名前 / Name | 種別 / Type | 副種別 / Sub | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 593 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-126.svg" width="32" height="46" alt="~" title="~ · Light Blue"> | モンスター・ボール#<br>Capture Ball# | モンスター・ボール/Capture Ball | 0 | 15 | 15:4 | 120 | 1000 | 1d1 | 0 |  | 0 |  | モンスター捕獲/Capture monster |  |
+| ID / ID | 記号 / Sym | 名前 / Name | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 593 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-126.svg" width="32" height="46" alt="~" title="~ · Light Blue"> | モンスター・ボール#<br>Capture Ball# | 15 | 15:4 | 120 | 1000 | 1d1 | 0 |  | 0 |  | モンスター捕獲/Capture monster |  |
 ---
 
 ### 凡例 / Legend
@@ -197,4 +197,4 @@ Base items of type モンスター・ボール / Capture Ball (tval 11) — 1 en
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

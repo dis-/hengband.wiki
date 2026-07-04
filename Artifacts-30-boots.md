@@ -6,15 +6,15 @@ Fixed artifacts whose base item is 靴 / Boots (tval 30) — 7 entries.
 
 [← アーティファクト種別一覧 / All artifact types](Artifacts) · [🏠 ホーム / Home](Home)
 
-| ID / ID | 名前 / Name | 種別 / Type | サブ種別 / Subtype | 階層 / Depth | 希少度 / Rarity | 重量 / Weight | 売値 / Cost | pval / pval | ダイス / Dice | AC / AC | 発動 / Activation | 能力フラグ / Flags | フレーバー / Flavor |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 60 | フェアノール王の<br>of Feanor | 靴/Boots | 3 | 40 | 120 | 40 | 300000 | 15 |  | 3 [+20] | 加速 (20+d20)/Speed (dur 20+d20) | 加速, 耐因果混乱 | この素晴らしい皮靴は、シルマリルの生みの親であり、かつて最強のエルダールであったフェアノールの韋駄天の靴で、モルゴスに隷属させられた中つ国を奪い返す彼の英雄的挑戦の助けとなった。<br>This wondrous pair of leather boots once sped Feanor, creator of the Simarils and the mightiest of the Eldar, along the Grinding Ice and to Middle Earth at last. |
-| 61 | アンバーの王女フローラの<br>of Flora | 靴/Boots | 2 | 10 | 15 | 20 | 70000 | 5 |  | 2 [+15] | CURE_POISON | 器用+, 魅力+, 魅力維持, 麻痺知らず, 耐地獄, 耐カオス, 耐久維持 | フローラはほとんどの時間アンバーの宮殿を離れていて、影の世界で新しいボーイフレンドを見つけては楽しんでいる。彼女のブーツには身に付けた者を魅力的に見せる魔法がかかっている。<br>Flora is away from Amber's palace most of the time and enjoys finding new boyfriends in the parallel worlds that are shadows of Amber.  Her boots are enchanted with magic to make the wearer more attractive. |
-| 62 | スロール王の<br>of Thror | 靴/Boots | 6 | 30 | 25 | 80 | 85000 | 3 |  | 6 [+20] |  | 腕力+, 耐久+, 加速, 追加上位耐性 | スマウグの襲来により流浪の身となったダイン一世の世継ぎ、ドワーフ王スロールの鉄と皮で出来た靴で、持ち主の頑強さを受け継いでいる。<br>Sturdy footwear of leather and steel as enduring as the long-suffering Dwarven King-in-exile who wore them.  Of dwarven make, the wearer of these boots will be completely at home in the mountains. |
-| 63 | シヴァの化身の<br>of Shiva's Avatar | 靴/Boots | 2 | 30 | 20 | 20 | 100000 | 4 |  | 4 [+16] |  | 加速, 器用+, 器用維持, 耐因果混乱, 麻痺知らず, 浮遊 | 破壊神シヴァの力を持った革の靴だ。<br>The boots have the ability of Shiva, the god of destruction. |
-| 165 | ガラスの靴<br>Pair of Glass Slippers | 靴/Boots | 2 | 40 | 20 | 20 | 40000 | -3 |  |  |  | 器用+, 魅力維持, 隠密, 加速, 耐光, 耐暗黒, 耐因果混乱, 耐地獄, 耐カオス, 永遠の光源, FULL_NAME |  |
-| 210 | 『炎の鉄ゲタ』<br>'Tetsu-geta of Flame' | 靴/Boots | 6 | 20 | 10 | 150 | 40000 | -1 |  | 6 [+20] |  | 知能+, 賢さ+, 魅力+, 隠密, 加速, 耐火, 腕力維持, 耐久維持, 火炎オーラ, 急回復, 耐恐怖 | 古来より伝わる、男を磨くための靴だ。ふだん身に付けていれば、外したときに自分のからだが羽根のように軽く感じられるだろう。<br>Since ancient times, some martial artists have trained with weighted sandals to build leg strength.  This is a pair of those, warm to the touch and with soles fashioned out of iron.  Wear them enough, you'll feel light as a feather when you take them off. |
-| 262 | 有翼のサンダル『タラリア』<br>Winged sandals 'Talaria' | 靴/Boots | 2 | 30 | 30 | 10 | 100000 | 6 |  | 0 [+10] | ショート・テレポート/Blink | FULL_NAME, 加速, 隠密, 麻痺知らず, 浮遊 | 伝令神ヘルメスの有翼のサンダルだ。身につけると空を飛ぶことができる。<br>You can fly if wearing these winged sandals of Hermes. |
+| ID / ID | 名前 / Name | 階層 / Depth | 希少度 / Rarity | 重量 / Weight | 売値 / Cost | pval / pval | ダイス / Dice | AC / AC | 発動 / Activation | 能力フラグ / Flags | フレーバー / Flavor |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 60 | フェアノール王の<br>of Feanor | 40 | 120 | 40 | 300000 | 15 |  | 3 [+20] | 加速 (20+d20)/Speed (dur 20+d20) | 加速, 耐因果混乱 | この素晴らしい皮靴は、シルマリルの生みの親であり、かつて最強のエルダールであったフェアノールの韋駄天の靴で、モルゴスに隷属させられた中つ国を奪い返す彼の英雄的挑戦の助けとなった。<br>This wondrous pair of leather boots once sped Feanor, creator of the Simarils and the mightiest of the Eldar, along the Grinding Ice and to Middle Earth at last. |
+| 61 | アンバーの王女フローラの<br>of Flora | 10 | 15 | 20 | 70000 | 5 |  | 2 [+15] | CURE_POISON | 器用+, 魅力+, 魅力維持, 麻痺知らず, 耐地獄, 耐カオス, 耐久維持 | フローラはほとんどの時間アンバーの宮殿を離れていて、影の世界で新しいボーイフレンドを見つけては楽しんでいる。彼女のブーツには身に付けた者を魅力的に見せる魔法がかかっている。<br>Flora is away from Amber's palace most of the time and enjoys finding new boyfriends in the parallel worlds that are shadows of Amber.  Her boots are enchanted with magic to make the wearer more attractive. |
+| 62 | スロール王の<br>of Thror | 30 | 25 | 80 | 85000 | 3 |  | 6 [+20] |  | 腕力+, 耐久+, 加速, 追加上位耐性 | スマウグの襲来により流浪の身となったダイン一世の世継ぎ、ドワーフ王スロールの鉄と皮で出来た靴で、持ち主の頑強さを受け継いでいる。<br>Sturdy footwear of leather and steel as enduring as the long-suffering Dwarven King-in-exile who wore them.  Of dwarven make, the wearer of these boots will be completely at home in the mountains. |
+| 63 | シヴァの化身の<br>of Shiva's Avatar | 30 | 20 | 20 | 100000 | 4 |  | 4 [+16] |  | 加速, 器用+, 器用維持, 耐因果混乱, 麻痺知らず, 浮遊 | 破壊神シヴァの力を持った革の靴だ。<br>The boots have the ability of Shiva, the god of destruction. |
+| 165 | ガラスの靴<br>Pair of Glass Slippers | 40 | 20 | 20 | 40000 | -3 |  |  |  | 器用+, 魅力維持, 隠密, 加速, 耐光, 耐暗黒, 耐因果混乱, 耐地獄, 耐カオス, 永遠の光源, FULL_NAME |  |
+| 210 | 『炎の鉄ゲタ』<br>'Tetsu-geta of Flame' | 20 | 10 | 150 | 40000 | -1 |  | 6 [+20] |  | 知能+, 賢さ+, 魅力+, 隠密, 加速, 耐火, 腕力維持, 耐久維持, 火炎オーラ, 急回復, 耐恐怖 | 古来より伝わる、男を磨くための靴だ。ふだん身に付けていれば、外したときに自分のからだが羽根のように軽く感じられるだろう。<br>Since ancient times, some martial artists have trained with weighted sandals to build leg strength.  This is a pair of those, warm to the touch and with soles fashioned out of iron.  Wear them enough, you'll feel light as a feather when you take them off. |
+| 262 | 有翼のサンダル『タラリア』<br>Winged sandals 'Talaria' | 30 | 30 | 10 | 100000 | 6 |  | 0 [+10] | ショート・テレポート/Blink | FULL_NAME, 加速, 隠密, 麻痺知らず, 浮遊 | 伝令神ヘルメスの有翼のサンダルだ。身につけると空を飛ぶことができる。<br>You can fly if wearing these winged sandals of Hermes. |
 ---
 
 ### 凡例 / Legend
@@ -192,4 +192,4 @@ Fixed artifacts whose base item is 靴 / Boots (tval 30) — 7 entries.
 
 > 🤖 このページは `lib/edit/ArtifactDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ArtifactDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
