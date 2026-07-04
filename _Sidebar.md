@@ -1,7 +1,10 @@
+- [🏠 ホーム / Home](Home)
+
 ### 📖 データ仕様 / Data Reference
 
-- [🏠 ホーム / Home](Home)
 - [🧬 種族 / Races](Races)
+- [🧑‍🚀 職業 / Classes](Classes)
+- [🙂 性格 / Personalities](Personalities)
 - [👹 モンスター / Monsters](Monsters)
   - [🔤 記号から / By symbol](Monsters-by-Symbol)
   - [🔎 名前で検索 / By name](Monsters-by-Name)
@@ -11,8 +14,6 @@
 - [🌲 地形 / Terrain](Terrain)
 - [✨ 呪文 / Spells](Spells)
 - [🎓 クラス別魔法 / Class Magic](Class-Magic)
-- [🧑‍🚀 職業 / Classes](Classes)
-- [🙂 性格 / Personalities](Personalities)
 - [🏟️ アリーナ（テルモラ闘技場） / Telmora Arena](Arena)
 - [🎮 ゲームモード / Game Modes](GameModes)
 - [⚙️ ゲームオプション / Game Options](GameOptions)

@@ -3568,9 +3568,11 @@ function buildHome() {
 
 function buildSidebar() {
   const content =
+    `- [🏠 ホーム / Home](Home)\n\n` +
     `### 📖 データ仕様 / Data Reference\n\n` +
-    `- [🏠 ホーム / Home](Home)\n` +
     `- [🧬 種族 / Races](Races)\n` +
+    `- [🧑‍🚀 職業 / Classes](Classes)\n` +
+    `- [🙂 性格 / Personalities](Personalities)\n` +
     `- [👹 モンスター / Monsters](Monsters)\n` +
     `  - [🔤 記号から / By symbol](Monsters-by-Symbol)\n` +
     `  - [🔎 名前で検索 / By name](Monsters-by-Name)\n` +
@@ -3580,8 +3582,6 @@ function buildSidebar() {
     `- [🌲 地形 / Terrain](Terrain)\n` +
     `- [✨ 呪文 / Spells](Spells)\n` +
     `- [🎓 クラス別魔法 / Class Magic](Class-Magic)\n` +
-    `- [🧑‍🚀 職業 / Classes](Classes)\n` +
-    `- [🙂 性格 / Personalities](Personalities)\n` +
     `- [🏟️ アリーナ（テルモラ闘技場） / Telmora Arena](Arena)\n` +
     `- [🎮 ゲームモード / Game Modes](GameModes)\n` +
     `- [⚙️ ゲームオプション / Game Options](GameOptions)\n` +
