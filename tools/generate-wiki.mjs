@@ -2140,8 +2140,7 @@ function buildClassPages() {
 function buildCharacterSetupPages() {
   const L = legends("ClassMagic");
   const classInfo = parseClassInfo();
-  const classExps = localizedVector("src/birth/birth-explanations-table.cpp", "class_explanations");
-  const classRows = D.ClassMagic.map((c, i) => {
+  const classRows = D.ClassMagic.map((c) => {
     const info = classInfo.get(c.name) || {};
     const lbl = L.classLabel.get(c.name) || { ja: c.name, en: c.name };
     const realms = c.realms?.length ? c.realms.map((r) => bothOf(L, "realmLabel", r.name)).join(", ") : "-";
@@ -2156,7 +2155,6 @@ function buildCharacterSetupPages() {
       magic,
       stat,
       realms,
-      esc(classExps[i]?.ja || ""),
     ];
   });
   const classSkillRows = D.ClassMagic.map((c) => {
@@ -2172,7 +2170,7 @@ function buildCharacterSetupPages() {
       "",
       "## 職業概要",
       "",
-      mdTable(["職業 / Class", ...STAT_HEADERS, "HD", "Exp%", "ペット維持 / Pet", "魔法種別 / Magic", "詠唱能力 / Stat", "選択可能領域 / Realms", "説明"], classRows),
+      mdTable(["職業 / Class", ...STAT_HEADERS, "HD", "Exp%", "ペット維持 / Pet", "魔法種別 / Magic", "詠唱能力 / Stat", "選択可能領域 / Realms"], classRows),
       "",
       "## 技能補正",
       "",
