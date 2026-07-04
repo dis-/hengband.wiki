@@ -4,6 +4,7 @@
 
 - [🧬 種族 / Races](Races)
 - [🧑‍🚀 職業 / Classes](Classes)
+  - [🎓 クラス別魔法 / Class Magic](Class-Magic)
 - [🙂 性格 / Personalities](Personalities)
 - [👹 モンスター / Monsters](Monsters)
   - [🔤 記号から / By symbol](Monsters-by-Symbol)
@@ -13,7 +14,6 @@
 - [🏰 ダンジョン / Dungeons](Dungeons)
 - [🌲 地形 / Terrain](Terrain)
 - [✨ 呪文 / Spells](Spells)
-- [🎓 クラス別魔法 / Class Magic](Class-Magic)
 - [🏟️ アリーナ（テルモラ闘技場） / Telmora Arena](Arena)
 - [🎮 ゲームモード / Game Modes](GameModes)
 - [⚙️ ゲームオプション / Game Options](GameOptions)
