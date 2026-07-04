@@ -4,6 +4,10 @@
 （ゲームデータの正）から、Wikiのデータ仕様ページ（日英併記の表）を**決定的に自動生成**します。
 表の中身は手入力ではなくデータから生成されるため、データ更新後に再実行すれば全ページが最新化されます。
 
+> 📄 **同じ内容の幅広サイト（GitHub Pages）**もあります： https://dis-.github.io/hengband/
+> Wikiは横幅がGitHub固定（約890px）ですが、Pages版は幅1280px・**モンスター名の即時検索**・
+> **ソート可能な表**を備えます。ビルド手順は末尾の「GitHub Pages サイト」を参照。
+
 `generate-wiki.mjs` in this directory deterministically generates the wiki's
 data-reference pages (bilingual JA/EN tables) from Hengband's `lib/edit/*.jsonc`
 (the source of truth for game data). The tables are generated from data, not hand-authored,
@@ -62,6 +66,28 @@ node tools/build-readings.mjs --src=/path/to/hengband/lib/edit --out=tools/monst
 
 読みは形態素解析（IPADIC）で自動生成のため一部不正確なことがあります。稀な漢字は `build-readings.mjs` の `OVERRIDE_CHAR` に追記して補正できます。
 Readings are auto-generated (IPADIC) and may be imperfect; add rare kanji to `OVERRIDE_CHAR` in `build-readings.mjs`.
+
+## GitHub Pages サイト / GitHub Pages site
+
+`build-site.mjs` は、生成済みのWiki Markdownを**幅広レイアウト・検索ボックス・ソート可能な表**を備えた
+静的HTMLサイトに変換します（`markdown-it` が必要）。公開先は `dis-/hengband` の **`gh-pages` ブランチ**
+（`master`には触れません）→ https://dis-.github.io/hengband/
+
+`build-site.mjs` converts the generated wiki Markdown into a wide, searchable static
+HTML site (needs `markdown-it`). Published from the **`gh-pages` branch** of `dis-/hengband`.
+
+```sh
+npm i markdown-it                                              # once
+node tools/generate-wiki.mjs --src=/path/to/hengband/lib/edit # 1) refresh wiki Markdown
+node tools/build-site.mjs --wiki=<this repo> --src=/path/to/hengband/lib/edit --out=<siteDir>  # 2) build HTML
+# 3) publish <siteDir> to the gh-pages branch of dis-/hengband:
+cd <siteDir> && git init -b gh-pages && git add -A && git commit -m "update site" \
+  && git remote add origin https://github.com/dis-/hengband.git && git push -f origin gh-pages
+```
+
+サイトは `<siteDir>` に自己完結（HTML＋`images/`＋`style.css`＋`app.js`＋`search-index.json`＋`.nojekyll`）。
+`style.css`/`app.js`（検索・ソート）は `build-site.mjs` 内に定義。
+The site is self-contained; the CSS and search/sort JS are defined inside `build-site.mjs`.
 
 `specs.json` はカテゴリごとの「列の並び」「enumトークンの日英ラベル」「ページ解説」を保持します。
 モンスターフラグや打撃属性などの日本語ラベルを増やしたいときはここを編集します。
