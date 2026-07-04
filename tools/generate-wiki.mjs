@@ -239,13 +239,24 @@ function innerBraces(source) {
 
 function cppStringPair(source) {
   const m = source.match(/_\(\s*"((?:\\.|[^"\\])*)"\s*,\s*"((?:\\.|[^"\\])*)"\s*\)/s) || source.match(/\{\s*"((?:\\.|[^"\\])*)"\s*,\s*"((?:\\.|[^"\\])*)"\s*\}/s);
-  return m ? { ja: m[1].replace(/\\"/g, '"'), en: m[2].replace(/\\"/g, '"') } : { ja: "", en: "" };
+  return m ? { ja: cppUnescape(m[1]), en: cppUnescape(m[2]) } : { ja: "", en: "" };
 }
 
 function cppNumber(source) {
-  const s = source.trim();
+  const s = String(source || "")
+    .replace(/\/\/.*$/gm, "")
+    .replace(/\/\*[\s\S]*?\*\//g, "")
+    .trim();
   if (/^0x/i.test(s)) return parseInt(s, 16);
   return parseInt(s, 10);
+}
+
+function cppUnescape(s) {
+  return String(s || "")
+    .replace(/\\\r?\n\s*/g, "")
+    .replace(/\\n/g, "<br>")
+    .replace(/\\"/g, '"')
+    .replace(/\\\\/g, "\\");
 }
 
 function enumValues(rel, enumName) {
@@ -256,6 +267,25 @@ function enumValues(rel, enumName) {
   for (const raw of splitTopLevel(body)) {
     const token = raw.replace(/\/\/.*$/gm, "").replace(/\/\*[\s\S]*?\*\//g, "").trim().split(/\s*=\s*/)[0].trim();
     if (token && token !== "MAX") values.push(token);
+  }
+  return values;
+}
+
+function enumConstantMap(rel, enumName) {
+  const src = readSource(rel);
+  const at = src.indexOf(enumName);
+  const body = extractBalanced(src, src.indexOf("{", at));
+  const values = new Map();
+  let next = 0;
+  for (const raw of splitTopLevel(body)) {
+    const clean = raw.replace(/\/\/.*$/gm, "").replace(/\/\*[\s\S]*?\*\//g, "").trim();
+    if (!clean) continue;
+    const [lhs, rhs] = clean.split(/\s*=\s*/);
+    const token = lhs.trim();
+    if (!token || token === "MAX") continue;
+    const value = rhs == null ? next : cppNumber(rhs);
+    values.set(token, value);
+    next = value + 1;
   }
   return values;
 }
@@ -1799,6 +1829,233 @@ function buildClassMagic() {
   return files;
 }
 
+// ---- Character setup guides: classes, personalities, and Telmora arena.
+
+const STAT_HEADERS = ["腕力 / STR", "知能 / INT", "賢さ / WIS", "器用 / DEX", "耐久 / CON", "魅力 / CHR"];
+const SKILL_HEADERS = [
+  "解除 / Disarm",
+  "魔道具 / Device",
+  "魔防 / Save",
+  "隠密 / Stealth",
+  "探索 / Search",
+  "知覚 / Perception",
+  "打撃 / Melee",
+  "射撃 / Shooting",
+];
+
+function localizedVector(rel, symbol) {
+  const src = readSource(rel);
+  const at = src.indexOf(symbol);
+  const body = extractBalanced(src, src.indexOf("{", at));
+  return [...body.matchAll(/_\(\s*"((?:\\.|[^"\\])*)"\s*,\s*"((?:\\.|[^"\\])*)"\s*\)/gs)].map((m) => ({
+    ja: cppUnescape(m[1]),
+    en: cppUnescape(m[2]),
+  }));
+}
+
+function parseClassInfo() {
+  const src = readSource("src/player-info/class-info.cpp");
+  const at = src.indexOf("class_info =");
+  const body = extractBalanced(src, src.indexOf("{", at));
+  const out = new Map();
+  for (const entry of splitTopLevel(body)) {
+    const parts = splitTopLevel(innerBraces(entry));
+    const token = (parts[0] || "").replace("PlayerClassType::", "").trim();
+    const data = splitTopLevel(innerBraces(parts[1] || ""));
+    const stat = splitTopLevel(innerBraces(data[1] || "")).map(cppNumber);
+    const nums = data.slice(2).map(cppNumber);
+    out.set(token, {
+      stat,
+      skill: nums.slice(0, 8),
+      skillPerLevel: nums.slice(8, 16),
+      hitDie: nums[16],
+      exp: nums[20],
+      petUpkeepDiv: nums[21],
+    });
+  }
+  return out;
+}
+
+function parsePersonalities() {
+  const src = readSource("src/player/player-personality.cpp");
+  const at = src.indexOf("personality_info");
+  const body = extractBalanced(src, src.indexOf("{", at));
+  const exps = localizedVector("src/birth/birth-explanations-table.cpp", "personality_explanations");
+  return splitTopLevel(body).map((entry, i) => {
+    const data = splitTopLevel(innerBraces(entry));
+    const title = cppStringPair(data[0] || "");
+    const stat = splitTopLevel(innerBraces(data[1] || "")).map(cppNumber);
+    const nums = data.slice(2).map(cppNumber);
+    return {
+      title,
+      stat,
+      skill: nums.slice(0, 8),
+      hp: nums[8],
+      sex: nums[10],
+      explanation: exps[i] || { ja: "", en: "" },
+    };
+  });
+}
+
+function parseArenaEntries() {
+  const src = readSource("src/market/arena-entry.cpp");
+  const at = src.indexOf("ARENA_ENTRIES");
+  const body = extractBalanced(src, src.indexOf("{", at));
+  const monIds = enumConstantMap("src/system/enums/monrace/monrace-id.h", "enum class MonraceId");
+  const itemKinds = enumConstantMap("src/object/tval-types.h", "enum class ItemKindType");
+  const svalMaps = [
+    "src/sv-definition/sv-amulet-types.h",
+    "src/sv-definition/sv-food-types.h",
+    "src/sv-definition/sv-potion-types.h",
+    "src/sv-definition/sv-ring-types.h",
+    "src/sv-definition/sv-rod-types.h",
+    "src/sv-definition/sv-scroll-types.h",
+    "src/sv-definition/sv-staff-types.h",
+    "src/sv-definition/sv-wand-types.h",
+  ].map((rel) => enumConstantMap(rel, "enum"));
+  const svalValue = (tok) => {
+    for (const m of svalMaps) if (m.has(tok)) return m.get(tok);
+    return tok === "0" ? 0 : null;
+  };
+  const baseByKey = new Map(D.Baseitem.map((b) => [`${b.itemkind?.type_value}|${b.itemkind?.subtype_value}`, b]));
+  return splitTopLevel(body).map((entry, i) => {
+    const monTok = (entry.match(/MonraceId::([A-Z0-9_]+)/) || [])[1] || (entry.includes("MonraceList::empty_id()") ? "VICTORY" : "");
+    const itemKindTok = (entry.match(/ItemKindType::([A-Z0-9_]+)/) || [])[1] || "";
+    const svalTok = (entry.match(/,\s*(SV_[A-Z0-9_]+|0)\s*\}/) || [])[1] || "";
+    const mon = MON_BY_ID.get(monIds.get(monTok));
+    const tval = itemKinds.get(itemKindTok);
+    const sval = svalValue(svalTok);
+    const item = baseByKey.get(`${tval}|${sval}`);
+    return { index: i + 1, monTok, itemKindTok, svalTok, mon, item };
+  });
+}
+
+function buildCharacterSetupPages() {
+  const L = legends("ClassMagic");
+  const classInfo = parseClassInfo();
+  const classExps = localizedVector("src/birth/birth-explanations-table.cpp", "class_explanations");
+  const classRows = D.ClassMagic.map((c, i) => {
+    const info = classInfo.get(c.name) || {};
+    const lbl = L.classLabel.get(c.name) || { ja: c.name, en: c.name };
+    const realms = c.realms?.length ? c.realms.map((r) => bothOf(L, "realmLabel", r.name)).join(", ") : "-";
+    const magic = bothOf(L, "spellType", c.spell_type);
+    const stat = bothOf(L, "magicStatus", c.magic_status);
+    return [
+      `${esc(lbl.ja)}<br>${esc(lbl.en)}`,
+      ...(info.stat || []).map(sgn),
+      info.hitDie ?? "",
+      info.exp ?? "",
+      info.petUpkeepDiv ?? "",
+      magic,
+      stat,
+      realms,
+      esc(classExps[i]?.ja || ""),
+    ];
+  });
+  const classSkillRows = D.ClassMagic.map((c) => {
+    const info = classInfo.get(c.name) || {};
+    const lbl = L.classLabel.get(c.name) || { ja: c.name, en: c.name };
+    return [`${esc(lbl.ja)}<br>${esc(lbl.en)}`, ...(info.skill || []).map(sgn), ...(info.skillPerLevel || []).map(sgn)];
+  });
+  const classes =
+    [
+      "# 職業 / Classes",
+      "",
+      "職業選択で決まる能力値補正、技能基礎値、成長、HPダイス、経験値倍率、魔法適性をまとめます。数値は `src/player-info/class-info.cpp` と `lib/edit/ClassMagicDefinitions.jsonc` に基づきます。",
+      "",
+      "## 職業概要",
+      "",
+      mdTable(["職業 / Class", ...STAT_HEADERS, "HD", "Exp%", "ペット維持 / Pet", "魔法種別 / Magic", "詠唱能力 / Stat", "選択可能領域 / Realms", "説明"], classRows),
+      "",
+      "## 技能補正",
+      "",
+      "`基礎` は職業の初期技能補正、`成長` はレベル上昇で加算される係数です。打撃・射撃は `player-status.cpp` で `成長 * レベル / 10` として加算されます。",
+      "",
+      mdTable(["職業 / Class", ...SKILL_HEADERS.map((h) => `${h} 基礎`), ...SKILL_HEADERS.map((h) => `${h} 成長`)], classSkillRows),
+      "",
+      "## 関連ページ",
+      "",
+      "- [クラス別魔法](Class-Magic)",
+      "- [技能](Analysis-Skills)",
+      "- [最大MPへの装備重量ペナルティ](Analysis-ArmorManaPenalty)",
+    ].join("\n") +
+    guideFooter("`src/player-info/class-info.cpp`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`");
+
+  const personalitiesData = parsePersonalities();
+  const sexLabel = (v) => (v === 1 ? "女性のみ / Female only" : v === 2 ? "男性のみ / Male only" : "制限なし / Any");
+  const personalities =
+    [
+      "# 性格 / Personalities",
+      "",
+      "性格は出生時に選ぶ補正で、能力値、技能、HP補正、性別制限、一部の恒久能力に影響します。数値は `src/player/player-personality.cpp`、説明文は `src/birth/birth-explanations-table.cpp` に基づきます。",
+      "",
+      mdTable(
+        ["性格 / Personality", ...STAT_HEADERS, ...SKILL_HEADERS, "HP補正", "性別制限", "説明"],
+        personalitiesData.map((p) => [
+          `${esc(p.title.ja)}<br>${esc(p.title.en)}`,
+          ...p.stat.map(sgn),
+          ...p.skill.map(sgn),
+          sgn(p.hp),
+          sexLabel(p.sex),
+          esc(p.explanation.ja),
+        ])
+      ),
+      "",
+      "## 特記事項",
+      "",
+      "- セクシーギャルは女性のみ、ラッキーマンは男性のみ選択できます。",
+      "- セクシーギャルは反感を持ち、鞭技能の最大値が達人になります。",
+      "- ラッキーマンは幸運フラグを得ます。",
+      "- チャージマンは混乱・幻覚への耐性を得ます。",
+      "- いかさまは強力な練習用性格で、スコア面では通常プレイ向けではありません。",
+    ].join("\n") +
+    guideFooter("`src/player/player-personality.cpp`, `src/birth/birth-explanations-table.cpp`, `src/player/permanent-resistances.cpp`, `src/player/player-status-flags.cpp`");
+
+  const arenaEntries = parseArenaEntries();
+  const arenaRows = arenaEntries.map((e) => {
+    const isCeremony = e.monTok === "VICTORY";
+    const phase = e.index <= arenaEntries.length - 2 ? `${e.index}` : "真の最終戦";
+    const mon = isCeremony ? "優勝セレモニー / Victory ceremony" : e.mon ? monLink(e.mon) : `\`${e.monTok}\``;
+    const item = e.itemKindTok === "NONE" ? "-" : e.item ? `${esc(e.item.name?.ja)} / ${esc(e.item.name?.en)}` : `\`${e.itemKindTok}:${e.svalTok}\``;
+    return [phase, mon, e.mon?.level ?? "", item];
+  });
+  const arena =
+    [
+      "# アリーナ（テルモラ闘技場） / Telmora Arena",
+      "",
+      "テルモラの施設「闘技場」は、固定順の相手と1対1で戦い、勝利ごとに報酬を受け取る施設です。町定義では `lib/edit/towns/02_Telmora.txt` の `B:2` に配置され、対戦相手と報酬は `src/market/arena-entry.cpp` の `ARENA_ENTRIES` に定義されています。",
+      "",
+      "## 施設",
+      "",
+      mdTable(["場所", "施設", "主人", "行動"], [["テルモラ / Telmora", "闘技場 / Arena", "ひでし / Hideshi", "闘技場に入る / Enter in arena"]]),
+      "",
+      "## 対戦順と報酬",
+      "",
+      mdTable(["戦 / Fight", "相手 / Opponent", "Lv", "報酬 / Reward"], arenaRows),
+      "",
+      "## ルールと処理",
+      "",
+      "- 通常の最大勝利数は `get_max_entries() = ARENA_ENTRIES.length - 2` です。通常優勝後、さらに追加戦があります。",
+      "- 闘技場内では `inside_arena` が立ち、読書・杖・魔法棒・ロッド・一部薬など、魔法的な行動は `cmd_limit_arena()` により制限されます。",
+      "- モンスター撃破時は `on_defeat_arena_monster()` が進行を更新し、報酬は現在の `ARENA_ENTRIES` の `BaseitemKey` から渡されます。",
+      "- 闘技場内の撃破では通常のモンスタードロップは抑制されます。",
+      "- キャラクターダンプには勝利数、チャンピオン、真のチャンピオン、敗北相手が記録されます。",
+      "",
+      "## 関連ページ",
+      "",
+      "- [スコアの算出方法](Score)",
+      "- [ゲームオプション](GameOptions)",
+      "- [モンスター一覧](Monsters)",
+    ].join("\n") +
+    guideFooter("`lib/edit/towns/02_Telmora.txt`, `src/market/arena-entry.cpp`, `src/market/arena.cpp`, `src/action/action-limited.cpp`, `src/monster-floor/monster-death.cpp`");
+
+  return [
+    { file: "Classes.md", content: classes },
+    { file: "Personalities.md", content: personalities },
+    { file: "Arena.md", content: arena },
+  ];
+}
+
 // ---- hand-authored guide pages (game mechanics prose, not table data) ----
 // These are NOT derived from lib/edit/*.jsonc; they explain logic that lives in
 // the C++ source. Still generated here so the wiki/site stays regenerable and the
@@ -2310,6 +2567,251 @@ function buildGuides() {
   ];
 }
 
+function attributeTypeLabel(token) {
+  const labels = {
+    NONE: "なし",
+    ELEC: "電撃",
+    POIS: "毒",
+    ACID: "酸",
+    COLD: "冷気",
+    FIRE: "火炎",
+    PSY_SPEAR: "光の剣",
+    MISSILE: "魔力の矢",
+    DEBUG: "デバッグ",
+    PLASMA: "プラズマ",
+    WATER: "水",
+    LITE: "閃光",
+    DARK: "暗黒",
+    LITE_WEAK: "弱い閃光",
+    DARK_WEAK: "弱い暗黒",
+    SHARDS: "破片",
+    SOUND: "轟音",
+    CONFUSION: "混乱",
+    FORCE: "フォース",
+    INERTIAL: "遅鈍",
+    MANA: "魔力",
+    METEOR: "隕石",
+    ICE: "極寒",
+    CHAOS: "カオス",
+    NETHER: "地獄",
+    DISENCHANT: "劣化",
+    NEXUS: "因果混乱",
+    TIME: "時間逆転",
+    GRAVITY: "重力",
+    KILL_WALL: "岩石溶解",
+    KILL_DOOR: "ドア破壊",
+    KILL_TRAP: "トラップ破壊",
+    MAKE_WALL: "壁生成",
+    MAKE_DOOR: "ドア生成",
+    MAKE_TRAP: "トラップ生成",
+    MAKE_TREE: "森生成",
+    OLD_CLONE: "クローン・モンスター",
+    OLD_POLY: "チェンジ・モンスター",
+    OLD_HEAL: "回復モンスター",
+    OLD_SPEED: "スピード・モンスター",
+    OLD_SLOW: "スロウ・モンスター",
+    OLD_CONF: "パニック・モンスター",
+    OLD_SLEEP: "スリープ・モンスター",
+    HYPODYNAMIA: "衰弱",
+    AWAY_UNDEAD: "アンデッド・アウェイ",
+    AWAY_EVIL: "邪悪退散",
+    AWAY_ALL: "テレポート・アウェイ",
+    TURN_UNDEAD: "アンデッド恐怖",
+    TURN_EVIL: "邪悪恐怖",
+    TURN_ALL: "モンスター恐怖",
+    DISP_UNDEAD: "アンデッド退散",
+    DISP_EVIL: "邪悪退散ダメージ",
+    DISP_ALL: "全モンスター退散",
+    DISP_DEMON: "悪魔退散",
+    DISP_LIVING: "生命退散",
+    ROCKET: "ロケット",
+    NUKE: "放射性廃棄物",
+    MAKE_RUNE_PROTECTION: "守りのルーン生成",
+    STASIS: "モンスター拘束",
+    STONE_WALL: "壁生成",
+    DEATH_RAY: "死の光線",
+    STUN: "朦朧",
+    HOLY_FIRE: "聖なる炎",
+    HELL_FIRE: "地獄の劫火",
+    DISINTEGRATE: "分解",
+    CHARM: "モンスター魅了",
+    CONTROL_UNDEAD: "アンデッド支配",
+    CONTROL_ANIMAL: "動物支配",
+    PSI: "精神攻撃",
+    PSI_DRAIN: "精神吸収",
+    TELEKINESIS: "念動力",
+    JAM_DOOR: "施錠",
+    DOMINATION: "精神支配",
+    DISP_GOOD: "善良退散",
+    DRAIN_MANA: "魔力吸収",
+    MIND_BLAST: "精神攻撃",
+    BRAIN_SMASH: "脳攻撃",
+    CAUSE_1: "軽傷の呪い",
+    CAUSE_2: "重傷の呪い",
+    CAUSE_3: "致命傷の呪い",
+    CAUSE_4: "秘孔を突く",
+    HAND_DOOM: "破滅の手",
+    CAPTURE: "捕獲",
+    ANIM_DEAD: "死者復活",
+    CHARM_LIVING: "生命魅了",
+    IDENTIFY: "鑑定",
+    ATTACK: "白兵攻撃",
+    ENGETSU: "円月",
+    GENOCIDE: "抹殺",
+    PHOTO: "撮影",
+    CONTROL_DEMON: "悪魔支配",
+    LAVA_FLOW: "溶岩流",
+    BLOOD_CURSE: "血の呪い",
+    SEEKER: "シーカーレイ",
+    SUPER_RAY: "スーパーレイ",
+    STAR_HEAL: "星の癒し",
+    WATER_FLOW: "流水",
+    CRUSADE: "聖戦",
+    STASIS_EVIL: "邪悪拘束",
+    WOUNDS: "創傷",
+    E_GENOCIDE: "元素抹殺",
+    VOID_MAGIC: "虚無",
+    ABYSS: "深淵",
+    HUNGRY: "空腹",
+    PLAYER_SHOOT: "プレイヤー射撃",
+    PLAYER_MELEE: "プレイヤー近接",
+    MONSTER_SHOOT: "モンスター射撃",
+    MONSTER_MELEE: "モンスター近接",
+  };
+  return labels[token] || token.replace(/_/g, " ").toLowerCase();
+}
+
+function attributeTypeCategory(token) {
+  if (/^(ELEC|POIS|ACID|COLD|FIRE|PLASMA|WATER|LITE|DARK|LITE_WEAK|DARK_WEAK|SHARDS|SOUND|CONFUSION|FORCE|INERTIAL|MANA|METEOR|ICE|CHAOS|NETHER|DISENCHANT|NEXUS|TIME|GRAVITY|ROCKET|NUKE|HOLY_FIRE|HELL_FIRE|DISINTEGRATE|PSY_SPEAR|MISSILE|SEEKER|SUPER_RAY|VOID_MAGIC|ABYSS)$/.test(token)) return "ダメージ / Damage";
+  if (/^(KILL_|MAKE_)/.test(token) || /^(JAM_DOOR|STONE_WALL|LAVA_FLOW|WATER_FLOW|MAKE_RUNE_PROTECTION)$/.test(token)) return "地形 / Feature";
+  if (/^(OLD_|AWAY_|TURN_|DISP_|CONTROL_)/.test(token) || /^(STASIS|STASIS_EVIL|STUN|CHARM|DOMINATION|CAPTURE|GENOCIDE|E_GENOCIDE|PHOTO|ANIM_DEAD|CHARM_LIVING|ENGETSU|CRUSADE|HYPODYNAMIA|WOUNDS)$/.test(token)) return "モンスター制御 / Monster utility";
+  if (/^CAUSE_/.test(token) || /^(PSI|PSI_DRAIN|TELEKINESIS|DRAIN_MANA|MIND_BLAST|BRAIN_SMASH|HAND_DOOM|DEATH_RAY|BLOOD_CURSE)$/.test(token)) return "精神・呪い / Mind or curse";
+  if (/^(PLAYER_|MONSTER_)/.test(token) || token === "ATTACK") return "内部処理 / Internal";
+  return "その他 / Other";
+}
+
+function parseAttributeSwitchHandlers(rel, prefix) {
+  const src = readSource(rel);
+  const handlers = new Map();
+  let pending = [];
+  for (const line of src.split(/\r?\n/)) {
+    const caseMatch = line.match(/case\s+AttributeType::([A-Z0-9_]+)\s*:/);
+    if (caseMatch) {
+      pending.push(caseMatch[1]);
+      continue;
+    }
+    const fnMatch = line.match(new RegExp(`\\b(${prefix}[A-Za-z0-9_]+)\\b`));
+    const attackMatch = line.includes("do_cmd_attack") ? ["do_cmd_attack"] : null;
+    const action = fnMatch?.[1] || attackMatch?.[0];
+    if (action && pending.length) {
+      for (const token of pending) handlers.set(token, action);
+      pending = [];
+    }
+    if (/default\s*:/.test(line)) pending = [];
+  }
+  return handlers;
+}
+
+function parseAttributeColorMap() {
+  const src = readSource("src/term/gameterm.cpp");
+  const colors = new Map();
+  let pending = [];
+  for (const line of src.split(/\r?\n/)) {
+    const caseMatch = line.match(/case\s+AttributeType::([A-Z0-9_]+)\s*:/);
+    if (caseMatch) {
+      pending.push(caseMatch[1]);
+      continue;
+    }
+    const returnMatch = line.match(/return\s+([^;]+);/);
+    if (returnMatch && pending.length) {
+      for (const token of pending) colors.set(token, returnMatch[1].trim());
+      pending = [];
+    }
+    if (/default\s*:/.test(line)) pending = [];
+  }
+  return colors;
+}
+
+function attributeMentions(rel) {
+  const src = readSource(rel);
+  return new Set([...src.matchAll(/AttributeType::([A-Z0-9_]+)/g)].map((m) => m[1]));
+}
+
+function buildAttributeTypeAnalysisPages() {
+  const enumMap = enumConstantMap("src/effect/attribute-types.h", "enum class AttributeType");
+  const playerHandlers = parseAttributeSwitchHandlers("src/effect/effect-player-switcher.cpp", "effect_player_");
+  const monsterHandlers = parseAttributeSwitchHandlers("src/effect/effect-monster-switcher.cpp", "effect_monster_");
+  const featureMentions = attributeMentions("src/effect/effect-feature.cpp");
+  const itemMentions = attributeMentions("src/effect/effect-item.cpp");
+  const colors = parseAttributeColorMap();
+  const attrs = [...enumMap].map(([token, value]) => ({
+    token,
+    value,
+    label: attributeTypeLabel(token),
+    category: attributeTypeCategory(token),
+    player: playerHandlers.get(token) || "",
+    monster: monsterHandlers.get(token) || "",
+    feature: featureMentions.has(token),
+    item: itemMentions.has(token),
+    color: colors.get(token) || "",
+    file: `Analysis-AttributeType-${token}`,
+  }));
+
+  const mark = (v) => (v ? "○" : "-");
+  const indexRows = attrs.map((a) => [
+    String(a.value),
+    `[${a.label}<br><code>AttributeType::${a.token}</code>](${a.file})`,
+    a.category,
+    a.player ? `\`${a.player}()\`` : "-",
+    a.monster ? `\`${a.monster}()\`` : "-",
+    mark(a.feature),
+    mark(a.item),
+    a.color ? `\`${a.color}\`` : "-",
+  ]);
+  const index =
+    [
+      "# AttributeType 一覧",
+      "",
+      "[← 解析 / Analysis](Analysis)",
+      "",
+      "`AttributeType` は投射・ブレス・ボルト・LOS効果などで使われる効果属性IDです。値は `src/effect/attribute-types.h`、対象別の処理先は `src/effect/effect-*-switcher.cpp`、地形・アイテムへの副作用は `effect-feature.cpp` / `effect-item.cpp`、描画色は `src/term/gameterm.cpp` に基づきます。",
+      "",
+      mdTable(["ID", "属性 / AttributeType", "分類", "プレイヤー処理", "モンスター処理", "地形", "アイテム", "弾色"], indexRows),
+    ].join("\n") +
+    guideFooter("`src/effect/attribute-types.h`, `src/effect/effect-player-switcher.cpp`, `src/effect/effect-monster-switcher.cpp`, `src/effect/effect-feature.cpp`, `src/effect/effect-item.cpp`, `src/term/gameterm.cpp`");
+
+  const detailPages = attrs.map((a) => {
+    const rows = [
+      ["ID", String(a.value)],
+      ["enum", `\`AttributeType::${a.token}\``],
+      ["分類", a.category],
+      ["プレイヤー処理", a.player ? `\`${a.player}()\`` : "未処理（defaultでダメージ0）"],
+      ["モンスター処理", a.monster ? `\`${a.monster}()\`` : "未処理（defaultでスキップ/ダメージ0）"],
+      ["地形処理", a.feature ? "`effect-feature.cpp` で参照" : "-"],
+      ["アイテム処理", a.item ? "`effect-item.cpp` で参照" : "-"],
+      ["描画色", a.color ? `\`${a.color}\`` : "既定色"],
+    ];
+    const body = [
+      `# ${a.label} / AttributeType::${a.token}`,
+      "",
+      "[← AttributeType 一覧](Analysis-AttributeTypes)",
+      "",
+      mdTable(["項目", "内容"], rows),
+      "",
+      "## 処理の読み方",
+      "",
+      "- プレイヤーが効果を受ける場合は `switch_effects_player()` の分岐が使われます。",
+      "- モンスターが効果を受ける場合は `switch_effects_monster()` の分岐が使われます。",
+      "- 地形・アイテム欄が `○` の属性は、ダメージ以外に床/壁/ドア/罠/アイテム破壊などの副作用を持つ可能性があります。",
+      "- 弾色は `spell_color()` の新グラフィック分岐から抽出しています。通常表示では `gf_colors` のランダム色が使われる場合があります。",
+    ].join("\n") +
+    guideFooter("`src/effect/attribute-types.h`, `src/effect/effect-player-switcher.cpp`, `src/effect/effect-monster-switcher.cpp`, `src/effect/effect-feature.cpp`, `src/effect/effect-item.cpp`, `src/term/gameterm.cpp`");
+    return { file: `${a.file}.md`, content: body };
+  });
+
+  return [{ file: "Analysis-AttributeTypes.md", content: index }, ...detailPages];
+}
+
 // ---- 解析 / Analysis pages: source-derived deep-dives into game mechanics.
 // Ported & re-verified from the old PukiWiki (mars.kmc.gr.jp/~dis/heng_wiki 解析/*)
 // against the CURRENT C++ source. Same array-driven template as the ironman set.
@@ -2357,6 +2859,10 @@ function buildAnalysis() {
     { file: "Analysis-AncientGrudge", ja: "太古の怨念", cat: "system", desc: "TY_CURSE が起こす凶悪なランダム効果", src: "`src/spell-kind/spells-random.cpp`" },
     { file: "Analysis-WizardCommand", ja: "ウィザードコマンド", cat: "system", desc: "デバッグ用ウィザードコマンド一覧", src: "`src/wizard/`" },
   ];
+  const GENERATED_ANALYSIS = [
+    { file: "Analysis-AttributeTypes", ja: "AttributeType 一覧", cat: "system", desc: "投射・ブレス・ボルト等で使う効果属性IDと対象別処理先", src: "`src/effect/attribute-types.h`, `src/effect/effect-*-switcher.cpp`" },
+  ];
+  const ALL_ANALYSIS = [...ANALYSIS, ...GENERATED_ANALYSIS];
 
   const readBody = (file) => readFileSync(join(__dirname, "analysis", `${file}.md`), "utf8").replace(/\r?\n/g, "\n").trim();
 
@@ -2364,6 +2870,7 @@ function buildAnalysis() {
     file: `${e.file}.md`,
     content: `# ${e.ja}\n\n${analysisNav}\n\n${readBody(e.file)}` + guideFooter(e.src),
   }));
+  const attributeTypePages = buildAttributeTypeAnalysisPages();
 
   const CATS = [
     ["combat", "⚔️ 戦闘 / Combat"],
@@ -2379,7 +2886,7 @@ function buildAnalysis() {
     "",
   ];
   for (const [c, label] of CATS) {
-    const rows = ANALYSIS.filter((e) => e.cat === c);
+    const rows = ALL_ANALYSIS.filter((e) => e.cat === c);
     if (!rows.length) continue;
     idx.push(`## ${label}`, "", "| 項目 | 内容 |", "| --- | --- |");
     for (const e of rows) idx.push(`| [${e.ja}](${e.file}) | ${e.desc} |`);
@@ -2388,7 +2895,7 @@ function buildAnalysis() {
   idx.push("※ 旧 Wiki「解析」の全項目を移植し、現行ソースで再検証・再導出済みです。関連: [スコアの算出方法](Score) ・ [鉄人オプション](Ironman)。");
   const analysisIndex = idx.join("\n") + guideFooter("`mars.kmc.gr.jp/~dis/heng_wiki` 解析/* を現行ソースで再検証");
 
-  return [{ file: "Analysis.md", content: analysisIndex }, ...analysisPages];
+  return [{ file: "Analysis.md", content: analysisIndex }, ...analysisPages, ...attributeTypePages];
 }
 
 function buildHome() {
@@ -2407,6 +2914,9 @@ function buildHome() {
     `- ✨ **[呪文 / Spells](Spells)** — ${D.Spell.length} 領域 / realms\n` +
     `- 🎓 **[クラス別魔法 / Class Magic](Class-Magic)** — ${D.ClassMagic.length} 職業 / classes\n` +
     `\n## 解説 / Guides\n\n` +
+    `- 🧑‍🚀 **[職業 / Classes](Classes)** — 能力値・技能・魔法適性の職業補正\n` +
+    `- 🙂 **[性格 / Personalities](Personalities)** — 能力値・技能・内部フラグの性格補正\n` +
+    `- 🏟️ **[アリーナ（テルモラ闘技場） / Telmora Arena](Arena)** — 対戦相手と報酬の一覧\n` +
     `- 🎮 **[ゲームモード / Game Modes](GameModes)** — 出生オプションと高難度モード\n` +
     `- ⚙️ **[ゲームオプション / Game Options](GameOptions)** — 入力・表示・ゲーム進行・記録設定\n` +
     `- 🧮 **[スコアの算出方法 / Scoring](Score)** — ハイスコアの計算式\n` +
@@ -2435,6 +2945,9 @@ function buildSidebar() {
     `- [✨ 呪文 / Spells](Spells)\n` +
     `- [🎓 クラス別魔法 / Class Magic](Class-Magic)\n` +
     `\n### 📘 解説 / Guides\n\n` +
+    `- [🧑‍🚀 職業 / Classes](Classes)\n` +
+    `- [🙂 性格 / Personalities](Personalities)\n` +
+    `- [🏟️ アリーナ（テルモラ闘技場） / Telmora Arena](Arena)\n` +
     `- [🎮 ゲームモード / Game Modes](GameModes)\n` +
     `- [⚙️ ゲームオプション / Game Options](GameOptions)\n` +
     `- [🧮 スコアの算出方法 / Scoring](Score)\n` +
@@ -2485,7 +2998,8 @@ function buildSidebar() {
     `    - [自動拾い](Analysis-Autopick)\n` +
     `    - [ガラス地形](Analysis-Glass)\n` +
     `    - [太古の怨念](Analysis-AncientGrudge)\n` +
-    `    - [ウィザードコマンド](Analysis-WizardCommand)\n`;
+    `    - [ウィザードコマンド](Analysis-WizardCommand)\n` +
+    `    - [AttributeType 一覧](Analysis-AttributeTypes)\n`;
   return [{ file: "_Sidebar.md", content }];
 }
 
@@ -2503,6 +3017,7 @@ const outputs = [
   ...buildFlatSingle("Terrain", "Terrain.md", "地形一覧", "Terrain List"),
   ...buildSpell(),
   ...buildClassMagic(),
+  ...buildCharacterSetupPages(),
   ...buildGuides(),
   ...buildAnalysis(),
   ...buildHome(),

@@ -17,6 +17,9 @@ Bilingual (Japanese / English) reference tables auto-generated from Hengband's g
 
 ## 解説 / Guides
 
+- 🧑‍🚀 **[職業 / Classes](Classes)** — 能力値・技能・魔法適性の職業補正
+- 🙂 **[性格 / Personalities](Personalities)** — 能力値・技能・内部フラグの性格補正
+- 🏟️ **[アリーナ（テルモラ闘技場） / Telmora Arena](Arena)** — 対戦相手と報酬の一覧
 - 🎮 **[ゲームモード / Game Modes](GameModes)** — 出生オプションと高難度モード
 - ⚙️ **[ゲームオプション / Game Options](GameOptions)** — 入力・表示・ゲーム進行・記録設定
 - 🧮 **[スコアの算出方法 / Scoring](Score)** — ハイスコアの計算式
@@ -28,4 +31,4 @@ Bilingual (Japanese / English) reference tables auto-generated from Hengband's g
 
 > 🤖 全ページ自動生成。手動編集しないでください（`tools/generate-wiki.mjs` で再生成）。
 > All pages auto-generated — do not edit by hand (regenerate via `tools/generate-wiki.mjs`).
-> 生成 / Generated: 2026-07-04 04:47 UTC · hengband `5ebae9734`
+> 生成 / Generated: 2026-07-04 05:30 UTC · hengband `5ebae9734`

@@ -1,0 +1,26 @@
+# クローン・モンスター / AttributeType::OLD_CLONE
+
+[← AttributeType 一覧](Analysis-AttributeTypes)
+
+| 項目 | 内容 |
+| --- | --- |
+| ID | 51 |
+| enum | `AttributeType::OLD_CLONE` |
+| 分類 | モンスター制御 / Monster utility |
+| プレイヤー処理 | 未処理（defaultでダメージ0） |
+| モンスター処理 | `effect_monster_old_clone()` |
+| 地形処理 | - |
+| アイテム処理 | - |
+| 描画色 | 既定色 |
+
+## 処理の読み方
+
+- プレイヤーが効果を受ける場合は `switch_effects_player()` の分岐が使われます。
+- モンスターが効果を受ける場合は `switch_effects_monster()` の分岐が使われます。
+- 地形・アイテム欄が `○` の属性は、ダメージ以外に床/壁/ドア/罠/アイテム破壊などの副作用を持つ可能性があります。
+- 弾色は `spell_color()` の新グラフィック分岐から抽出しています。通常表示では `gf_colors` のランダム色が使われる場合があります。
+
+---
+
+> 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/effect/attribute-types.h`, `src/effect/effect-player-switcher.cpp`, `src/effect/effect-monster-switcher.cpp`, `src/effect/effect-feature.cpp`, `src/effect/effect-item.cpp`, `src/term/gameterm.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
+> 生成 / Generated: 2026-07-04 05:30 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

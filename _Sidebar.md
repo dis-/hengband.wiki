@@ -14,6 +14,9 @@
 
 ### 📘 解説 / Guides
 
+- [🧑‍🚀 職業 / Classes](Classes)
+- [🙂 性格 / Personalities](Personalities)
+- [🏟️ アリーナ（テルモラ闘技場） / Telmora Arena](Arena)
 - [🎮 ゲームモード / Game Modes](GameModes)
 - [⚙️ ゲームオプション / Game Options](GameOptions)
 - [🧮 スコアの算出方法 / Scoring](Score)
@@ -65,3 +68,4 @@
     - [ガラス地形](Analysis-Glass)
     - [太古の怨念](Analysis-AncientGrudge)
     - [ウィザードコマンド](Analysis-WizardCommand)
+    - [AttributeType 一覧](Analysis-AttributeTypes)
