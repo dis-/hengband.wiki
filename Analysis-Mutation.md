@@ -139,7 +139,9 @@
 
 （数値・確率はすべて上記ソースの現行実装から確認したもので、憶測は含まない。）
 
+> 全96種の一覧（発動型・ランダム発動型・常時型に分類）は [突然変異一覧](Mutations) を参照。
+
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/mutation/`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 04:03 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 13:20 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

@@ -3012,6 +3012,35 @@ function buildResistance() {
   return [{ file: "Resistances.md", content: index }, ...pages];
 }
 
+// ---- 突然変異一覧 / Mutations catalog: all 96 PlayerMutationType classified by kind
+// (発動型/ランダム発動型/常時型, 32 each). Body tables in tools/mutations/*.md (source-derived). ----
+function buildMutations() {
+  const MUT = [
+    { file: "Mutations-Activatable", ja: "発動型突然変異", desc: '"し"コマンドで任意に発動する能力（最低Lv・消費MP・失率あり）' },
+    { file: "Mutations-Random", ja: "ランダム発動型突然変異", desc: "時間経過で低確率に自動発動する変異（多くは有害・諸刃）" },
+    { file: "Mutations-Constant", ja: "常時型突然変異", desc: "取得中つねに能力値・耐性・オーラ等に影響する変異（相反ペアが多い）" },
+  ];
+  const nav = "[← 突然変異一覧 / Mutations](Mutations)";
+  const readBody = (file) => readFileSync(join(__dirname, "mutations", `${file}.md`), "utf8").replace(/\r?\n/g, "\n").trim();
+  const pages = MUT.map((e) => ({
+    file: `${e.file}.md`,
+    content: `# ${e.ja}\n\n${nav}\n\n${readBody(e.file)}` +
+      guideFooter("`src/mutation/mutation-flag-types.h`, `src/racial/mutation-racial-selector.cpp`, `src/mutation/mutation-processor.cpp`, `src/io/mutations-dump.cpp` ほか"),
+  }));
+  const index =
+    [
+      "# 突然変異一覧 / Mutations",
+      "",
+      "変愚蛮怒の突然変異（`PlayerMutationType`、全96種）を種類別に一覧化します。獲得契機・自然回復ペナルティなどの仕組みは [突然変異（解析）](Analysis-Mutation) を参照してください。",
+      "",
+      "| 分類 | 内容 | 数 |",
+      "| --- | --- | --- |",
+      ...MUT.map((e) => `| [${e.ja}](${e.file}) | ${e.desc} | 32 |`),
+      "",
+    ].join("\n") + guideFooter("`src/mutation/mutation-flag-types.h`");
+  return [{ file: "Mutations.md", content: index }, ...pages];
+}
+
 function buildHome() {
   const n = (cat, f = (e) => e.id !== 0) => D[cat].filter(f).length;
   const content =
@@ -3038,6 +3067,7 @@ function buildHome() {
     `  - [店を使用しない](Ironman-Shops) ・ [最小フロア](Ironman-SmallestFloor) ・ [アリーナフロア強制](Ironman-ForceArenaFloor) ・ [常に特殊な部屋](Ironman-Rooms) ・ [悪夢モード](Nightmare) ・ [帰還・上り階段なし](Ironman-Downward)\n` +
     `- 🔬 **[解析 / Analysis](Analysis)** — ソースコードから再導出したゲーム内部仕様の解説（戦闘・モンスター・キャラクター）\n` +
     `- 🛡️ **[プレイヤー耐性一覧 / Resistances](Resistances)** — 各耐性・免疫・弱点・能力値維持・防御能力の具体的効果\n` +
+    `- 🧬 **[突然変異一覧 / Mutations](Mutations)** — 発動型・ランダム発動型・常時型の全96種を種類別に分類\n` +
     `\n---\n\n` +
     `> 🤖 全ページ自動生成。手動編集しないでください（\`tools/generate-wiki.mjs\` で再生成）。\n` +
     `> All pages auto-generated — do not edit by hand (regenerate via \`tools/generate-wiki.mjs\`).\n` +
@@ -3119,7 +3149,11 @@ function buildSidebar() {
     `- [🔥 元素耐性](Resistances)\n` +
     `- [🌀 上位・状態異常耐性](Resistances)\n` +
     `- [🛡️ 免疫](Resistances) ・ [⚠️ 弱点](Resistances)\n` +
-    `- [💪 能力値維持](Resistances) ・ [✨ 防御能力](Resistances)\n`;
+    `- [💪 能力値維持](Resistances) ・ [✨ 防御能力](Resistances)\n` +
+    `\n### [🧬 突然変異一覧 / Mutations](Mutations)\n\n` +
+    `- [発動型](Mutations-Activatable)\n` +
+    `- [ランダム発動型](Mutations-Random)\n` +
+    `- [常時型](Mutations-Constant)\n`;
   return [{ file: "_Sidebar.md", content }];
 }
 
@@ -3141,6 +3175,7 @@ const outputs = [
   ...buildGuides(),
   ...buildAnalysis(),
   ...buildResistance(),
+  ...buildMutations(),
   ...buildHome(),
   ...buildSidebar(),
 ];

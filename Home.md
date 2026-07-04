@@ -27,9 +27,10 @@ Bilingual (Japanese / English) reference tables auto-generated from Hengband's g
   - [店を使用しない](Ironman-Shops) ・ [最小フロア](Ironman-SmallestFloor) ・ [アリーナフロア強制](Ironman-ForceArenaFloor) ・ [常に特殊な部屋](Ironman-Rooms) ・ [悪夢モード](Nightmare) ・ [帰還・上り階段なし](Ironman-Downward)
 - 🔬 **[解析 / Analysis](Analysis)** — ソースコードから再導出したゲーム内部仕様の解説（戦闘・モンスター・キャラクター）
 - 🛡️ **[プレイヤー耐性一覧 / Resistances](Resistances)** — 各耐性・免疫・弱点・能力値維持・防御能力の具体的効果
+- 🧬 **[突然変異一覧 / Mutations](Mutations)** — 発動型・ランダム発動型・常時型の全96種を種類別に分類
 
 ---
 
 > 🤖 全ページ自動生成。手動編集しないでください（`tools/generate-wiki.mjs` で再生成）。
 > All pages auto-generated — do not edit by hand (regenerate via `tools/generate-wiki.mjs`).
-> 生成 / Generated: 2026-07-04 09:52 UTC · hengband `5ebae9734b`
+> 生成 / Generated: 2026-07-04 13:20 UTC · hengband `5ebae9734b`
