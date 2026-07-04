@@ -50,7 +50,7 @@ Spellbooks and spells of the Trump realm.
 | No. | 呪文名 / Spell | 効果 / Effect | 詳細効果（ソース準拠） |
 | --- | --- | --- | --- |
 | 24 | 予見のカード<br>Trump Divination | 近くの全てのモンスター、罠、扉、階段、財宝、そしてアイテムを感知する。<br>Detects all monsters, traps, doors, stairs, treasures and items in your vicinity. | 半径30以内の全て（モンスター・アイテム・罠・扉・階段・財宝）を感知する。 |
-| 25 | 知識のカード<br>Trump Lore | アイテムの持つ能力を完全に知る。<br>*Identifies* an item. | アイテム1つを完全に鑑定する（＊鑑定＊）。 |
+| 25 | 知識のカード<br>Trump Lore | アイテムの持つ能力を完全に知る。<br>\*Identifies\* an item. | アイテム1つを完全に鑑定する（＊鑑定＊）。 |
 | 26 | 回復モンスター<br>Heal Monster | モンスター1体の体力を回復させる。<br>Heals a monster. | 味方モンスター1体の体力を Lv×10+200 回復する。 |
 | 27 | ドラゴンのカード<br>Trump Dragon | 1体のドラゴンを召喚する。<br>Summons a dragon. | ドラゴンを召喚する（味方。失敗すると敵対）。 |
 | 28 | 隕石のカード<br>Trump Meteor | 自分の周辺に隕石を落とす。<br>Causes meteorites to fall down on nearby random locations. | 隕石を降らせる。1発ダメージ Lv×2、半径2。 |
@@ -62,4 +62,4 @@ Spellbooks and spells of the Trump realm.
 
 > 🤖 このページは `lib/edit/SpellDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/SpellDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:12 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

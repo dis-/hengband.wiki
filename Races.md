@@ -450,7 +450,7 @@ Source-backed player race reference generated from the Hengband C++ tables.
 
 | レイシャルパワー | レベル | 消費 | 能力 | 失敗率 | 情報 | 効果 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 岩石投げ | 20 | 15 | 腕力 | 12 | ダメージ Lv * 3 / 2 | 弱い魔法のボールを放つ |
+| 岩石投げ | 20 | 15 | 腕力 | 12 | ダメージ Lv \* 3 / 2 | 弱い魔法のボールを放つ |
 
 <a name="race-15"></a>
 
@@ -564,7 +564,7 @@ Source-backed player race reference generated from the Hengband C++ tables.
 
 | レイシャルパワー | レベル | 消費 | 能力 | 失敗率 | 情報 | 効果 |
 | --- | --- | --- | --- | --- | --- | --- |
-| ブレス | 1 | Lv | 耐久 | 12 | ダメージ Lv * 2 | 元素のブレスを放つ |
+| ブレス | 1 | Lv | 耐久 | 12 | ダメージ Lv \* 2 | 元素のブレスを放つ |
 
 <a name="race-21"></a>
 
@@ -679,7 +679,7 @@ Source-backed player race reference generated from the Hengband C++ tables.
 
 | レイシャルパワー | レベル | 消費 | 能力 | 失敗率 | 情報 | 効果 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 吸血 | 2 | 1 + (Lv / 3) | 耐久 | 9 | ダメージ Lv * 2 | 隣接したモンスター1体から生命力を吸い取る。吸い取った生命力によって満腹度があがる。 |
+| 吸血 | 2 | 1 + (Lv / 3) | 耐久 | 9 | ダメージ Lv \* 2 | 隣接したモンスター1体から生命力を吸い取る。吸い取った生命力によって満腹度があがる。 |
 
 <a name="race-27"></a>
 
@@ -781,7 +781,7 @@ Source-backed player race reference generated from the Hengband C++ tables.
 
 | レイシャルパワー | レベル | 消費 | 能力 | 失敗率 | 情報 | 効果 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 地獄/火炎のブレス | 15 | 10 + Lv / 3 | 耐久 | 20 | ダメージ Lv * 3 | 火炎または地獄のブレスを放つ。 |
+| 地獄/火炎のブレス | 15 | 10 + Lv / 3 | 耐久 | 20 | ダメージ Lv \* 3 | 火炎または地獄のブレスを放つ。 |
 
 <a name="race-33"></a>
 
@@ -851,9 +851,9 @@ Source-backed player race reference generated from the Hengband C++ tables.
 | --- | --- | --- | --- | --- | --- | --- |
 | レイガン | 1 | 7 | 腕力 | 8 | ダメージ (Lv + 1) / 2 | 弱い魔法の矢を放つ。 |
 | ブラスター | 10 | 13 | 腕力 | 10 | ダメージ Lv | 弱い魔法の矢を放つ。 |
-| バズーカ | 25 | 26 | 腕力 | 12 | ダメージ Lv * 2 | 弱い魔法のボールを放つ。 |
-| ビームキャノン | 35 | 40 | 腕力 | 15 | ダメージ Lv * 2 | 弱い魔法のビームを放つ。 |
-| ロケット | 45 | 60 | 腕力 | 18 | ダメージ Lv * 5 | ロケットを放つ。 |
+| バズーカ | 25 | 26 | 腕力 | 12 | ダメージ Lv \* 2 | 弱い魔法のボールを放つ。 |
+| ビームキャノン | 35 | 40 | 腕力 | 15 | ダメージ Lv \* 2 | 弱い魔法のビームを放つ。 |
+| ロケット | 45 | 60 | 腕力 | 18 | ダメージ Lv \* 5 | ロケットを放つ。 |
 
 <a name="race-37"></a>
 
@@ -880,4 +880,4 @@ Source-backed player race reference generated from the Hengband C++ tables.
 ---
 
 > 🤖 このページは Hengband 本体の C++ ソースから自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
-> Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

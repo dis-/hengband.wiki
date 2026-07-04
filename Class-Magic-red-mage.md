@@ -28,7 +28,7 @@ Spells the 赤魔道師 / Red-Mage class can learn, grouped by realm (learn leve
 | パニック・アンデッド<br>Turn Undead | 38 | 32 | 50 | 4 |
 | 体力回復<br>Healing | 42 | 38 | 55 | 5 |
 | 結界の紋章<br>Rune of Protection | 45 | 80 | 75 | 5 |
-| *解呪*<br>Dispel Curse | 99 | 0 | 0 | 0 |
+| \*解呪\*<br>Dispel Curse | 99 | 0 | 0 | 0 |
 | 鑑識<br>Perception | 99 | 0 | 0 | 0 |
 | アンデッド退散<br>Dispel Undead | 99 | 0 | 0 | 0 |
 | 凪の刻<br>Day of the Dove | 99 | 0 | 0 | 0 |
@@ -41,7 +41,7 @@ Spells the 赤魔道師 / Red-Mage class can learn, grouped by realm (learn leve
 | アンデッド消滅<br>Annihilate Undead | 99 | 0 | 0 | 0 |
 | 千里眼<br>Clairvoyance | 99 | 0 | 0 | 0 |
 | 全復活<br>Restoration | 99 | 0 | 0 | 0 |
-| *体力回復*<br>Healing True | 99 | 0 | 0 | 0 |
+| \*体力回復\*<br>Healing True | 99 | 0 | 0 | 0 |
 | 聖なるビジョン<br>Holy Vision | 99 | 0 | 0 | 0 |
 | 究極の耐性<br>Ultimate Resistance | 99 | 0 | 0 | 0 |
 
@@ -499,4 +499,4 @@ Spells the 赤魔道師 / Red-Mage class can learn, grouped by realm (learn leve
 
 > 🤖 このページは `lib/edit/ClassMagicDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ClassMagicDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 21:39 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

@@ -28,7 +28,7 @@ Spells the ハイ=メイジ / High-Mage class can learn, grouped by realm (learn
 | パニック・アンデッド<br>Turn Undead | 21 | 19 | 40 | 4 |
 | 体力回復<br>Healing | 25 | 25 | 45 | 5 |
 | 結界の紋章<br>Rune of Protection | 30 | 50 | 55 | 5 |
-| *解呪*<br>Dispel Curse | 20 | 20 | 40 | 75 |
+| \*解呪\*<br>Dispel Curse | 20 | 20 | 40 | 75 |
 | 鑑識<br>Perception | 24 | 24 | 60 | 150 |
 | アンデッド退散<br>Dispel Undead | 30 | 30 | 50 | 75 |
 | 凪の刻<br>Day of the Dove | 31 | 30 | 50 | 75 |
@@ -41,7 +41,7 @@ Spells the ハイ=メイジ / High-Mage class can learn, grouped by realm (learn
 | アンデッド消滅<br>Annihilate Undead | 30 | 50 | 60 | 115 |
 | 千里眼<br>Clairvoyance | 40 | 80 | 60 | 225 |
 | 全復活<br>Restoration | 42 | 75 | 60 | 115 |
-| *体力回復*<br>Healing True | 45 | 40 | 60 | 100 |
+| \*体力回復\*<br>Healing True | 45 | 40 | 60 | 100 |
 | 聖なるビジョン<br>Holy Vision | 47 | 90 | 70 | 250 |
 | 究極の耐性<br>Ultimate Resistance | 49 | 90 | 70 | 250 |
 
@@ -499,4 +499,4 @@ Spells the ハイ=メイジ / High-Mage class can learn, grouped by realm (learn
 
 > 🤖 このページは `lib/edit/ClassMagicDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ClassMagicDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 21:39 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

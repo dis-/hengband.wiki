@@ -26,7 +26,7 @@ Spellbooks and spells of the Kendo (Hissatsu) realm.
 | 8 | サーペンツタン<br>Serpent's Tongue | 19 | 10 | 0 | 毒耐性のないモンスターに大ダメージを与える。<br>Attacks a monster with more damage unless it has resistance to poison. | 毒属性の一撃。毒に弱い敵に大ダメージ。 |
 | 9 | 斬魔剣弐の太刀<br>Zammaken | 22 | 20 | 0 | 生命のない邪悪なモンスターに大ダメージを与えるが、他のモンスターには全く効果がない。<br>Attacks an evil unliving monster with great damage. Has no effect on other monsters. | 非生物・悪魔に特効の一撃（生命あるものには無効）。 |
 | 10 | 裂風剣<br>Wind Blast | 24 | 30 | 0 | 攻撃した相手を後方へ吹き飛ばす。<br>Attacks an adjacent monster and blows it away. | 攻撃した敵を後方へ吹き飛ばす一撃。 |
-| 11 | 刀匠の目利き<br>Judge | 25 | 10 | 0 | 武器・防具を1つ識別する。レベル45以上で武器・防具の能力を完全に知ることができる。<br>Identifies a weapon or armor. *Identifies* the item at level 45. | アイテムを鑑定する（Lv45超なら＊鑑定＊）。 |
+| 11 | 刀匠の目利き<br>Judge | 25 | 10 | 0 | 武器・防具を1つ識別する。レベル45以上で武器・防具の能力を完全に知ることができる。<br>Identifies a weapon or armor. \*Identifies\* the item at level 45. | アイテムを鑑定する（Lv45超なら＊鑑定＊）。 |
 | 12 | 破岩斬<br>Rock Smash | 27 | 15 | 0 | 岩を壊し、岩石系のモンスターに大ダメージを与える。<br>Breaks rock or greatly damages a monster made of rocks. | 岩石を破壊する一撃。岩のモンスターに特効。 |
 | 13 | 乱れ雪月花<br>Midare-Setsugekka | 29 | 45 | 0 | 攻撃回数が増え、冷気耐性のないモンスターに大ダメージを与える。<br>Attacks a monster with an increased number of attacks and more damage unless it has resistance to cold. | 冷気属性の連続攻撃（多段）。 |
 | 14 | 急所突き<br>Spot Aiming | 32 | 70 | 0 | モンスターを一撃で倒す攻撃を繰り出す。失敗すると1点しかダメージを与えられない。<br>Attempts to kill a monster instantly. If that fails, causes only 1HP of damage. | 急所を突き、一定確率で即死させる。 |
@@ -62,4 +62,4 @@ Spellbooks and spells of the Kendo (Hissatsu) realm.
 
 > 🤖 このページは `lib/edit/SpellDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/SpellDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 20:48 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

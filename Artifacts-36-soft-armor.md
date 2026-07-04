@@ -11,7 +11,7 @@ Fixed artifacts whose base item is 軽鎧 / Soft Armor (tval 36) — 12 entries.
 | 26 | シヴァの化身の<br>of Shiva's Avatar | 30 | 50 | 120 | 100000 | 1 |  | 12 [+20] |  | 追加打撃, 耐破片, 経験値維持, 遅消化, 腕力維持, 器用維持, 耐久維持, 知能維持, 賢さ維持, 魅力維持, 耐酸, 耐電, 耐火, 耐冷 | ヒンズー教の最高神は創造の神ブラフマン、維持の神ヴィシュヌ、そして破壊神シヴァだ。これはその中でも最も強力なシヴァの力が宿った鎧だ。<br>The leather armor of Shiva, the god of destruction. |
 | 27 | 『ヒスロミア』<br>'Hithlomir' | 20 | 3 | 80 | 45000 | 4 |  | 4 [+20] | ショート・テレポート/Blink | 隠密, 耐酸, 耐電, 耐火, 耐冷, 耐暗黒, 追加上位耐性 | 「霧の宝石」を意味する名を持つ、この革の胴鎧は、暗闇に隠れる秘密の手段に、その見かけよりも遥かに適している。<br>Familar with the secret ways hidden in darkness, this leather cuirass is truly more than it appears. |
 | 28 | 『サルケットス』<br>'Thalkettoth' | 20 | 3 | 60 | 25000 | 3 |  | 11 [+25] |  | 器用+, 隠密, 耐酸, 耐破片, 耐恐怖, 耐劣化 | 硬くした革製の鱗を厚く覆うように縫い付けた驚くほど軽い鎧であり、着る者に機敏さと自信を与える。<br>An amazingly light tunic and skirt sewn with thick, overlapping scales of hardened leather whose wearer moves with agility and assurance. |
-| 127 | ヒムリングの<br>of Himring | 25 | 6 | 100 | 35000 |  |  | 6 [+15] | 対邪悪結界 (3*Lv+d25)/Protection from evil (dur 3*level+d25) | 耐カオス, 耐地獄, 耐毒, 耐劣化, 冷気オーラ | 柔軟な革で作られたこの胴鎧には、モルゴスの軍勢に包囲されても勇敢に闘い抜いた不落の要塞ヒムリングの記憶が刻み込まれている。<br>Contained within this studded cuirass of pliable leather is the memory of unvanquished Himring, defiant fortress surrounded by the legions of Morgoth. |
+| 127 | ヒムリングの<br>of Himring | 25 | 6 | 100 | 35000 |  |  | 6 [+15] | 対邪悪結界 (3\*Lv+d25)/Protection from evil (dur 3\*level+d25) | 耐カオス, 耐地獄, 耐毒, 耐劣化, 冷気オーラ | 柔軟な革で作られたこの胴鎧には、モルゴスの軍勢に包囲されても勇敢に闘い抜いた不落の要塞ヒムリングの記憶が刻み込まれている。<br>Contained within this studded cuirass of pliable leather is the memory of unvanquished Himring, defiant fortress surrounded by the legions of Morgoth. |
 | 131 | インカヌスの<br>of Incanus | 50 | 40 | 20 | 100000 | 3 |  | 2 [+20] | 魔法の矢 (150)/Magic arrow (150) | 知能+, 賢さ+, 探索, 浮遊, 知能維持, 賢さ維持, 麻痺知らず, 透明視認, DEC_MANA, 耐酸, 耐電, 耐火, 耐冷, 追加上位耐性 | 南方ではインカヌスの名で知られる大賢者ガンダルフのローブだ。様々なエレメントから身を護るこのローブのおかげで、南の熱暑、北の氷結、ドル・グルドゥアの酸の沼でさえも、かの挑戦的なマイアの任務を妨げる事はなかったのだ。<br>The robe of the great wizard Gandalf, also known as Incanus in the lands of the South. It is proof against elements, for neither the heat of the South, nor the ice of the North, nor the acidy pits of Dol Guldur were able to hold back the defiant Maia in the pursuit of his mission |
 | 183 | やる気のない<br>of idler | 127 | 1 | 10 | 1000000 | 7 |  | 0 [+77] |  | 隠密, 耐久+, 魅力+, 耐久維持, 魅力維持, 電撃免疫, 耐酸, 耐混乱, 耐轟音, 耐地獄, 耐因果混乱, 耐カオス, RES_CURSE, 火炎オーラ, 電撃オーラ, 冷気オーラ, 耐毒, 経験値維持, 浮遊, QUESTITEM, 瞬間生成 | どう見てもやる気のない感じの服だ。 |
 | 192 | 『GHB を倒したけどこんな嫌なＴシャツしか手に入らなかったよ！』<br>'I killed the GHB and all I got was this lousy t-shirt!' | 0 | 0 | 10 | 1 |  |  | 1 |  | QUESTITEM |  |
@@ -165,12 +165,12 @@ Fixed artifacts whose base item is 軽鎧 / Soft Armor (tval 36) — 12 entries.
 | `BA_ELEC_3` | 巨大サンダー・ボール (500) | Ball of lightning (500) |
 | `BA_DARK` | 暗黒の嵐 (250) | Darkness storm (250) |
 | `BO_MANA` | 魔法の矢 (150) | Magic arrow (150) |
-| `DRAIN_2` | 吸収の矢 (3*100) | Drain bolt (3*100) |
+| `DRAIN_2` | 吸収の矢 (3\*100) | Drain bolt (3\*100) |
 | `DISP_EVIL` | 邪悪退散 (x5) | Dispel evil (x5) |
 | `TERROR` | 恐慌 | Terror |
 | `GENOCIDE` | 抹殺 | Genocide |
 | `MASS_GENO` | 周辺抹殺 | Mass genocide |
-| `PROT_EVIL` | 対邪悪結界 (3*Lv+d25) | Protection from evil (dur 3*level+d25) |
+| `PROT_EVIL` | 対邪悪結界 (3\*Lv+d25) | Protection from evil (dur 3\*level+d25) |
 | `RESIST_ALL` | 全耐性 (20+d20) | Resist elements (dur 20+d20) |
 | `SPEED` | 加速 (20+d20) | Speed (dur 20+d20) |
 | `XTRA_SPEED` | 加速 (長時間) | Speed (long duration) |
@@ -197,4 +197,4 @@ Fixed artifacts whose base item is 軽鎧 / Soft Armor (tval 36) — 12 entries.
 
 > 🤖 このページは `lib/edit/ArtifactDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ArtifactDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

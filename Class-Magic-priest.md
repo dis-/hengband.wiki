@@ -28,7 +28,7 @@ Spells the プリースト / Priest class can learn, grouped by realm (learn lev
 | パニック・アンデッド<br>Turn Undead | 11 | 8 | 42 | 4 |
 | 体力回復<br>Healing | 20 | 16 | 60 | 7 |
 | 結界の紋章<br>Rune of Protection | 33 | 55 | 90 | 15 |
-| *解呪*<br>Dispel Curse | 15 | 14 | 50 | 50 |
+| \*解呪\*<br>Dispel Curse | 15 | 14 | 50 | 50 |
 | 鑑識<br>Perception | 16 | 14 | 80 | 60 |
 | アンデッド退散<br>Dispel Undead | 17 | 14 | 55 | 70 |
 | 凪の刻<br>Day of the Dove | 24 | 20 | 55 | 70 |
@@ -41,7 +41,7 @@ Spells the プリースト / Priest class can learn, grouped by realm (learn lev
 | アンデッド消滅<br>Annihilate Undead | 30 | 30 | 80 | 130 |
 | 千里眼<br>Clairvoyance | 35 | 70 | 90 | 250 |
 | 全復活<br>Restoration | 40 | 50 | 80 | 130 |
-| *体力回復*<br>Healing True | 40 | 40 | 80 | 200 |
+| \*体力回復\*<br>Healing True | 40 | 40 | 80 | 200 |
 | 聖なるビジョン<br>Holy Vision | 42 | 90 | 85 | 200 |
 | 究極の耐性<br>Ultimate Resistance | 45 | 90 | 85 | 250 |
 
@@ -499,4 +499,4 @@ Spells the プリースト / Priest class can learn, grouped by realm (learn lev
 
 > 🤖 このページは `lib/edit/ClassMagicDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ClassMagicDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 21:39 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

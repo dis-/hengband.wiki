@@ -161,8 +161,14 @@ const { SMITH_ESSENCES, SMITH_EFFECTS, SMITH_DRAIN } = (() => {
 
 // ---------- generic helpers ----------
 
+// Escapes markdown-significant chars in raw data values destined for table cells /
+// inline text. `*` is escaped so game names that literally contain asterisks
+// (e.g. *解呪* / *破壊* / *鑑定*) render as literal text instead of italic emphasis.
+// esc() output is never placed inside a code span, so backslash-escaping is safe.
 const esc = (s) =>
-  s == null ? "" : String(s).replace(/\|/g, "\\|").replace(/\r?\n/g, "<br>");
+  s == null
+    ? ""
+    : String(s).replace(/\|/g, "\\|").replace(/\*/g, "\\*").replace(/\r?\n/g, "<br>");
 
 const sgn = (n) => (Number(n) >= 0 ? `+${n}` : `${n}`);
 
@@ -604,7 +610,9 @@ const HANDLERS = {
       if (ac) s += `${s ? " " : ""}[${sgn(ac)}]`;
       return s;
     },
-    activate: (e, L) => (e.activate ? bothOf(L, "activation", e.activate) : ""),
+    // esc() so activation descriptions with literal `*` (e.g. "吸収の矢 (3*100)")
+    // render as text; bothOf joins ja/en with a literal "/" which esc leaves intact.
+    activate: (e, L) => (e.activate ? esc(bothOf(L, "activation", e.activate)) : ""),
   },
   Artifact: {
     name: (e) => biCell(e.name && e.name.ja, e.name && e.name.en),
@@ -627,7 +635,9 @@ const HANDLERS = {
       if (ab) s += ` [${sgn(ab)}]`;
       return s;
     },
-    activate: (e, L) => (e.activate ? bothOf(L, "activation", e.activate) : ""),
+    // esc() so activation descriptions with literal `*` (e.g. "吸収の矢 (3*100)")
+    // render as text; bothOf joins ja/en with a literal "/" which esc leaves intact.
+    activate: (e, L) => (e.activate ? esc(bothOf(L, "activation", e.activate)) : ""),
   },
   Dungeon: {
     name: (e) => biCell(e.name && e.name.ja, e.name && e.name.en),

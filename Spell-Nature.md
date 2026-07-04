@@ -41,7 +41,7 @@ Spellbooks and spells of the Nature realm.
 | 18 | 真・耐性<br>Resistance True | 一定時間、酸、電撃、炎、冷気、毒に対する耐性を得る。装備による耐性に累積する。<br>Gives resistance to fire, cold, electricity, acid and poison for a while. These resistances can be added to those from equipment for more powerful resistances. | 一定時間、火炎・冷気・電撃・酸・毒の全耐性。期間 各 20+1d20 ターン。 |
 | 19 | 森林創造<br>Forest Creation | 周囲に木を作り出す。<br>Creates trees in all adjacent squares. | 周囲に木を生成する。 |
 | 20 | 動物友和<br>Animal Friendship | 視界内の全ての動物を魅了する。抵抗されると無効。<br>Attempts to charm all animals in sight. | 視界内の動物を魅了する。威力 Lv×2。 |
-| 21 | 試金石<br>Stone Tell | アイテムの持つ能力を完全に知る。<br>*Identifies* an item. | アイテム1つを完全に鑑定する（＊鑑定＊）。 |
+| 21 | 試金石<br>Stone Tell | アイテムの持つ能力を完全に知る。<br>\*Identifies\* an item. | アイテム1つを完全に鑑定する（＊鑑定＊）。 |
 | 22 | 石の壁<br>Wall of Stone | 自分の周囲に花崗岩の壁を作る。<br>Creates granite walls in all adjacent squares. | 自分の周囲に石の壁を作る。 |
 | 23 | 腐食防止<br>Protect from Corrosion | アイテムを酸で傷つかないよう加工する。<br>Makes a piece of equipment acid-proof. | 装備品を酸による劣化から守る。 |
 
@@ -62,4 +62,4 @@ Spellbooks and spells of the Nature realm.
 
 > 🤖 このページは `lib/edit/SpellDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/SpellDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:12 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

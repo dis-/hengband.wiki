@@ -8,7 +8,7 @@ Fixed artifacts whose base item is アミュレット / Amulet (tval 40) — 13 
 
 | ID / ID | 名前 / Name | 階層 / Depth | 希少度 / Rarity | 重量 / Weight | 売値 / Cost | pval / pval | ダイス / Dice | AC / AC | 発動 / Activation | 能力フラグ / Flags | フレーバー / Flavor |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | カルランマスの<br>of Carlammas | 50 | 30 | 3 | 60000 | 2 |  |  | 対邪悪結界 (3*Lv+d25)/Protection from evil (dur 3*level+d25) | 耐久+, 耐火, 瞬間生成 | ブロンズの燃えるような首飾りで、邪悪な者をかわして退散させる強力な呪文が込められている。<br>A fiery circle of bronze, with mighty spells to ward off evil. |
+| 4 | カルランマスの<br>of Carlammas | 50 | 30 | 3 | 60000 | 2 |  |  | 対邪悪結界 (3\*Lv+d25)/Protection from evil (dur 3\*level+d25) | 耐久+, 耐火, 瞬間生成 | ブロンズの燃えるような首飾りで、邪悪な者をかわして退散させる強力な呪文が込められている。<br>A fiery circle of bronze, with mighty spells to ward off evil. |
 | 5 | 上級王イングウェの<br>of Ingwe | 65 | 50 | 3 | 90000 | 3 |  | 0 [+5] | 邪悪退散 (x5)/Dispel evil (x5) | 賢さ+, 魅力+, 赤外線視力, 賢さ維持, 耐久維持, 魅力維持, 透明視認, 麻痺知らず, 警告, 耐酸, 耐冷, 耐電, 耐火, 瞬間生成, 追加上位耐性 | ヴァラールの島に渡り中つ国に戻ることのなかったヴァンヤール族の上級王イングウェの家系伝来の家宝。イングウェに対抗できる邪悪なものはいなかった。<br>The ancient heirloom of Ingwe, high lord of the Vanyar, against whom nothing of evil could stand. |
 | 6 | ドワーフの<br>of the Dwarves | 70 | 70 | 3 | 75000 | 3 |  |  |  | 腕力+, 耐久+, 赤外線視力, 透明視認, 麻痺知らず, 急回復, 永遠の光源, 瞬間生成 | 燦然と輝くシルマリルと、それを引き立たせるたくさんのヴァリノールの宝石で飾られた金の首飾りだ。山の中の鍛冶場で長い間鎚を打ってきた頑強なドワーフの職人魂がしっかりと宿っており、蜘蛛の糸のように身に付ける者にフィットする。<br>The Nauglamir; a carcanet of gold set with a multitude of shining gems of Valinor, accenting a radiant Silmaril.  The sturdy spirits of Dwarvish craftsmen who labored long in mountain smithies lie within it still, and as gossamer it rests upon the bearer. |
 | 18 | ファラミアの<br>of Faramir | 30 | 60 | 2 | 20000 | 3 |  |  | PESTICIDE | 隠密, 耐混乱, 器用維持, 瞬間生成 | 「まことの銀」で作られた首飾りで、身に付ける者を助けて守るイシリエンの静かな魔法が秘められている。<br>A slim neckpiece of True-silver, with quiet spells of Ithilien to aid and protect the wearer. |
@@ -166,12 +166,12 @@ Fixed artifacts whose base item is アミュレット / Amulet (tval 40) — 13 
 | `BA_ELEC_3` | 巨大サンダー・ボール (500) | Ball of lightning (500) |
 | `BA_DARK` | 暗黒の嵐 (250) | Darkness storm (250) |
 | `BO_MANA` | 魔法の矢 (150) | Magic arrow (150) |
-| `DRAIN_2` | 吸収の矢 (3*100) | Drain bolt (3*100) |
+| `DRAIN_2` | 吸収の矢 (3\*100) | Drain bolt (3\*100) |
 | `DISP_EVIL` | 邪悪退散 (x5) | Dispel evil (x5) |
 | `TERROR` | 恐慌 | Terror |
 | `GENOCIDE` | 抹殺 | Genocide |
 | `MASS_GENO` | 周辺抹殺 | Mass genocide |
-| `PROT_EVIL` | 対邪悪結界 (3*Lv+d25) | Protection from evil (dur 3*level+d25) |
+| `PROT_EVIL` | 対邪悪結界 (3\*Lv+d25) | Protection from evil (dur 3\*level+d25) |
 | `RESIST_ALL` | 全耐性 (20+d20) | Resist elements (dur 20+d20) |
 | `SPEED` | 加速 (20+d20) | Speed (dur 20+d20) |
 | `XTRA_SPEED` | 加速 (長時間) | Speed (long duration) |
@@ -198,4 +198,4 @@ Fixed artifacts whose base item is アミュレット / Amulet (tval 40) — 13 
 
 > 🤖 このページは `lib/edit/ArtifactDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ArtifactDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

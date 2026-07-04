@@ -28,7 +28,7 @@ Spells the スペルマスター / Sorcerer class can learn, grouped by realm (l
 | パニック・アンデッド<br>Turn Undead | 23 | 23 | 50 | 4 |
 | 体力回復<br>Healing | 30 | 30 | 55 | 5 |
 | 結界の紋章<br>Rune of Protection | 35 | 70 | 75 | 5 |
-| *解呪*<br>Dispel Curse | 26 | 30 | 50 | 75 |
+| \*解呪\*<br>Dispel Curse | 26 | 30 | 50 | 75 |
 | 鑑識<br>Perception | 28 | 25 | 70 | 150 |
 | アンデッド退散<br>Dispel Undead | 33 | 33 | 60 | 75 |
 | 凪の刻<br>Day of the Dove | 35 | 35 | 60 | 75 |
@@ -41,7 +41,7 @@ Spells the スペルマスター / Sorcerer class can learn, grouped by realm (l
 | アンデッド消滅<br>Annihilate Undead | 35 | 55 | 80 | 115 |
 | 千里眼<br>Clairvoyance | 42 | 100 | 80 | 225 |
 | 全復活<br>Restoration | 45 | 90 | 80 | 115 |
-| *体力回復*<br>Healing True | 48 | 50 | 80 | 100 |
+| \*体力回復\*<br>Healing True | 48 | 50 | 80 | 100 |
 | 聖なるビジョン<br>Holy Vision | 49 | 100 | 80 | 250 |
 | 究極の耐性<br>Ultimate Resistance | 50 | 100 | 80 | 250 |
 
@@ -499,4 +499,4 @@ Spells the スペルマスター / Sorcerer class can learn, grouped by realm (l
 
 > 🤖 このページは `lib/edit/ClassMagicDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ClassMagicDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 21:39 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

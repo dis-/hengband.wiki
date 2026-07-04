@@ -51,7 +51,7 @@ Spellbooks and spells of the Craft realm.
 | --- | --- | --- | --- |
 | 24 | 装備無力化<br>Remove Enchantment | 武器・防具にかけられたあらゆる魔力を完全に解除する。<br>Completely removes all magics from any weapon or armor. | アイテムの魔法を解除して素の状態に戻す。 |
 | 25 | 呪い粉砕<br>Remove All Curse | アイテムにかかった強力な呪いを解除する。<br>Removes normal and heavy curses from equipped items. | 装備品の強力な呪いを含め、すべての呪いを解く。 |
-| 26 | 完全なる知識<br>Knowledge True | アイテムの持つ能力を完全に知る。<br>*Identifies* an item. | アイテム1つを完全に鑑定する（＊鑑定＊）。 |
+| 26 | 完全なる知識<br>Knowledge True | アイテムの持つ能力を完全に知る。<br>\*Identifies\* an item. | アイテム1つを完全に鑑定する（＊鑑定＊）。 |
 | 27 | 武器強化<br>Enchant Weapon | 武器の命中率修正とダメージ修正を強化する。<br>Attempts to increase +to-hit, +to-dam of a weapon. | 武器を強化する（命中・ダメージ 各 1〜4）。 |
 | 28 | 防具強化<br>Enchant Armor | 鎧の防御修正を強化する。<br>Attempts to increase +AC of an armor. | 防具を強化する（AC 2〜4）。 |
 | 29 | 武器属性付与<br>Brand Weapon | 武器にランダムに属性をつける。<br>Makes current weapon a random ego weapon. | 武器にランダムな属性（エゴ）を付与する。 |
@@ -62,4 +62,4 @@ Spellbooks and spells of the Craft realm.
 
 > 🤖 このページは `lib/edit/SpellDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/SpellDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:12 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

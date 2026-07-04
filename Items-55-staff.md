@@ -37,7 +37,7 @@ Base items of type 杖 / Staff (tval 55) — 33 entries.
 | 327 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-95.svg" width="32" height="46" alt="_" title="_ · Light Brown"> | 聖浄<br>Holiness | 70 | 70:2 | 50 | 4500 | 1d2 | 0 |  | 5 |  |  | 竹の<br>Bamboo |
 | 323 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-95.svg" width="32" height="46" alt="_" title="_ · Light Brown"> | 抹殺<br>Genocide | 80 | 75:5 | 50 | 30000 | 1d2 | 0 |  | 4 |  |  | チークの<br>Teak |
 | 304 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-95.svg" width="32" height="46" alt="_" title="_ · Light Brown"> | 地震<br>Earthquakes | 40 | 40:1 | 50 | 350 | 1d2 | 0 |  | 9 |  |  | 西洋スギの<br>Cedar |
-| 307 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-95.svg" width="32" height="46" alt="_" title="_ · Light Brown"> | *破壊*<br>*Destruction* | 50 | 50:1 | 50 | 7500 | 1d2 | 0 |  | 5 |  |  | ミズキの<br>Dogwood |
+| 307 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-95.svg" width="32" height="46" alt="_" title="_ · Light Brown"> | \*破壊\*<br>\*Destruction\* | 50 | 50:1 | 50 | 7500 | 1d2 | 0 |  | 5 |  |  | ミズキの<br>Dogwood |
 | 608 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-95.svg" width="32" height="46" alt="_" title="_ · Yellow"> | 死人返し<br>Animate Dead | 35 | 35:1 | 50 | 800 | 1d2 | 0 |  | 8 |  |  | 金色の<br>Golden |
 | 629 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-95.svg" width="32" height="46" alt="_" title="_ · Gray"> | 魔力の嵐<br>Mana Storm | 85 | 85:4 | 50 | 7000 | 1d2 | 0 |  | 5 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  | トネリコの<br>Ashen |
 | 658 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-95.svg" width="32" height="46" alt="_" title="_ · Gray"> | 杖<br>Staff | 1 |  | 50 | 20 | 1d2 | 0 |  | 20 | 完全名表示 |  | 月桂樹の<br>Gnarled |
@@ -229,4 +229,4 @@ Base items of type 杖 / Staff (tval 55) — 33 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

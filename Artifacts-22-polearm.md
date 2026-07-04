@@ -8,7 +8,7 @@ Fixed artifacts whose base item is 長柄/斧 / Polearm (tval 22) — 32 entries
 
 | ID / ID | 名前 / Name | 階層 / Depth | 希少度 / Rarity | 重量 / Weight | 売値 / Cost | pval / pval | ダイス / Dice | AC / AC | 発動 / Activation | 能力フラグ / Flags | フレーバー / Flavor |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 93 | 更正せるセオデン王の<br>of Theoden | 20 | 30 | 120 | 40000 | 3 | 2d6 (+8,+10) |  | 吸収の矢 (3*100)/Drain bolt (3*100) | 賢さ+, 耐久+, 祝福, 竜倍打, テレパシー, 遅消化 | 戦いを決意した黄金館の王セオデンが手にとったこの鋭い斧は、スマウグの硬い鱗でさえ貫き通し敵の精神を無防備に晒け出させる。<br>The narrow axe head of this weapon, finely balanced by a crow's beak, would pierce even the armour of Smaug, and its wielder becomes aware of the minds of their enemies. |
+| 93 | 更正せるセオデン王の<br>of Theoden | 20 | 30 | 120 | 40000 | 3 | 2d6 (+8,+10) |  | 吸収の矢 (3\*100)/Drain bolt (3\*100) | 賢さ+, 耐久+, 祝福, 竜倍打, テレパシー, 遅消化 | 戦いを決意した黄金館の王セオデンが手にとったこの鋭い斧は、スマウグの硬い鱗でさえ貫き通し敵の精神を無防備に晒け出させる。<br>The narrow axe head of this weapon, finely balanced by a crow's beak, would pierce even the armour of Smaug, and its wielder becomes aware of the minds of their enemies. |
 | 94 | 苦痛の<br>of Pain | 30 | 25 | 190 | 50000 |  | 9d6 (+0,+30) |  |  | 乗馬適性 | このグレイブに付けられた巨大な切り裂き刃は血の赤と黒色の輝きを放つ。この死の用心棒を振り降ろす時、内に宿る禍々しい破壊の魔力が渦巻いて踊る。<br>The massive chopper that crowns this glaive glows blood-red and black; fell spells of annihilation swirl and dance as you swing death's myrmidon down. |
 | 95 | 『オソンディア』<br>'Osondir' | 12 | 8 | 190 | 22000 | 3 | 4d5 (+6,+9) |  |  | 腕力+, 魅力+, 火炎属性, 不死倍打, KILL_GIANT, 耐火, 耐轟音, 浮遊, 透明視認, 光源半径+3, 追加上位耐性 | 巨人の怒りに立ち向かうようにオソンディアは堂々として高く、構えるハルベルトはルビー色に輝き、塚山の中でも視力を妨げない。<br>Lordly and tall did Osondir stand against the wrath of giants, and clear-eyed in barrows fell, wielding a halberd glowing ruby red. |
 | 96 | 『ティル=イ=アルク』<br>'Til-i-arc' | 12 | 8 | 160 | 32000 | 2 | 3d5 (+10,+12) | 0 [+10] |  | 腕力+, 知能+, 耐久+, 腕力維持, 知能維持, 耐久維持, 冷気属性, 火炎属性, 悪魔倍打, トロル倍打, 巨人倍打, 耐火, 耐冷, 急回復, 遅消化, LITE_2 | この両手持ちの長槍の中には氷の巨人と炎の悪魔の二つの魂が魔法により封印されていて永遠に争っている。<br>Within this long thrusting spear, the spirits of frost giants and fire demons war forever, trapped by magely spells. |
@@ -25,7 +25,7 @@ Fixed artifacts whose base item is 長柄/斧 / Polearm (tval 22) — 32 entries
 | 107 | 憤怒の<br>of Wrath | 35 | 12 | 300 | 90000 | 2 | 3d9 (+16,+18) |  |  | 腕力+, 器用+, 混沌属性, 邪悪倍打, 不死倍打, 耐光, 耐暗黒, RES_WATER, 透明視認, 祝福, 乗馬適性 | 三本の切先がある大振りな槍で、かつてこの槍を手に邪悪な者共や冥界の者共の軍勢を刺し貫いたオスセの霊力を宿している。<br>A massive triple-pronged spear, so great it normally requires two hands to wield, evoking the spirit of Osse who with it pierced legions of evil and undead. |
 | 108 | 水の王ウルモの<br>of Ulmo | 30 | 35 | 70 | 120000 | 4 | 4d8 (+15,+19) |  | TELE_AWAY | 器用+, XTRA_POWER, 竜倍打, 動物倍打, 麻痺知らず, 経験値維持, 酸免疫, 耐地獄, RES_WATER, 透明視認, 遅消化, 急回復, 祝福, 乗馬適性 | 水の王であるヴァラ、ウルモの恐ろしい武器。マンウェ自身を除けば善き勢力の内で最強であるウルモは、アンデッドの恐るべき力さえ嘲笑い、酸のエレメントの究極的支配力を持つ。<br>The awesome weapon of the Vala Ulmo, Lord of Waters. Mightest of all the powers of good save Manwe himself, Ulmo laughs in scorn at the dread powers of the undead, and is utterly in command of the element of water. |
 | 109 | 『アヴァビア』<br>'Avavir' | 15 | 8 | 250 | 18000 | 3 | 5d3 (+8,+8) | 0 [+10] | 帰還の詔/Word of recall | 器用+, 魅力+, 冷気属性, 火炎属性, 電撃属性, 耐火, 耐冷, 耐電, 耐光, 麻痺知らず, 永遠の光源, 透明視認, 追加上位耐性 | 内に秘めた激しいエレメントの力で白熱している大鎌で、ダンジョンを行き来する能力を持っている。<br>With elemental powers whose struggles turn this weapon red and purest white, this shining reaper bears within it a power of going forth and returning. |
-| 122 | 『トゥアミル』<br>'Turmil' | 20 | 15 | 120 | 30000 | 4 | 2d5 (+10,+16) | 0 [+8] | 吸収の矢 (3*100)/Drain bolt (3*100) | 賢さ+, 赤外線視力, 祝福, 冷気属性, オーク倍打, 耐冷, 耐光, 耐暗黒, 永遠の光源, 急回復, EASY_SPELL, 追加上位耐性 | メネルタルマの高僧が使っていた大鎚で、月の光のように冷たく輝いている。その打撃は敵の肉体だけでなく精神をも打ち砕くことができる。<br>Wielded by the High Priest of Meneltarma, this great hammer gleams coldly as though moonlit, and it can strike as mighty a blow spiritually as physically. |
+| 122 | 『トゥアミル』<br>'Turmil' | 20 | 15 | 120 | 30000 | 4 | 2d5 (+10,+16) | 0 [+8] | 吸収の矢 (3\*100)/Drain bolt (3\*100) | 賢さ+, 赤外線視力, 祝福, 冷気属性, オーク倍打, 耐冷, 耐光, 耐暗黒, 永遠の光源, 急回復, EASY_SPELL, 追加上位耐性 | メネルタルマの高僧が使っていた大鎚で、月の光のように冷たく輝いている。その打撃は敵の肉体だけでなく精神をも打ち砕くことができる。<br>Wielded by the High Priest of Meneltarma, this great hammer gleams coldly as though moonlit, and it can strike as mighty a blow spiritually as physically. |
 | 133 | フーリン王の<br>of Hurin | 30 | 30 | 180 | 120000 | 3 | 2d6 (+10,+12) | 0 [+2] | HERO_SPEED | 耐久+, 追加打撃, 溶解属性, トロル倍打, 悪魔倍打 | 「最後にただ一人フーリンが残った。かれは盾を捨て、両手に鉞を掴んで振り回した。鉞はゴズモグを護衛するトロルたちの黒い血を流す度に血煙を上げ、フーリンは一人斬る毎に「アウレ　エントゥルヴァ！　昼再び来らん！」と叫んだと歌に歌われている。七十度彼はこの叫びを上げた。しかし遂にかれはモルゴスの命令により生きながら捕らえられた。」(J.R.R.トールキン、田中明子訳、シルマリルの物語)<br>"Hurin [...] wielded the axe two-handed, and it is sung that the axe smoked in the black blood of the troll-guard of Gothmog, until it withered, and each time that he slew Hurin cried 'Aure entuluva! Day shall come again!'. Seventy times he uttered that cry, but they took him at last alive, by the command of Morgoth..." |
 | 152 | 武蔵坊弁慶の<br>of Benkei | 40 | 20 | 400 | 98765 | 4 | 3d6 (+5,+23) | 0 [+5] |  | 腕力+, 耐久+, 邪悪倍打, 不死倍打, オーク倍打, トロル倍打, 耐恐怖, 麻痺知らず, 急回復 | 後に義経に仕えた怪僧・武蔵坊弁慶は、この大薙刀を得物に武力を振るい、五条大橋の上で999本の刀を狩った。<br>Musashibo Benkei, sometimes said to be a demon, used his power to obtain this naginata.  With it, he won 999 swords from samurai in duels around Kyoto.  Trying to win an additional sword, Benkei fought Minamoto no Yoshitsune on Gojo Bridge and lost.  Benkei later became Yoshitsune's retainer. |
 | 159 | 太公望の<br>of Taikobo | 10 | 150 | 30 | 10000 |  | 1d1 |  | FISHING | 瞬間生成 | 太公望はこの釣り竿を用いて釣りを楽しむのが日課であったが、結局は彼自身が周の文王に釣られてしまったのであった。<br>Taikobo's daily routine was to fish with this fishing rod.  Eventually, Taikobo was himself caught by Zhou Wen Wang. |
@@ -185,12 +185,12 @@ Fixed artifacts whose base item is 長柄/斧 / Polearm (tval 22) — 32 entries
 | `BA_ELEC_3` | 巨大サンダー・ボール (500) | Ball of lightning (500) |
 | `BA_DARK` | 暗黒の嵐 (250) | Darkness storm (250) |
 | `BO_MANA` | 魔法の矢 (150) | Magic arrow (150) |
-| `DRAIN_2` | 吸収の矢 (3*100) | Drain bolt (3*100) |
+| `DRAIN_2` | 吸収の矢 (3\*100) | Drain bolt (3\*100) |
 | `DISP_EVIL` | 邪悪退散 (x5) | Dispel evil (x5) |
 | `TERROR` | 恐慌 | Terror |
 | `GENOCIDE` | 抹殺 | Genocide |
 | `MASS_GENO` | 周辺抹殺 | Mass genocide |
-| `PROT_EVIL` | 対邪悪結界 (3*Lv+d25) | Protection from evil (dur 3*level+d25) |
+| `PROT_EVIL` | 対邪悪結界 (3\*Lv+d25) | Protection from evil (dur 3\*level+d25) |
 | `RESIST_ALL` | 全耐性 (20+d20) | Resist elements (dur 20+d20) |
 | `SPEED` | 加速 (20+d20) | Speed (dur 20+d20) |
 | `XTRA_SPEED` | 加速 (長時間) | Speed (long duration) |
@@ -217,4 +217,4 @@ Fixed artifacts whose base item is 長柄/斧 / Polearm (tval 22) — 32 entries
 
 > 🤖 このページは `lib/edit/ArtifactDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ArtifactDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

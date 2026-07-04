@@ -56,10 +56,10 @@ Spellbooks and spells of the Chaos realm.
 | 28 | 自己変容<br>Polymorph Self | 自分を変身させようとする。<br>Polymorphs yourself. | 自分自身を変身させる（確認あり・危険）。 |
 | 29 | 魔力の嵐<br>Mana Storm | 非常に強力で巨大な純粋な魔力の球を放つ。<br>Fires an extremely powerful huge ball of pure mana. | 巨大な魔力のボール。ダメージ 300+Lv×4、半径4。 |
 | 30 | ログルスのブレス<br>Breathe Logrus | 非常に強力なカオスの球を放つ。<br>Fires an extremely powerful ball of chaos. | カオスのボール。ダメージ＝現在HP、半径2。 |
-| 31 | 虚無召来<br>Call the Void | 自分の周囲に向かって、ロケット、純粋な魔力の球、放射性廃棄物の球を放つ。ただし、壁に隣接して使用すると広範囲を破壊する。<br>Fires rockets, mana balls and nuclear waste balls in all directions if you are not adjacent to any walls. Otherwise *destroys* huge area. | 虚無を呼び出す。ダメージ 3×175（周囲が壁だと自分に跳ね返り危険）。 |
+| 31 | 虚無召来<br>Call the Void | 自分の周囲に向かって、ロケット、純粋な魔力の球、放射性廃棄物の球を放つ。ただし、壁に隣接して使用すると広範囲を破壊する。<br>Fires rockets, mana balls and nuclear waste balls in all directions if you are not adjacent to any walls. Otherwise \*destroys\* huge area. | 虚無を呼び出す。ダメージ 3×175（周囲が壁だと自分に跳ね返り危険）。 |
 
 ---
 
 > 🤖 このページは `lib/edit/SpellDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/SpellDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:12 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

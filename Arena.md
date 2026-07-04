@@ -27,7 +27,7 @@
 | 13 | [バイクロプス / Biclops](Monster-490-biclops) | 36 | アシッド・ボール / Acid Balls |
 | 14 | [達人超能力者 / Master mindcrafter](Monster-1056-master-mindcrafter) | 40 | 自己分析 / Self Knowledge |
 | 15 | [放浪者『グルー』 / Groo the Wanderer](Monster-1062-groo-the-wanderer) | 33 | 獲得 / Acquirement |
-| 16 | [ラアルの破壊集大成 / Raal's Tome of Destruction](Monster-557-raal-s-tome-of-destruction) | 36 | *破壊* / *Destruction* |
+| 16 | [ラアルの破壊集大成 / Raal's Tome of Destruction](Monster-557-raal-s-tome-of-destruction) | 36 | \*破壊\* / \*Destruction\* |
 | 17 | [ドリードマスター / Dreadmaster](Monster-690-dreadmaster) | 44 | 衰弱 / Hypodynamia |
 | 18 | [超エリート・パラディン / Ultra-elite paladin](Monster-699-ultra-elite-paladin) | 45 | 邪悪存在退散 / Dispel Evil |
 | 19 | [『恐竜バーニーちゃん』 / Barney the Dinosaur](Monster-1061-barney-the-dinosaur) | 29 | 耐カオス / Chaos Resistance |
@@ -35,21 +35,21 @@
 | 21 | [地獄の男爵 / Baron of hell](Monster-609-baron-of-hell) | 38 | 守りのルーン / Rune of Protection |
 | 22 | [堕天使 / Fallen angel](Monster-652-fallen-angel) | 41 | 増強 / Augmentation |
 | 23 | [古代クリスタル・ドラゴン / Ancient Crystal Dragon](Monster-646-ancient-crystal-dragon) | 41 | ドラゴンの火炎 / Dragon's Flame |
-| 24 | [ブロンズ・リッチ / Bronze lich](Monster-1180-bronze-lich) | 47 | *破壊* / *Destruction* |
-| 25 | [ドローレム / Drolem](Monster-691-drolem) | 44 | *体力回復* / *Healing* |
+| 24 | [ブロンズ・リッチ / Bronze lich](Monster-1180-bronze-lich) | 47 | \*破壊\* / \*Destruction\* |
+| 25 | [ドローレム / Drolem](Monster-691-drolem) | 44 | \*体力回復\* / \*Healing\* |
 | 26 | [グレーター・タイタン / Greater titan](Monster-1187-greater-titan) | 52 | 消滅 / Annihilation |
 | 27 | [グレーター・バルログ / Greater Balrog](Monster-720-greater-balrog) | 50 | 経験 / Experience |
 | 28 | [エルダー・バンパイア / Elder vampire](Monster-1058-elder-vampire) | 54 | 能力維持 / Sustaining |
 | 29 | [ナイトウォーカー / Nightwalker](Monster-768-nightwalker) | 59 | 衝撃 / Striking |
-| 30 | [幽体ティラノサウルス / Spectral tyrannosaurus](Monster-705-spectral-tyrannosaurus) | 46 | *獲得* / *Acquirement* |
+| 30 | [幽体ティラノサウルス / Spectral tyrannosaurus](Monster-705-spectral-tyrannosaurus) | 46 | \*獲得\* / \*Acquirement\* |
 | 31 | [修験道免許皆伝者 / Grand master mystic](Monster-1178-grand-master-mystic) | 64 | 鑑定 / Perception |
 | 32 | [混沌の王族 / Lord of Chaos](Monster-737-lord-of-chaos) | 60 | 生命 / Life |
-| 33 | [シャドウ・ロード / Shadowlord](Monster-774-shadowlord) | 62 | *啓蒙* / *Enlightenment* |
+| 33 | [シャドウ・ロード / Shadowlord](Monster-774-shadowlord) | 62 | \*啓蒙\* / \*Enlightenment\* |
 | 34 | [究極ビホルダー / Ultimate beholder](Monster-1185-ultimate-beholder) | 73 | 反射 / Reflection |
 | 35 | [ジャバーウォック / Jabberwock](Monster-778-jabberwock) | 65 | 体力回復 / Healing |
 | 36 | [超人ロックのクローン / Clone of Locke the Superman](Monster-930-clone-of-locke-the-superman) | 65 | 分解 / Disintegrate |
 | 37 | [時空ワイアーム / Great Wyrm of Space-Time](Monster-1064-great-wyrm-of-space-time) | 72 | 全復活 / Restoration |
-| 38 | [シャンブラー / Shambler](Monster-786-shambler) | 67 | *獲得* / *Acquirement* |
+| 38 | [シャンブラー / Shambler](Monster-786-shambler) | 67 | \*獲得\* / \*Acquirement\* |
 | 39 | [黒き掠奪者 / Black reaver](Monster-798-black-reaver) | 71 | 王者の加護 / Lordly Protection |
 | 40 | [鳳凰 / Fenghuang](Monster-988-fenghuang) | 76 | 賢者 / the Magi |
 | 41 | [パワー・ワイアーム / Great Wyrm of Power](Monster-847-great-wyrm-of-power) | 90 | アーティファクト生成 / Artifact Creation |
@@ -73,4 +73,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/towns/02_Telmora.txt`, `src/market/arena-entry.cpp`, `src/market/arena.cpp`, `src/action/action-limited.cpp`, `src/monster-floor/monster-death.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 05:30 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

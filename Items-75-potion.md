@@ -41,7 +41,7 @@ Base items of type 薬 / Potion (tval 75) — 62 entries.
 | 240 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-33.svg" width="32" height="46" alt="!" title="! · Yellow"> | 重傷の治癒<br>Cure Serious Wounds | 3 | 3:1 | 4 | 40 | 1d1 | 0 |  | 100 |  |  | 金斑の<br>Gold Speckled |
 | 241 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-33.svg" width="32" height="46" alt="!" title="! · Gray"> | 致命傷の治癒<br>Cure Critical Wounds | 5 | 5:1 | 4 | 100 | 1d1 | 0 |  | 100 |  |  | 灰色の<br>Gray |
 | 242 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-33.svg" width="32" height="46" alt="!" title="! · Gray"> | 体力回復<br>Healing | 15 | 15:1, 30:1, 60:1, 80:1 | 4 | 900 | 1d1 | 0 |  | 200 |  |  | 灰斑の<br>Gray Speckled |
-| 419 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-33.svg" width="32" height="46" alt="!" title="! · Yellow"> | *体力回復*<br>*Healing* | 40 | 40:4, 60:2, 80:1 | 4 | 4500 | 1d1 | 0 |  | 0 |  |  | ねばった黄色の<br>Oily Yellow |
+| 419 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-33.svg" width="32" height="46" alt="!" title="! · Yellow"> | \*体力回復\*<br>\*Healing\* | 40 | 40:4, 60:2, 80:1 | 4 | 4500 | 1d1 | 0 |  | 0 |  |  | ねばった黄色の<br>Oily Yellow |
 | 420 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-33.svg" width="32" height="46" alt="!" title="! · Green"> | 生命<br>Life | 60 | 60:4, 100:2 | 4 | 10000 | 1d1 | 0 |  | 0 |  |  | 暗緑色の<br>Gloopy Green |
 | 266 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-33.svg" width="32" height="46" alt="!" title="! · Red"> | 魔力復活<br>Restore Mana | 15 | 25:2, 40:2, 60:2, 90:2 | 4 | 3000 | 1d1 | 0 |  | 0 |  |  | 朱色の<br>Vermilion |
 | 260 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-33.svg" width="32" height="46" alt="!" title="! · Red"> | 経験値復活<br>Restore Life Levels | 40 | 40:1 | 4 | 400 | 1d1 | 0 |  | 0 |  |  | 赤い<br>Red |
@@ -60,7 +60,7 @@ Base items of type 薬 / Potion (tval 75) — 62 entries.
 | 673 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-33.svg" width="32" height="46" alt="!" title="! · Light Blue"> | 自己変容<br>Self-Polymorph | 50 | 50:4 | 4 | 5000 | 1d1 | 0 |  | 0 |  |  | 虹色に輝く<br>Rainbow colored |
 | 418 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-33.svg" width="32" height="46" alt="!" title="! · Light Red"> | 増強<br>Augmentation | 40 | 40:16 | 4 | 80000 | 1d1 | 0 |  | 0 |  |  | ドロドロの<br>Viscous Pink |
 | 256 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-33.svg" width="32" height="46" alt="!" title="! · Light Red"> | 啓蒙<br>Enlightenment | 25 | 25:1, 50:1, 100:1 | 4 | 2400 | 1d1 | 0 |  | 0 |  |  | ピンク色の<br>Pink |
-| 422 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-33.svg" width="32" height="46" alt="!" title="! · Yellow"> | *啓蒙*<br>*Enlightenment* | 70 | 70:4 | 4 | 60000 | 1d1 | 0 |  | 0 |  |  | 黄斑の<br>Yellow Speckled |
+| 422 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-33.svg" width="32" height="46" alt="!" title="! · Yellow"> | \*啓蒙\*<br>\*Enlightenment\* | 70 | 70:4 | 4 | 60000 | 1d1 | 0 |  | 0 |  |  | 黄斑の<br>Yellow Speckled |
 | 421 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-33.svg" width="32" height="46" alt="!" title="! · Violet"> | 自己分析<br>Self Knowledge | 40 | 40:1 | 4 | 2000 | 1d1 | 0 |  | 0 |  |  | 輝く<br>Shimmering |
 | 244 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-33.svg" width="32" height="46" alt="!" title="! · Green"> | 経験<br>Experience | 65 | 65:1 | 4 | 25000 | 1d1 | 0 |  | 0 |  |  | 緑斑の<br>Green Speckled |
 | 268 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-33.svg" width="32" height="46" alt="!" title="! · Yellow"> | 耐性<br>Resistance | 20 | 20:1, 45:1, 80:1, 100:1 | 4 | 750 | 1d1 | 0 |  | 100 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  | 黄色い<br>Yellow |
@@ -258,4 +258,4 @@ Base items of type 薬 / Potion (tval 75) — 62 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

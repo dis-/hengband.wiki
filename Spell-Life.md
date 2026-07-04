@@ -36,7 +36,7 @@ Spellbooks and spells of the Life realm.
 
 | No. | 呪文名 / Spell | 効果 / Effect | 詳細効果（ソース準拠） |
 | --- | --- | --- | --- |
-| 16 | *解呪*<br>Dispel Curse | アイテムにかかった強力な呪いを解除する。<br>Removes normal and heavy curses from equipped items. | 装備品の強力な呪いを含め、すべての呪いを解く。 |
+| 16 | \*解呪\*<br>Dispel Curse | アイテムにかかった強力な呪いを解除する。<br>Removes normal and heavy curses from equipped items. | 装備品の強力な呪いを含め、すべての呪いを解く。 |
 | 17 | 鑑識<br>Perception | アイテムを識別する。<br>Identifies an item. | アイテム1つを鑑定する。 |
 | 18 | アンデッド退散<br>Dispel Undead | 視界内の全てのアンデッドにダメージを与える。<br>Damages all undead monsters in sight. | 視界内の全アンデッドに 1d(Lv×5) ダメージ。 |
 | 19 | 凪の刻<br>Day of the Dove | 視界内の全てのモンスターを魅了する。抵抗されると無効。<br>Attempts to charm all monsters in sight. | 視界内のモンスターを魅了する。威力 Lv×2。 |
@@ -54,12 +54,12 @@ Spellbooks and spells of the Life realm.
 | 26 | アンデッド消滅<br>Annihilate Undead | 自分の周囲にいるアンデッドを現在の階から消し去る。抵抗されると無効。<br>Eliminates all nearby undead monsters, exhausting you. Powerful or unique monsters may be able to resist. | 周囲のアンデッドを抹殺する。威力 Lv+50。 |
 | 27 | 千里眼<br>Clairvoyance | その階全体を永久に照らし、ダンジョン内すべてのアイテムを感知する。<br>Maps and lights whole dungeon level. Knows all objects location. And gives telepathy for a while. | フロア全体を照らして感知する。 |
 | 28 | 全復活<br>Restoration | すべてのステータスと経験値を回復する。<br>Restores all stats and experience. | 低下した全能力値と経験値（レベル）を回復する。 |
-| 29 | *体力回復*<br>Healing True | 最強の治癒の魔法で、負傷と朦朧状態も全快する。<br>Is the greatest healing magic. Heals all HP, cuts and being stunned. | 体力を 2000 回復し、切り傷・朦朧を治す。 |
-| 30 | 聖なるビジョン<br>Holy Vision | アイテムの持つ能力を完全に知る。<br>*Identifies* an item. | アイテム1つを完全に鑑定する（＊鑑定＊）。 |
+| 29 | \*体力回復\*<br>Healing True | 最強の治癒の魔法で、負傷と朦朧状態も全快する。<br>Is the greatest healing magic. Heals all HP, cuts and being stunned. | 体力を 2000 回復し、切り傷・朦朧を治す。 |
+| 30 | 聖なるビジョン<br>Holy Vision | アイテムの持つ能力を完全に知る。<br>\*Identifies\* an item. | アイテム1つを完全に鑑定する（＊鑑定＊）。 |
 | 31 | 究極の耐性<br>Ultimate Resistance | 一定時間、あらゆる耐性を付け、ACと魔法防御能力を上昇させる。<br>Gives ultimate resistance, bonus to AC and speed. | 一定時間、加速・全元素耐性・究極の耐性を得る。期間 Lv/2 + 1d(Lv/2) ターン。 |
 
 ---
 
 > 🤖 このページは `lib/edit/SpellDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/SpellDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

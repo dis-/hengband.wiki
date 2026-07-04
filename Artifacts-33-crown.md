@@ -11,7 +11,7 @@ Fixed artifacts whose base item is 冠 / Crown (tval 33) — 4 entries.
 | 34 | 混沌の<br>of Chaos | 100 | 1 | 20 | 10000000 | 125 |  |  |  | 腕力+, 知能+, 賢さ+, 器用+, 耐久+, 魅力+, 赤外線視力, 耐酸, 耐電, 耐火, 耐冷, 耐毒, 耐光, 耐暗黒, 耐混乱, 耐因果混乱, 永遠の光源, 透明視認, テレパシー, 呪い, 強い呪い, 永遠の呪い, 反テレポート, 瞬間生成, QUESTITEM | 宇宙の創世以前から存在していた混沌の宮廷において王位を象徴する王冠だ。<br>The crown existed from before creation of the universe, and is the symbol of the throne in the court of chaos. |
 | 35 | ベルシエル王妃の<br>of Beruthiel | 40 | 12 | 20 | 0 | -5 |  | 0 [+25] | DETECT_ALL_MONS | 腕力+, 器用+, 耐久+, DEC_MANA, EASY_SPELL, 麻痺知らず, 透明視認, 呪い, XTRA_POWER, テレパシー, 邪悪感知, ESP_GOOD, ESP_NONLIVING | 魔法使いの女王ベルシエル王妃の、真夜中の色をしたサークレットだ。恐ろしく大きな肉体的代償と引き替えに卓越した眼力と知覚を授ける。<br>The midnight-hued steel circlet of the sorceress-queen Beruthiel, which grants extraordinary powers of sight and awareness at a terrible physical cost. |
 | 42 | 真世界アンバーの<br>of Amber | 40 | 40 | 30 | 125000 | 3 |  | 0 [+15] | CURE_700 | 腕力+, 賢さ+, 耐久+, 加速, 耐冷, 耐火, 耐光, 耐盲目, 耐電, 耐混乱, 耐カオス, 永遠の光源, 透明視認, 急回復, XTRA_POWER, 追加上位耐性 | アンバーの王位の象徴である、多数の宝石で飾られた金の王冠だ。これをめぐって骨肉の争いが王子たちの間で繰り広げられた。<br>Wrought of silver with seven high points each topped by a gem, this crown is the symbol of the throne of Amber.  The Princes of Amber scrambled for it violently. |
-| 132 | ヌメノールの<br>of Numenor | 60 | 15 | 40 | 50000 | 3 |  | 0 [+15] | 対邪悪結界 (3*Lv+d25)/Protection from evil (dur 3*level+d25) | 知能+, 器用+, 魅力+, 耐破片, 耐轟音, 耐光, 耐暗黒, 追加上位耐性, 永遠の光源 | 古のヌメノールの王達が用いていた重厚な黄金の王冠で、知恵を授け敵を退ける素晴らしい宝石が取りつけられている。<br>A crown of massive gold, set with wondrous jewels of thought and warding, worn by the kings of ancient Numenor. |
+| 132 | ヌメノールの<br>of Numenor | 60 | 15 | 40 | 50000 | 3 |  | 0 [+15] | 対邪悪結界 (3\*Lv+d25)/Protection from evil (dur 3\*level+d25) | 知能+, 器用+, 魅力+, 耐破片, 耐轟音, 耐光, 耐暗黒, 追加上位耐性, 永遠の光源 | 古のヌメノールの王達が用いていた重厚な黄金の王冠で、知恵を授け敵を退ける素晴らしい宝石が取りつけられている。<br>A crown of massive gold, set with wondrous jewels of thought and warding, worn by the kings of ancient Numenor. |
 ---
 
 ### 凡例 / Legend
@@ -157,12 +157,12 @@ Fixed artifacts whose base item is 冠 / Crown (tval 33) — 4 entries.
 | `BA_ELEC_3` | 巨大サンダー・ボール (500) | Ball of lightning (500) |
 | `BA_DARK` | 暗黒の嵐 (250) | Darkness storm (250) |
 | `BO_MANA` | 魔法の矢 (150) | Magic arrow (150) |
-| `DRAIN_2` | 吸収の矢 (3*100) | Drain bolt (3*100) |
+| `DRAIN_2` | 吸収の矢 (3\*100) | Drain bolt (3\*100) |
 | `DISP_EVIL` | 邪悪退散 (x5) | Dispel evil (x5) |
 | `TERROR` | 恐慌 | Terror |
 | `GENOCIDE` | 抹殺 | Genocide |
 | `MASS_GENO` | 周辺抹殺 | Mass genocide |
-| `PROT_EVIL` | 対邪悪結界 (3*Lv+d25) | Protection from evil (dur 3*level+d25) |
+| `PROT_EVIL` | 対邪悪結界 (3\*Lv+d25) | Protection from evil (dur 3\*level+d25) |
 | `RESIST_ALL` | 全耐性 (20+d20) | Resist elements (dur 20+d20) |
 | `SPEED` | 加速 (20+d20) | Speed (dur 20+d20) |
 | `XTRA_SPEED` | 加速 (長時間) | Speed (long duration) |
@@ -189,4 +189,4 @@ Fixed artifacts whose base item is 冠 / Crown (tval 33) — 4 entries.
 
 > 🤖 このページは `lib/edit/ArtifactDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ArtifactDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

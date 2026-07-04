@@ -21,7 +21,7 @@
 
 - 特別品を落とす/Drops great ・ アイテムのみ落とす/Drops only items ・ アイテム1d2個/1d2 items
 - 通常ドロップ数 / Drop count: 1-2
-- ★ トゲトゲバット『エスカリボルグ』 / 'Excaliborg, the *thorny* bat' — 10%
+- ★ トゲトゲバット『エスカリボルグ』 / 'Excaliborg, the \*thorny\* bat' — 10%
 
 ## 打撃 / Blows
 
@@ -55,4 +55,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

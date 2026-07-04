@@ -154,12 +154,12 @@ Fixed artifacts whose base item is クロスボウの矢 / Bolt (tval 18) — 1 
 | `BA_ELEC_3` | 巨大サンダー・ボール (500) | Ball of lightning (500) |
 | `BA_DARK` | 暗黒の嵐 (250) | Darkness storm (250) |
 | `BO_MANA` | 魔法の矢 (150) | Magic arrow (150) |
-| `DRAIN_2` | 吸収の矢 (3*100) | Drain bolt (3*100) |
+| `DRAIN_2` | 吸収の矢 (3\*100) | Drain bolt (3\*100) |
 | `DISP_EVIL` | 邪悪退散 (x5) | Dispel evil (x5) |
 | `TERROR` | 恐慌 | Terror |
 | `GENOCIDE` | 抹殺 | Genocide |
 | `MASS_GENO` | 周辺抹殺 | Mass genocide |
-| `PROT_EVIL` | 対邪悪結界 (3*Lv+d25) | Protection from evil (dur 3*level+d25) |
+| `PROT_EVIL` | 対邪悪結界 (3\*Lv+d25) | Protection from evil (dur 3\*level+d25) |
 | `RESIST_ALL` | 全耐性 (20+d20) | Resist elements (dur 20+d20) |
 | `SPEED` | 加速 (20+d20) | Speed (dur 20+d20) |
 | `XTRA_SPEED` | 加速 (長時間) | Speed (long duration) |
@@ -186,4 +186,4 @@ Fixed artifacts whose base item is クロスボウの矢 / Bolt (tval 18) — 1 
 
 > 🤖 このページは `lib/edit/ArtifactDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ArtifactDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

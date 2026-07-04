@@ -51,7 +51,7 @@ Spellbooks and spells of the Death realm.
 | --- | --- | --- | --- |
 | 24 | 死の光線<br>Death Ray | 死の光線を放つ。<br>Fires a beam of death. | 対象1体にデス・レイ（即死級）。威力 Lv。 |
 | 25 | 死者召喚<br>Raise the Dead | 1体のアンデッドを召喚する。<br>Summons an undead monster. | アンデッドを召喚する（1/3で味方、2/3で敵対。敵対時はユニークの可能性）。召喚Lv Lv×3/2。Lv48以上で上級アンデッド。 |
-| 26 | 死者の秘伝<br>Secrets of the Dead | アイテムを1つ識別する。レベルが高いとアイテムの能力を完全に知ることができる。<br>Identifies or, at higher levels, *identifies* an item. | アイテムを鑑定する（Lvが高いほど＊鑑定＊になりやすい）。 |
+| 26 | 死者の秘伝<br>Secrets of the Dead | アイテムを1つ識別する。レベルが高いとアイテムの能力を完全に知ることができる。<br>Identifies or, at higher levels, \*identifies\* an item. | アイテムを鑑定する（Lvが高いほど＊鑑定＊になりやすい）。 |
 | 27 | 吸血鬼変化<br>Polymorph Vampire | 一定時間、吸血鬼に変化する。変化している間は本来の種族の能力を失い、代わりに吸血鬼としての能力を得る。<br>Causes you to mimic a vampire for a while. You lose the abilities of your original race and get the abilities of a vampire for that time. | 一定時間、吸血鬼（MimicKindType::VAMPIRE）に変身する。期間 (10+Lv/2) + 1d(10+Lv/2) ターン。変身中は 腕力+4・知能+4・賢さ+1・器用+1・耐久+2・魅力+3、AC+10、冷気・毒・地獄耐性、暗黒免疫、透明視認、経験値維持、加速を得るが、閃光に弱くなる（閃光弱点）。生命形態はアンデッド、食料は血になる。 |
 | 28 | 経験値復活<br>Restore Life | 失った経験値を回復する。<br>Restores lost experience. | 失った経験値（レベル）を回復する。 |
 | 29 | 周辺抹殺<br>Mass Genocide | 自分の周囲にいるモンスターを現在の階から消し去る。抵抗されると無効。<br>Eliminates all nearby monsters, exhausting you. Powerful or unique monsters may be able to resist. | 周囲のモンスターを抹殺する。威力 Lv+50。 |
@@ -62,4 +62,4 @@ Spellbooks and spells of the Death realm.
 
 > 🤖 このページは `lib/edit/SpellDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/SpellDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 09:34 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

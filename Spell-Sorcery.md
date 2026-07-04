@@ -30,7 +30,7 @@ Spellbooks and spells of the Sorcery realm.
 | 12 | テレポート・モンスター<br>Teleport Away | モンスターをテレポートさせるビームを放つ。抵抗されると無効。<br>Teleports all monsters on the line away unless resisted. | ビームで対象モンスターを遠くへテレポートさせる。威力 Lv。 |
 | 13 | スピード<br>Haste Self | 一定時間、加速する。<br>Hastes you for a while. | 一定時間、加速する。期間 Lv + 1d(20+Lv) ターン。 |
 | 14 | 真・感知<br>Detection True | 近くの全てのモンスター、罠、扉、階段、財宝、そしてアイテムを感知する。<br>Detects all monsters, traps, doors, stairs, treasures and items in your vicinity. | 半径30以内の全て（モンスター・アイテム・罠・扉・階段・財宝）を感知する。 |
-| 15 | 真・鑑定<br>Identify True | アイテムの持つ能力を完全に知る。<br>*Identifies* an item. | アイテム1つを完全に鑑定する（＊鑑定＊）。 |
+| 15 | 真・鑑定<br>Identify True | アイテムの持つ能力を完全に知る。<br>\*Identifies\* an item. | アイテム1つを完全に鑑定する（＊鑑定＊）。 |
 
 ## [紋様仙術] / [Pattern Sorcery]
 
@@ -62,4 +62,4 @@ Spellbooks and spells of the Sorcery realm.
 
 > 🤖 このページは `lib/edit/SpellDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/SpellDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
