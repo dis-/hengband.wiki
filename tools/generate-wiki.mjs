@@ -1146,12 +1146,16 @@ function buildClassMagic() {
     String(c.first_spell_level),
     String(c.armour_weight_limit),
   ]);
-  let body = `\n## クラス概要 / Class Overview\n\n` + mdTable(oh, orows) + "\n";
+  // Caster classes get their own page (spell tables per realm); the overview table
+  // on the index links to them. Non-casting classes stay in the overview only.
+  const isCaster = (c) => c.realms && c.realms.length;
+  const classTarget = (c) => `Class-Magic-${c.name.toLowerCase().replace(/_/g, "-")}`;
+  const files = [];
   for (const c of classes) {
-    if (!c.realms || !c.realms.length) continue;
-    body += `\n## ${bothOf(L, "classLabel", c.name)}\n`;
+    if (!isCaster(c)) continue;
+    let cbody = "";
     for (const r of c.realms) {
-      body += `\n### ${bothOf(L, "realmLabel", r.name)}\n\n`;
+      cbody += `\n## ${bothOf(L, "realmLabel", r.name)}\n\n`;
       const headers = ["呪文 / Spell", "習得Lv / Learn", "消費MP / Mana", "難易度 / Diff", "初回EXP率 / 1st-EXP"];
       const rows = (r.spells_info || []).map((sp) => {
         const nm = spellName(r.name, sp.spell_tag);
@@ -1163,19 +1167,40 @@ function buildClassMagic() {
           esc(sp.first_cast_exp_rate),
         ];
       });
-      body += mdTable(headers, rows) + "\n";
+      cbody += mdTable(headers, rows) + "\n";
     }
-  }
-  return [
-    {
-      file: "Class-Magic.md",
+    const lg = (L.classLabel && L.classLabel.get(c.name)) || { ja: c.name, en: c.name };
+    files.push({
+      file: `${classTarget(c)}.md`,
       content:
-        pageHead("クラス別魔法", "Class Magic", SPEC.ClassMagic.pageIntroJa, SPEC.ClassMagic.pageIntroEn) +
-        body +
+        pageHead(
+          `${lg.ja}（クラス別魔法）`,
+          `${lg.en} — Class Magic`,
+          `職業「${lg.ja} / ${lg.en}」が扱える領域と各呪文の習得レベル・消費MP・難易度・初回EXP率の一覧。`,
+          `Spells the ${lg.ja} / ${lg.en} class can learn, grouped by realm (learn level, mana cost, difficulty, first-cast EXP rate).`
+        ) +
+        `\n[← クラス別魔法 一覧 / All classes](Class-Magic) · [🏠 ホーム / Home](Home)\n` +
+        cbody +
         legendBlocks("ClassMagic") +
         footer("ClassMagic"),
-    },
-  ];
+    });
+  }
+  // link caster class names in the overview to their page
+  orows.forEach((row, i) => {
+    if (isCaster(classes[i])) row[0] = `[${row[0]}](${classTarget(classes[i])})`;
+  });
+  files.push({
+    file: "Class-Magic.md",
+    content:
+      pageHead("クラス別魔法", "Class Magic", SPEC.ClassMagic.pageIntroJa, SPEC.ClassMagic.pageIntroEn) +
+      `\n## クラス概要 / Class Overview\n\n` +
+      `詠唱職の職業名をクリックすると、その職業が扱える呪文の一覧ページへ移動します。 / Click a caster class name for its per-realm spell list.\n\n` +
+      mdTable(oh, orows) +
+      "\n" +
+      legendBlocks("ClassMagic") +
+      footer("ClassMagic"),
+  });
+  return files;
 }
 
 // ---- hand-authored guide pages (game mechanics prose, not table data) ----
