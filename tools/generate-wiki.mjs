@@ -1038,6 +1038,31 @@ function buildArtifact() {
   return files;
 }
 
+// Dungeons have many wide fields, so one row-per-dungeon table scrolls badly. Render
+// each dungeon as a section instead: name heading + description + bulleted fields
+// (empty/"—" fields omitted), with a jump index up top. 21 dungeons → compact page.
+function buildDungeon() {
+  const cat = "Dungeon";
+  const L = legends(cat);
+  const list = D.Dungeon.slice().sort((a, b) => a.id - b.id);
+  const bulletCols = colsFor(cat).filter((c) => !["id", "name", "description"].includes(c.field));
+  const anchor = (d) => `dg-${d.id}`;
+  let body = pageHead("ダンジョン一覧", "Dungeon List", SPEC.Dungeon.pageIntroJa, SPEC.Dungeon.pageIntroEn);
+  body += `\n${list.map((d) => `[${esc(d.name && d.name.ja)}](#${anchor(d)})`).join(" ・ ")}\n`;
+  for (const d of list) {
+    body += `\n<a name="${anchor(d)}"></a>\n\n## ${esc(d.name && d.name.ja)} / ${esc(d.name && d.name.en)}\n`;
+    if (d.description && (d.description.ja || d.description.en)) {
+      body += `\n> ${esc(d.description.ja)}<br>${esc(d.description.en)}\n`;
+    }
+    body += `\n- **ID**: ${d.id}\n`;
+    for (const c of bulletCols) {
+      const v = renderCell(cat, c, d, L);
+      if (v && v.trim() && v.trim() !== "—") body += `- **${esc(c.ja)} / ${esc(c.en)}**: ${v}\n`;
+    }
+  }
+  return [{ file: "Dungeons.md", content: body + legendBlocks(cat) + footer(cat) }];
+}
+
 function buildFlatSingle(cat, file, titleJa, titleEn) {
   const L = legends(cat);
   const cols = colsFor(cat);
@@ -1473,7 +1498,7 @@ const outputs = [
   ...buildMonsterByName(),
   ...buildBaseitem(),
   ...buildArtifact(),
-  ...buildFlatSingle("Dungeon", "Dungeons.md", "ダンジョン一覧", "Dungeon List"),
+  ...buildDungeon(),
   ...buildFlatSingle("Terrain", "Terrain.md", "地形一覧", "Terrain List"),
   ...buildSpell(),
   ...buildClassMagic(),

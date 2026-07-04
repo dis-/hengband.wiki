@@ -4,29 +4,384 @@
 
 Dungeon definitions for Hengband. These govern the 21 dungeons the player can descend into from locations on the wilderness (overworld) map. Each dungeon specifies its depth range (min/max floor, where one floor = 50 feet), the minimum player level required to enter, restrictions on which monster kinds spawn, the kinds of monster nests and pits that can generate, floor and wall terrain, and flags controlling level generation. "Angband" (鉄獄) is the main dungeon of the game, running to a maximum of floor 127 (6350 feet). Dungeons with a `final_floor` place a guardian boss and/or fixed artifact/item on their deepest level. `wild_y`/`wild_x` are the entrance coordinates on the wilderness map.
 
-| ID / ID | 名前 / Name | 深さ (最浅〜最深) / Depth (min–max) | 必要Lv / Min PL | 荒野座標 (y,x) / Wild (y,x) | 説明 / Description | 種別条件 / Filter mode | モンスター種別 / Monster kinds | 出現記号 / Symbols | 巣穴 (pit) / Pits | 巣 (nest) / Nests | 生成フラグ / Gen flags | 最深階配置 / Final floor | 良/優品率 / Good/Great % | 通常モンスター率 / Normal rate % |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 0 | 荒野<br>Wilderness | — | 0 | 0, 0 | 荒野<br>wilderness | 制限なし/No restriction |  |  |  |  |  | — | 75%/20% | 100 |
-| 1 | 鉄獄<br>Angband | 1–127 | 30 | 40, 57 | 鉄獄への入り口<br>the entrance to the Dungeon of Angband | 制限なし/No restriction |  |  | オーク, トロル, 巨人, 狂気, シンボル(善), シンボル(悪), 教会, ドラゴン, デーモン, ダークエルフ | クローン, ゼリー, シンボル(善), シンボル(悪), ミミック, 狂気, 犬小屋, 動物園, 教会, アンデッド | 洞穴(巨大空洞), 水の川, 溶岩の川, 闘技場(障害物なし広間), 破壊された領域, カーテン, ガラスの部屋, 水の湖, 溶岩の湖, 瓦礫の湖, 樹木の湖, アーケード(店舗街), 酸の湖, 酸の川, 毒の湖, 毒の川 | — | 75%/20% | 100 |
-| 2 | イークの洞穴<br>Yeek cave | 1–13 | 1 | 48, 5 | イークの住みかへと続く小さな洞穴<br>the entrance to the cave leading to the Yeek's den | いずれかを満たす/Match any flag |  | y |  |  | ヴォルトなし, 初心者向け, 洞窟 | guardian#237, object#426 | 75%/20% | 25 |
-| 3 | オークの洞窟<br>Orc cave | 10–23 | 5 | 45, 30 | オークの洞窟へ続く薄暗いトンネル<br>a dark tunnel leading to an Orc Cave | いずれかを満たす/Match any flag | オーク, トロル | o, O, T | オーク, シンボル(善), シンボル(悪) | クローン, シンボル(善), シンボル(悪), 狂気, 犬小屋 | 洞窟, 水の川, 洞穴(巨大空洞), 樹木の湖, 破壊された領域, 最大 | guardian#373, object#148 | 75%/20% | 15 |
-| 4 | 迷宮<br>Labyrinth | 10–18 | 1 | 57, 31 | 恐るべき奇妙な迷宮<br>the frightening entrance to the Labyrinth | 制限なし/No restriction |  |  |  |  | 迷路, 最小, 地図を忘れる | guardian#1034, object#354 | 75%/20% | 100 |
-| 5 | 竜の住みか<br>Dragon's lair | 60–72 | 25 | 28, 74 | 竜の住みかへ続く大きく、薄暗い恐るべきトンネル<br>a big tunnel leading to a Dragon's Lair | いずれかを満たす/Match any flag | ドラゴン | d, D | トロル, 巨人, シンボル(悪), ドラゴン | クローン, 犬小屋, 動物園 | 最大, 溶岩の川, 洞穴(巨大空洞), 破壊された領域, 洞窟, 溶岩の湖, 樹木の湖, 瓦礫の湖, 酸の湖, 酸の川, 毒の湖, 毒の川 | — | 75%/20% | 15 |
-| 6 | 墓地<br>Graveyard | 40–70 | 18 | 19, 85 | 墓地の地下への穴<br>a hole to the Graveyard underground | いずれかを満たす/Match any flag | アンデッド, 非生物 |  | 狂気, シンボル(悪), デーモン | クローン, ゼリー, シンボル(悪), ミミック, 狂気, 犬小屋, アンデッド | 水の川, 破壊された領域, 闘技場(障害物なし広間), 水の湖, 瓦礫の湖, 毒の湖, 毒の川 | guardian#804, artifact#89 | 75%/20% | 6 |
-| 7 | 森<br>Forest | 15–32 | 5 | 53, 63 | 森へ続く草の道<br>a path leading to a Forest | いずれかを満たす/Match any flag | 動物, 森林に出現 | S, J, Z, # | オーク | ゼリー, ミミック, 犬小屋 | 扉なし, 水の川 | guardian#481, object#592 | 75%/20% | 23 |
-| 8 | 火山<br>Volcano | 50–60 | 18 | 53, 13 | 火山の中心への穴<br>a hole to the center of the Volcano | いずれかを満たす/Match any flag | 火炎耐性(免疫), 飛行可能, 火山に出現 |  | オーク, トロル, 巨人, 狂気, シンボル(善), シンボル(悪), ドラゴン, デーモン | クローン, シンボル(善), シンボル(悪), ミミック, 狂気, 犬小屋, 動物園, アンデッド | 洞窟, 洞穴(巨大空洞), 溶岩の湖, 溶岩の川, 破壊された領域 | guardian#972, object#629 | 80%/30% | 0 |
-| 9 | 地獄<br>Hell | 666–696 | 50 | 62, 94 | 地獄への階段<br>the stairway to Hell | 全条件を満たす/Match all flags | 火炎耐性(免疫), 邪悪 |  | 狂気, ドラゴン, デーモン | 動物園, アンデッド | 洞穴(巨大空洞), 溶岩の湖, 溶岩の川, クリア対象(勝利), 最大 | — | 90%/77% | 0 |
-| 10 | 天界<br>Heaven | 555–585 | 50 | 2, 94 | 天界へと通じる道<br>the way to Heaven | 全条件を満たす/Match all flags | 善良 |  | 教会 | シンボル(善), 教会 | 水の川, クリア対象(勝利), 最大, ガラスの部屋 | — | 85%/35% | 0 |
-| 11 | 水没した遺跡<br>Numenor | 55–75 | 30 | 27, 30 | 失われた地ヌメノールへの水没した道<br>a submerged way to the lost land of Numenor | いずれかを満たす/Match any flag | 泳ぐことができる, 飛行可能, 水棲生物, 海洋に出現 |  |  |  | 水の湖, 水の川, 破壊された領域 | guardian#854, artifact#107 | 80%/30% | 0 |
-| 12 | 城<br>Castle | 20–65 | 30 | 34, 88 | 城<br>the entrance to the Castle | いずれかを満たす/Match any flag | デーモン | p, h, H, g | オーク, トロル, 巨人, 狂気, シンボル(善), シンボル(悪), 教会, デーモン, ダークエルフ | クローン, ゼリー, シンボル(善), シンボル(悪), ミミック, 狂気, 教会, アンデッド | 闘技場(障害物なし広間), 洞窟なし, カーテン, ガラスの部屋 | guardian#882 | 75%/20% | 25 |
-| 13 | ルルイエ<br>R'lyeh | 80–96 | 45 | 3, 40 | ルルイエ<br>a way to R'lyeh | いずれかを満たす/Match any flag | デーモン, 狂気(正気を失わせる) |  | 狂気, シンボル(悪), ドラゴン, デーモン | クローン, ゼリー, シンボル(善), シンボル(悪), ミミック, 狂気, アンデッド | 闘技場(障害物なし広間), 大きい, 水の川, 水の湖, 酸の湖, 酸の川, 毒の湖, 毒の川 | guardian#857, artifact#129 | 75%/20% | 25 |
-| 14 | 山<br>Mountain | 25–50 | 20 | 46, 76 | 山<br>a way leading to the mountain | いずれかを満たす/Match any flag | トロル, 巨人, 飛行可能, 動物, 山地に出現 | O, Y, H | オーク, トロル, 巨人, シンボル(善), シンボル(悪), ドラゴン | クローン, ゼリー, シンボル(善), シンボル(悪), ミミック, 犬小屋, 動物園 | 水の川, 洞窟, 洞穴(巨大空洞), 扉なし, 最大 | guardian#468, object#239 | 75%/20% | 25 |
-| 15 | 金鉱<br>Mine | 75–80 | 50 | 23, 49 | 金鉱<br>the entrance to the Mine | いずれかを満たす/Match any flag |  | $ |  | ミミック | 水の川, 洞窟, 洞穴(巨大空洞), 最小, 溶岩の川, 破壊された領域, 酸の湖, 酸の川 | — | 80%/25% | 1 |
-| 16 | 反魔法の洞窟<br>Anti-magic cave | 40–50 | 30 | 6, 84 | 反魔法の洞窟<br>the entrance to the cave filled with anti-magic cloud | 制限なし/No restriction |  |  | オーク, トロル, 巨人, 狂気, シンボル(善), シンボル(悪), 教会, ドラゴン, デーモン | クローン, シンボル(善), シンボル(悪), 狂気, 犬小屋, 動物園, 教会 | 洞穴(巨大空洞), 水の川, 溶岩の川, 闘技場(障害物なし広間), 破壊された領域, 水の湖, 溶岩の湖, 瓦礫の湖, 樹木の湖, 魔法禁止(反魔法) | — | 75%/20% | 0 |
-| 17 | 反攻撃の洞窟<br>Anti-melee cave | 40–50 | 30 | 45, 47 | 反攻撃の洞窟<br>the entrance to the cave filled with restricting magical field | 制限なし/No restriction |  |  | オーク, トロル, 巨人, 狂気, シンボル(善), シンボル(悪), 教会, ドラゴン, デーモン | クローン, シンボル(善), シンボル(悪), 狂気, 犬小屋, 動物園, 教会 | 洞穴(巨大空洞), 水の川, 溶岩の川, 闘技場(障害物なし広間), 破壊された領域, ガラスの部屋, 水の湖, 溶岩の湖, 瓦礫の湖, 樹木の湖, 近接攻撃禁止 | — | 75%/20% | 0 |
-| 18 | カメレオン洞<br>Chameleon cave | 30–45 | 30 | 52, 94 | カメレオンだけが棲息する洞窟<br>the entrance to the chameleon's den | いずれかを満たす/Match any flag | カメレオン |  |  |  | 洞穴(巨大空洞), 水の川, 溶岩の川, 闘技場(障害物なし広間), 破壊された領域, 水の湖, 溶岩の湖, 瓦礫の湖, 樹木の湖, カメレオン出現 | guardian#1041, object#617 | 75%/20% | 0 |
-| 19 | 暗闇の洞窟<br>Dark cave | 55–72 | 30 | 12, 57 | 暗闇の洞窟<br>the dark entrance to the cave filled with magical darkness | 制限なし/No restriction |  |  | オーク, トロル, 巨人, 狂気, シンボル(善), シンボル(悪), 教会, ドラゴン, デーモン, ダークエルフ | クローン, ゼリー, シンボル(善), シンボル(悪), ミミック, 狂気, 犬小屋, 動物園, 教会, アンデッド | 洞穴(巨大空洞), 水の川, 溶岩の川, 闘技場(障害物なし広間), 破壊された領域, 小さい, ガラスの部屋, 水の湖, 溶岩の湖, 瓦礫の湖, 樹木の湖, 酸の湖, 酸の川, 毒の湖, 毒の川, 暗黒(照明なし) | guardian#803 | 80%/30% | 100 |
-| 20 | ガラスの城<br>Glass castle | 40–60 | 30 | 40, 37 | ガラスの城<br>the entrance to the glass castle | いずれかを満たす/Match any flag | 透明, 光源を持つ(弱), 自身が発光(弱), 光源を持つ(強), 自身が発光(強), 暗黒を持つ(弱), 自身が暗黒(弱), 暗黒を持つ(強), 自身が暗黒(強) |  | 狂気, シンボル(善), シンボル(悪), 教会, ドラゴン, デーモン | クローン, シンボル(善), シンボル(悪), ミミック, 狂気, 教会, アンデッド | 闘技場(障害物なし広間), 洞窟なし, カーテン, ガラスの扉, ガラスの部屋 | — | 75%/20% | 0 |
+[荒野](#dg-0) ・ [鉄獄](#dg-1) ・ [イークの洞穴](#dg-2) ・ [オークの洞窟](#dg-3) ・ [迷宮](#dg-4) ・ [竜の住みか](#dg-5) ・ [墓地](#dg-6) ・ [森](#dg-7) ・ [火山](#dg-8) ・ [地獄](#dg-9) ・ [天界](#dg-10) ・ [水没した遺跡](#dg-11) ・ [城](#dg-12) ・ [ルルイエ](#dg-13) ・ [山](#dg-14) ・ [金鉱](#dg-15) ・ [反魔法の洞窟](#dg-16) ・ [反攻撃の洞窟](#dg-17) ・ [カメレオン洞](#dg-18) ・ [暗闇の洞窟](#dg-19) ・ [ガラスの城](#dg-20)
+
+<a name="dg-0"></a>
+
+## 荒野 / Wilderness
+
+> 荒野<br>wilderness
+
+- **ID**: 0
+- **必要Lv / Min PL**: 0
+- **荒野座標 (y,x) / Wild (y,x)**: 0, 0
+- **種別条件 / Filter mode**: 制限なし/No restriction
+- **良/優品率 / Good/Great %**: 75%/20%
+- **通常モンスター率 / Normal rate %**: 100
+
+<a name="dg-1"></a>
+
+## 鉄獄 / Angband
+
+> 鉄獄への入り口<br>the entrance to the Dungeon of Angband
+
+- **ID**: 1
+- **深さ (最浅〜最深) / Depth (min–max)**: 1–127
+- **必要Lv / Min PL**: 30
+- **荒野座標 (y,x) / Wild (y,x)**: 40, 57
+- **種別条件 / Filter mode**: 制限なし/No restriction
+- **巣穴 (pit) / Pits**: オーク, トロル, 巨人, 狂気, シンボル(善), シンボル(悪), 教会, ドラゴン, デーモン, ダークエルフ
+- **巣 (nest) / Nests**: クローン, ゼリー, シンボル(善), シンボル(悪), ミミック, 狂気, 犬小屋, 動物園, 教会, アンデッド
+- **生成フラグ / Gen flags**: 洞穴(巨大空洞), 水の川, 溶岩の川, 闘技場(障害物なし広間), 破壊された領域, カーテン, ガラスの部屋, 水の湖, 溶岩の湖, 瓦礫の湖, 樹木の湖, アーケード(店舗街), 酸の湖, 酸の川, 毒の湖, 毒の川
+- **良/優品率 / Good/Great %**: 75%/20%
+- **通常モンスター率 / Normal rate %**: 100
+
+<a name="dg-2"></a>
+
+## イークの洞穴 / Yeek cave
+
+> イークの住みかへと続く小さな洞穴<br>the entrance to the cave leading to the Yeek's den
+
+- **ID**: 2
+- **深さ (最浅〜最深) / Depth (min–max)**: 1–13
+- **必要Lv / Min PL**: 1
+- **荒野座標 (y,x) / Wild (y,x)**: 48, 5
+- **種別条件 / Filter mode**: いずれかを満たす/Match any flag
+- **出現記号 / Symbols**: y
+- **生成フラグ / Gen flags**: ヴォルトなし, 初心者向け, 洞窟
+- **最深階配置 / Final floor**: guardian#237, object#426
+- **良/優品率 / Good/Great %**: 75%/20%
+- **通常モンスター率 / Normal rate %**: 25
+
+<a name="dg-3"></a>
+
+## オークの洞窟 / Orc cave
+
+> オークの洞窟へ続く薄暗いトンネル<br>a dark tunnel leading to an Orc Cave
+
+- **ID**: 3
+- **深さ (最浅〜最深) / Depth (min–max)**: 10–23
+- **必要Lv / Min PL**: 5
+- **荒野座標 (y,x) / Wild (y,x)**: 45, 30
+- **種別条件 / Filter mode**: いずれかを満たす/Match any flag
+- **モンスター種別 / Monster kinds**: オーク, トロル
+- **出現記号 / Symbols**: o, O, T
+- **巣穴 (pit) / Pits**: オーク, シンボル(善), シンボル(悪)
+- **巣 (nest) / Nests**: クローン, シンボル(善), シンボル(悪), 狂気, 犬小屋
+- **生成フラグ / Gen flags**: 洞窟, 水の川, 洞穴(巨大空洞), 樹木の湖, 破壊された領域, 最大
+- **最深階配置 / Final floor**: guardian#373, object#148
+- **良/優品率 / Good/Great %**: 75%/20%
+- **通常モンスター率 / Normal rate %**: 15
+
+<a name="dg-4"></a>
+
+## 迷宮 / Labyrinth
+
+> 恐るべき奇妙な迷宮<br>the frightening entrance to the Labyrinth
+
+- **ID**: 4
+- **深さ (最浅〜最深) / Depth (min–max)**: 10–18
+- **必要Lv / Min PL**: 1
+- **荒野座標 (y,x) / Wild (y,x)**: 57, 31
+- **種別条件 / Filter mode**: 制限なし/No restriction
+- **生成フラグ / Gen flags**: 迷路, 最小, 地図を忘れる
+- **最深階配置 / Final floor**: guardian#1034, object#354
+- **良/優品率 / Good/Great %**: 75%/20%
+- **通常モンスター率 / Normal rate %**: 100
+
+<a name="dg-5"></a>
+
+## 竜の住みか / Dragon's lair
+
+> 竜の住みかへ続く大きく、薄暗い恐るべきトンネル<br>a big tunnel leading to a Dragon's Lair
+
+- **ID**: 5
+- **深さ (最浅〜最深) / Depth (min–max)**: 60–72
+- **必要Lv / Min PL**: 25
+- **荒野座標 (y,x) / Wild (y,x)**: 28, 74
+- **種別条件 / Filter mode**: いずれかを満たす/Match any flag
+- **モンスター種別 / Monster kinds**: ドラゴン
+- **出現記号 / Symbols**: d, D
+- **巣穴 (pit) / Pits**: トロル, 巨人, シンボル(悪), ドラゴン
+- **巣 (nest) / Nests**: クローン, 犬小屋, 動物園
+- **生成フラグ / Gen flags**: 最大, 溶岩の川, 洞穴(巨大空洞), 破壊された領域, 洞窟, 溶岩の湖, 樹木の湖, 瓦礫の湖, 酸の湖, 酸の川, 毒の湖, 毒の川
+- **良/優品率 / Good/Great %**: 75%/20%
+- **通常モンスター率 / Normal rate %**: 15
+
+<a name="dg-6"></a>
+
+## 墓地 / Graveyard
+
+> 墓地の地下への穴<br>a hole to the Graveyard underground
+
+- **ID**: 6
+- **深さ (最浅〜最深) / Depth (min–max)**: 40–70
+- **必要Lv / Min PL**: 18
+- **荒野座標 (y,x) / Wild (y,x)**: 19, 85
+- **種別条件 / Filter mode**: いずれかを満たす/Match any flag
+- **モンスター種別 / Monster kinds**: アンデッド, 非生物
+- **巣穴 (pit) / Pits**: 狂気, シンボル(悪), デーモン
+- **巣 (nest) / Nests**: クローン, ゼリー, シンボル(悪), ミミック, 狂気, 犬小屋, アンデッド
+- **生成フラグ / Gen flags**: 水の川, 破壊された領域, 闘技場(障害物なし広間), 水の湖, 瓦礫の湖, 毒の湖, 毒の川
+- **最深階配置 / Final floor**: guardian#804, artifact#89
+- **良/優品率 / Good/Great %**: 75%/20%
+- **通常モンスター率 / Normal rate %**: 6
+
+<a name="dg-7"></a>
+
+## 森 / Forest
+
+> 森へ続く草の道<br>a path leading to a Forest
+
+- **ID**: 7
+- **深さ (最浅〜最深) / Depth (min–max)**: 15–32
+- **必要Lv / Min PL**: 5
+- **荒野座標 (y,x) / Wild (y,x)**: 53, 63
+- **種別条件 / Filter mode**: いずれかを満たす/Match any flag
+- **モンスター種別 / Monster kinds**: 動物, 森林に出現
+- **出現記号 / Symbols**: S, J, Z, #
+- **巣穴 (pit) / Pits**: オーク
+- **巣 (nest) / Nests**: ゼリー, ミミック, 犬小屋
+- **生成フラグ / Gen flags**: 扉なし, 水の川
+- **最深階配置 / Final floor**: guardian#481, object#592
+- **良/優品率 / Good/Great %**: 75%/20%
+- **通常モンスター率 / Normal rate %**: 23
+
+<a name="dg-8"></a>
+
+## 火山 / Volcano
+
+> 火山の中心への穴<br>a hole to the center of the Volcano
+
+- **ID**: 8
+- **深さ (最浅〜最深) / Depth (min–max)**: 50–60
+- **必要Lv / Min PL**: 18
+- **荒野座標 (y,x) / Wild (y,x)**: 53, 13
+- **種別条件 / Filter mode**: いずれかを満たす/Match any flag
+- **モンスター種別 / Monster kinds**: 火炎耐性(免疫), 飛行可能, 火山に出現
+- **巣穴 (pit) / Pits**: オーク, トロル, 巨人, 狂気, シンボル(善), シンボル(悪), ドラゴン, デーモン
+- **巣 (nest) / Nests**: クローン, シンボル(善), シンボル(悪), ミミック, 狂気, 犬小屋, 動物園, アンデッド
+- **生成フラグ / Gen flags**: 洞窟, 洞穴(巨大空洞), 溶岩の湖, 溶岩の川, 破壊された領域
+- **最深階配置 / Final floor**: guardian#972, object#629
+- **良/優品率 / Good/Great %**: 80%/30%
+- **通常モンスター率 / Normal rate %**: 0
+
+<a name="dg-9"></a>
+
+## 地獄 / Hell
+
+> 地獄への階段<br>the stairway to Hell
+
+- **ID**: 9
+- **深さ (最浅〜最深) / Depth (min–max)**: 666–696
+- **必要Lv / Min PL**: 50
+- **荒野座標 (y,x) / Wild (y,x)**: 62, 94
+- **種別条件 / Filter mode**: 全条件を満たす/Match all flags
+- **モンスター種別 / Monster kinds**: 火炎耐性(免疫), 邪悪
+- **巣穴 (pit) / Pits**: 狂気, ドラゴン, デーモン
+- **巣 (nest) / Nests**: 動物園, アンデッド
+- **生成フラグ / Gen flags**: 洞穴(巨大空洞), 溶岩の湖, 溶岩の川, クリア対象(勝利), 最大
+- **良/優品率 / Good/Great %**: 90%/77%
+- **通常モンスター率 / Normal rate %**: 0
+
+<a name="dg-10"></a>
+
+## 天界 / Heaven
+
+> 天界へと通じる道<br>the way to Heaven
+
+- **ID**: 10
+- **深さ (最浅〜最深) / Depth (min–max)**: 555–585
+- **必要Lv / Min PL**: 50
+- **荒野座標 (y,x) / Wild (y,x)**: 2, 94
+- **種別条件 / Filter mode**: 全条件を満たす/Match all flags
+- **モンスター種別 / Monster kinds**: 善良
+- **巣穴 (pit) / Pits**: 教会
+- **巣 (nest) / Nests**: シンボル(善), 教会
+- **生成フラグ / Gen flags**: 水の川, クリア対象(勝利), 最大, ガラスの部屋
+- **良/優品率 / Good/Great %**: 85%/35%
+- **通常モンスター率 / Normal rate %**: 0
+
+<a name="dg-11"></a>
+
+## 水没した遺跡 / Numenor
+
+> 失われた地ヌメノールへの水没した道<br>a submerged way to the lost land of Numenor
+
+- **ID**: 11
+- **深さ (最浅〜最深) / Depth (min–max)**: 55–75
+- **必要Lv / Min PL**: 30
+- **荒野座標 (y,x) / Wild (y,x)**: 27, 30
+- **種別条件 / Filter mode**: いずれかを満たす/Match any flag
+- **モンスター種別 / Monster kinds**: 泳ぐことができる, 飛行可能, 水棲生物, 海洋に出現
+- **生成フラグ / Gen flags**: 水の湖, 水の川, 破壊された領域
+- **最深階配置 / Final floor**: guardian#854, artifact#107
+- **良/優品率 / Good/Great %**: 80%/30%
+- **通常モンスター率 / Normal rate %**: 0
+
+<a name="dg-12"></a>
+
+## 城 / Castle
+
+> 城<br>the entrance to the Castle
+
+- **ID**: 12
+- **深さ (最浅〜最深) / Depth (min–max)**: 20–65
+- **必要Lv / Min PL**: 30
+- **荒野座標 (y,x) / Wild (y,x)**: 34, 88
+- **種別条件 / Filter mode**: いずれかを満たす/Match any flag
+- **モンスター種別 / Monster kinds**: デーモン
+- **出現記号 / Symbols**: p, h, H, g
+- **巣穴 (pit) / Pits**: オーク, トロル, 巨人, 狂気, シンボル(善), シンボル(悪), 教会, デーモン, ダークエルフ
+- **巣 (nest) / Nests**: クローン, ゼリー, シンボル(善), シンボル(悪), ミミック, 狂気, 教会, アンデッド
+- **生成フラグ / Gen flags**: 闘技場(障害物なし広間), 洞窟なし, カーテン, ガラスの部屋
+- **最深階配置 / Final floor**: guardian#882
+- **良/優品率 / Good/Great %**: 75%/20%
+- **通常モンスター率 / Normal rate %**: 25
+
+<a name="dg-13"></a>
+
+## ルルイエ / R'lyeh
+
+> ルルイエ<br>a way to R'lyeh
+
+- **ID**: 13
+- **深さ (最浅〜最深) / Depth (min–max)**: 80–96
+- **必要Lv / Min PL**: 45
+- **荒野座標 (y,x) / Wild (y,x)**: 3, 40
+- **種別条件 / Filter mode**: いずれかを満たす/Match any flag
+- **モンスター種別 / Monster kinds**: デーモン, 狂気(正気を失わせる)
+- **巣穴 (pit) / Pits**: 狂気, シンボル(悪), ドラゴン, デーモン
+- **巣 (nest) / Nests**: クローン, ゼリー, シンボル(善), シンボル(悪), ミミック, 狂気, アンデッド
+- **生成フラグ / Gen flags**: 闘技場(障害物なし広間), 大きい, 水の川, 水の湖, 酸の湖, 酸の川, 毒の湖, 毒の川
+- **最深階配置 / Final floor**: guardian#857, artifact#129
+- **良/優品率 / Good/Great %**: 75%/20%
+- **通常モンスター率 / Normal rate %**: 25
+
+<a name="dg-14"></a>
+
+## 山 / Mountain
+
+> 山<br>a way leading to the mountain
+
+- **ID**: 14
+- **深さ (最浅〜最深) / Depth (min–max)**: 25–50
+- **必要Lv / Min PL**: 20
+- **荒野座標 (y,x) / Wild (y,x)**: 46, 76
+- **種別条件 / Filter mode**: いずれかを満たす/Match any flag
+- **モンスター種別 / Monster kinds**: トロル, 巨人, 飛行可能, 動物, 山地に出現
+- **出現記号 / Symbols**: O, Y, H
+- **巣穴 (pit) / Pits**: オーク, トロル, 巨人, シンボル(善), シンボル(悪), ドラゴン
+- **巣 (nest) / Nests**: クローン, ゼリー, シンボル(善), シンボル(悪), ミミック, 犬小屋, 動物園
+- **生成フラグ / Gen flags**: 水の川, 洞窟, 洞穴(巨大空洞), 扉なし, 最大
+- **最深階配置 / Final floor**: guardian#468, object#239
+- **良/優品率 / Good/Great %**: 75%/20%
+- **通常モンスター率 / Normal rate %**: 25
+
+<a name="dg-15"></a>
+
+## 金鉱 / Mine
+
+> 金鉱<br>the entrance to the Mine
+
+- **ID**: 15
+- **深さ (最浅〜最深) / Depth (min–max)**: 75–80
+- **必要Lv / Min PL**: 50
+- **荒野座標 (y,x) / Wild (y,x)**: 23, 49
+- **種別条件 / Filter mode**: いずれかを満たす/Match any flag
+- **出現記号 / Symbols**: $
+- **巣 (nest) / Nests**: ミミック
+- **生成フラグ / Gen flags**: 水の川, 洞窟, 洞穴(巨大空洞), 最小, 溶岩の川, 破壊された領域, 酸の湖, 酸の川
+- **良/優品率 / Good/Great %**: 80%/25%
+- **通常モンスター率 / Normal rate %**: 1
+
+<a name="dg-16"></a>
+
+## 反魔法の洞窟 / Anti-magic cave
+
+> 反魔法の洞窟<br>the entrance to the cave filled with anti-magic cloud
+
+- **ID**: 16
+- **深さ (最浅〜最深) / Depth (min–max)**: 40–50
+- **必要Lv / Min PL**: 30
+- **荒野座標 (y,x) / Wild (y,x)**: 6, 84
+- **種別条件 / Filter mode**: 制限なし/No restriction
+- **巣穴 (pit) / Pits**: オーク, トロル, 巨人, 狂気, シンボル(善), シンボル(悪), 教会, ドラゴン, デーモン
+- **巣 (nest) / Nests**: クローン, シンボル(善), シンボル(悪), 狂気, 犬小屋, 動物園, 教会
+- **生成フラグ / Gen flags**: 洞穴(巨大空洞), 水の川, 溶岩の川, 闘技場(障害物なし広間), 破壊された領域, 水の湖, 溶岩の湖, 瓦礫の湖, 樹木の湖, 魔法禁止(反魔法)
+- **良/優品率 / Good/Great %**: 75%/20%
+- **通常モンスター率 / Normal rate %**: 0
+
+<a name="dg-17"></a>
+
+## 反攻撃の洞窟 / Anti-melee cave
+
+> 反攻撃の洞窟<br>the entrance to the cave filled with restricting magical field
+
+- **ID**: 17
+- **深さ (最浅〜最深) / Depth (min–max)**: 40–50
+- **必要Lv / Min PL**: 30
+- **荒野座標 (y,x) / Wild (y,x)**: 45, 47
+- **種別条件 / Filter mode**: 制限なし/No restriction
+- **巣穴 (pit) / Pits**: オーク, トロル, 巨人, 狂気, シンボル(善), シンボル(悪), 教会, ドラゴン, デーモン
+- **巣 (nest) / Nests**: クローン, シンボル(善), シンボル(悪), 狂気, 犬小屋, 動物園, 教会
+- **生成フラグ / Gen flags**: 洞穴(巨大空洞), 水の川, 溶岩の川, 闘技場(障害物なし広間), 破壊された領域, ガラスの部屋, 水の湖, 溶岩の湖, 瓦礫の湖, 樹木の湖, 近接攻撃禁止
+- **良/優品率 / Good/Great %**: 75%/20%
+- **通常モンスター率 / Normal rate %**: 0
+
+<a name="dg-18"></a>
+
+## カメレオン洞 / Chameleon cave
+
+> カメレオンだけが棲息する洞窟<br>the entrance to the chameleon's den
+
+- **ID**: 18
+- **深さ (最浅〜最深) / Depth (min–max)**: 30–45
+- **必要Lv / Min PL**: 30
+- **荒野座標 (y,x) / Wild (y,x)**: 52, 94
+- **種別条件 / Filter mode**: いずれかを満たす/Match any flag
+- **モンスター種別 / Monster kinds**: カメレオン
+- **生成フラグ / Gen flags**: 洞穴(巨大空洞), 水の川, 溶岩の川, 闘技場(障害物なし広間), 破壊された領域, 水の湖, 溶岩の湖, 瓦礫の湖, 樹木の湖, カメレオン出現
+- **最深階配置 / Final floor**: guardian#1041, object#617
+- **良/優品率 / Good/Great %**: 75%/20%
+- **通常モンスター率 / Normal rate %**: 0
+
+<a name="dg-19"></a>
+
+## 暗闇の洞窟 / Dark cave
+
+> 暗闇の洞窟<br>the dark entrance to the cave filled with magical darkness
+
+- **ID**: 19
+- **深さ (最浅〜最深) / Depth (min–max)**: 55–72
+- **必要Lv / Min PL**: 30
+- **荒野座標 (y,x) / Wild (y,x)**: 12, 57
+- **種別条件 / Filter mode**: 制限なし/No restriction
+- **巣穴 (pit) / Pits**: オーク, トロル, 巨人, 狂気, シンボル(善), シンボル(悪), 教会, ドラゴン, デーモン, ダークエルフ
+- **巣 (nest) / Nests**: クローン, ゼリー, シンボル(善), シンボル(悪), ミミック, 狂気, 犬小屋, 動物園, 教会, アンデッド
+- **生成フラグ / Gen flags**: 洞穴(巨大空洞), 水の川, 溶岩の川, 闘技場(障害物なし広間), 破壊された領域, 小さい, ガラスの部屋, 水の湖, 溶岩の湖, 瓦礫の湖, 樹木の湖, 酸の湖, 酸の川, 毒の湖, 毒の川, 暗黒(照明なし)
+- **最深階配置 / Final floor**: guardian#803
+- **良/優品率 / Good/Great %**: 80%/30%
+- **通常モンスター率 / Normal rate %**: 100
+
+<a name="dg-20"></a>
+
+## ガラスの城 / Glass castle
+
+> ガラスの城<br>the entrance to the glass castle
+
+- **ID**: 20
+- **深さ (最浅〜最深) / Depth (min–max)**: 40–60
+- **必要Lv / Min PL**: 30
+- **荒野座標 (y,x) / Wild (y,x)**: 40, 37
+- **種別条件 / Filter mode**: いずれかを満たす/Match any flag
+- **モンスター種別 / Monster kinds**: 透明, 光源を持つ(弱), 自身が発光(弱), 光源を持つ(強), 自身が発光(強), 暗黒を持つ(弱), 自身が暗黒(弱), 暗黒を持つ(強), 自身が暗黒(強)
+- **巣穴 (pit) / Pits**: 狂気, シンボル(善), シンボル(悪), 教会, ドラゴン, デーモン
+- **巣 (nest) / Nests**: クローン, シンボル(善), シンボル(悪), ミミック, 狂気, 教会, アンデッド
+- **生成フラグ / Gen flags**: 闘技場(障害物なし広間), 洞窟なし, カーテン, ガラスの扉, ガラスの部屋
+- **良/優品率 / Good/Great %**: 75%/20%
+- **通常モンスター率 / Normal rate %**: 0
+
 ---
 
 ### 凡例 / Legend
@@ -162,4 +517,4 @@ Dungeon definitions for Hengband. These govern the 21 dungeons the player can de
 
 > 🤖 このページは `lib/edit/DungeonDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/DungeonDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 01:23 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:30 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
