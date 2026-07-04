@@ -50,6 +50,7 @@
     - [自然回復](Analysis-Regen)
     - [加速内部値](Analysis-Speed)
     - [一時的効果](Analysis-TimedEffects)
+    - [朦朧処理](Analysis-Stun)
     - [魔法防御](Analysis-SavingThrow)
     - [突然変異](Analysis-Mutation)
     - [呪い](Analysis-Curse)

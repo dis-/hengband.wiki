@@ -35,6 +35,7 @@
 | [自然回復](Analysis-Regen) | HP/MP の自然回復量の計算 |
 | [加速内部値](Analysis-Speed) | 速度の内部値と行動頻度の関係 |
 | [一時的効果](Analysis-TimedEffects) | 加速・ヒーロー等の一時ステータス一覧 |
+| [朦朧処理](Analysis-Stun) | プレイヤーとモンスターの朦朧蓄積・効果・自然回復 |
 | [魔法防御](Analysis-SavingThrow) | セービングスローの算出式と抵抗判定 |
 | [突然変異](Analysis-Mutation) | 突然変異の分類・獲得契機・効果 |
 | [呪い](Analysis-Curse) | 装備の呪いの種類と効果 |
@@ -68,4 +69,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `mars.kmc.gr.jp/~dis/heng_wiki` 解析/* を現行ソースで再検証）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 05:30 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 07:52 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

@@ -2859,6 +2859,7 @@ function buildAnalysis() {
     { file: "Analysis-Regen", ja: "自然回復", cat: "chara", desc: "HP/MP の自然回復量の計算", src: "`src/hpmp/hp-mp-processor.cpp`, `src/hpmp/hp-mp-regenerator.cpp`" },
     { file: "Analysis-Speed", ja: "加速内部値", cat: "chara", desc: "速度の内部値と行動頻度の関係", src: "`src/core/speed-table.cpp`, `src/system/gamevalue.h`" },
     { file: "Analysis-TimedEffects", ja: "一時的効果", cat: "chara", desc: "加速・ヒーロー等の一時ステータス一覧", src: "`src/status/buff-setter.cpp` ほか" },
+    { file: "Analysis-Stun", ja: "朦朧処理", cat: "chara", desc: "プレイヤーとモンスターの朦朧蓄積・効果・自然回復", src: "`src/timed-effect/player-stun.cpp`, `src/status/bad-status-setter.cpp`, `src/core/magic-effects-timeout-reducer.cpp`, `src/monster/monster-status.cpp`" },
     { file: "Analysis-SavingThrow", ja: "魔法防御", cat: "chara", desc: "セービングスローの算出式と抵抗判定", src: "`src/player/player-status.cpp`, `src/spell/spells-diceroll.cpp`" },
     { file: "Analysis-Mutation", ja: "突然変異", cat: "chara", desc: "突然変異の分類・獲得契機・効果", src: "`src/mutation/`" },
     { file: "Analysis-Curse", ja: "呪い", cat: "chara", desc: "装備の呪いの種類と効果", src: "`src/inventory/inventory-curse.cpp`, `src/object-enchant/object-curse.cpp`" },
@@ -3001,6 +3002,7 @@ function buildSidebar() {
     `    - [自然回復](Analysis-Regen)\n` +
     `    - [加速内部値](Analysis-Speed)\n` +
     `    - [一時的効果](Analysis-TimedEffects)\n` +
+    `    - [朦朧処理](Analysis-Stun)\n` +
     `    - [魔法防御](Analysis-SavingThrow)\n` +
     `    - [突然変異](Analysis-Mutation)\n` +
     `    - [呪い](Analysis-Curse)\n` +
