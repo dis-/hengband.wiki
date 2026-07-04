@@ -40,11 +40,25 @@ do_conf または do_fear = (10 + 1d15 + r) / (r + 1)
 
 ## プレイヤーへの効果
 
-`effect_player_abyss` による処理。目が見えない場合「身体が沈み込む気がする！」、そうでなければ「深淵があなたを誘い込んでいる！」と表示される。ダメージは補正される。
+`effect_player_abyss` による処理。目が見えない場合「身体が沈み込む気がする！」、そうでなければ「深淵があなたを誘い込んでいる！」と表示される。
+
+### ダメージ倍率（`calc_abyss_damage_rate`）
+
+最終ダメージは `dam × per ÷ 100`。深淵は暗黒系のため **暗黒耐性が唯一の軽減手段**。次のいずれか1つだけが `per` を変える（上から優先、else-if 連鎖）。該当が無ければ `per = 100`（等倍）。
+
+| 条件 | `per` | 実効倍率 |
+| --- | --- | --- |
+| 暗黒耐性（`resist_dark`） | `per × 400 ÷ randrate(4,7)` | **約0.36〜0.50倍**（軽減） |
+| 浮遊なし かつ 反テレポート（`anti_tele`） | `per × 5 ÷ 4` | 1.25倍（**増加**） |
+| いずれも無し | `per = 100` | 等倍 |
+
+`randrate(4, 7, mode)` は乱数モードで `(1d4 + 7) × 100 = 800〜1100` を返すため、暗黒耐性時は
 
 ```
-dam = dam * calc_abyss_damage_rate() / 100
+per = 100 × 400 / ((1d4 + 7) × 100) = 400 / (1d4 + 7)   ≒ 36〜50（平均約42）
 ```
+
+となり、ダメージは概ね **36〜50%（平均約42%）** に軽減される。暗黒耐性が無く、かつ浮遊しないまま反テレポート状態のときは逆に1.25倍に増える。
 
 分身状態の場合はここで終了する。分身状態でなければ:
 
@@ -66,4 +80,4 @@ dam = dam * calc_abyss_damage_rate() / 100
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/effect/attribute-types.h`, `src/effect/effect-player-switcher.cpp`, `src/effect/effect-monster-switcher.cpp`, `src/effect/effect-feature.cpp`, `src/effect/effect-item.cpp`, `src/term/gameterm.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 09:10 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 13:28 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
