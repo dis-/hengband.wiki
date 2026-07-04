@@ -21,3 +21,7 @@
   - [常に特殊な部屋 / Unusual rooms](Ironman-Rooms)
   - [悪夢モード / Nightmare](Nightmare)
   - [帰還・上り階段なし / Downward](Ironman-Downward)
+- [🔬 解析 / Analysis](Analysis)
+  - [会心の一撃 / Critical](Analysis-Critical)
+  - [経験値 / Experience](Analysis-Experience)
+  - [攻撃回数 / Blows](Analysis-Blows)

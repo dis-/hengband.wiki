@@ -19,9 +19,11 @@ Bilingual (Japanese / English) reference tables auto-generated from Hengband's g
 - 🧮 **[スコアの算出方法 / Scoring](Score)** — ハイスコアの計算式
 - 🛡️ **[鉄人オプション / Ironman Options](Ironman)** — 高難度オプション各種
   - [店を使用しない](Ironman-Shops) ・ [最小フロア](Ironman-SmallestFloor) ・ [アリーナフロア強制](Ironman-ForceArenaFloor) ・ [常に特殊な部屋](Ironman-Rooms) ・ [悪夢モード](Nightmare) ・ [帰還・上り階段なし](Ironman-Downward)
+- 🔬 **[解析 / Analysis](Analysis)** — ソース解析による内部仕様
+  - [会心の一撃](Analysis-Critical) ・ [経験値](Analysis-Experience) ・ [攻撃回数](Analysis-Blows)
 
 ---
 
 > 🤖 全ページ自動生成。手動編集しないでください（`tools/generate-wiki.mjs` で再生成）。
 > All pages auto-generated — do not edit by hand (regenerate via `tools/generate-wiki.mjs`).
-> 生成 / Generated: 2026-07-04 01:41 UTC · hengband `5ebae9734`
+> 生成 / Generated: 2026-07-04 01:46 UTC · hengband `5ebae9734`
