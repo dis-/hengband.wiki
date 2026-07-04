@@ -45,6 +45,12 @@ a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
 .sidebar h3{font-size:13px;text-transform:uppercase;color:var(--muted);letter-spacing:.04em}
 .sidebar ul{list-style:none;padding-left:0;margin:.3em 0}.sidebar ul ul{padding-left:14px}
 .sidebar li{margin:.15em 0}
+.sidebar details{margin:.15em 0;border:0;border-radius:0;padding:0}
+.sidebar summary{cursor:pointer;font-weight:400;list-style:none}
+.sidebar summary::-webkit-details-marker{display:none}
+.sidebar summary::before{content:"▸";display:inline-block;width:1em;color:var(--muted)}
+.sidebar details[open]>summary::before{content:"▾"}
+.sidebar details>ul{margin:.2em 0 .25em 1em;padding-left:10px;border-left:1px solid var(--line)}
 .content{flex:1;min-width:0}
 .content h1{margin-top:0;border-bottom:1px solid var(--line);padding-bottom:.3em}
 .content h2{border-bottom:1px solid var(--line);padding-bottom:.25em;margin-top:1.4em}
@@ -116,6 +122,30 @@ for(var k=0;k<tables.length;k++)(function(tb){
     });
   })(ths[c],c);
 })(tables[k]);
+function setupSidebarTree(){
+  var current=(location.pathname.split('/').pop()||'index.html')+location.hash;
+  var pathOnly=current.split('#')[0];
+  var groups=document.querySelectorAll('.sidebar li');
+  for(var i=0;i<groups.length;i++){
+    var li=groups[i], sub=null, topLink=null;
+    for(var c=0;c<li.children.length;c++){
+      if(li.children[c].tagName==='A')topLink=li.children[c];
+      if(li.children[c].tagName==='UL'){sub=li.children[c];break;}
+    }
+    if(!sub)continue;
+    var href=topLink?topLink.getAttribute('href')||'':'';
+    if(!(href.endsWith('Ironman.html')||href.endsWith('Analysis.html')))continue;
+    var details=document.createElement('details'),summary=document.createElement('summary');
+    details.className='side-group';
+    while(li.firstChild&&li.firstChild!==sub)summary.appendChild(li.firstChild);
+    details.appendChild(summary);
+    details.appendChild(sub);
+    li.appendChild(details);
+    var active=sub.querySelector('a[href="'+pathOnly+'"],a[href="'+current+'"]')||summary.querySelector('a[href="'+pathOnly+'"],a[href="'+current+'"]');
+    if(active)details.open=true;
+  }
+}
+setupSidebarTree();
 })();
 `;
 
