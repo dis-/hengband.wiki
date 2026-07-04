@@ -1926,6 +1926,24 @@ function parseClassTitles() {
   return out;
 }
 
+// Per-class realm choices (src/player/player-realm.cpp realm1_choices / realm2_choices).
+// Returns Map<classToken, realmTokens[]>. The first realm is picked from realm1_choices; only
+// MAGE/PRIEST/RANGER/WARRIOR_MAGE additionally pick a second realm from realm2_choices.
+// NB: the C++ enum uses DAEMON but the jsonc/realmLabel legend uses DEMON — caller normalizes.
+function parseRealmChoices(symbol) {
+  const src = readSource("src/player/player-realm.cpp");
+  const at = src.indexOf(symbol + " =");
+  const body = extractBalanced(src, src.indexOf("{", at));
+  const out = new Map();
+  for (const entry of splitTopLevel(body)) {
+    const token = (entry.match(/PlayerClassType::(\w+)/) || [])[1];
+    if (!token) continue;
+    const realms = [...entry.matchAll(/RealmType::(\w+)/g)].map((m) => (m[1] === "DAEMON" ? "DEMON" : m[1]));
+    if (realms.length) out.set(token, realms);
+  }
+  return out;
+}
+
 // Per-class proficiency caps (lib/edit/ClassSkillDefinitions.txt). S:0=素手 1=二刀流 2=乗馬 3=盾 (exp scale);
 // W: lines are per-weapon rank 0-4 — we surface the highest weapon rank the class can reach.
 function parseClassSkillCaps() {
@@ -2025,6 +2043,8 @@ function buildClassPages() {
   const classInfo = parseClassInfo();
   const titles = parseClassTitles();
   const skillCaps = parseClassSkillCaps();
+  const realm1Choices = parseRealmChoices("realm1_choices");
+  const realm2Choices = parseRealmChoices("realm2_choices");
   const classExps = localizedVector("src/birth/birth-explanations-table.cpp", "class_explanations");
   const nav = "[← 職業一覧 / Classes](Classes) ・ [🏠 ホーム / Home](Home)";
   const readClassProse = (token) => {
@@ -2112,7 +2132,18 @@ function buildClassPages() {
       `- 詠唱能力値 / Spellcasting stat: ${magicStat}`
     );
     if (isCaster) {
-      out.push(`- 選択可能領域 / Realms: ${realms}`, `- 習得可能な呪文の詳細は **[クラス別魔法: ${esc(lbl.ja)}](Class-Magic-${slug})** を参照。`);
+      const r1 = realm1Choices.get(token);
+      const r2 = realm2Choices.get(token);
+      const fmt = (arr) => arr.map((t) => (t === "HEX" ? "呪術/Hex" : bothOf(L, "realmLabel", t))).join(", ");
+      if (r1 && r1.length && r2 && r2.length) {
+        out.push(`- 第一領域 / First realm: ${fmt(r1)}${r1.length === 1 ? "（固定）" : "（この中から1つを生成時に選択）"}`);
+        out.push(`- 第二領域 / Second realm: ${fmt(r2)}（この中から任意で1つを追加選択）`);
+      } else if (r1 && r1.length) {
+        out.push(`- 選択可能領域 / Realm: ${fmt(r1)}${r1.length === 1 ? "（固定）" : "（この中から1つを選択）"}`);
+      } else {
+        out.push(`- 選択可能領域 / Realms: ${realms}（制約なし）`);
+      }
+      out.push(`- 習得可能な呪文の詳細は **[クラス別魔法: ${esc(lbl.ja)}](Class-Magic-${slug})** を参照。`);
     } else {
       out.push("- 魔法領域は選択しません（固有の技術体系または魔法なし。詳細は上記「概要」を参照）。");
     }

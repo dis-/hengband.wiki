@@ -172,7 +172,7 @@
 
 - 魔法種別 / Magic type: 仙術/Sorcery
 - 詠唱能力値 / Spellcasting stat: 知能/Intelligence
-- 選択可能領域 / Realms: 秘術/Arcane
+- 選択可能領域 / Realm: 秘術/Arcane（固定）
 - 習得可能な呪文の詳細は **[クラス別魔法: 観光客](Class-Magic-tourist)** を参照。
 
 ## 称号 / Titles
@@ -201,4 +201,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 18:31 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 18:42 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
