@@ -14,4 +14,10 @@
 ### 📘 解説 / Guides
 
 - [🧮 スコアの算出方法 / Scoring](Score)
-- [🌙 悪夢モードの詳細 / Nightmare mode](Nightmare)
+- [🛡️ 鉄人オプション / Ironman](Ironman)
+  - [店を使用しない / Shops](Ironman-Shops)
+  - [最小フロア / Smallest floor](Ironman-SmallestFloor)
+  - [アリーナフロア強制 / Arena floor](Ironman-ForceArenaFloor)
+  - [常に特殊な部屋 / Unusual rooms](Ironman-Rooms)
+  - [悪夢モード / Nightmare](Nightmare)
+  - [帰還・上り階段なし / Downward](Ironman-Downward)

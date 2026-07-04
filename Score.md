@@ -12,14 +12,14 @@
 | `autoroller` が無効 | +10 | オートローラー未使用 |
 | `smart_learn` が無効 | −20 | モンスターが賢く立ち回らない |
 | `smart_cheat` が有効 | +30 | モンスターが手の内を読む |
-| `ironman_shops` が有効 | +50 | 鉄人モード（店なし） |
-| `ironman_smallest_floor` が有効 | +10 | 最小フロア |
-| `ironman_force_arena_floor` が有効 | +20 | 闘技場フロア強制 |
+| `ironman_shops` が有効 | +50 | [店を使用しない](Ironman-Shops) |
+| `ironman_smallest_floor` が有効 | +10 | [最小フロア](Ironman-SmallestFloor) |
+| `ironman_force_arena_floor` が有効 | +20 | [アリーナフロア強制](Ironman-ForceArenaFloor) |
 | `powerup_home` が無効 | +50 | 我が家強化なし |
-| `ironman_rooms` が有効 | +100 | 常に特殊な部屋を生成 |
+| `ironman_rooms` が有効 | +100 | [常に特殊な部屋を生成](Ironman-Rooms) |
 | `ironman_nightmare` が有効 | +100 | [悪夢モード](Nightmare) |
 
-計算後、`mult` が 5 未満なら 5 に切り上げられます。
+計算後、`mult` が 5 未満なら 5 に切り上げられます。各鉄人オプションの個別解説は [鉄人オプション一覧](Ironman) にまとめています。
 
 ## 基礎点と倍率の適用
 
@@ -47,7 +47,7 @@
 
 適用順に次の補正が掛かります。
 
-- **`ironman_downward`（一方通行）** … スコアを **2 倍**。
+- **`ironman_downward`（一方通行）** … スコアを **2 倍**。詳細は [帰還・上り階段なし](Ironman-Downward)。
 - **ベルセルカー × 幽霊（スペクター）種族** … スコアを **1/5**。強力すぎる組み合わせへのペナルティ。
 - **性格「マンチキン」** … スコアを **1** に固定（勝利者なら 2）。ネタ性格でのスコア稼ぎを封じる措置。
 
@@ -62,4 +62,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player/player-status.cpp` の `calc_score()`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:19 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

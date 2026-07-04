@@ -1,5 +1,7 @@
 # 悪夢モードの詳細
 
+[← 鉄人オプション / Ironman Options](Ironman) ・ [スコアの算出方法 / Scoring](Score)
+
 **悪夢モード**（`ironman_nightmare`）はキャラクター作成時に設定する「鉄人用」オプションのひとつです。ゲーム内の説明文は「(鉄人用)悪夢モード(これは全く不条理です！)」で、名前どおり理不尽な難易度になります。
 
 ## モンスターの強化
@@ -46,4 +48,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `ironman_nightmare` 関連処理（各所））。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 01:04 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 01:19 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
