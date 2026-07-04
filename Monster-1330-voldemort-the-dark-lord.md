@@ -26,9 +26,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 電撃のボール/lightning ball（ダメージ304-394、耐性時最大133） ・ ファイアボール/Fire Ball（ダメージ304-394、耐性時最大133） ・ アイスボール/Cold Ball（ダメージ304-394、耐性時最大133） ・ 水のボール/water ball（ダメージ51-233、耐性時最大116） ・ 暗黒のボール/darkness ball（ダメージ304-394、耐性時最大197） ・ 精神攻撃/Mind Blast（ダメージ7-49） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 致命傷の呪い/Cause critical wounds（ダメージ10-150） ・ 魔力のボルト/mana bolt（ダメージ51-263） ・ 極寒のボルト/ice bolt（ダメージ97-127、耐性時最大43） |
-| 召喚魔法 / Summoning | 同族召喚/Summon Kin ・ アンデッド召喚/Summon Undead ・ 強力なアンデッド召喚/Summon Greater Undead |
-| その他魔法 / Other spells | 盲目/Blind ・ 混乱/Confuse ・ 麻痺/Paralyze ・ 治癒/Heal Self ・ ショートテレポート/Blink ・ テレポート/Teleport ・ 引き寄せ/Teleport To ・ テレポートアウェイ/Teleport Away ・ テレポート・レベル/Teleport Level ・ 暗闇/Create darkness ・ 記憶消去/Forget |
+| 攻撃魔法 / Attack spells | サンダー・ボール/lightning ball（ダメージ304-394、耐性時最大133） ・ ファイア・ボール/fire ball（ダメージ304-394、耐性時最大133） ・ アイス・ボール/frost ball（ダメージ304-394、耐性時最大133） ・ ウォーター・ボール/water ball（ダメージ51-233、耐性時最大116） ・ 暗黒の嵐/darkness storm（ダメージ304-394、耐性時最大197） ・ 精神攻撃/mind blast（ダメージ7-49） ・ 脳攻撃/brain smash（ダメージ12-144） ・ 致命傷/cause critical wounds（ダメージ10-150） ・ 魔力の矢/mana bolt（ダメージ51-263） ・ 極寒の矢/ice bolt（ダメージ97-127、耐性時最大43） |
+| 召喚魔法 / Summoning | 援軍を呼ぶ/summon aid ・ アンデッドの召喚/summon an undead ・ 上級アンデッドの召喚/summon Greater Undead |
+| その他魔法 / Other spells | 盲目/blind ・ パニック・モンスター/confuse ・ スリープ・モンスター/sleep ・ 体力回復/heal-self ・ ショート・テレポート/blink-self ・ テレポート/teleport-self ・ 引きよせる/teleport to ・ テレポート・アウェイ/teleport away ・ テレポート・レベル/teleport level ・ 暗闇/create darkness ・ 記憶喪失/cause amnesia |
 
 ## 耐性・無効 / Resistances
 
@@ -53,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

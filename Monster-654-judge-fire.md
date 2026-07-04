@@ -35,10 +35,10 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 火炎のブレス/Breathe Fire（最大600、耐性時最大204） |
-| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause critical wounds（ダメージ10-150） ・ ファイアボルト/Fire Bolt（ダメージ35-98、耐性時最大33） ・ ファイアボール/Fire Ball（ダメージ224-314、耐性時最大106） ・ プラズマのボルト/plasma bolt（ダメージ79-127） |
-| 召喚魔法 / Summoning | モンスター召喚/Summon a monster ・ デーモン召喚/Summon Demon ・ アンデッド召喚/Summon Undead |
-| その他魔法 / Other spells | 暗闇/Create darkness ・ テレポート/Teleport ・ ショートテレポート/Blink ・ 恐怖/Scare |
+| ブレス / Breaths | 炎のブレス/breathe fire（最大600、耐性時最大204） |
+| 攻撃魔法 / Attack spells | 致命傷/cause critical wounds（ダメージ10-150） ・ ファイア・ボルト/fire bolt（ダメージ35-98、耐性時最大33） ・ ファイア・ボール/fire ball（ダメージ224-314、耐性時最大106） ・ プラズマ・ボルト/plasma bolt（ダメージ79-127） |
+| 召喚魔法 / Summoning | モンスターの召喚/summon a monster ・ デーモンの召喚/summon a daemon ・ アンデッドの召喚/summon an undead |
+| その他魔法 / Other spells | 暗闇/create darkness ・ テレポート/teleport-self ・ ショート・テレポート/blink-self ・ 恐慌/scare |
 
 ## 耐性・無効 / Resistances
 
@@ -59,4 +59,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

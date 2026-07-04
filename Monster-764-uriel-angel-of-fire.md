@@ -36,10 +36,10 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 火炎のブレス/Breathe Fire（最大1600、耐性時最大544） ・ 魔力のブレス/Breathe Mana（最大250） ・ プラズマのブレス/plasma breath（最大150） |
-| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt（ダメージ51-305） ・ ファイアボール/Fire Ball（ダメージ352-442、耐性時最大150） ・ プラズマのボルト/plasma bolt（ダメージ127-175） ・ 光の剣/Psycho-spear（ダメージ151-296） ・ 閃光のボール/light ball（ダメージ352-442、耐性時最大221） ・ 閃光のボルト/light bolt（ダメージ61-352、耐性時最大176） |
-| 召喚魔法 / Summoning | 天使召喚/Summon an angel |
-| その他魔法 / Other spells | 引き寄せ/Teleport To ・ 盲目/Blind ・ 無敵化/Invulnerability ・ 治癒/Heal Self |
+| ブレス / Breaths | 炎のブレス/breathe fire（最大1600、耐性時最大544） ・ 魔力のブレス/breathe mana（最大250） ・ プラズマのブレス/breathe plasma（最大150） |
+| 攻撃魔法 / Attack spells | 魔力の矢/mana bolt（ダメージ51-305） ・ ファイア・ボール/fire ball（ダメージ352-442、耐性時最大150） ・ プラズマ・ボルト/plasma bolt（ダメージ127-175） ・ 光の剣/psycho-spear（ダメージ151-296） ・ スター・バースト/starburst（ダメージ352-442、耐性時最大221） ・ スターライトアロー/starlight arrow（ダメージ61-352、耐性時最大176） |
+| 召喚魔法 / Summoning | 天使の召喚/summon an angel |
+| その他魔法 / Other spells | 引きよせる/teleport to ・ 盲目/blind ・ 無傷の球/make invulnerable ・ 体力回復/heal-self |
 
 ## 耐性・無効 / Resistances
 
@@ -59,4 +59,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

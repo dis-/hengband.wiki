@@ -33,9 +33,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause critical wounds（ダメージ10-150） ・ 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 酸のボルト/acid bolt（ダメージ30-79、耐性時最大26） ・ ファイアボール/Fire Ball（ダメージ11-251、耐性時最大85） ・ アイスボール/Cold Ball（ダメージ11-113、耐性時最大38） ・ 毒のボール/poison ball（ダメージ12-24、耐性時最大8） |
-| 召喚魔法 / Summoning | モンスター召喚/Summon a monster ・ アンデッド召喚/Summon Undead ・ ドラゴン召喚/Summon Dragon ・ 古代ドラゴン召喚/Summon Ancient Dragons ・ 強力なアンデッド召喚/Summon Greater Undead |
-| その他魔法 / Other spells | ショートテレポート/Blink ・ 引き寄せ/Teleport To ・ 盲目/Blind ・ 混乱/Confuse ・ トラップ生成/Create traps |
+| 攻撃魔法 / Attack spells | 致命傷/cause critical wounds（ダメージ10-150） ・ 秘孔を突く/cause mortal wounds（ダメージ15-225） ・ アシッド・ボルト/acid bolt（ダメージ30-79、耐性時最大26） ・ ファイア・ボール/fire ball（ダメージ11-251、耐性時最大85） ・ アイス・ボール/frost ball（ダメージ11-113、耐性時最大38） ・ 悪臭雲/stinking cloud（ダメージ12-24、耐性時最大8） |
+| 召喚魔法 / Summoning | モンスターの召喚/summon a monster ・ アンデッドの召喚/summon an undead ・ ドラゴンの召喚/summon a dragon ・ 古代ドラゴンの召喚/summon Ancient Dragon ・ 上級アンデッドの召喚/summon Greater Undead |
+| その他魔法 / Other spells | ショート・テレポート/blink-self ・ 引きよせる/teleport to ・ 盲目/blind ・ パニック・モンスター/confuse ・ トラップ創造/create traps |
 
 ## 耐性・無効 / Resistances
 
@@ -53,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

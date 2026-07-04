@@ -33,9 +33,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 酸のブレス/Breathe Acid（最大1600、耐性時最大544） ・ 火炎のブレス/Breathe Fire（最大1600、耐性時最大544） ・ 冷気のブレス/Breathe Cold（最大1600、耐性時最大544） ・ 電撃のブレス/Breathe Elec（最大1600、耐性時最大544） ・ 毒のブレス/Breathe Poison（最大800、耐性時最大272） |
-| 召喚魔法 / Summoning | 古代ドラゴン召喚/Summon Ancient Dragons ・ モンスター複数召喚/Summon Monsters |
-| その他魔法 / Other spells | 盲目/Blind ・ 混乱/Confuse ・ 恐怖/Scare |
+| ブレス / Breaths | 酸のブレス/breathe acid（最大1600、耐性時最大544） ・ 炎のブレス/breathe fire（最大1600、耐性時最大544） ・ 冷気のブレス/breathe cold（最大1600、耐性時最大544） ・ 電撃のブレス/breathe lightning（最大1600、耐性時最大544） ・ 毒のブレス/breathe poison（最大800、耐性時最大272） |
+| 召喚魔法 / Summoning | 古代ドラゴンの召喚/summon Ancient Dragon ・ 複数のモンスターの召喚/summon monsters |
+| その他魔法 / Other spells | 盲目/blind ・ パニック・モンスター/confuse ・ 恐慌/scare |
 
 ## 耐性・無効 / Resistances
 
@@ -54,4 +54,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

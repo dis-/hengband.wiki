@@ -31,10 +31,10 @@
 | 分類 / Category | 内容 / Details |
 | --- | --- |
 | 発射 / Missiles | 射撃/Shoot 12d10（ダメージ12-120） |
-| ブレス / Breaths | 冷気のブレス/Breathe Cold（最大350、耐性時最大119） ・ 轟音のブレス/sound breath（最大175、耐性時最大108） |
-| 攻撃魔法 / Attack spells | アイスボール/Cold Ball（ダメージ11-73、耐性時最大24） |
-| 召喚魔法 / Summoning | アンデッド召喚/Summon Undead |
-| その他魔法 / Other spells | 恐怖/Scare |
+| ブレス / Breaths | 冷気のブレス/breathe cold（最大350、耐性時最大119） ・ 轟音のブレス/breathe sound（最大175、耐性時最大108） |
+| 攻撃魔法 / Attack spells | アイス・ボール/frost ball（ダメージ11-73、耐性時最大24） |
+| 召喚魔法 / Summoning | アンデッドの召喚/summon an undead |
+| その他魔法 / Other spells | 恐慌/scare |
 
 ## 耐性・無効 / Resistances
 
@@ -55,4 +55,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

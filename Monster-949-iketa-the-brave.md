@@ -35,9 +35,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt（ダメージ51-295） ・ ファイアボール/Fire Ball（ダメージ11-255、耐性時最大86） ・ アイスボール/Cold Ball（ダメージ11-115、耐性時最大39） ・ 電撃のボール/lightning ball（ダメージ9-113、耐性時最大38） ・ 酸のボール/acid ball（ダメージ16-225、耐性時最大76） ・ 極寒のボルト/ice bolt（ダメージ76-106、耐性時最大36） ・ プラズマのボルト/plasma bolt（ダメージ88-136） ・ 水のボルト/water bolt（ダメージ80-170、耐性時最大85） ・ 水のボール/water ball（ダメージ51-190、耐性時最大95） ・ 光の剣/Psycho-spear（ダメージ101-205） ・ 致命傷の呪い/Cause critical wounds（ダメージ10-150） ・ 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） |
-| 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters |
-| その他魔法 / Other spells | 混乱/Confuse ・ 盲目/Blind ・ テレポート/Teleport |
+| 攻撃魔法 / Attack spells | 魔力の矢/mana bolt（ダメージ51-295） ・ ファイア・ボール/fire ball（ダメージ11-255、耐性時最大86） ・ アイス・ボール/frost ball（ダメージ11-115、耐性時最大39） ・ サンダー・ボール/lightning ball（ダメージ9-113、耐性時最大38） ・ アシッド・ボール/acid ball（ダメージ16-225、耐性時最大76） ・ 極寒の矢/ice bolt（ダメージ76-106、耐性時最大36） ・ プラズマ・ボルト/plasma bolt（ダメージ88-136） ・ ウォーター・ボルト/water bolt（ダメージ80-170、耐性時最大85） ・ ウォーター・ボール/water ball（ダメージ51-190、耐性時最大95） ・ 光の剣/psycho-spear（ダメージ101-205） ・ 致命傷/cause critical wounds（ダメージ10-150） ・ 秘孔を突く/cause mortal wounds（ダメージ15-225） |
+| 召喚魔法 / Summoning | 複数のモンスターの召喚/summon monsters |
+| その他魔法 / Other spells | パニック・モンスター/confuse ・ 盲目/blind ・ テレポート/teleport-self |
 
 ## 耐性・無効 / Resistances
 
@@ -55,4 +55,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

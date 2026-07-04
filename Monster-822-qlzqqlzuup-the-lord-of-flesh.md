@@ -25,7 +25,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 召喚魔法 / Summoning | モンスター召喚/Summon a monster ・ モンスター複数召喚/Summon Monsters ・ アンデッド召喚/Summon Undead ・ デーモン召喚/Summon Demon ・ ドラゴン召喚/Summon Dragon ・ 天使召喚/Summon an angel ・ ヒドラ召喚/Summon hydras ・ 蜘蛛召喚/Summon spiders ・ 蟻召喚/Summon ants ・ ハウンド召喚/Summon hounds ・ ユニーク召喚/Summon Unique ・ アンバーの王族召喚/Summon Amberites ・ 強力なアンデッド召喚/Summon Greater Undead ・ 古代ドラゴン召喚/Summon Ancient Dragons ・ 同族召喚/Summon Kin |
+| 召喚魔法 / Summoning | モンスターの召喚/summon a monster ・ 複数のモンスターの召喚/summon monsters ・ アンデッドの召喚/summon an undead ・ デーモンの召喚/summon a daemon ・ ドラゴンの召喚/summon a dragon ・ 天使の召喚/summon an angel ・ ヒドラの召喚/summon hydras ・ 蜘蛛の召喚/summon spiders ・ アリの召喚/summon ants ・ ハウンドの召喚/summon hounds ・ ユニークモンスターの召喚/summon Unique Monsters ・ アンバーの王族の召喚/summon Lords of Amber ・ 上級アンデッドの召喚/summon Greater Undead ・ 古代ドラゴンの召喚/summon Ancient Dragon ・ 援軍を呼ぶ/summon aid |
 
 ## 耐性・無効 / Resistances
 
@@ -43,4 +43,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

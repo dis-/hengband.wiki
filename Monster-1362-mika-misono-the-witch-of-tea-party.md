@@ -35,7 +35,7 @@
 | 分類 / Category | 内容 / Details |
 | --- | --- |
 | 発射 / Missiles | 射撃/Shoot 190d1（ダメージ190） |
-| 攻撃魔法 / Attack spells | メテオのボルト/meteor bolt（ダメージ151-210） |
+| 攻撃魔法 / Attack spells | メテオストライク/meteor strike（ダメージ151-210） |
 
 ## 耐性・無効 / Resistances
 
@@ -55,4 +55,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

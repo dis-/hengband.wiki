@@ -35,9 +35,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 魔力吸収/Drain Mana（ダメージ80-158） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） |
-| 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters ・ デーモン召喚/Summon Demon |
-| その他魔法 / Other spells | 恐怖/Scare ・ 混乱/Confuse ・ テレポート/Teleport ・ 引き寄せ/Teleport To ・ トラップ生成/Create traps ・ テレポートアウェイ/Teleport Away ・ テレポート・レベル/Teleport Level ・ 記憶消去/Forget ・ 治癒/Heal Self |
+| 攻撃魔法 / Attack spells | 魔力吸収/drain mana（ダメージ80-158） ・ 脳攻撃/brain smash（ダメージ12-144） ・ 秘孔を突く/cause mortal wounds（ダメージ15-225） |
+| 召喚魔法 / Summoning | 複数のモンスターの召喚/summon monsters ・ デーモンの召喚/summon a daemon |
+| その他魔法 / Other spells | 恐慌/scare ・ パニック・モンスター/confuse ・ テレポート/teleport-self ・ 引きよせる/teleport to ・ トラップ創造/create traps ・ テレポート・アウェイ/teleport away ・ テレポート・レベル/teleport level ・ 記憶喪失/cause amnesia ・ 体力回復/heal-self |
 
 ## 耐性・無効 / Resistances
 
@@ -56,4 +56,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

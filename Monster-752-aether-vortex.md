@@ -30,7 +30,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 酸のブレス/Breathe Acid（最大213、耐性時最大72） ・ 火炎のブレス/Breathe Fire（最大213、耐性時最大72） ・ 冷気のブレス/Breathe Cold（最大213、耐性時最大72） ・ 電撃のブレス/Breathe Elec（最大213、耐性時最大72） ・ 毒のブレス/Breathe Poison（最大213、耐性時最大72） ・ 閃光のブレス/Breathe Light（最大106、耐性時最大53） ・ 暗黒のブレス/Breathe Dark（最大106、耐性時最大53） ・ 轟音のブレス/sound breath（最大106、耐性時最大65） ・ 混乱のブレス/Breathe Confusion（最大106、耐性時最大65） ・ カオスのブレス/Breathe Chaos（最大106、耐性時最大79） ・ 地獄のブレス/Breathe Nether（最大106、耐性時最大79） ・ 劣化のブレス/disenchant breath（最大106、耐性時最大79） ・ フォースのブレス/force breath（最大106） ・ 遅鈍のブレス/inertia breath（最大106） ・ 時間逆転のブレス/time breath（最大150、耐性時最大75） ・ 重力のブレス/gravity breath（最大106） ・ プラズマのブレス/plasma breath（最大106） ・ 因果混乱のブレス/nexus breath（最大213、耐性時最大159） ・ 破片のブレス/shards breath（最大106、耐性時最大79） ・ 放射性廃棄物のブレス/toxic waste breath（最大213、耐性時最大72） ・ 虚無のブレス/void breath（最大106） ・ 深淵のブレス/abyss breath（最大106、耐性時最大53） |
+| ブレス / Breaths | 酸のブレス/breathe acid（最大213、耐性時最大72） ・ 炎のブレス/breathe fire（最大213、耐性時最大72） ・ 冷気のブレス/breathe cold（最大213、耐性時最大72） ・ 電撃のブレス/breathe lightning（最大213、耐性時最大72） ・ 毒のブレス/breathe poison（最大213、耐性時最大72） ・ 閃光のブレス/breathe light（最大106、耐性時最大53） ・ 暗黒のブレス/breathe dark（最大106、耐性時最大53） ・ 轟音のブレス/breathe sound（最大106、耐性時最大65） ・ 混乱のブレス/breathe confusion（最大106、耐性時最大65） ・ カオスのブレス/breathe chaos（最大106、耐性時最大79） ・ 地獄のブレス/breathe nether（最大106、耐性時最大79） ・ 劣化のブレス/breathe disenchantment（最大106、耐性時最大79） ・ フォースのブレス/breathe force（最大106） ・ 遅鈍のブレス/breathe inertia（最大106） ・ 時間逆転のブレス/breathe time（最大150、耐性時最大75） ・ 重力のブレス/breathe gravity（最大106） ・ プラズマのブレス/breathe plasma（最大106） ・ 因果混乱のブレス/breathe nexus（最大213、耐性時最大159） ・ 破片のブレス/breathe shards（最大106、耐性時最大79） ・ 放射性廃棄物のブレス/breathe nuke（最大213、耐性時最大72） ・ 虚無のブレス/breathe void（最大106） ・ 深淵のブレス/breathe abyss（最大106、耐性時最大53） |
 
 ## 耐性・無効 / Resistances
 
@@ -50,4 +50,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

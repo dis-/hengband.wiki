@@ -34,9 +34,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt（ダメージ51-333） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 水のボール/water ball（ダメージ51-212、耐性時最大106） ・ 光の剣/Psycho-spear（ダメージ101-221） |
-| 召喚魔法 / Summoning | 同族召喚/Summon Kin |
-| その他魔法 / Other spells | テレポート/Teleport ・ 恐怖/Scare ・ ショートテレポート/Blink ・ 治癒/Heal Self ・ 引き寄せ/Teleport To ・ 混乱/Confuse ・ テレポートアウェイ/Teleport Away ・ 魔力消去/Dispel magic ・ 時を止める/Stop Time |
+| 攻撃魔法 / Attack spells | 魔力の矢/mana bolt（ダメージ51-333） ・ 脳攻撃/brain smash（ダメージ12-144） ・ ウォーター・ボール/water ball（ダメージ51-212、耐性時最大106） ・ 光の剣/psycho-spear（ダメージ101-221） |
+| 召喚魔法 / Summoning | 援軍を呼ぶ/summon aid |
+| その他魔法 / Other spells | テレポート/teleport-self ・ 恐慌/scare ・ ショート・テレポート/blink-self ・ 体力回復/heal-self ・ 引きよせる/teleport to ・ パニック・モンスター/confuse ・ テレポート・アウェイ/teleport away ・ 魔力消去/dispel-magic ・ ザ・ワールド/The world |
 
 ## 耐性・無効 / Resistances
 
@@ -56,4 +56,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

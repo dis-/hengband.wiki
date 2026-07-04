@@ -36,8 +36,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 純ログルス/Invoke Logrus（ダメージ250-340、耐性時最大255） ・ 閃光のボール/light ball（ダメージ380-470、耐性時最大235） ・ 暗黒のボール/darkness ball（ダメージ380-470、耐性時最大235） ・ 破滅の手/Hand of Doom（ダメージ: 対象現在HP依存） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 光の剣/Psycho-spear（ダメージ151-310） |
-| その他魔法 / Other spells | 魔力消去/Dispel magic ・ 減速/Slow ・ 加速/Haste Self ・ 治癒/Heal Self ・ 無敵化/Invulnerability ・ テレポート/Teleport ・ 時を止める/Stop Time |
+| 攻撃魔法 / Attack spells | 純ログルス/raw Logrus（ダメージ250-340、耐性時最大255） ・ スター・バースト/starburst（ダメージ380-470、耐性時最大235） ・ 暗黒の嵐/darkness storm（ダメージ380-470、耐性時最大235） ・ 破滅の手/the Hand of Doom（ダメージ: 対象現在HP依存） ・ 脳攻撃/brain smash（ダメージ12-144） ・ 光の剣/psycho-spear（ダメージ151-310） |
+| その他魔法 / Other spells | 魔力消去/dispel-magic ・ スロウ・モンスター/slow ・ スピード/speed ・ 体力回復/heal-self ・ 無傷の球/make invulnerable ・ テレポート/teleport-self ・ ザ・ワールド/The world |
 
 ## 耐性・無効 / Resistances
 
@@ -57,4 +57,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

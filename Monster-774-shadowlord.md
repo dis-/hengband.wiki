@@ -34,9 +34,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 魔力吸収/Drain Mana（ダメージ63-124） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 地獄のボール/nether ball（ダメージ122-212、耐性時最大159） |
-| 召喚魔法 / Summoning | アンデッド召喚/Summon Undead |
-| その他魔法 / Other spells | 麻痺/Paralyze ・ 盲目/Blind ・ 混乱/Confuse ・ 恐怖/Scare ・ 引き寄せ/Teleport To ・ テレポート/Teleport ・ 死者復活/Animate dead ・ 暗闇/Create darkness ・ 叫び(仲間を呼ぶ)/Shriek |
+| 攻撃魔法 / Attack spells | 魔力吸収/drain mana（ダメージ63-124） ・ 脳攻撃/brain smash（ダメージ12-144） ・ 地獄球/nether ball（ダメージ122-212、耐性時最大159） |
+| 召喚魔法 / Summoning | アンデッドの召喚/summon an undead |
+| その他魔法 / Other spells | スリープ・モンスター/sleep ・ 盲目/blind ・ パニック・モンスター/confuse ・ 恐慌/scare ・ 引きよせる/teleport to ・ テレポート/teleport-self ・ 死者復活/Animate dead ・ 暗闇/create darkness ・ 叫ぶ/shriek |
 
 ## 耐性・無効 / Resistances
 
@@ -56,4 +56,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

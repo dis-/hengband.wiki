@@ -32,9 +32,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 火炎のブレス/Breathe Fire（最大500、耐性時最大170） ・ 冷気のブレス/Breathe Cold（最大500、耐性時最大170） |
-| 攻撃魔法 / Attack spells | ファイアボール/Fire Ball（ダメージ300-390、耐性時最大132） ・ アイスボール/Cold Ball（ダメージ300-390、耐性時最大132） |
-| その他魔法 / Other spells | 麻痺/Paralyze ・ 加速/Haste Self |
+| ブレス / Breaths | 炎のブレス/breathe fire（最大500、耐性時最大170） ・ 冷気のブレス/breathe cold（最大500、耐性時最大170） |
+| 攻撃魔法 / Attack spells | ファイア・ボール/fire ball（ダメージ300-390、耐性時最大132） ・ アイス・ボール/frost ball（ダメージ300-390、耐性時最大132） |
+| その他魔法 / Other spells | スリープ・モンスター/sleep ・ スピード/speed |
 
 ## 耐性・無効 / Resistances
 
@@ -54,4 +54,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

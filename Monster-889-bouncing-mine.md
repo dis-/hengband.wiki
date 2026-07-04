@@ -24,9 +24,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 発射 / Missiles | 射撃/Shoot 15d10（ダメージ15-150） ・ ロケット/Rocket（最大150、耐性時最大75） |
-| ブレス / Breaths | 毒のブレス/Breathe Poison（最大200、耐性時最大68） ・ カオスのブレス/Breathe Chaos（最大100、耐性時最大75） ・ 因果混乱のブレス/nexus breath（最大200、耐性時最大150） |
-| その他魔法 / Other spells | ショートテレポート/Blink |
+| 発射 / Missiles | 射撃/Shoot 15d10（ダメージ15-150） ・ ロケット/rocket（最大150、耐性時最大75） |
+| ブレス / Breaths | 毒のブレス/breathe poison（最大200、耐性時最大68） ・ カオスのブレス/breathe chaos（最大100、耐性時最大75） ・ 因果混乱のブレス/breathe nexus（最大200、耐性時最大150） |
+| その他魔法 / Other spells | ショート・テレポート/blink-self |
 
 ## 耐性・無効 / Resistances
 
@@ -45,4 +45,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

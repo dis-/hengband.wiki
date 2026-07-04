@@ -33,7 +33,7 @@
 | 分類 / Category | 内容 / Details |
 | --- | --- |
 | 発射 / Missiles | 射撃/Shoot 9d5（ダメージ9-45） |
-| その他魔法 / Other spells | ショートテレポート/Blink ・ 引き寄せ/Teleport To ・ テレポートアウェイ/Teleport Away ・ テレポート/Teleport ・ 加速/Haste Self |
+| その他魔法 / Other spells | ショート・テレポート/blink-self ・ 引きよせる/teleport to ・ テレポート・アウェイ/teleport away ・ テレポート/teleport-self ・ スピード/speed |
 
 ## 耐性・無効 / Resistances
 
@@ -56,4 +56,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

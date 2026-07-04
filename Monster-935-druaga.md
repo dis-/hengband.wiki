@@ -31,9 +31,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 火炎のブレス/Breathe Fire（最大1500、耐性時最大510） ・ プラズマのブレス/plasma breath（最大150） |
-| 攻撃魔法 / Attack spells | 純ログルス/Invoke Logrus（ダメージ128-218、耐性時最大163） ・ プラズマのボルト/plasma bolt（ダメージ77-125） |
-| 召喚魔法 / Summoning | デーモン召喚/Summon Demon |
+| ブレス / Breaths | 炎のブレス/breathe fire（最大1500、耐性時最大510） ・ プラズマのブレス/breathe plasma（最大150） |
+| 攻撃魔法 / Attack spells | 純ログルス/raw Logrus（ダメージ128-218、耐性時最大163） ・ プラズマ・ボルト/plasma bolt（ダメージ77-125） |
+| 召喚魔法 / Summoning | デーモンの召喚/summon a daemon |
 
 ## 耐性・無効 / Resistances
 
@@ -53,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

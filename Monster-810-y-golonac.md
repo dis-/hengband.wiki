@@ -34,9 +34,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 魔力吸収/Drain Mana（ダメージ76-150） ・ 致命傷の呪い/Cause critical wounds（ダメージ10-150） ・ 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） |
-| 召喚魔法 / Summoning | デーモン召喚/Summon Demon ・ ハウンド召喚/Summon hounds |
-| その他魔法 / Other spells | 恐怖/Scare ・ 盲目/Blind ・ 混乱/Confuse ・ 麻痺/Paralyze ・ 加速/Haste Self ・ 暗闇/Create darkness ・ 記憶消去/Forget ・ テレポート/Teleport ・ 引き寄せ/Teleport To |
+| 攻撃魔法 / Attack spells | 魔力吸収/drain mana（ダメージ76-150） ・ 致命傷/cause critical wounds（ダメージ10-150） ・ 秘孔を突く/cause mortal wounds（ダメージ15-225） |
+| 召喚魔法 / Summoning | デーモンの召喚/summon a daemon ・ ハウンドの召喚/summon hounds |
+| その他魔法 / Other spells | 恐慌/scare ・ 盲目/blind ・ パニック・モンスター/confuse ・ スリープ・モンスター/sleep ・ スピード/speed ・ 暗闇/create darkness ・ 記憶喪失/cause amnesia ・ テレポート/teleport-self ・ 引きよせる/teleport to |
 
 ## 耐性・無効 / Resistances
 
@@ -55,4 +55,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

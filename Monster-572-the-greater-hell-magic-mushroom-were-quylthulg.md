@@ -31,9 +31,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 魔力吸収/Drain Mana（ダメージ37-72） |
-| 召喚魔法 / Summoning | モンスター召喚/Summon a monster ・ アンデッド召喚/Summon Undead ・ デーモン召喚/Summon Demon ・ ドラゴン召喚/Summon Dragon ・ 同族召喚/Summon Kin |
-| その他魔法 / Other spells | ショートテレポート/Blink ・ 減速/Slow ・ 恐怖/Scare ・ 暗闇/Create darkness ・ 治癒/Heal Self ・ 死者復活/Animate dead ・ テレポート/Teleport ・ テレポートアウェイ/Teleport Away ・ 加速/Haste Self |
+| 攻撃魔法 / Attack spells | 魔力吸収/drain mana（ダメージ37-72） |
+| 召喚魔法 / Summoning | モンスターの召喚/summon a monster ・ アンデッドの召喚/summon an undead ・ デーモンの召喚/summon a daemon ・ ドラゴンの召喚/summon a dragon ・ 援軍を呼ぶ/summon aid |
+| その他魔法 / Other spells | ショート・テレポート/blink-self ・ スロウ・モンスター/slow ・ 恐慌/scare ・ 暗闇/create darkness ・ 体力回復/heal-self ・ 死者復活/Animate dead ・ テレポート/teleport-self ・ テレポート・アウェイ/teleport away ・ スピード/speed |
 
 ## 耐性・無効 / Resistances
 
@@ -53,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

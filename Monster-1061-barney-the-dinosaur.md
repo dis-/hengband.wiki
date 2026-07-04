@@ -33,10 +33,10 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | カオスのブレス/Breathe Chaos（最大165、耐性時最大123） ・ 放射性廃棄物のブレス/toxic waste breath（最大330、耐性時最大112） |
-| 攻撃魔法 / Attack spells | 魔力吸収/Drain Mana（ダメージ30-58） ・ 毒のボール/poison ball（ダメージ12-24、耐性時最大8） |
-| 召喚魔法 / Summoning | ヒドラ召喚/Summon hydras |
-| その他魔法 / Other spells | 叫び(仲間を呼ぶ)/Shriek ・ 混乱/Confuse ・ 減速/Slow ・ 盲目/Blind ・ 記憶消去/Forget ・ 暗闇/Create darkness |
+| ブレス / Breaths | カオスのブレス/breathe chaos（最大165、耐性時最大123） ・ 放射性廃棄物のブレス/breathe nuke（最大330、耐性時最大112） |
+| 攻撃魔法 / Attack spells | 魔力吸収/drain mana（ダメージ30-58） ・ 悪臭雲/stinking cloud（ダメージ12-24、耐性時最大8） |
+| 召喚魔法 / Summoning | ヒドラの召喚/summon hydras |
+| その他魔法 / Other spells | 叫ぶ/shriek ・ パニック・モンスター/confuse ・ スロウ・モンスター/slow ・ 盲目/blind ・ 記憶喪失/cause amnesia ・ 暗闇/create darkness |
 
 ## 耐性・無効 / Resistances
 
@@ -56,4 +56,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

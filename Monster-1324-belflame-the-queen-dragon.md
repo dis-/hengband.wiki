@@ -34,9 +34,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 火炎のブレス/Breathe Fire（最大600、耐性時最大204） |
-| 攻撃魔法 / Attack spells | ファイアボール/Fire Ball（ダメージ11-153、耐性時最大52） ・ 電撃のボール/lightning ball（ダメージ9-69、耐性時最大23） ・ マジックミサイル/Magic Missile（ダメージ15-25） |
-| その他魔法 / Other spells | 加速/Haste Self ・ 治癒/Heal Self |
+| ブレス / Breaths | 炎のブレス/breathe fire（最大600、耐性時最大204） |
+| 攻撃魔法 / Attack spells | ファイア・ボール/fire ball（ダメージ11-153、耐性時最大52） ・ サンダー・ボール/lightning ball（ダメージ9-69、耐性時最大23） ・ マジック・ミサイル/magic missile（ダメージ15-25） |
+| その他魔法 / Other spells | スピード/speed ・ 体力回復/heal-self |
 
 ## 耐性・無効 / Resistances
 
@@ -61,4 +61,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

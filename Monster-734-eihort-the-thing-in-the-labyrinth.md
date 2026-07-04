@@ -32,9 +32,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 酸のボール/acid ball（ダメージ16-174、耐性時最大59） |
-| 召喚魔法 / Summoning | アンデッド召喚/Summon Undead ・ デーモン召喚/Summon Demon ・ モンスター召喚/Summon a monster |
-| その他魔法 / Other spells | ショートテレポート/Blink ・ 記憶消去/Forget |
+| 攻撃魔法 / Attack spells | アシッド・ボール/acid ball（ダメージ16-174、耐性時最大59） |
+| 召喚魔法 / Summoning | アンデッドの召喚/summon an undead ・ デーモンの召喚/summon a daemon ・ モンスターの召喚/summon a monster |
+| その他魔法 / Other spells | ショート・テレポート/blink-self ・ 記憶喪失/cause amnesia |
 
 ## 耐性・無効 / Resistances
 
@@ -54,4 +54,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

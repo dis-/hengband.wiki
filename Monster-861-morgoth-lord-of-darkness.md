@@ -35,9 +35,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 脳攻撃/Brain Smash（ダメージ12-144） ・ 魔力の嵐/Mana Storm（ダメージ460-550） ・ 魔力のボルト/mana bolt（ダメージ51-400） ・ 地獄のボール/nether ball（ダメージ260-350、耐性時最大262） |
-| 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters ・ ユニーク召喚/Summon Unique ・ 強力なアンデッド召喚/Summon Greater Undead ・ 古代ドラゴン召喚/Summon Ancient Dragons |
-| その他魔法 / Other spells | 魔力消去/Dispel magic ・ 死者復活/Animate dead |
+| 攻撃魔法 / Attack spells | 脳攻撃/brain smash（ダメージ12-144） ・ 魔力の嵐/mana storm（ダメージ460-550） ・ 魔力の矢/mana bolt（ダメージ51-400） ・ 地獄球/nether ball（ダメージ260-350、耐性時最大262） |
+| 召喚魔法 / Summoning | 複数のモンスターの召喚/summon monsters ・ ユニークモンスターの召喚/summon Unique Monsters ・ 上級アンデッドの召喚/summon Greater Undead ・ 古代ドラゴンの召喚/summon Ancient Dragon |
+| その他魔法 / Other spells | 魔力消去/dispel-magic ・ 死者復活/Animate dead |
 
 ## 耐性・無効 / Resistances
 
@@ -57,4 +57,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

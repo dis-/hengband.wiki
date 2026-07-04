@@ -35,7 +35,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 酸のブレス/Breathe Acid（最大433、耐性時最大147） ・ 火炎のブレス/Breathe Fire（最大433、耐性時最大147） ・ 冷気のブレス/Breathe Cold（最大433、耐性時最大147） ・ 電撃のブレス/Breathe Elec（最大433、耐性時最大147） ・ 轟音のブレス/sound breath（最大216、耐性時最大133） ・ 混乱のブレス/Breathe Confusion（最大216、耐性時最大133） ・ 破片のブレス/shards breath（最大216、耐性時最大162） ・ 重力のブレス/gravity breath（最大200） ・ 因果混乱のブレス/nexus breath（最大250、耐性時最大187） |
+| ブレス / Breaths | 酸のブレス/breathe acid（最大433、耐性時最大147） ・ 炎のブレス/breathe fire（最大433、耐性時最大147） ・ 冷気のブレス/breathe cold（最大433、耐性時最大147） ・ 電撃のブレス/breathe lightning（最大433、耐性時最大147） ・ 轟音のブレス/breathe sound（最大216、耐性時最大133） ・ 混乱のブレス/breathe confusion（最大216、耐性時最大133） ・ 破片のブレス/breathe shards（最大216、耐性時最大162） ・ 重力のブレス/breathe gravity（最大200） ・ 因果混乱のブレス/breathe nexus（最大250、耐性時最大187） |
 
 ## 耐性・無効 / Resistances
 
@@ -55,4 +55,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

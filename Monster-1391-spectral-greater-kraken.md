@@ -31,9 +31,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 暗黒のブレス/Breathe Dark（最大400、耐性時最大200） ・ 酸のブレス/Breathe Acid（最大1600、耐性時最大544） ・ 毒のブレス/Breathe Poison（最大800、耐性時最大272） ・ 地獄のブレス/Breathe Nether（最大550、耐性時最大412） ・ 劣化のブレス/disenchant breath（最大500、耐性時最大375） |
-| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 水のボール/water ball（ダメージ51-287、耐性時最大143） |
-| その他魔法 / Other spells | 引き寄せ/Teleport To ・ テレポートアウェイ/Teleport Away ・ 暗闇/Create darkness |
+| ブレス / Breaths | 暗黒のブレス/breathe dark（最大400、耐性時最大200） ・ 酸のブレス/breathe acid（最大1600、耐性時最大544） ・ 毒のブレス/breathe poison（最大800、耐性時最大272） ・ 地獄のブレス/breathe nether（最大550、耐性時最大412） ・ 劣化のブレス/breathe disenchantment（最大500、耐性時最大375） |
+| 攻撃魔法 / Attack spells | 秘孔を突く/cause mortal wounds（ダメージ15-225） ・ ウォーター・ボール/water ball（ダメージ51-287、耐性時最大143） |
+| その他魔法 / Other spells | 引きよせる/teleport to ・ テレポート・アウェイ/teleport away ・ 暗闇/create darkness |
 
 ## 耐性・無効 / Resistances
 
@@ -53,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

@@ -31,10 +31,10 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 酸のブレス/Breathe Acid（最大1600、耐性時最大544） ・ 火炎のブレス/Breathe Fire（最大1600、耐性時最大544） ・ 地獄のブレス/Breathe Nether（最大550、耐性時最大412） |
-| 攻撃魔法 / Attack spells | 魔力吸収/Drain Mana（ダメージ87-172） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 精神攻撃/Mind Blast（ダメージ7-49） ・ 放射性廃棄物のボール/toxic waste ball（ダメージ182-232、耐性時最大78） |
-| 召喚魔法 / Summoning | デーモン召喚/Summon Demon ・ アンデッド召喚/Summon Undead ・ モンスター複数召喚/Summon Monsters |
-| その他魔法 / Other spells | 恐怖/Scare ・ 混乱/Confuse ・ テレポート/Teleport ・ 治癒/Heal Self ・ 死者復活/Animate dead |
+| ブレス / Breaths | 酸のブレス/breathe acid（最大1600、耐性時最大544） ・ 炎のブレス/breathe fire（最大1600、耐性時最大544） ・ 地獄のブレス/breathe nether（最大550、耐性時最大412） |
+| 攻撃魔法 / Attack spells | 魔力吸収/drain mana（ダメージ87-172） ・ 脳攻撃/brain smash（ダメージ12-144） ・ 精神攻撃/mind blast（ダメージ7-49） ・ 放射能球/nuke ball（ダメージ182-232、耐性時最大78） |
+| 召喚魔法 / Summoning | デーモンの召喚/summon a daemon ・ アンデッドの召喚/summon an undead ・ 複数のモンスターの召喚/summon monsters |
+| その他魔法 / Other spells | 恐慌/scare ・ パニック・モンスター/confuse ・ テレポート/teleport-self ・ 体力回復/heal-self ・ 死者復活/Animate dead |
 
 ## 耐性・無効 / Resistances
 
@@ -54,4 +54,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

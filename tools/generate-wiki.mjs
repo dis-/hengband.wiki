@@ -71,6 +71,26 @@ const D = {
 };
 const readSource = (rel) => readFileSync(join(REPO, rel), "utf8");
 
+// Canonical monster-ability names (JA/EN) parsed straight from the in-game blue-magic /
+// ものまね table, which is the authoritative source for how each ability is named in-game
+// (青魔法・ものまねメニュー、思い出). Used to override the representative specs.json "ability"
+// legend and the generic BR/BA/BO fallbacks, so labels never drift from the game text
+// (e.g. BO_MANA = 「魔力の矢」 not 「魔力のボルト」, BA_LITE = 「スター・バースト」 not 「閃光のボール」).
+const ABILITY_CANON = (() => {
+  const map = new Map();
+  let src = "";
+  try {
+    src = readSource("src/mspell/monster-power-table.cpp");
+  } catch {
+    return map;
+  }
+  for (const line of src.split(/\r?\n/)) {
+    const m = line.match(/MonsterAbilityType::(\w+),.*?_\("([^"]*)",\s*"([^"]*)"\)/);
+    if (m && !m[1].startsWith("XXX")) map.set(m[1], { ja: m[2], en: m[3] });
+  }
+  return map;
+})();
+
 // ---------- generic helpers ----------
 
 const esc = (s) =>
@@ -495,7 +515,7 @@ const HANDLERS = {
     "@abilities": (e, L) => {
       const sk = e.skill;
       if (!sk || !Array.isArray(sk.list) || !sk.list.length) return "";
-      let s = sk.list.map((t) => jaOf(L, "ability", t)).join(", ");
+      let s = sk.list.map((t) => ABILITY_CANON.get(t)?.ja || jaOf(L, "ability", t)).join(", ");
       if (sk.probability) s += ` (${String(sk.probability).replace("_IN_", "/")})`;
       return esc(s);
     },
@@ -672,7 +692,14 @@ function legendBlocks(cat) {
   if (!s.enumLegends.length) return "";
   const out = ["\n---\n\n### 凡例 / Legend\n"];
   for (const lg of s.enumLegends) {
-    const rows = lg.values.map((v) => `| \`${v.token}\` | ${esc(v.ja)} | ${esc(v.en)} |`).join("\n");
+    const rows = lg.values
+      .map((v) => {
+        // For the monster-ability legend, prefer the authoritative in-game names
+        // (monster-power-table.cpp) so the legend matches the per-monster labels.
+        const c = lg.name === "ability" ? ABILITY_CANON.get(v.token) : null;
+        return `| \`${v.token}\` | ${esc(c ? c.ja : v.ja)} | ${esc(c ? c.en : v.en)} |`;
+      })
+      .join("\n");
     out.push(
       `<details>\n<summary>${esc(lg.titleJa)} / ${esc(lg.titleEn)} (${lg.values.length})</summary>\n\n` +
         `| Token | 日本語 | English |\n| --- | --- | --- |\n${rows}\n\n</details>\n`
@@ -864,6 +891,8 @@ function flagLabel(L, t) {
 }
 const elemPair = (suf) => (ELEMENT[suf] ? `${ELEMENT[suf][0]}/${ELEMENT[suf][1]}` : null);
 function abilityLabel(L, t) {
+  const canon = ABILITY_CANON.get(t);
+  if (canon) return `${canon.ja}/${canon.en}`;
   const hit = L.ability && L.ability.get(t);
   if (hit) return `${hit.ja}/${hit.en}`;
   if (SUP_ABILITY[t]) return `${SUP_ABILITY[t][0]}/${SUP_ABILITY[t][1]}`;

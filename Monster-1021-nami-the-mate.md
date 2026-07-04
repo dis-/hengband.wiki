@@ -34,8 +34,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | ファイアボール/Fire Ball（ダメージ11-115、耐性時最大39） ・ アイスボール/Cold Ball（ダメージ11-55、耐性時最大18） ・ 電撃のボール/lightning ball（ダメージ9-53、耐性時最大18） ・ ファイアボルト/Fire Bolt（ダメージ19-82、耐性時最大27） ・ 冷気のボルト/frost bolt（ダメージ16-58、耐性時最大19） ・ 電撃のボルト/lightning bolt（ダメージ14-42、耐性時最大14） |
-| その他魔法 / Other spells | トラップ生成/Create traps |
+| 攻撃魔法 / Attack spells | ファイア・ボール/fire ball（ダメージ11-115、耐性時最大39） ・ アイス・ボール/frost ball（ダメージ11-55、耐性時最大18） ・ サンダー・ボール/lightning ball（ダメージ9-53、耐性時最大18） ・ ファイア・ボルト/fire bolt（ダメージ19-82、耐性時最大27） ・ アイス・ボルト/frost bolt（ダメージ16-58、耐性時最大19） ・ サンダー・ボルト/lightning bolt（ダメージ14-42、耐性時最大14） |
+| その他魔法 / Other spells | トラップ創造/create traps |
 
 ## 耐性・無効 / Resistances
 
@@ -53,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

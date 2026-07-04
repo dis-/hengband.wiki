@@ -35,9 +35,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 純ログルス/Invoke Logrus（ダメージ76-166、耐性時最大124） |
-| 召喚魔法 / Summoning | 蜘蛛召喚/Summon spiders ・ デーモン召喚/Summon Demon |
-| その他魔法 / Other spells | 治癒/Heal Self |
+| 攻撃魔法 / Attack spells | 純ログルス/raw Logrus（ダメージ76-166、耐性時最大124） |
+| 召喚魔法 / Summoning | 蜘蛛の召喚/summon spiders ・ デーモンの召喚/summon a daemon |
+| その他魔法 / Other spells | 体力回復/heal-self |
 
 ## 耐性・無効 / Resistances
 
@@ -60,4 +60,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

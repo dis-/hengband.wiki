@@ -28,8 +28,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | ファイアボール/Fire Ball（ダメージ11-146、耐性時最大49） ・ 魔力吸収/Drain Mana（ダメージ40-78） ・ プラズマのボルト/plasma bolt（ダメージ57-105） |
-| その他魔法 / Other spells | ショートテレポート/Blink ・ テレポート/Teleport ・ 混乱/Confuse ・ 加速/Haste Self |
+| 攻撃魔法 / Attack spells | ファイア・ボール/fire ball（ダメージ11-146、耐性時最大49） ・ 魔力吸収/drain mana（ダメージ40-78） ・ プラズマ・ボルト/plasma bolt（ダメージ57-105） |
+| その他魔法 / Other spells | ショート・テレポート/blink-self ・ テレポート/teleport-self ・ パニック・モンスター/confuse ・ スピード/speed |
 
 ## 耐性・無効 / Resistances
 
@@ -49,4 +49,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

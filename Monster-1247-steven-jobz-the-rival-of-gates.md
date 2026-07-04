@@ -30,9 +30,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 酸のボール/acid ball（ダメージ16-171、耐性時最大58） ・ 電撃のボール/lightning ball（ダメージ9-86、耐性時最大29） ・ 毒のボール/poison ball（ダメージ12-24、耐性時最大8） ・ 純ログルス/Invoke Logrus（ダメージ114-204、耐性時最大153） ・ 地獄のボール/nether ball（ダメージ112-202、耐性時最大151） |
-| 召喚魔法 / Summoning | 同族召喚/Summon Kin |
-| その他魔法 / Other spells | 盲目/Blind ・ 恐怖/Scare ・ 混乱/Confuse |
+| 攻撃魔法 / Attack spells | アシッド・ボール/acid ball（ダメージ16-171、耐性時最大58） ・ サンダー・ボール/lightning ball（ダメージ9-86、耐性時最大29） ・ 悪臭雲/stinking cloud（ダメージ12-24、耐性時最大8） ・ 純ログルス/raw Logrus（ダメージ114-204、耐性時最大153） ・ 地獄球/nether ball（ダメージ112-202、耐性時最大151） |
+| 召喚魔法 / Summoning | 援軍を呼ぶ/summon aid |
+| その他魔法 / Other spells | 盲目/blind ・ 恐慌/scare ・ パニック・モンスター/confuse |
 
 ## 耐性・無効 / Resistances
 
@@ -51,4 +51,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

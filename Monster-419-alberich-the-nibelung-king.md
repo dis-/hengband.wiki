@@ -34,9 +34,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 酸のボルト/acid bolt（ダメージ16-65、耐性時最大22） ・ 酸のボール/acid ball（ダメージ16-96、耐性時最大32） |
-| 召喚魔法 / Summoning | モンスター召喚/Summon a monster |
-| その他魔法 / Other spells | 治癒/Heal Self ・ 恐怖/Scare ・ テレポート/Teleport |
+| 攻撃魔法 / Attack spells | アシッド・ボルト/acid bolt（ダメージ16-65、耐性時最大22） ・ アシッド・ボール/acid ball（ダメージ16-96、耐性時最大32） |
+| 召喚魔法 / Summoning | モンスターの召喚/summon a monster |
+| その他魔法 / Other spells | 体力回復/heal-self ・ 恐慌/scare ・ テレポート/teleport-self |
 
 ## 耐性・無効 / Resistances
 
@@ -56,4 +56,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

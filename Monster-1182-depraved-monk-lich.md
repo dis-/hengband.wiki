@@ -31,9 +31,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | ファイアボール/Fire Ball（ダメージ11-171、耐性時最大58） ・ 暗黒のボール/darkness ball（ダメージ244-334、耐性時最大167） ・ 純ログルス/Invoke Logrus（ダメージ102-192、耐性時最大144） ・ 致命傷の呪い/Cause critical wounds（ダメージ10-150） ・ 精神攻撃/Mind Blast（ダメージ7-49） |
-| 召喚魔法 / Summoning | アンデッド召喚/Summon Undead |
-| その他魔法 / Other spells | ショートテレポート/Blink ・ 引き寄せ/Teleport To ・ 盲目/Blind ・ 麻痺/Paralyze ・ 混乱/Confuse ・ 恐怖/Scare ・ 死者復活/Animate dead |
+| 攻撃魔法 / Attack spells | ファイア・ボール/fire ball（ダメージ11-171、耐性時最大58） ・ 暗黒の嵐/darkness storm（ダメージ244-334、耐性時最大167） ・ 純ログルス/raw Logrus（ダメージ102-192、耐性時最大144） ・ 致命傷/cause critical wounds（ダメージ10-150） ・ 精神攻撃/mind blast（ダメージ7-49） |
+| 召喚魔法 / Summoning | アンデッドの召喚/summon an undead |
+| その他魔法 / Other spells | ショート・テレポート/blink-self ・ 引きよせる/teleport to ・ 盲目/blind ・ スリープ・モンスター/sleep ・ パニック・モンスター/confuse ・ 恐慌/scare ・ 死者復活/Animate dead |
 
 ## 耐性・無効 / Resistances
 
@@ -53,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

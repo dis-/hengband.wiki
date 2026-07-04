@@ -30,9 +30,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 劣化のブレス/disenchant breath（最大200、耐性時最大150） ・ 地獄のブレス/Breathe Nether（最大200、耐性時最大150） |
-| 攻撃魔法 / Attack spells | 魔力吸収/Drain Mana（ダメージ44-86） |
-| その他魔法 / Other spells | テレポート/Teleport |
+| ブレス / Breaths | 劣化のブレス/breathe disenchantment（最大200、耐性時最大150） ・ 地獄のブレス/breathe nether（最大200、耐性時最大150） |
+| 攻撃魔法 / Attack spells | 魔力吸収/drain mana（ダメージ44-86） |
+| その他魔法 / Other spells | テレポート/teleport-self |
 
 ## 耐性・無効 / Resistances
 
@@ -51,4 +51,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

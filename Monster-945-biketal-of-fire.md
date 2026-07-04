@@ -33,10 +33,10 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 火炎のブレス/Breathe Fire（最大1600、耐性時最大544） ・ 毒のブレス/Breathe Poison（最大800、耐性時最大272） ・ プラズマのブレス/plasma breath（最大150） |
-| 攻撃魔法 / Attack spells | プラズマのボルト/plasma bolt（ダメージ127-175） ・ ファイアボール/Fire Ball（ダメージ352-442、耐性時最大150） |
-| 召喚魔法 / Summoning | デーモン召喚/Summon Demon |
-| その他魔法 / Other spells | 魔力消去/Dispel magic ・ 混乱/Confuse ・ 恐怖/Scare ・ 麻痺/Paralyze ・ 治癒/Heal Self |
+| ブレス / Breaths | 炎のブレス/breathe fire（最大1600、耐性時最大544） ・ 毒のブレス/breathe poison（最大800、耐性時最大272） ・ プラズマのブレス/breathe plasma（最大150） |
+| 攻撃魔法 / Attack spells | プラズマ・ボルト/plasma bolt（ダメージ127-175） ・ ファイア・ボール/fire ball（ダメージ352-442、耐性時最大150） |
+| 召喚魔法 / Summoning | デーモンの召喚/summon a daemon |
+| その他魔法 / Other spells | 魔力消去/dispel-magic ・ パニック・モンスター/confuse ・ 恐慌/scare ・ スリープ・モンスター/sleep ・ 体力回復/heal-self |
 
 ## 耐性・無効 / Resistances
 
@@ -49,4 +49,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

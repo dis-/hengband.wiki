@@ -35,10 +35,10 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 因果混乱のブレス/nexus breath（最大250、耐性時最大187） |
-| 攻撃魔法 / Attack spells | 純ログルス/Invoke Logrus（ダメージ289-379、耐性時最大284） ・ 魔力の嵐/Mana Storm（ダメージ432-522） ・ ファイアボール/Fire Ball（ダメージ432-522、耐性時最大177） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 精神攻撃/Mind Blast（ダメージ7-49） ・ 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 光の剣/Psycho-spear（ダメージ151-336） ・ 破滅の手/Hand of Doom（ダメージ: 対象現在HP依存） |
-| 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters ・ 強力なアンデッド召喚/Summon Greater Undead ・ 古代ドラゴン召喚/Summon Ancient Dragons ・ 天使召喚/Summon an angel ・ デーモン召喚/Summon Demon ・ 蜘蛛召喚/Summon spiders ・ ハウンド召喚/Summon hounds ・ サイバーデーモン召喚/Summon Cyberdemon |
-| その他魔法 / Other spells | テレポートアウェイ/Teleport Away ・ 引き寄せ/Teleport To ・ テレポート・レベル/Teleport Level ・ テレポート/Teleport ・ 加速/Haste Self ・ 死者復活/Animate dead ・ 治癒/Heal Self |
+| ブレス / Breaths | 因果混乱のブレス/breathe nexus（最大250、耐性時最大187） |
+| 攻撃魔法 / Attack spells | 純ログルス/raw Logrus（ダメージ289-379、耐性時最大284） ・ 魔力の嵐/mana storm（ダメージ432-522） ・ ファイア・ボール/fire ball（ダメージ432-522、耐性時最大177） ・ 脳攻撃/brain smash（ダメージ12-144） ・ 精神攻撃/mind blast（ダメージ7-49） ・ 秘孔を突く/cause mortal wounds（ダメージ15-225） ・ 光の剣/psycho-spear（ダメージ151-336） ・ 破滅の手/the Hand of Doom（ダメージ: 対象現在HP依存） |
+| 召喚魔法 / Summoning | 複数のモンスターの召喚/summon monsters ・ 上級アンデッドの召喚/summon Greater Undead ・ 古代ドラゴンの召喚/summon Ancient Dragon ・ 天使の召喚/summon an angel ・ デーモンの召喚/summon a daemon ・ 蜘蛛の召喚/summon spiders ・ ハウンドの召喚/summon hounds ・ サイバーデーモンの召喚/summon Cyberdemons |
+| その他魔法 / Other spells | テレポート・アウェイ/teleport away ・ 引きよせる/teleport to ・ テレポート・レベル/teleport level ・ テレポート/teleport-self ・ スピード/speed ・ 死者復活/Animate dead ・ 体力回復/heal-self |
 
 ## 耐性・無効 / Resistances
 
@@ -58,4 +58,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

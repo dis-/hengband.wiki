@@ -34,9 +34,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 極寒のボルト/ice bolt（ダメージ132-162、耐性時最大55） ・ 魔力のボルト/mana bolt（ダメージ51-344） ・ 水のボール/water ball（ダメージ51-302、耐性時最大151） ・ 地獄のボール/nether ball（ダメージ228-318、耐性時最大238） ・ 光の剣/Psycho-spear（ダメージ151-318） |
-| 召喚魔法 / Summoning | 強力なアンデッド召喚/Summon Greater Undead |
-| その他魔法 / Other spells | 引き寄せ/Teleport To ・ 減速/Slow ・ 恐怖/Scare ・ 死者復活/Animate dead |
+| 攻撃魔法 / Attack spells | 秘孔を突く/cause mortal wounds（ダメージ15-225） ・ 脳攻撃/brain smash（ダメージ12-144） ・ 極寒の矢/ice bolt（ダメージ132-162、耐性時最大55） ・ 魔力の矢/mana bolt（ダメージ51-344） ・ ウォーター・ボール/water ball（ダメージ51-302、耐性時最大151） ・ 地獄球/nether ball（ダメージ228-318、耐性時最大238） ・ 光の剣/psycho-spear（ダメージ151-318） |
+| 召喚魔法 / Summoning | 上級アンデッドの召喚/summon Greater Undead |
+| その他魔法 / Other spells | 引きよせる/teleport to ・ スロウ・モンスター/slow ・ 恐慌/scare ・ 死者復活/Animate dead |
 
 ## 耐性・無効 / Resistances
 
@@ -56,4 +56,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

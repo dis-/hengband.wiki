@@ -34,10 +34,10 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 因果混乱のブレス/nexus breath（最大250、耐性時最大187） ・ カオスのブレス/Breathe Chaos（最大600、耐性時最大450） ・ 遅鈍のブレス/inertia breath（最大200） |
-| 攻撃魔法 / Attack spells | 放射性廃棄物のボール/toxic waste ball（ダメージ77-127、耐性時最大43） ・ 精神攻撃/Mind Blast（ダメージ7-49） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 魔力吸収/Drain Mana（ダメージ68-134） |
-| 召喚魔法 / Summoning | アンデッド召喚/Summon Undead ・ デーモン召喚/Summon Demon |
-| その他魔法 / Other spells | 麻痺/Paralyze ・ 減速/Slow ・ 混乱/Confuse ・ 盲目/Blind ・ 引き寄せ/Teleport To ・ 治癒/Heal Self ・ テレポートアウェイ/Teleport Away ・ テレポート・レベル/Teleport Level ・ テレポート/Teleport |
+| ブレス / Breaths | 因果混乱のブレス/breathe nexus（最大250、耐性時最大187） ・ カオスのブレス/breathe chaos（最大600、耐性時最大450） ・ 遅鈍のブレス/breathe inertia（最大200） |
+| 攻撃魔法 / Attack spells | 放射能球/nuke ball（ダメージ77-127、耐性時最大43） ・ 精神攻撃/mind blast（ダメージ7-49） ・ 脳攻撃/brain smash（ダメージ12-144） ・ 魔力吸収/drain mana（ダメージ68-134） |
+| 召喚魔法 / Summoning | アンデッドの召喚/summon an undead ・ デーモンの召喚/summon a daemon |
+| その他魔法 / Other spells | スリープ・モンスター/sleep ・ スロウ・モンスター/slow ・ パニック・モンスター/confuse ・ 盲目/blind ・ 引きよせる/teleport to ・ 体力回復/heal-self ・ テレポート・アウェイ/teleport away ・ テレポート・レベル/teleport level ・ テレポート/teleport-self |
 
 ## 耐性・無効 / Resistances
 
@@ -57,4 +57,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

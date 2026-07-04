@@ -30,10 +30,10 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 火炎のブレス/Breathe Fire（最大466、耐性時最大158） |
-| 攻撃魔法 / Attack spells | 水のボルト/water bolt（ダメージ52-142、耐性時最大71） ・ 極寒のボルト/ice bolt（ダメージ48-78、耐性時最大26） ・ 電撃のボール/lightning ball（ダメージ9-71、耐性時最大24） ・ アイスボール/Cold Ball（ダメージ11-73、耐性時最大24） ・ 致命傷の呪い/Cause critical wounds（ダメージ10-150） ・ 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 魔力吸収/Drain Mana（ダメージ43-84） ・ 精神攻撃/Mind Blast（ダメージ7-49） |
-| 召喚魔法 / Summoning | アンデッド召喚/Summon Undead |
-| その他魔法 / Other spells | 盲目/Blind ・ 麻痺/Paralyze ・ 混乱/Confuse ・ ショートテレポート/Blink |
+| ブレス / Breaths | 炎のブレス/breathe fire（最大466、耐性時最大158） |
+| 攻撃魔法 / Attack spells | ウォーター・ボルト/water bolt（ダメージ52-142、耐性時最大71） ・ 極寒の矢/ice bolt（ダメージ48-78、耐性時最大26） ・ サンダー・ボール/lightning ball（ダメージ9-71、耐性時最大24） ・ アイス・ボール/frost ball（ダメージ11-73、耐性時最大24） ・ 致命傷/cause critical wounds（ダメージ10-150） ・ 秘孔を突く/cause mortal wounds（ダメージ15-225） ・ 魔力吸収/drain mana（ダメージ43-84） ・ 精神攻撃/mind blast（ダメージ7-49） |
+| 召喚魔法 / Summoning | アンデッドの召喚/summon an undead |
+| その他魔法 / Other spells | 盲目/blind ・ スリープ・モンスター/sleep ・ パニック・モンスター/confuse ・ ショート・テレポート/blink-self |
 
 ## 耐性・無効 / Resistances
 
@@ -57,4 +57,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

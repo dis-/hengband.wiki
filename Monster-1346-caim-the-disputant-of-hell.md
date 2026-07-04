@@ -33,10 +33,10 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 混乱のブレス/Breathe Confusion（最大400、耐性時最大248） |
-| 攻撃魔法 / Attack spells | ファイアボール/Fire Ball（ダメージ11-178、耐性時最大60） ・ 精神攻撃/Mind Blast（ダメージ7-49） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 地獄のボルト/nether bolt（ダメージ99-119、耐性時最大89） ・ 光の剣/Psycho-spear（ダメージ101-172） |
-| 召喚魔法 / Summoning | 同族召喚/Summon Kin ・ デーモン召喚/Summon Demon |
-| その他魔法 / Other spells | 叫び(仲間を呼ぶ)/Shriek ・ 混乱/Confuse ・ 減速/Slow ・ 加速/Haste Self |
+| ブレス / Breaths | 混乱のブレス/breathe confusion（最大400、耐性時最大248） |
+| 攻撃魔法 / Attack spells | ファイア・ボール/fire ball（ダメージ11-178、耐性時最大60） ・ 精神攻撃/mind blast（ダメージ7-49） ・ 脳攻撃/brain smash（ダメージ12-144） ・ 地獄の矢/nether bolt（ダメージ99-119、耐性時最大89） ・ 光の剣/psycho-spear（ダメージ101-172） |
+| 召喚魔法 / Summoning | 援軍を呼ぶ/summon aid ・ デーモンの召喚/summon a daemon |
+| その他魔法 / Other spells | 叫ぶ/shriek ・ パニック・モンスター/confuse ・ スロウ・モンスター/slow ・ スピード/speed |
 
 ## 耐性・無効 / Resistances
 
@@ -56,4 +56,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

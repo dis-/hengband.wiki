@@ -32,10 +32,10 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 冷気のブレス/Breathe Cold（最大1600、耐性時最大544） ・ 毒のブレス/Breathe Poison（最大800、耐性時最大272） |
-| 攻撃魔法 / Attack spells | アイスボール/Cold Ball（ダメージ328-418、耐性時最大142） ・ 極寒のボルト/ice bolt（ダメージ106-136、耐性時最大46） |
-| 召喚魔法 / Summoning | デーモン召喚/Summon Demon |
-| その他魔法 / Other spells | 魔力消去/Dispel magic ・ 混乱/Confuse ・ 恐怖/Scare ・ 麻痺/Paralyze |
+| ブレス / Breaths | 冷気のブレス/breathe cold（最大1600、耐性時最大544） ・ 毒のブレス/breathe poison（最大800、耐性時最大272） |
+| 攻撃魔法 / Attack spells | アイス・ボール/frost ball（ダメージ328-418、耐性時最大142） ・ 極寒の矢/ice bolt（ダメージ106-136、耐性時最大46） |
+| 召喚魔法 / Summoning | デーモンの召喚/summon a daemon |
+| その他魔法 / Other spells | 魔力消去/dispel-magic ・ パニック・モンスター/confuse ・ 恐慌/scare ・ スリープ・モンスター/sleep |
 
 ## 耐性・無効 / Resistances
 
@@ -48,4 +48,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

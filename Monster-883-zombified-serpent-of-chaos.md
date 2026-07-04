@@ -33,11 +33,11 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 発射 / Missiles | ロケット/Rocket（最大800、耐性時最大400） |
-| ブレス / Breaths | カオスのブレス/Breathe Chaos（最大600、耐性時最大450） ・ 地獄のブレス/Breathe Nether（最大550、耐性時最大412） ・ 魔力のブレス/Breathe Mana（最大250） ・ 放射性廃棄物のブレス/toxic waste breath（最大800、耐性時最大272） ・ 分解のブレス/Breathe Disintegration（最大150） |
-| 攻撃魔法 / Attack spells | 純ログルス/Invoke Logrus（ダメージ391-481、耐性時最大360） ・ 破滅の手/Hand of Doom（ダメージ: 対象現在HP依存） |
-| 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters ・ サイバーデーモン召喚/Summon Cyberdemon ・ 同族召喚/Summon Kin ・ 強力なアンデッド召喚/Summon Greater Undead ・ 古代ドラゴン召喚/Summon Ancient Dragons ・ ユニーク召喚/Summon Unique |
-| その他魔法 / Other spells | 魔力消去/Dispel magic |
+| 発射 / Missiles | ロケット/rocket（最大800、耐性時最大400） |
+| ブレス / Breaths | カオスのブレス/breathe chaos（最大600、耐性時最大450） ・ 地獄のブレス/breathe nether（最大550、耐性時最大412） ・ 魔力のブレス/breathe mana（最大250） ・ 放射性廃棄物のブレス/breathe nuke（最大800、耐性時最大272） ・ 分解のブレス/breathe disintegration（最大150） |
+| 攻撃魔法 / Attack spells | 純ログルス/raw Logrus（ダメージ391-481、耐性時最大360） ・ 破滅の手/the Hand of Doom（ダメージ: 対象現在HP依存） |
+| 召喚魔法 / Summoning | 複数のモンスターの召喚/summon monsters ・ サイバーデーモンの召喚/summon Cyberdemons ・ 援軍を呼ぶ/summon aid ・ 上級アンデッドの召喚/summon Greater Undead ・ 古代ドラゴンの召喚/summon Ancient Dragon ・ ユニークモンスターの召喚/summon Unique Monsters |
+| その他魔法 / Other spells | 魔力消去/dispel-magic |
 
 ## 耐性・無効 / Resistances
 
@@ -57,4 +57,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

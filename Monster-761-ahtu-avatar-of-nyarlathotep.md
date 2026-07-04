@@ -32,9 +32,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 火炎のブレス/Breathe Fire（最大1600、耐性時最大544） ・ プラズマのブレス/plasma breath（最大150） ・ 地獄のブレス/Breathe Nether（最大550、耐性時最大412） |
-| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 暗黒のボール/darkness ball（ダメージ284-374、耐性時最大187） |
-| 召喚魔法 / Summoning | デーモン召喚/Summon Demon ・ アンデッド召喚/Summon Undead |
+| ブレス / Breaths | 炎のブレス/breathe fire（最大1600、耐性時最大544） ・ プラズマのブレス/breathe plasma（最大150） ・ 地獄のブレス/breathe nether（最大550、耐性時最大412） |
+| 攻撃魔法 / Attack spells | 秘孔を突く/cause mortal wounds（ダメージ15-225） ・ 脳攻撃/brain smash（ダメージ12-144） ・ 暗黒の嵐/darkness storm（ダメージ284-374、耐性時最大187） |
+| 召喚魔法 / Summoning | デーモンの召喚/summon a daemon ・ アンデッドの召喚/summon an undead |
 
 ## 解説 / Lore
 
@@ -46,4 +46,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

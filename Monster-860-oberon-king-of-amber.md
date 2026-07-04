@@ -38,9 +38,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt（ダメージ51-396） ・ ファイアボール/Fire Ball（ダメージ456-546、耐性時最大185） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 地獄のボール/nether ball（ダメージ258-348、耐性時最大261） ・ 極寒のボルト/ice bolt（ダメージ154-184、耐性時最大62） ・ 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 水のボール/water ball（ダメージ51-347、耐性時最大173） ・ プラズマのボルト/plasma bolt（ダメージ166-214） ・ 魔力の嵐/Mana Storm（ダメージ456-546） ・ 純ログルス/Invoke Logrus（ダメージ307-397、耐性時最大297） ・ 破滅の手/Hand of Doom（ダメージ: 対象現在HP依存） ・ 光の剣/Psycho-spear（ダメージ151-348） |
-| 召喚魔法 / Summoning | デーモン召喚/Summon Demon ・ モンスター複数召喚/Summon Monsters ・ 古代ドラゴン召喚/Summon Ancient Dragons ・ 強力なアンデッド召喚/Summon Greater Undead ・ アンバーの王族召喚/Summon Amberites ・ サイバーデーモン召喚/Summon Cyberdemon |
-| その他魔法 / Other spells | テレポート/Teleport ・ 恐怖/Scare ・ 盲目/Blind ・ 引き寄せ/Teleport To ・ 混乱/Confuse ・ テレポート・レベル/Teleport Level ・ テレポートアウェイ/Teleport Away ・ 記憶消去/Forget ・ 暗闇/Create darkness ・ 魔力消去/Dispel magic |
+| 攻撃魔法 / Attack spells | 魔力の矢/mana bolt（ダメージ51-396） ・ ファイア・ボール/fire ball（ダメージ456-546、耐性時最大185） ・ 脳攻撃/brain smash（ダメージ12-144） ・ 地獄球/nether ball（ダメージ258-348、耐性時最大261） ・ 極寒の矢/ice bolt（ダメージ154-184、耐性時最大62） ・ 秘孔を突く/cause mortal wounds（ダメージ15-225） ・ ウォーター・ボール/water ball（ダメージ51-347、耐性時最大173） ・ プラズマ・ボルト/plasma bolt（ダメージ166-214） ・ 魔力の嵐/mana storm（ダメージ456-546） ・ 純ログルス/raw Logrus（ダメージ307-397、耐性時最大297） ・ 破滅の手/the Hand of Doom（ダメージ: 対象現在HP依存） ・ 光の剣/psycho-spear（ダメージ151-348） |
+| 召喚魔法 / Summoning | デーモンの召喚/summon a daemon ・ 複数のモンスターの召喚/summon monsters ・ 古代ドラゴンの召喚/summon Ancient Dragon ・ 上級アンデッドの召喚/summon Greater Undead ・ アンバーの王族の召喚/summon Lords of Amber ・ サイバーデーモンの召喚/summon Cyberdemons |
+| その他魔法 / Other spells | テレポート/teleport-self ・ 恐慌/scare ・ 盲目/blind ・ 引きよせる/teleport to ・ パニック・モンスター/confuse ・ テレポート・レベル/teleport level ・ テレポート・アウェイ/teleport away ・ 記憶喪失/cause amnesia ・ 暗闇/create darkness ・ 魔力消去/dispel-magic |
 
 ## 耐性・無効 / Resistances
 
@@ -60,4 +60,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

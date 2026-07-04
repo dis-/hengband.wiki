@@ -32,10 +32,10 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 放射性廃棄物のブレス/toxic waste breath（最大800、耐性時最大272） ・ 毒のブレス/Breathe Poison（最大800、耐性時最大272） ・ カオスのブレス/Breathe Chaos（最大600、耐性時最大450） ・ 因果混乱のブレス/nexus breath（最大250、耐性時最大187） |
-| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 魔力吸収/Drain Mana（ダメージ86-170） |
-| 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters ・ デーモン召喚/Summon Demon ・ 古代ドラゴン召喚/Summon Ancient Dragons ・ 強力なアンデッド召喚/Summon Greater Undead |
-| その他魔法 / Other spells | 治癒/Heal Self ・ テレポートアウェイ/Teleport Away ・ テレポート/Teleport ・ 死者復活/Animate dead |
+| ブレス / Breaths | 放射性廃棄物のブレス/breathe nuke（最大800、耐性時最大272） ・ 毒のブレス/breathe poison（最大800、耐性時最大272） ・ カオスのブレス/breathe chaos（最大600、耐性時最大450） ・ 因果混乱のブレス/breathe nexus（最大250、耐性時最大187） |
+| 攻撃魔法 / Attack spells | 秘孔を突く/cause mortal wounds（ダメージ15-225） ・ 脳攻撃/brain smash（ダメージ12-144） ・ 魔力吸収/drain mana（ダメージ86-170） |
+| 召喚魔法 / Summoning | 複数のモンスターの召喚/summon monsters ・ デーモンの召喚/summon a daemon ・ 古代ドラゴンの召喚/summon Ancient Dragon ・ 上級アンデッドの召喚/summon Greater Undead |
+| その他魔法 / Other spells | 体力回復/heal-self ・ テレポート・アウェイ/teleport away ・ テレポート/teleport-self ・ 死者復活/Animate dead |
 
 ## 耐性・無効 / Resistances
 
@@ -55,4 +55,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

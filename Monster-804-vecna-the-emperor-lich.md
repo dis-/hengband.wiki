@@ -34,9 +34,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause critical wounds（ダメージ10-150） ・ 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 魔力の嵐/Mana Storm（ダメージ348-438） ・ 魔力のボルト/mana bolt（ダメージ51-302） ・ 地獄のボール/nether ball（ダメージ204-294、耐性時最大220） ・ 光の剣/Psycho-spear（ダメージ151-294） |
-| 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters ・ アンデッド召喚/Summon Undead ・ 同族召喚/Summon Kin |
-| その他魔法 / Other spells | ショートテレポート/Blink ・ 引き寄せ/Teleport To ・ 盲目/Blind ・ 麻痺/Paralyze ・ 混乱/Confuse ・ 恐怖/Scare ・ トラップ生成/Create traps ・ 魔力消去/Dispel magic ・ 死者復活/Animate dead |
+| 攻撃魔法 / Attack spells | 致命傷/cause critical wounds（ダメージ10-150） ・ 秘孔を突く/cause mortal wounds（ダメージ15-225） ・ 脳攻撃/brain smash（ダメージ12-144） ・ 魔力の嵐/mana storm（ダメージ348-438） ・ 魔力の矢/mana bolt（ダメージ51-302） ・ 地獄球/nether ball（ダメージ204-294、耐性時最大220） ・ 光の剣/psycho-spear（ダメージ151-294） |
+| 召喚魔法 / Summoning | 複数のモンスターの召喚/summon monsters ・ アンデッドの召喚/summon an undead ・ 援軍を呼ぶ/summon aid |
+| その他魔法 / Other spells | ショート・テレポート/blink-self ・ 引きよせる/teleport to ・ 盲目/blind ・ スリープ・モンスター/sleep ・ パニック・モンスター/confuse ・ 恐慌/scare ・ トラップ創造/create traps ・ 魔力消去/dispel-magic ・ 死者復活/Animate dead |
 
 ## 耐性・無効 / Resistances
 
@@ -56,4 +56,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

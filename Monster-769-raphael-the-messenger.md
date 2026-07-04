@@ -36,10 +36,10 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 魔力のブレス/Breathe Mana（最大250） ・ 閃光のブレス/Breathe Light（最大400、耐性時最大200） ・ 電撃のブレス/Breathe Elec（最大1600、耐性時最大544） ・ 劣化のブレス/disenchant breath（最大500、耐性時最大375） |
-| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt（ダメージ51-361） ・ 光の剣/Psycho-spear（ダメージ151-328） ・ 魔力の嵐/Mana Storm（ダメージ416-506） ・ 破滅の手/Hand of Doom（ダメージ: 対象現在HP依存） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 閃光のボール/light ball（ダメージ416-506、耐性時最大253） ・ 閃光のボルト/light bolt（ダメージ61-416、耐性時最大208） |
-| 召喚魔法 / Summoning | 天使召喚/Summon an angel ・ 同族召喚/Summon Kin ・ 古代ドラゴン召喚/Summon Ancient Dragons ・ モンスター複数召喚/Summon Monsters |
-| その他魔法 / Other spells | 引き寄せ/Teleport To ・ 盲目/Blind ・ 無敵化/Invulnerability ・ 魔力消去/Dispel magic ・ 治癒/Heal Self |
+| ブレス / Breaths | 魔力のブレス/breathe mana（最大250） ・ 閃光のブレス/breathe light（最大400、耐性時最大200） ・ 電撃のブレス/breathe lightning（最大1600、耐性時最大544） ・ 劣化のブレス/breathe disenchantment（最大500、耐性時最大375） |
+| 攻撃魔法 / Attack spells | 魔力の矢/mana bolt（ダメージ51-361） ・ 光の剣/psycho-spear（ダメージ151-328） ・ 魔力の嵐/mana storm（ダメージ416-506） ・ 破滅の手/the Hand of Doom（ダメージ: 対象現在HP依存） ・ 脳攻撃/brain smash（ダメージ12-144） ・ スター・バースト/starburst（ダメージ416-506、耐性時最大253） ・ スターライトアロー/starlight arrow（ダメージ61-416、耐性時最大208） |
+| 召喚魔法 / Summoning | 天使の召喚/summon an angel ・ 援軍を呼ぶ/summon aid ・ 古代ドラゴンの召喚/summon Ancient Dragon ・ 複数のモンスターの召喚/summon monsters |
+| その他魔法 / Other spells | 引きよせる/teleport to ・ 盲目/blind ・ 無傷の球/make invulnerable ・ 魔力消去/dispel-magic ・ 体力回復/heal-self |
 
 ## 耐性・無効 / Resistances
 
@@ -59,4 +59,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

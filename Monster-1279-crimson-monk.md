@@ -32,8 +32,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | ファイアボルト/Fire Bolt（ダメージ21-84、耐性時最大28） ・ ファイアボール/Fire Ball（ダメージ11-136、耐性時最大46） ・ 純ログルス/Invoke Logrus（ダメージ82-172、耐性時最大129） ・ マジックミサイル/Magic Missile（ダメージ14-24） |
-| その他魔法 / Other spells | テレポートアウェイ/Teleport Away ・ 混乱/Confuse |
+| 攻撃魔法 / Attack spells | ファイア・ボルト/fire bolt（ダメージ21-84、耐性時最大28） ・ ファイア・ボール/fire ball（ダメージ11-136、耐性時最大46） ・ 純ログルス/raw Logrus（ダメージ82-172、耐性時最大129） ・ マジック・ミサイル/magic missile（ダメージ14-24） |
+| その他魔法 / Other spells | テレポート・アウェイ/teleport away ・ パニック・モンスター/confuse |
 
 ## 耐性・無効 / Resistances
 
@@ -57,4 +57,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

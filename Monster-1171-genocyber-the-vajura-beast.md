@@ -33,9 +33,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 魔力のブレス/Breathe Mana（最大250） ・ フォースのブレス/force breath（最大200） ・ プラズマのブレス/plasma breath（最大150） ・ 分解のブレス/Breathe Disintegration（最大150） |
-| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt（ダメージ51-302） |
-| その他魔法 / Other spells | 引き寄せ/Teleport To ・ 治癒/Heal Self ・ 加速/Haste Self |
+| ブレス / Breaths | 魔力のブレス/breathe mana（最大250） ・ フォースのブレス/breathe force（最大200） ・ プラズマのブレス/breathe plasma（最大150） ・ 分解のブレス/breathe disintegration（最大150） |
+| 攻撃魔法 / Attack spells | 魔力の矢/mana bolt（ダメージ51-302） |
+| その他魔法 / Other spells | 引きよせる/teleport to ・ 体力回復/heal-self ・ スピード/speed |
 
 ## 耐性・無効 / Resistances
 
@@ -55,4 +55,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

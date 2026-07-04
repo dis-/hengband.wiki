@@ -31,8 +31,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | ファイアボール/Fire Ball（ダメージ11-104、耐性時最大35） ・ 電撃のボール/lightning ball（ダメージ9-48、耐性時最大16） ・ 毒のボール/poison ball（ダメージ12-24、耐性時最大8） |
-| その他魔法 / Other spells | 加速/Haste Self ・ トラップ生成/Create traps ・ 叫び(仲間を呼ぶ)/Shriek ・ 麻痺/Paralyze ・ 混乱/Confuse |
+| 攻撃魔法 / Attack spells | ファイア・ボール/fire ball（ダメージ11-104、耐性時最大35） ・ サンダー・ボール/lightning ball（ダメージ9-48、耐性時最大16） ・ 悪臭雲/stinking cloud（ダメージ12-24、耐性時最大8） |
+| その他魔法 / Other spells | スピード/speed ・ トラップ創造/create traps ・ 叫ぶ/shriek ・ スリープ・モンスター/sleep ・ パニック・モンスター/confuse |
 
 ## 耐性・無効 / Resistances
 
@@ -51,4 +51,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

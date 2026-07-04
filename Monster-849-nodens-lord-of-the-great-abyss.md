@@ -32,9 +32,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt（ダメージ51-372） ・ 魔力の嵐/Mana Storm（ダメージ428-518） ・ 破滅の手/Hand of Doom（ダメージ: 対象現在HP依存） ・ 光の剣/Psycho-spear（ダメージ151-334） |
-| 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters ・ 天使召喚/Summon an angel ・ ユニーク召喚/Summon Unique |
-| その他魔法 / Other spells | テレポートアウェイ/Teleport Away ・ 引き寄せ/Teleport To ・ テレポート・レベル/Teleport Level ・ テレポート/Teleport ・ 治癒/Heal Self ・ 加速/Haste Self ・ 魔力消去/Dispel magic |
+| 攻撃魔法 / Attack spells | 魔力の矢/mana bolt（ダメージ51-372） ・ 魔力の嵐/mana storm（ダメージ428-518） ・ 破滅の手/the Hand of Doom（ダメージ: 対象現在HP依存） ・ 光の剣/psycho-spear（ダメージ151-334） |
+| 召喚魔法 / Summoning | 複数のモンスターの召喚/summon monsters ・ 天使の召喚/summon an angel ・ ユニークモンスターの召喚/summon Unique Monsters |
+| その他魔法 / Other spells | テレポート・アウェイ/teleport away ・ 引きよせる/teleport to ・ テレポート・レベル/teleport level ・ テレポート/teleport-self ・ 体力回復/heal-self ・ スピード/speed ・ 魔力消去/dispel-magic |
 
 ## 耐性・無効 / Resistances
 
@@ -54,4 +54,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

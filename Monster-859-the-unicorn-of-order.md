@@ -35,10 +35,10 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 轟音のブレス/sound breath（最大450、耐性時最大279） ・ 閃光のブレス/Breathe Light（最大400、耐性時最大200） ・ 遅鈍のブレス/inertia breath（最大200） ・ 時間逆転のブレス/time breath（最大150、耐性時最大75） ・ 破片のブレス/shards breath（最大500、耐性時最大375） ・ プラズマのブレス/plasma breath（最大150） ・ 魔力のブレス/Breathe Mana（最大250） ・ 分解のブレス/Breathe Disintegration（最大150） |
-| 攻撃魔法 / Attack spells | 魔力吸収/Drain Mana（ダメージ100-198） |
-| 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters ・ 古代ドラゴン召喚/Summon Ancient Dragons ・ ユニーク召喚/Summon Unique ・ 天使召喚/Summon an angel |
-| その他魔法 / Other spells | 叫び(仲間を呼ぶ)/Shriek ・ 治癒/Heal Self ・ 加速/Haste Self ・ テレポートアウェイ/Teleport Away ・ ショートテレポート/Blink ・ テレポート/Teleport ・ 記憶消去/Forget ・ 魔力消去/Dispel magic |
+| ブレス / Breaths | 轟音のブレス/breathe sound（最大450、耐性時最大279） ・ 閃光のブレス/breathe light（最大400、耐性時最大200） ・ 遅鈍のブレス/breathe inertia（最大200） ・ 時間逆転のブレス/breathe time（最大150、耐性時最大75） ・ 破片のブレス/breathe shards（最大500、耐性時最大375） ・ プラズマのブレス/breathe plasma（最大150） ・ 魔力のブレス/breathe mana（最大250） ・ 分解のブレス/breathe disintegration（最大150） |
+| 攻撃魔法 / Attack spells | 魔力吸収/drain mana（ダメージ100-198） |
+| 召喚魔法 / Summoning | 複数のモンスターの召喚/summon monsters ・ 古代ドラゴンの召喚/summon Ancient Dragon ・ ユニークモンスターの召喚/summon Unique Monsters ・ 天使の召喚/summon an angel |
+| その他魔法 / Other spells | 叫ぶ/shriek ・ 体力回復/heal-self ・ スピード/speed ・ テレポート・アウェイ/teleport away ・ ショート・テレポート/blink-self ・ テレポート/teleport-self ・ 記憶喪失/cause amnesia ・ 魔力消去/dispel-magic |
 
 ## 耐性・無効 / Resistances
 
@@ -58,4 +58,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

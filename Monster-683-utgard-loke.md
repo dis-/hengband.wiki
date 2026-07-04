@@ -34,9 +34,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 冷気のブレス/Breathe Cold（最大1333、耐性時最大453） |
-| 召喚魔法 / Summoning | 同族召喚/Summon Kin |
-| その他魔法 / Other spells | 治癒/Heal Self ・ 引き寄せ/Teleport To |
+| ブレス / Breaths | 冷気のブレス/breathe cold（最大1333、耐性時最大453） |
+| 召喚魔法 / Summoning | 援軍を呼ぶ/summon aid |
+| その他魔法 / Other spells | 体力回復/heal-self ・ 引きよせる/teleport to |
 
 ## 耐性・無効 / Resistances
 
@@ -54,4 +54,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

@@ -32,9 +32,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 魔力吸収/Drain Mana（ダメージ27-52） |
-| 召喚魔法 / Summoning | アンデッド召喚/Summon Undead ・ モンスター召喚/Summon a monster ・ ヒドラ召喚/Summon hydras |
-| その他魔法 / Other spells | ショートテレポート/Blink ・ 盲目/Blind ・ 恐怖/Scare ・ 混乱/Confuse ・ 治癒/Heal Self ・ テレポートアウェイ/Teleport Away ・ 暗闇/Create darkness ・ トラップ生成/Create traps ・ 記憶消去/Forget ・ 引き寄せ/Teleport To ・ 叫び(仲間を呼ぶ)/Shriek |
+| 攻撃魔法 / Attack spells | 魔力吸収/drain mana（ダメージ27-52） |
+| 召喚魔法 / Summoning | アンデッドの召喚/summon an undead ・ モンスターの召喚/summon a monster ・ ヒドラの召喚/summon hydras |
+| その他魔法 / Other spells | ショート・テレポート/blink-self ・ 盲目/blind ・ 恐慌/scare ・ パニック・モンスター/confuse ・ 体力回復/heal-self ・ テレポート・アウェイ/teleport away ・ 暗闇/create darkness ・ トラップ創造/create traps ・ 記憶喪失/cause amnesia ・ 引きよせる/teleport to ・ 叫ぶ/shriek |
 
 ## 耐性・無効 / Resistances
 
@@ -53,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

@@ -34,8 +34,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt（ダメージ51-277） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 光の剣/Psycho-spear（ダメージ151-280） |
-| その他魔法 / Other spells | テレポート/Teleport ・ 盲目/Blind ・ 麻痺/Paralyze ・ ショートテレポート/Blink ・ 治癒/Heal Self ・ 加速/Haste Self ・ 引き寄せ/Teleport To ・ 混乱/Confuse |
+| 攻撃魔法 / Attack spells | 魔力の矢/mana bolt（ダメージ51-277） ・ 脳攻撃/brain smash（ダメージ12-144） ・ 光の剣/psycho-spear（ダメージ151-280） |
+| その他魔法 / Other spells | テレポート/teleport-self ・ 盲目/blind ・ スリープ・モンスター/sleep ・ ショート・テレポート/blink-self ・ 体力回復/heal-self ・ スピード/speed ・ 引きよせる/teleport to ・ パニック・モンスター/confuse |
 
 ## 耐性・無効 / Resistances
 
@@ -55,4 +55,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

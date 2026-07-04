@@ -35,10 +35,10 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 地獄のブレス/Breathe Nether（最大550、耐性時最大412） ・ 魔力のブレス/Breathe Mana（最大250） ・ 冷気のブレス/Breathe Cold（最大1600、耐性時最大544） |
-| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt（ダメージ51-330） ・ 地獄のボール/nether ball（ダメージ220-310、耐性時最大232） ・ 光の剣/Psycho-spear（ダメージ151-310） ・ 閃光のボール/light ball（ダメージ380-470、耐性時最大235） ・ 閃光のボルト/light bolt（ダメージ61-380、耐性時最大190） |
-| 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters ・ 天使召喚/Summon an angel ・ ドラゴン召喚/Summon Dragon |
-| その他魔法 / Other spells | 引き寄せ/Teleport To ・ 盲目/Blind ・ 治癒/Heal Self ・ 無敵化/Invulnerability |
+| ブレス / Breaths | 地獄のブレス/breathe nether（最大550、耐性時最大412） ・ 魔力のブレス/breathe mana（最大250） ・ 冷気のブレス/breathe cold（最大1600、耐性時最大544） |
+| 攻撃魔法 / Attack spells | 魔力の矢/mana bolt（ダメージ51-330） ・ 地獄球/nether ball（ダメージ220-310、耐性時最大232） ・ 光の剣/psycho-spear（ダメージ151-310） ・ スター・バースト/starburst（ダメージ380-470、耐性時最大235） ・ スターライトアロー/starlight arrow（ダメージ61-380、耐性時最大190） |
+| 召喚魔法 / Summoning | 複数のモンスターの召喚/summon monsters ・ 天使の召喚/summon an angel ・ ドラゴンの召喚/summon a dragon |
+| その他魔法 / Other spells | 引きよせる/teleport to ・ 盲目/blind ・ 体力回復/heal-self ・ 無傷の球/make invulnerable |
 
 ## 耐性・無効 / Resistances
 
@@ -58,4 +58,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

@@ -27,9 +27,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 地獄のボール/nether ball（ダメージ150-240、耐性時最大180） ・ 毒のボール/poison ball（ダメージ24-48、耐性時最大16） ・ 酸のボール/acid ball（ダメージ240-330、耐性時最大112） ・ 致命傷の呪い/Cause critical wounds（ダメージ10-150） ・ 精神攻撃/Mind Blast（ダメージ7-49） |
-| 召喚魔法 / Summoning | モンスター召喚/Summon a monster ・ ヒドラ召喚/Summon hydras ・ 蜘蛛召喚/Summon spiders |
-| その他魔法 / Other spells | 恐怖/Scare ・ 麻痺/Paralyze |
+| 攻撃魔法 / Attack spells | 秘孔を突く/cause mortal wounds（ダメージ15-225） ・ 地獄球/nether ball（ダメージ150-240、耐性時最大180） ・ 悪臭雲/stinking cloud（ダメージ24-48、耐性時最大16） ・ アシッド・ボール/acid ball（ダメージ240-330、耐性時最大112） ・ 致命傷/cause critical wounds（ダメージ10-150） ・ 精神攻撃/mind blast（ダメージ7-49） |
+| 召喚魔法 / Summoning | モンスターの召喚/summon a monster ・ ヒドラの召喚/summon hydras ・ 蜘蛛の召喚/summon spiders |
+| その他魔法 / Other spells | 恐慌/scare ・ スリープ・モンスター/sleep |
 
 ## 耐性・無効 / Resistances
 
@@ -48,4 +48,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

@@ -34,9 +34,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 魔力吸収/Drain Mana（ダメージ77-152） ・ 致命傷の呪い/Cause critical wounds（ダメージ10-150） ・ 酸のボルト/acid bolt（ダメージ32-81、耐性時最大27） ・ ファイアボール/Fire Ball（ダメージ11-276、耐性時最大93） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 水のボルト/water bolt（ダメージ86-176、耐性時最大88） ・ 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 地獄のボルト/nether bolt（ダメージ136-156、耐性時最大117） ・ 光の剣/Psycho-spear（ダメージ101-214） |
-| 召喚魔法 / Summoning | モンスター召喚/Summon a monster ・ モンスター複数召喚/Summon Monsters ・ 天使召喚/Summon an angel ・ デーモン召喚/Summon Demon |
-| その他魔法 / Other spells | 盲目/Blind ・ 恐怖/Scare ・ 混乱/Confuse ・ テレポート/Teleport ・ 引き寄せ/Teleport To ・ 麻痺/Paralyze ・ トラップ生成/Create traps ・ テレポートアウェイ/Teleport Away ・ 記憶消去/Forget ・ 暗闇/Create darkness |
+| 攻撃魔法 / Attack spells | 魔力吸収/drain mana（ダメージ77-152） ・ 致命傷/cause critical wounds（ダメージ10-150） ・ アシッド・ボルト/acid bolt（ダメージ32-81、耐性時最大27） ・ ファイア・ボール/fire ball（ダメージ11-276、耐性時最大93） ・ 脳攻撃/brain smash（ダメージ12-144） ・ ウォーター・ボルト/water bolt（ダメージ86-176、耐性時最大88） ・ 秘孔を突く/cause mortal wounds（ダメージ15-225） ・ 地獄の矢/nether bolt（ダメージ136-156、耐性時最大117） ・ 光の剣/psycho-spear（ダメージ101-214） |
+| 召喚魔法 / Summoning | モンスターの召喚/summon a monster ・ 複数のモンスターの召喚/summon monsters ・ 天使の召喚/summon an angel ・ デーモンの召喚/summon a daemon |
+| その他魔法 / Other spells | 盲目/blind ・ 恐慌/scare ・ パニック・モンスター/confuse ・ テレポート/teleport-self ・ 引きよせる/teleport to ・ スリープ・モンスター/sleep ・ トラップ創造/create traps ・ テレポート・アウェイ/teleport away ・ 記憶喪失/cause amnesia ・ 暗闇/create darkness |
 
 ## 耐性・無効 / Resistances
 
@@ -55,4 +55,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

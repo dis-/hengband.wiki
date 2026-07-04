@@ -30,9 +30,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 精神攻撃/Mind Blast（ダメージ7-49） ・ 脳攻撃/Brain Smash（ダメージ12-144） |
-| 召喚魔法 / Summoning | デーモン召喚/Summon Demon |
-| その他魔法 / Other spells | 恐怖/Scare ・ 混乱/Confuse ・ 麻痺/Paralyze ・ 治癒/Heal Self ・ 加速/Haste Self ・ 記憶消去/Forget |
+| 攻撃魔法 / Attack spells | 精神攻撃/mind blast（ダメージ7-49） ・ 脳攻撃/brain smash（ダメージ12-144） |
+| 召喚魔法 / Summoning | デーモンの召喚/summon a daemon |
+| その他魔法 / Other spells | 恐慌/scare ・ パニック・モンスター/confuse ・ スリープ・モンスター/sleep ・ 体力回復/heal-self ・ スピード/speed ・ 記憶喪失/cause amnesia |
 
 ## 耐性・無効 / Resistances
 
@@ -52,4 +52,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

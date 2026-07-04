@@ -29,7 +29,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| その他魔法 / Other spells | 加速/Haste Self ・ ショートテレポート/Blink ・ テレポート/Teleport ・ 盲目/Blind ・ 麻痺/Paralyze ・ 減速/Slow ・ 混乱/Confuse ・ 暗闇/Create darkness |
+| その他魔法 / Other spells | スピード/speed ・ ショート・テレポート/blink-self ・ テレポート/teleport-self ・ 盲目/blind ・ スリープ・モンスター/sleep ・ スロウ・モンスター/slow ・ パニック・モンスター/confuse ・ 暗闇/create darkness |
 
 ## 進化 / Evolution
 
@@ -45,4 +45,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

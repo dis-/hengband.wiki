@@ -34,7 +34,7 @@
 | 分類 / Category | 内容 / Details |
 | --- | --- |
 | 発射 / Missiles | 射撃/Shoot 16d6（ダメージ16-96） |
-| その他魔法 / Other spells | テレポートアウェイ/Teleport Away ・ テレポート/Teleport ・ 加速/Haste Self ・ ショートテレポート/Blink ・ 治癒/Heal Self |
+| その他魔法 / Other spells | テレポート・アウェイ/teleport away ・ テレポート/teleport-self ・ スピード/speed ・ ショート・テレポート/blink-self ・ 体力回復/heal-self |
 
 ## 耐性・無効 / Resistances
 
@@ -54,4 +54,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

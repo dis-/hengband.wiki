@@ -74,20 +74,20 @@
 
 | 呪文 | 基本固定値 dam | ダイス | 備考 |
 | --- | --- | --- | --- |
-| マジックミサイル (MISSILE) | rlev / 3 | 2d6 | |
+| マジック・ミサイル (MISSILE) | rlev / 3 | 2d6 | |
 | 因果混乱ボルト系は存在せず、因果混乱はブレス(BR_NEXU)のみ | — | — | 上表参照 |
 | 地獄の矢 (BO_NETH) | 30 + (rlev*4) / (powerful?2:3) | 5d5 | powerfulでレベル寄与が増加 |
-| 酸のボルト (BO_ACID) | (rlev/3) * (mult/div) | 7d8 | mult=powerful?2:1 |
-| 電撃のボルト (BO_ELEC) | (rlev/3) * (mult/div) | 4d8 | 同上 |
-| 火炎のボルト (BO_FIRE) | (rlev/3) * (mult/div) | 9d8 | 同上 |
-| 冷気のボルト (BO_COLD) | (rlev/3) * (mult/div) | 6d8 | 同上 |
-| 水のボルト (BO_WATE) | rlev*3 / (powerful?2:3) | 10d10 | |
-| 魔力のボルト (BO_MANA) | 50 | 1d(rlev*7/2) | |
-| プラズマボルト (BO_PLAS) | 10 + rlev*3/(powerful?2:3) | 8d7 | |
-| 極寒のボルト (BO_ICEE) | rlev*3/(powerful?2:3) | 6d6 | |
-| 虚無/深淵のボルト (BO_VOID/ABYSS) | 10 + rlev*3/(powerful?2:3) | 13d14 | |
-| メテオボルト (BO_METEOR) | 30 + rlev*2 | 1d(rlev) | |
-| 閃光のボルト (BO_LITE) | powerful?60:40 | 1d(powerful? rlev*4 : rlev*2) | |
+| アシッド・ボルト (BO_ACID) | (rlev/3) * (mult/div) | 7d8 | mult=powerful?2:1 |
+| サンダー・ボルト (BO_ELEC) | (rlev/3) * (mult/div) | 4d8 | 同上 |
+| ファイア・ボルト (BO_FIRE) | (rlev/3) * (mult/div) | 9d8 | 同上 |
+| アイス・ボルト (BO_COLD) | (rlev/3) * (mult/div) | 6d8 | 同上 |
+| ウォーター・ボルト (BO_WATE) | rlev*3 / (powerful?2:3) | 10d10 | |
+| 魔力の矢 (BO_MANA) | 50 | 1d(rlev*7/2) | |
+| プラズマ・ボルト (BO_PLAS) | 10 + rlev*3/(powerful?2:3) | 8d7 | |
+| 極寒の矢 (BO_ICEE) | rlev*3/(powerful?2:3) | 6d6 | |
+| ヴォイド・ボルト / アビス・ボルト (BO_VOID/ABYSS) | 10 + rlev*3/(powerful?2:3) | 13d14 | |
+| メテオストライク (BO_METEOR) | 30 + rlev*2 | 1d(rlev) | |
+| スターライトアロー (BO_LITE) | powerful?60:40 | 1d(powerful? rlev*4 : rlev*2) | |
 | 光の剣 (PSY_SPEAR) | powerful?150:100 | 1d(powerful? rlev*2 : rlev*3/2) | ビーム |
 
 ### ボール系
@@ -95,14 +95,14 @@
 | 呪文 | 基本固定値 dam | ダイス | 備考 |
 | --- | --- | --- | --- |
 | 放射能球 (BA_NUKE) | rlev * (mult/div) | 10d6 | mult=powerful?2:1 |
-| カオス球 (BA_CHAO) | powerful? rlev*3 : rlev*2 | 10d10 | |
-| 酸/電撃/火炎/冷気の球 (BA_ACID/ELEC/FIRE/COLD) | powerful時: rlev*4+50 / 非powerful時は下記 | powerful時 10d10 | 非powerful時は固定値+1dNの形（属性別、下記） |
-| 毒の球 (BA_POIS) | 0 | 12d2、mult=powerful?2:1 | |
+| 純ログルス (BA_CHAO) | powerful? rlev*3 : rlev*2 | 10d10 | |
+| アシッド・ボール / サンダー・ボール / ファイア・ボール / アイス・ボール (BA_ACID/ELEC/FIRE/COLD) | powerful時: rlev*4+50 / 非powerful時は下記 | powerful時 10d10 | 非powerful時は固定値+1dNの形（属性別、下記） |
+| 悪臭雲 (BA_POIS) | 0 | 12d2、mult=powerful?2:1 | |
 | 地獄球 (BA_NETH) | 50 + rlev*(powerful?2:1) | 10d10 | |
 | ウォーター・ボール (BA_WATE) | 50 | 1d(powerful? rlev*3 : rlev*2) | |
-| 魔力嵐/暗黒の嵐 (BA_MANA/DARK) | rlev*4 + 50 | 10d10 | |
-| スターバースト (BA_LITE) | rlev*4 + 50 | 10d10 | |
-| 虚無/深淵の球 (BA_VOID/ABYSS) | powerful? rlev*3 : rlev*2 | 10d10 | |
+| 魔力の嵐 / 暗黒の嵐 (BA_MANA/DARK) | rlev*4 + 50 | 10d10 | |
+| スター・バースト (BA_LITE) | rlev*4 + 50 | 10d10 | |
+| 虚無の嵐 / 深淵の嵐 (BA_VOID/ABYSS) | powerful? rlev*3 : rlev*2 | 10d10 | |
 | メテオスウォーム (BA_METEOR) | 50 + rlev*5/2 | 3d(rlev) | |
 
 非powerful時の属性球（BA_ACID/ELEC/FIRE/COLD）の内訳：
@@ -120,9 +120,9 @@ BA_COLD (非powerful): dam = 10, dice = 1d(rlev*3/2)
 
 | 呪文 | ダイス |
 | --- | --- |
-| 軽傷の呪い (CAUSE_1) | 3d8 |
-| 重傷の呪い (CAUSE_2) | 8d8 |
-| 致命傷の呪い (CAUSE_3) | 10d15 |
+| 軽傷 (CAUSE_1) | 3d8 |
+| 重傷 (CAUSE_2) | 8d8 |
+| 致命傷 (CAUSE_3) | 10d15 |
 | 秘孔を突く (CAUSE_4) | 15d15 |
 | 精神攻撃 (MIND_BLAST) | 7d7 |
 | 脳攻撃 (BRAIN_SMASH) | 12d12 |

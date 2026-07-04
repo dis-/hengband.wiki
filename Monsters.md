@@ -203,56 +203,56 @@ Definition data for every monster race in Hengband. Each entry describes one kin
 
 | Token | 日本語 | English |
 | --- | --- | --- |
-| `SHRIEK` | 叫び(仲間を呼ぶ) | Shriek |
-| `ROCKET` | ロケット | Rocket |
-| `BR_ACID` | 酸のブレス | Breathe Acid |
-| `BR_ELEC` | 電撃のブレス | Breathe Elec |
-| `BR_FIRE` | 火炎のブレス | Breathe Fire |
-| `BR_COLD` | 冷気のブレス | Breathe Cold |
-| `BR_POIS` | 毒のブレス | Breathe Poison |
-| `BR_NETH` | 地獄のブレス | Breathe Nether |
-| `BR_LITE` | 閃光のブレス | Breathe Light |
-| `BR_DARK` | 暗黒のブレス | Breathe Dark |
-| `BR_CONF` | 混乱のブレス | Breathe Confusion |
-| `BR_CHAO` | カオスのブレス | Breathe Chaos |
-| `BR_DISI` | 分解のブレス | Breathe Disintegration |
-| `BR_MANA` | 魔力のブレス | Breathe Mana |
-| `BA_FIRE` | ファイアボール | Fire Ball |
-| `BA_COLD` | アイスボール | Cold Ball |
-| `BA_MANA` | 魔力の嵐 | Mana Storm |
-| `BA_CHAO` | 純ログルス | Invoke Logrus |
-| `BO_FIRE` | ファイアボルト | Fire Bolt |
-| `MISSILE` | マジックミサイル | Magic Missile |
-| `CAUSE_1` | 軽傷の呪い | Cause Light Wounds |
-| `CAUSE_4` | 致命傷の呪い | Cause Mortal Wounds |
-| `MIND_BLAST` | 精神攻撃 | Mind Blast |
-| `BRAIN_SMASH` | 脳攻撃 | Brain Smash |
-| `DRAIN_MANA` | 魔力吸収 | Drain Mana |
-| `SCARE` | 恐怖 | Scare |
-| `BLIND` | 盲目 | Blind |
-| `CONF` | 混乱 | Confuse |
-| `SLOW` | 減速 | Slow |
-| `HOLD` | 麻痺 | Paralyze |
-| `HASTE` | 加速 | Haste Self |
-| `HEAL` | 治癒 | Heal Self |
-| `INVULNER` | 無敵化 | Invulnerability |
-| `BLINK` | ショートテレポート | Blink |
-| `TPORT` | テレポート | Teleport |
-| `TELE_TO` | 引き寄せ | Teleport To |
-| `TELE_AWAY` | テレポートアウェイ | Teleport Away |
-| `TELE_LEVEL` | テレポート・レベル | Teleport Level |
-| `HAND_DOOM` | 破滅の手 | Hand of Doom |
-| `WORLD` | 時を止める | Stop Time |
-| `S_KIN` | 同族召喚 | Summon Kin |
-| `S_MONSTERS` | モンスター複数召喚 | Summon Monsters |
-| `S_UNDEAD` | アンデッド召喚 | Summon Undead |
-| `S_DRAGON` | ドラゴン召喚 | Summon Dragon |
-| `S_HI_UNDEAD` | 強力なアンデッド召喚 | Summon Greater Undead |
-| `S_HI_DRAGON` | 古代ドラゴン召喚 | Summon Ancient Dragons |
-| `S_DEMON` | デーモン召喚 | Summon Demon |
-| `S_CYBER` | サイバーデーモン召喚 | Summon Cyberdemon |
-| `S_UNIQUE` | ユニーク召喚 | Summon Unique |
-| `S_AMBERITES` | アンバーの王族召喚 | Summon Amberites |
+| `SHRIEK` | 叫ぶ | shriek |
+| `ROCKET` | ロケット | rocket |
+| `BR_ACID` | 酸のブレス | breathe acid |
+| `BR_ELEC` | 電撃のブレス | breathe lightning |
+| `BR_FIRE` | 炎のブレス | breathe fire |
+| `BR_COLD` | 冷気のブレス | breathe cold |
+| `BR_POIS` | 毒のブレス | breathe poison |
+| `BR_NETH` | 地獄のブレス | breathe nether |
+| `BR_LITE` | 閃光のブレス | breathe light |
+| `BR_DARK` | 暗黒のブレス | breathe dark |
+| `BR_CONF` | 混乱のブレス | breathe confusion |
+| `BR_CHAO` | カオスのブレス | breathe chaos |
+| `BR_DISI` | 分解のブレス | breathe disintegration |
+| `BR_MANA` | 魔力のブレス | breathe mana |
+| `BA_FIRE` | ファイア・ボール | fire ball |
+| `BA_COLD` | アイス・ボール | frost ball |
+| `BA_MANA` | 魔力の嵐 | mana storm |
+| `BA_CHAO` | 純ログルス | raw Logrus |
+| `BO_FIRE` | ファイア・ボルト | fire bolt |
+| `MISSILE` | マジック・ミサイル | magic missile |
+| `CAUSE_1` | 軽傷 | cause light wounds |
+| `CAUSE_4` | 秘孔を突く | cause mortal wounds |
+| `MIND_BLAST` | 精神攻撃 | mind blast |
+| `BRAIN_SMASH` | 脳攻撃 | brain smash |
+| `DRAIN_MANA` | 魔力吸収 | drain mana |
+| `SCARE` | 恐慌 | scare |
+| `BLIND` | 盲目 | blind |
+| `CONF` | パニック・モンスター | confuse |
+| `SLOW` | スロウ・モンスター | slow |
+| `HOLD` | スリープ・モンスター | sleep |
+| `HASTE` | スピード | speed |
+| `HEAL` | 体力回復 | heal-self |
+| `INVULNER` | 無傷の球 | make invulnerable |
+| `BLINK` | ショート・テレポート | blink-self |
+| `TPORT` | テレポート | teleport-self |
+| `TELE_TO` | 引きよせる | teleport to |
+| `TELE_AWAY` | テレポート・アウェイ | teleport away |
+| `TELE_LEVEL` | テレポート・レベル | teleport level |
+| `HAND_DOOM` | 破滅の手 | the Hand of Doom |
+| `WORLD` | ザ・ワールド | The world |
+| `S_KIN` | 援軍を呼ぶ | summon aid |
+| `S_MONSTERS` | 複数のモンスターの召喚 | summon monsters |
+| `S_UNDEAD` | アンデッドの召喚 | summon an undead |
+| `S_DRAGON` | ドラゴンの召喚 | summon a dragon |
+| `S_HI_UNDEAD` | 上級アンデッドの召喚 | summon Greater Undead |
+| `S_HI_DRAGON` | 古代ドラゴンの召喚 | summon Ancient Dragon |
+| `S_DEMON` | デーモンの召喚 | summon a daemon |
+| `S_CYBER` | サイバーデーモンの召喚 | summon Cyberdemons |
+| `S_UNIQUE` | ユニークモンスターの召喚 | summon Unique Monsters |
+| `S_AMBERITES` | アンバーの王族の召喚 | summon Lords of Amber |
 
 </details>
 
@@ -260,4 +260,4 @@ Definition data for every monster race in Hengband. Each entry describes one kin
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

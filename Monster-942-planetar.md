@@ -32,9 +32,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt（ダメージ51-225） ・ プラズマのボルト/plasma bolt（ダメージ93-141） ・ 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 光の剣/Psycho-spear（ダメージ151-250） |
-| 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters ・ 天使召喚/Summon an angel ・ ドラゴン召喚/Summon Dragon |
-| その他魔法 / Other spells | 治癒/Heal Self ・ 加速/Haste Self ・ テレポートアウェイ/Teleport Away ・ 無敵化/Invulnerability ・ 魔力消去/Dispel magic |
+| 攻撃魔法 / Attack spells | 魔力の矢/mana bolt（ダメージ51-225） ・ プラズマ・ボルト/plasma bolt（ダメージ93-141） ・ 秘孔を突く/cause mortal wounds（ダメージ15-225） ・ 光の剣/psycho-spear（ダメージ151-250） |
+| 召喚魔法 / Summoning | 複数のモンスターの召喚/summon monsters ・ 天使の召喚/summon an angel ・ ドラゴンの召喚/summon a dragon |
+| その他魔法 / Other spells | 体力回復/heal-self ・ スピード/speed ・ テレポート・アウェイ/teleport away ・ 無傷の球/make invulnerable ・ 魔力消去/dispel-magic |
 
 ## 耐性・無効 / Resistances
 
@@ -58,4 +58,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:06 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
