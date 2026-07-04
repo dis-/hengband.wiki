@@ -1989,14 +1989,34 @@ function buildCharacterSetupPages() {
       "",
       "性格は出生時に選ぶ補正で、能力値、技能、HP補正、性別制限、一部の恒久能力に影響します。数値は `src/player/player-personality.cpp`、説明文は `src/birth/birth-explanations-table.cpp` に基づきます。",
       "",
+      "## 能力値・基本補正",
+      "",
       mdTable(
-        ["性格 / Personality", ...STAT_HEADERS, ...SKILL_HEADERS, "HP補正", "性別制限", "説明"],
+        ["性格 / Personality", ...STAT_HEADERS, "HP補正", "性別制限"],
         personalitiesData.map((p) => [
           `${esc(p.title.ja)}<br>${esc(p.title.en)}`,
           ...p.stat.map(sgn),
-          ...p.skill.map(sgn),
           sgn(p.hp),
           sexLabel(p.sex),
+        ])
+      ),
+      "",
+      "## 技能補正",
+      "",
+      mdTable(
+        ["性格 / Personality", ...SKILL_HEADERS],
+        personalitiesData.map((p) => [
+          `${esc(p.title.ja)}<br>${esc(p.title.en)}`,
+          ...p.skill.map(sgn),
+        ])
+      ),
+      "",
+      "## 説明",
+      "",
+      mdTable(
+        ["性格 / Personality", "説明"],
+        personalitiesData.map((p) => [
+          `${esc(p.title.ja)}<br>${esc(p.title.en)}`,
           esc(p.explanation.ja),
         ])
       ),
