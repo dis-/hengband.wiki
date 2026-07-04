@@ -1954,6 +1954,39 @@ function parseClassInfo() {
 }
 
 const CLASS_SLUG = (name) => name.toLowerCase().replace(/_/g, "-");
+// Passive class traits granted by level, transcribed from `PlayerClass::tr_flags()`
+// (src/player-base/player-class.cpp). These are ALWAYS-on class bonuses (distinct from the
+// active 'U' powers and from equipment), so each class page lists them explicitly.
+const CLASS_TRAITS = {
+  WARRIOR: ["Lv30〜: 恐怖耐性", "Lv45〜: 急速回復"],
+  SAMURAI: ["Lv30〜: 恐怖耐性"],
+  PALADIN: ["Lv40〜: 恐怖耐性"],
+  CHAOS_WARRIOR: ["Lv30〜: カオス耐性", "Lv40〜: 恐怖耐性"],
+  MONK: ["Lv10〜: 加速（重い鎧を装備していない時）", "Lv25〜: 麻痺知らず（重い鎧を装備していない時）"],
+  FORCETRAINER: ["Lv10〜: 加速（重い鎧を装備していない時）", "Lv25〜: 麻痺知らず（重い鎧を装備していない時）"],
+  NINJA: [
+    "常時: 遅消化、恐怖耐性、暗視（夜目・光源なしでも周囲が見える）",
+    "軽装時: 忍者の加速（レベルに応じて増加）。重い鎧を着ると別途加速が付くが軽快さは失われる",
+    "Lv20〜: 毒耐性",
+    "Lv25〜: 麻痺知らず（両手ともふさわしい武器の時）、器用さ維持",
+    "Lv30〜: 透明視認",
+  ],
+  MINDCRAFTER: ["Lv10〜: 恐怖耐性", "Lv20〜: 賢さ維持", "Lv30〜: 混乱耐性", "Lv40〜: テレパシー"],
+  BARD: ["常時: 轟音耐性"],
+  BERSERKER: ["常時: 腕力・器用さ・耐久の維持、急速回復、麻痺知らず、加速", "Lv40〜: 反射"],
+  MIRROR_MASTER: ["Lv40〜: 反射"],
+  ELEMENTALIST: [
+    "選択した元素系統に応じて耐性・免疫を得る（Lv1で耐性、Lv30で免疫または上位耐性）:",
+    "炎系統 → 火炎耐性 → Lv30 火炎免疫",
+    "氷系統 → 冷気耐性 → Lv30 冷気免疫",
+    "空系統 → 電撃耐性 → Lv30 電撃免疫",
+    "海系統 → 酸耐性 → Lv30 酸免疫",
+    "闇系統 → 暗黒耐性 → Lv30 地獄耐性",
+    "カオス系統 → 混乱耐性 → Lv30 カオス耐性",
+    "地系統 → 破片耐性 → Lv30 反射",
+    "死系統 → 毒耐性 → Lv30 劣化耐性",
+  ],
+};
 // Proficiency-rank labels (src/player/player-skill.cpp: skill_rank_str + *_EXP_* thresholds).
 const SKILL_RANKS = ["[初心者]", "[入門者]", "[熟練者]", "[エキスパート]", "[達人]"]; // W: lines use this 0-4 index directly
 const weaponExpRank = (exp) => (exp >= 8000 ? SKILL_RANKS[4] : exp >= 7000 ? SKILL_RANKS[3] : exp >= 6000 ? SKILL_RANKS[2] : exp >= 4000 ? SKILL_RANKS[1] : SKILL_RANKS[0]);
@@ -2214,6 +2247,18 @@ function buildClassPages() {
       out.push(`- 習得可能な呪文の詳細は **[クラス別魔法: ${esc(lbl.ja)}](Class-Magic-${slug})** を参照。`);
     } else {
       out.push("- 魔法領域は選択しません（固有の技術体系または魔法なし。詳細は上記「概要」を参照）。");
+    }
+
+    const traits = CLASS_TRAITS[token];
+    if (traits) {
+      out.push(
+        "",
+        "## 職業固有の耐性・能力",
+        "",
+        "レベルに応じて職業から**恒常的に**付与される耐性・能力（`src/player-base/player-class.cpp` の `tr_flags`）。装備や一時効果とは別に、条件を満たす限り常に有効。",
+        ""
+      );
+      for (const line of traits) out.push(`- ${line}`);
     }
 
     const t = titles.get(token) || [];

@@ -176,6 +176,13 @@
 - 詠唱能力値 / Spellcasting stat: 腕力/Strength
 - 魔法領域は選択しません（固有の技術体系または魔法なし。詳細は上記「概要」を参照）。
 
+## 職業固有の耐性・能力
+
+レベルに応じて職業から**恒常的に**付与される耐性・能力（`src/player-base/player-class.cpp` の `tr_flags`）。装備や一時効果とは別に、条件を満たす限り常に有効。
+
+- Lv30〜: 恐怖耐性
+- Lv45〜: 急速回復
+
 ## 称号 / Titles
 
 レベルに応じた称号（`(レベル−1)/5` で参照、約5レベルごとに変化）。
@@ -202,4 +209,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 19:24 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 19:44 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

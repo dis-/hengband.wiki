@@ -14,8 +14,6 @@
 |---|---:|---:|---|---:|---|
 | 幻惑の光 | 40 | 50 | 知能 | 25% | 周辺のモンスターを威力 レベル×4 で減速・朦朧・混乱・恐怖・睡眠させようとする。抵抗されると無効。 |
 
-レベル30以上でカオス耐性、レベル40以上で恐怖耐性を得る。
-
 ## 戦闘・装備上の特徴
 
 戦闘能力を持つ魔法職で、呪文の詳細は [クラス別魔法: 混沌の戦士](Class-Magic-chaos-warrior) を参照。
@@ -175,6 +173,13 @@
 - 選択可能領域 / Realm: カオス/Chaos, 悪魔/Daemon（この中から1つを選択）
 - 習得可能な呪文の詳細は **[クラス別魔法: 混沌の戦士](Class-Magic-chaos-warrior)** を参照。
 
+## 職業固有の耐性・能力
+
+レベルに応じて職業から**恒常的に**付与される耐性・能力（`src/player-base/player-class.cpp` の `tr_flags`）。装備や一時効果とは別に、条件を満たす限り常に有効。
+
+- Lv30〜: カオス耐性
+- Lv40〜: 恐怖耐性
+
 ## 称号 / Titles
 
 レベルに応じた称号（`(レベル−1)/5` で参照、約5レベルごとに変化）。
@@ -201,4 +206,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 18:49 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 19:44 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
