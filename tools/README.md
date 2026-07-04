@@ -30,6 +30,48 @@ Monsters use a two-tier structure because of their data volume:
 > These pages are generated artifacts — **do not edit them directly** (they are overwritten).
 > To change table contents edit `lib/edit/*.jsonc` in the main repo; to change layout edit this script.
 
+## 解説・解析ページ（ソース由来の読み物）/ Guide & Analysis prose pages
+
+データ表とは別に、C++ソースの挙動を解説する**読み物ページ**があります。これらは `lib/edit`
+由来ではなく、本体 `src/**/*.cpp` を読んで書いた散文で、同じ `generate-wiki.mjs` が出力します。
+
+- **解説 / Guides**（`buildGuides()`）: `Score`（スコア計算）＋ 鉄人オプション各種（`Ironman` 索引＋`Ironman-*`・`Nightmare`）。本文は `buildGuides()` 内の文字列配列。
+- **解析 / Analysis**（`buildAnalysis()`）: 旧PukiWiki「解析」を現行ソースから再導出した35ページ。索引 `Analysis`＋`Analysis-<Slug>`。分類は `CATS`（戦闘/モンスター/キャラクター/アイテム/システム）。
+  - **本文は `tools/analysis/Analysis-<Slug>.md`（生Markdown、`<` `>` はHTMLエンティティにしない）に分離**。`buildAnalysis()` の `ANALYSIS` 配列にメタデータ行 `{ file, ja, cat, desc, src }` を置き、`readFileSync` で本文を読み込んで `H1＋戻りリンク＋本文＋フッター` に整形します（長文＋コードフェンスをJSにインラインすると破綻するため分離）。
+  - フッターは `guideFooter()`。先頭に空行を入れて、本文末尾の段落が直後の `---` でSetext見出し化するのを防いでいます。
+
+These are hand-written **prose pages** explaining C++ behaviour (not from `lib/edit`), emitted by
+the same generator. Guides = `buildGuides()` (Score + ironman options); Analysis = `buildAnalysis()`
+(35 source-derived deep-dives). **Analysis bodies live as files in `tools/analysis/Analysis-<Slug>.md`
+(raw markdown, real `<`/`>`)**; a metadata row `{file, ja, cat, desc, src}` in the `ANALYSIS` array wires
+each in. Keeping the long, code-fence-heavy prose in files avoids JS-escaping it.
+
+### 解析ページを1つ追加する / Adding one analysis page
+
+1. 現行ソースから内容を確認し、日本語Markdown本文（見出しは `##` から。H1・戻りリンク・フッターは付けない）を `tools/analysis/Analysis-<Slug>.md` に保存。
+2. `buildAnalysis()` の `ANALYSIS` 配列に1行追加：`{ file: "Analysis-<Slug>", ja: "…", cat: "combat|monster|chara|item|system", desc: "…", src: "\`src/…\`" }`。
+3. サイドバー（`buildSidebar()`）にリンクを1行追加。
+4. 再生成 → `build-site.mjs` → wiki と gh-pages に反映。
+
+### 大量に書くときの効率的な進め方 / Bulk-authoring workflow (parallel agents)
+
+多数のページを一度に書き起こすときは、**トピックごとに並行エージェント（サブエージェント）を1つずつ立て、各エージェントに本文ファイルを直接書かせる**のが最も効率的です。手順：
+
+- 各エージェントに「現行ソースから再導出し、憶測を書かず確認できた数値のみ。数式は```コードブロック```、条件分岐は表。**日本語のみ**。`##` 見出しから開始しH1/戻りリンク/フッターは付けない」と指示。
+- 完成本文を **`Write` ツールで `tools/analysis/Analysis-<Slug>.md` に直接書き込ませ**（実際の `<` `>` `&` のまま）、返答は `ja=… | src=…` の1行だけにさせる。
+  → これにより長大な本文がオーケストレータ側のコンテキストに載らず、多数ページを低コストで回収できる。
+- 全エージェント完了後に、`ANALYSIS` 配列へメタデータ行をまとめて追加し、再生成・ビルド・公開。
+
+> ⚠️ 罠：エージェントに本文を「返信」させて後で抽出する方式は、返信テキストが `&lt;` 等にエスケープされる／完了直後は `.output` トランスクリプトが未フラッシュで空のことがある、という難点がある。**エージェント自身にファイルを直接書かせる**のが確実。
+
+When writing many pages at once, spawn **one parallel sub-agent per topic and have each agent write its
+own body file directly** with the `Write` tool to `tools/analysis/Analysis-<Slug>.md` (real `<`/`>`),
+returning only a one-line `ja=… | src=…`. This keeps the large prose out of the orchestrator's context.
+Afterwards, add all the `ANALYSIS` metadata rows in one edit, regenerate, build, and publish.
+(Pitfall: having agents *return* the text and extracting it later is worse — the returned text gets
+HTML-escaped, and the `.output` transcript can be momentarily empty right after completion. Direct file
+writes by the agent are reliable.)
+
 ## 再生成手順 / How to regenerate
 
 Node.js（18+ 推奨）が必要です。本体リポジトリのパスを `--src` で渡します。
