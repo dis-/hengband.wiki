@@ -13,14 +13,54 @@
 | アイテム処理 | - |
 | 描画色 | 既定色 |
 
-## 処理の読み方
+## 概要
 
-- プレイヤーが効果を受ける場合は `switch_effects_player()` の分岐が使われます。
-- モンスターが効果を受ける場合は `switch_effects_monster()` の分岐が使われます。
-- 地形・アイテム欄が `○` の属性は、ダメージ以外に床/壁/ドア/罠/アイテム破壊などの副作用を持つ可能性があります。
-- 弾色は `spell_color()` の新グラフィック分岐から抽出しています。通常表示では `gf_colors` のランダム色が使われる場合があります。
+朦朧 (STUN) は、対象に朦朧状態を付与する魔法属性である。この属性自体はダメージを与えず (dam = 0)、朦朧値の蓄積のみを行う。プレイヤーへの専用処理・アイテム・地形への効果はない。
+
+## モンスターへの効果
+
+処理は `effect_monster_stun` (effect-monster-oldies.cpp) で行われる。
+
+まず朦朧付与値 (do_stun) を以下で算出する。
+
+```
+do_stun = Dice::roll((caster_lev / 20) + 3, dam) + 1
+```
+
+（caster_lev は術者のレベル、dam は威力）
+
+次の条件のいずれかを満たすと耐性ありとみなされ、朦朧は無効化される (do_stun = 0)。
+
+| 耐性条件 |
+| --- |
+| ユニークモンスター (UNIQUE) である |
+| level > randint1(max(1, dam - 10)) + 10 を満たす |
+
+| 条件 | メッセージ | ダメージ |
+| --- | --- | --- |
+| 耐性あり | 「には効果がなかった。」 | 0 |
+| 耐性なし | （朦朧の蓄積） | 0 |
+
+蓄積された朦朧値は `effect_damage_piles_stun` (effect-monster.cpp) で適用される。朦朧耐性 (NO_STUN) を持つモンスターには適用されない。
+
+| 状態 | メッセージ |
+| --- | --- |
+| 新規に朦朧 | 「はもうろうとした。」 |
+| すでに朦朧中に追加 | 「はひどくもうろうとした。」（残り朦朧値 + do_stun/2 を加算） |
+
+## プレイヤーへの効果
+
+朦朧属性に対するプレイヤー専用の処理はなく、ダメージは 0 となる (switch_effects_player の default)。
+
+## アイテムへの効果
+
+アイテムへの効果はない。
+
+## 地形への効果
+
+地形への効果はない。
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/effect/attribute-types.h`, `src/effect/effect-player-switcher.cpp`, `src/effect/effect-monster-switcher.cpp`, `src/effect/effect-feature.cpp`, `src/effect/effect-item.cpp`, `src/term/gameterm.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 05:30 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 09:10 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

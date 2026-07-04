@@ -13,14 +13,53 @@
 | アイテム処理 | - |
 | 描画色 | `0x09` |
 
-## 処理の読み方
+## 概要
 
-- プレイヤーが効果を受ける場合は `switch_effects_player()` の分岐が使われます。
-- モンスターが効果を受ける場合は `switch_effects_monster()` の分岐が使われます。
-- 地形・アイテム欄が `○` の属性は、ダメージ以外に床/壁/ドア/罠/アイテム破壊などの副作用を持つ可能性があります。
-- 弾色は `spell_color()` の新グラフィック分岐から抽出しています。通常表示では `gf_colors` のランダム色が使われる場合があります。
+テレキネシス（TELEKINESIS）は対象モンスターを念力で朦朧させ、確率で短距離テレポート（追い払い）させる属性。ユニークや高レベルのモンスターには朦朧が無効化される。地形・アイテムには効果を及ぼさない。
+
+## モンスターへの効果
+
+### テレポート（追い払い）
+
+1/4 の確率で発動。
+
+| 条件 | テレポート距離 |
+|------|----------------|
+| 騎乗中のモンスター | 0（テレポートしない） |
+| それ以外 | 7 |
+
+距離7の short teleport（`teleport_away`）で追い払われる。
+
+### 朦朧
+
+```
+朦朧 = d((術者レベル / 20) + 3, ダメージ) + 1
+```
+
+ただし以下の場合は朦朧が0にリセットされ、`obvious` も false（＝効果なし扱い）。
+
+| 条件 |
+|------|
+| UNIQUE を持つ |
+| レベル > 5 + d(ダメージ) |
+
+### ダメージ
+
+直接ダメージ属性ではなく、朦朧とテレポートのみを与える（`dam` は damage としては用いられない）。
+
+## プレイヤーへの効果
+
+なし（`switch_effects_player` に TELEKINESIS の分岐は存在せず、default でダメージ0）。
+
+## アイテムへの効果
+
+なし（`affect_item` に TELEKINESIS の分岐は存在しない）。
+
+## 地形への効果
+
+なし（`affect_feature` では「Ignore most effects」に分類される）。
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/effect/attribute-types.h`, `src/effect/effect-player-switcher.cpp`, `src/effect/effect-monster-switcher.cpp`, `src/effect/effect-feature.cpp`, `src/effect/effect-item.cpp`, `src/term/gameterm.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 05:30 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 09:10 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

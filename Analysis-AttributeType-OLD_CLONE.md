@@ -13,14 +13,49 @@
 | アイテム処理 | - |
 | 描画色 | 既定色 |
 
-## 処理の読み方
+## 概要
 
-- プレイヤーが効果を受ける場合は `switch_effects_player()` の分岐が使われます。
-- モンスターが効果を受ける場合は `switch_effects_monster()` の分岐が使われます。
-- 地形・アイテム欄が `○` の属性は、ダメージ以外に床/壁/ドア/罠/アイテム破壊などの副作用を持つ可能性があります。
-- 弾色は `spell_color()` の新グラフィック分岐から抽出しています。通常表示では `gf_colors` のランダム色が使われる場合があります。
+クローン・モンスター（OLD_CLONE）は、対象のモンスターを分裂させて増殖させる属性である。対象のHPを最大値まで回復させたうえで分裂を試みる。ダメージは常に0。
+
+## モンスターへの効果
+
+`effect_monster_old_clone`（`effect-monster-oldies.cpp`）で処理される。以下のいずれかに該当すると効果が無い。
+
+| 効果が無い条件 |
+| --- |
+| 闘技場内（`inside_arena`） |
+| 対象がペット |
+| ユニークモンスター（`MonsterKindType::UNIQUE`） |
+| クエスト出現モンスター（`MonsterMiscType::QUESTOR`） |
+| ナズグル / 唯一無二 / ぶんぶんストライカー（`NAZGUL` / `ONLY_ONE` / `BUNBUN_STRIKER`） |
+
+効果が無い場合のメッセージ:
+
+```
+には効果がなかった。
+```
+
+上記に該当しなければ、対象のHPを最大HP（`maxhp`）まで回復させたうえで `multiply_monster` により分裂を試みる。分裂に成功した場合のメッセージ:
+
+```
+が分裂した！
+```
+
+ダメージは常に0。なお `exe_affect_monster_by_effect`（`effect-monster.cpp`）では OLD_CLONE は完全耐性（RESIST_ALL）を貫通する特例属性に含まれる。
+
+## プレイヤーへの効果
+
+`effect-player-switcher.cpp` に OLD_CLONE のケースは無く、default に落ちてダメージ0となる。プレイヤーへの効果は無い。
+
+## アイテムへの効果
+
+`effect-item.cpp` に OLD_CLONE のケースは無い。アイテムへの効果は無い。
+
+## 地形への効果
+
+`effect-feature.cpp` に OLD_CLONE のケースは無い。地形への効果は無い。
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/effect/attribute-types.h`, `src/effect/effect-player-switcher.cpp`, `src/effect/effect-monster-switcher.cpp`, `src/effect/effect-feature.cpp`, `src/effect/effect-item.cpp`, `src/term/gameterm.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 05:30 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 09:10 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

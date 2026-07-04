@@ -13,14 +13,32 @@
 | アイテム処理 | - |
 | 描画色 | 既定色 |
 
-## 処理の読み方
+## 概要
 
-- プレイヤーが効果を受ける場合は `switch_effects_player()` の分岐が使われます。
-- モンスターが効果を受ける場合は `switch_effects_monster()` の分岐が使われます。
-- 地形・アイテム欄が `○` の属性は、ダメージ以外に床/壁/ドア/罠/アイテム破壊などの副作用を持つ可能性があります。
-- 弾色は `spell_color()` の新グラフィック分岐から抽出しています。通常表示では `gf_colors` のランダム色が使われる場合があります。
+すべてのモンスターを対象として退散（ダメージ）させる効果。種別による制限はなく、全モンスターにビームのダメージをそのまま与える。プレイヤー・アイテム・地形には効果がない。
+
+## モンスターへの効果
+
+種別による対象制限はなく、全モンスターにダメージ（`dam`）がそのまま適用される（減算・変更なし）。
+
+| 条件 | 結果 | メッセージ |
+| --- | --- | --- |
+| 全モンスター | ダメージをそのまま適用 | 「は身震いした。」 |
+| 撃破時 | 撃破 | 「はドロドロに溶けた！」 |
+
+## プレイヤーへの効果
+
+プレイヤーへの効果は定義されていない（switcher の default 節でダメージが 0 に設定され、何も起こらない）。
+
+## アイテムへの効果
+
+アイテムへの効果は定義されていない。
+
+## 地形への効果
+
+地形への効果は定義されていない。
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/effect/attribute-types.h`, `src/effect/effect-player-switcher.cpp`, `src/effect/effect-monster-switcher.cpp`, `src/effect/effect-feature.cpp`, `src/effect/effect-item.cpp`, `src/term/gameterm.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 05:30 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 09:10 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

@@ -2800,6 +2800,24 @@ function buildAttributeTypeAnalysisPages() {
     ].join("\n") +
     guideFooter("`src/effect/attribute-types.h`, `src/effect/effect-player-switcher.cpp`, `src/effect/effect-monster-switcher.cpp`, `src/effect/effect-feature.cpp`, `src/effect/effect-item.cpp`, `src/term/gameterm.cpp`");
 
+  // Hand-authored, source-derived detail prose lives in tools/attribute/Attribute-<PascalSlug>.md
+  // (one file per attribute, real markdown). Grafted below the auto-derived reference table.
+  const attrSlug = (t) => t.toLowerCase().split("_").map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join("");
+  const readAttrProse = (t) => {
+    try {
+      return readFileSync(join(__dirname, "attribute", `Attribute-${attrSlug(t)}.md`), "utf8").replace(/\r?\n/g, "\n").trim();
+    } catch {
+      return "";
+    }
+  };
+  const genericHowto = [
+    "## 処理の読み方",
+    "",
+    "- プレイヤーが効果を受ける場合は `switch_effects_player()` の分岐が使われます。",
+    "- モンスターが効果を受ける場合は `switch_effects_monster()` の分岐が使われます。",
+    "- 地形・アイテム欄が `○` の属性は、ダメージ以外に床/壁/ドア/罠/アイテム破壊などの副作用を持つ可能性があります。",
+    "- 弾色は `spell_color()` の新グラフィック分岐から抽出しています。通常表示では `gf_colors` のランダム色が使われる場合があります。",
+  ].join("\n");
   const detailPages = attrs.map((a) => {
     const rows = [
       ["ID", String(a.value)],
@@ -2811,6 +2829,7 @@ function buildAttributeTypeAnalysisPages() {
       ["アイテム処理", a.item ? "`effect-item.cpp` で参照" : "-"],
       ["描画色", a.color ? `\`${a.color}\`` : "既定色"],
     ];
+    const prose = readAttrProse(a.token);
     const body = [
       `# ${a.label} / AttributeType::${a.token}`,
       "",
@@ -2818,12 +2837,7 @@ function buildAttributeTypeAnalysisPages() {
       "",
       mdTable(["項目", "内容"], rows),
       "",
-      "## 処理の読み方",
-      "",
-      "- プレイヤーが効果を受ける場合は `switch_effects_player()` の分岐が使われます。",
-      "- モンスターが効果を受ける場合は `switch_effects_monster()` の分岐が使われます。",
-      "- 地形・アイテム欄が `○` の属性は、ダメージ以外に床/壁/ドア/罠/アイテム破壊などの副作用を持つ可能性があります。",
-      "- 弾色は `spell_color()` の新グラフィック分岐から抽出しています。通常表示では `gf_colors` のランダム色が使われる場合があります。",
+      prose || genericHowto,
     ].join("\n") +
     guideFooter("`src/effect/attribute-types.h`, `src/effect/effect-player-switcher.cpp`, `src/effect/effect-monster-switcher.cpp`, `src/effect/effect-feature.cpp`, `src/effect/effect-item.cpp`, `src/term/gameterm.cpp`");
     return { file: `${a.file}.md`, content: body };
