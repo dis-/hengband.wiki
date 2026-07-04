@@ -2150,6 +2150,24 @@ function parseArenaEntries() {
   });
 }
 
+// Damage range (最小–最大) for a monster ability at a reference effective level (rlev=100:
+// blue-mage Lv50 = plev*2, or a high-level source monster for ものまね). Breaths are HP-based,
+// so the divisor/cap formula is returned instead. Non-damage abilities → "-".
+const ABILITY_BREATH_HP = {
+  ROCKET: [4, 800], BR_ACID: [3, 1600], BR_ELEC: [3, 1600], BR_FIRE: [3, 1600], BR_COLD: [3, 1600],
+  BR_POIS: [3, 800], BR_NUKE: [3, 800], BR_NETH: [6, 550], BR_LITE: [6, 400], BR_DARK: [6, 400],
+  BR_CONF: [6, 450], BR_SOUN: [6, 450], BR_CHAO: [6, 600], BR_DISE: [6, 500], BR_SHAR: [6, 500],
+  BR_NEXU: [3, 250], BR_TIME: [3, 150], BR_INER: [6, 200], BR_GRAV: [6, 200], BR_PLAS: [6, 150],
+  BR_DISI: [6, 150], BR_FORC: [6, 200], BR_MANA: [3, 250],
+};
+function abilityPowerRange(token) {
+  if (ABILITY_BREATH_HP[token]) return `HP÷${ABILITY_BREATH_HP[token][0]}（上限${ABILITY_BREATH_HP[token][1]}）`;
+  if (token === "BR_VOID" || token === "BR_ABYSS") return "HP÷3>250なら250, 他はHP÷6";
+  const d = monsterAbilityDamage({ level: 100, hit_point: "1d1" }, token);
+  if (!d || d.hpBased) return "-";
+  return d.min === d.max ? String(d.max) : `${d.min}–${d.max}`;
+}
+
 // Individual per-class pages (Class-<slug>.md). Deterministic sections (stats, skills,
 // proficiency caps, titles, magic summary) are generated from source; the class-specific
 // mechanics prose is grafted from tools/class/Class-<slug>.md (source-derived, JP-only).
@@ -2200,40 +2218,26 @@ function buildClassPages() {
     if (token === "IMITATOR" && MONSTER_POWERS.length) {
       const imRows = [...MONSTER_POWERS]
         .sort((a, b) => a.manefail - b.manefail || a.ja.localeCompare(b.ja))
-        .map((p) => [esc(p.ja), esc(p.manedam > 0 ? p.manedam : "-"), esc(p.manefail)]);
+        .map((p) => [esc(p.ja), esc(abilityPowerRange(p.token)), esc(p.manefail)]);
       out.push(
         "",
         "## ものまね難度表",
         "",
-        "ものまね（マネ）で再現できるモンスター能力ごとの **難度** と **威力**（`src/mspell/monster-power-table.cpp` の `monster_powers`）。**難度**は `manefail`（ものまねの基本失敗率）で、実際の失敗率はここから器用さ・レベル差・朦朧などで増減する（`倍返し` は威力を2倍にして再現）。**威力**は `manedam`（再現時の基準ダメージ、0 は非ダメージ能力）。",
+        "ものまね（マネ）で再現できるモンスター能力ごとの **難度** と **威力**（`src/mspell/monster-power-table.cpp` の `monster_powers`）。**難度**は `manefail`（ものまねの基本失敗率）で、実際の失敗率はここから器用さ・レベル差・朦朧などで増減する。",
+        "",
+        "**威力の注意**: ものまねの実ダメージは、**まねた相手モンスターが与えたダメージをそのまま使う**（`倍返し` で2倍）ため、相手モンスターに依存する。下表の **威力(最小–最大)** は青魔法と同じ計算式を有効レベル100相当（高レベルの相手をまねた場合）で評価した基準範囲で、`manedam` による難度計算の基準ともほぼ一致する。**ブレスは相手の現在HP依存**のため `HP÷N（上限C）` で併記。回復・加速・召喚などレベル依存の効果は、ものまね時は**使用者（ものまね師）のレベル**で計算される。`-` は非ダメージ能力。",
         "",
         `<details>\n<summary>全 ${imRows.length} 種のものまね難度を表示（難度順）</summary>\n\n` +
-          mdTable(["能力 / Ability", "威力", "難度"], imRows) +
+          mdTable(["能力 / Ability", "威力(最小–最大)", "難度"], imRows) +
           `\n\n</details>`
       );
     }
 
     // 青魔道師: full blue-magic list with learn level / MP / difficulty / power range (monster_powers).
     if (token === "BLUE_MAGE" && MONSTER_POWERS.length) {
-      // HP-based (breath) tokens: divisor + cap (from monsterAbilityDamage). 威力=HP÷N（上限C）.
-      const BREATH_HP = {
-        ROCKET: [4, 800], BR_ACID: [3, 1600], BR_ELEC: [3, 1600], BR_FIRE: [3, 1600], BR_COLD: [3, 1600],
-        BR_POIS: [3, 800], BR_NUKE: [3, 800], BR_NETH: [6, 550], BR_LITE: [6, 400], BR_DARK: [6, 400],
-        BR_CONF: [6, 450], BR_SOUN: [6, 450], BR_CHAO: [6, 600], BR_DISE: [6, 500], BR_SHAR: [6, 500],
-        BR_NEXU: [3, 250], BR_TIME: [3, 150], BR_INER: [6, 200], BR_GRAV: [6, 200], BR_PLAS: [6, 150],
-        BR_DISI: [6, 150], BR_FORC: [6, 200], BR_MANA: [3, 250],
-      };
-      // Reference effective level: Lv50 blue-mage → rlev = plev*2 = 100 (blue mage passes powerful=false).
-      const bluePower = (tk) => {
-        if (BREATH_HP[tk]) return `HP÷${BREATH_HP[tk][0]}（上限${BREATH_HP[tk][1]}）`;
-        if (tk === "BR_VOID" || tk === "BR_ABYSS") return "HP÷3>250なら250, 他はHP÷6";
-        const d = monsterAbilityDamage({ level: 100, hit_point: "1d1" }, tk);
-        if (!d || d.hpBased) return "-";
-        return d.min === d.max ? String(d.max) : `${d.min}–${d.max}`;
-      };
       const bmRows = [...MONSTER_POWERS]
         .sort((a, b) => a.level - b.level || a.mana - b.mana || a.ja.localeCompare(b.ja))
-        .map((p) => [esc(p.ja), esc(p.level), esc(p.mana), esc(p.fail), esc(bluePower(p.token))]);
+        .map((p) => [esc(p.ja), esc(p.level), esc(p.mana), esc(p.fail), esc(abilityPowerRange(p.token))]);
       out.push(
         "",
         "## 青魔法一覧",
