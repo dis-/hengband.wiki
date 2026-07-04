@@ -112,6 +112,39 @@ const MONSTER_POWERS = (() => {
   return out;
 })();
 
+// Complete smith (鍛冶師) essence + effect data (src/smith/smith-tables.cpp). SMITH_ESSENCES =
+// every essence type (name-table entries `{ SmithEssenceType::X, _("ja","en") }`). SMITH_EFFECTS
+// = every infusable/enchant/activation effect `make_*(SmithEffectType::X, _("ja","en"),
+// SmithCategoryType::CAT, { essences }, cost, ...)`. Enumerated in full for the 鍛冶師 page.
+const SMITH_CATEGORY_JA = {
+  WEAPON_ATTR: "武器属性", RESISTANCE: "耐性", ABILITY: "能力", PVAL: "数値",
+  SLAYING: "スレイ", ESP: "ESP", ETC: "その他", ACTIVATION: "発動", ENCHANT: "武器防具強化",
+};
+const { SMITH_ESSENCES, SMITH_EFFECTS } = (() => {
+  const essences = [];
+  const effects = [];
+  const nameMap = new Map();
+  let src = "";
+  try {
+    src = readSource("src/smith/smith-tables.cpp");
+  } catch {
+    return { SMITH_ESSENCES: essences, SMITH_EFFECTS: effects };
+  }
+  // Essence name table: `{ SmithEssenceType::X, _("ja", "en") }` (essence immediately followed by _()).
+  for (const m of src.matchAll(/SmithEssenceType::(\w+),\s*_\("([^"]+)",\s*"([^"]*)"\)/g)) {
+    nameMap.set(m[1], m[2]);
+    essences.push({ token: m[1], ja: m[2], en: m[3] });
+  }
+  // Effect definitions (basic / activation / enchant / sustain all share the first 5 args).
+  const re = /make_\w+(?:<\w+>)?\(SmithEffectType::\w+,\s*_\("([^"]+)",\s*"[^"]*"\),\s*SmithCategoryType::(\w+),\s*\{([^}]*)\},\s*(\d+)/g;
+  for (const m of src.matchAll(re)) {
+    if (m[2] === "NONE") continue; // 「なし」プレースホルダと無効化された効果（邪悪倍倍打）を除外
+    const ess = [...m[3].matchAll(/SmithEssenceType::(\w+)/g)].map((e) => nameMap.get(e[1]) || e[1]);
+    effects.push({ ja: m[1], category: m[2], essences: ess, cost: Number(m[4]) });
+  }
+  return { SMITH_ESSENCES: essences, SMITH_EFFECTS: effects };
+})();
+
 // ---------- generic helpers ----------
 
 const esc = (s) =>
@@ -2176,6 +2209,37 @@ function buildClassPages() {
         `<details>\n<summary>全 ${bmRows.length} 種の青魔法を表示（習得Lv順）</summary>\n\n` +
           mdTable(["青魔法 / Spell", "習得Lv", "消費MP", "失率%"], bmRows) +
           `\n\n</details>`
+      );
+    }
+
+    // 鍛冶師: 完全なエッセンス抽出/付加の列挙（例示ではなく全件）。
+    if (token === "SMITH" && SMITH_EFFECTS.length) {
+      const catOrder = ["ENCHANT", "PVAL", "WEAPON_ATTR", "SLAYING", "RESISTANCE", "ABILITY", "ESP", "ETC", "ACTIVATION"];
+      const effRows = [...SMITH_EFFECTS]
+        .sort((a, b) => catOrder.indexOf(a.category) - catOrder.indexOf(b.category) || a.cost - b.cost)
+        .map((e) => {
+          const uniq = [...new Set(e.essences)];
+          const need = uniq.length <= 1 ? `${uniq[0] ?? "-"} ×${e.cost}` : `${uniq.join("・")} 各×${e.cost}`;
+          return [esc(e.ja), esc(SMITH_CATEGORY_JA[e.category] || e.category), esc(need)];
+        });
+      out.push(
+        "",
+        "## エッセンス付加：全効果一覧",
+        "",
+        `付加できる効果の**全 ${effRows.length} 種**（\`src/smith/smith-tables.cpp\`）。「必要エッセンス」は付加1回あたりの消費量で、複数種を要求する効果はそれぞれ同数を消費する。「数値」カテゴリ（能力値・スピード等の pval 効果）は付加する値ぶん、この量を繰り返し消費する。矢弾に付ける場合の消費は 1/10。「発動」は対応するランダムアーティファクト発動を付与する。`,
+        "",
+        `<details>\n<summary>全 ${effRows.length} 効果を表示（分類順）</summary>\n\n` +
+          mdTable(["効果", "分類", "必要エッセンス（1回あたり）"], effRows) +
+          `\n\n</details>`
+      );
+      const essRows = SMITH_ESSENCES.map((e) => `\`${esc(e.ja)}\``).join(" ・ ");
+      out.push(
+        "",
+        "## 抽出できるエッセンス一覧",
+        "",
+        `エッセンス抽出は、魔法のかかった武器・防具・矢弾を「無効化」し、その装備が持っていた能力を下記のエッセンスとして取り出す。取り出せるエッセンスは次の**全 ${SMITH_ESSENCES.length} 種**（\`src/smith/smith-tables.cpp\` の名称テーブル）。上の付加効果は、これらのエッセンスを消費して実現される。`,
+        "",
+        essRows
       );
     }
 
