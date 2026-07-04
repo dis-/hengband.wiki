@@ -86,6 +86,13 @@ if levitation:
 damage = damage / 100 + evaluate_percent(damage % 100)
 ```
 
+### 虚無・深淵ダメージへの影響
+
+浮遊は属性ダメージの倍率計算にも関与する。
+
+- **虚無（`VOID_MAGIC`）**: `calc_void_damage_rate()` で、壁抜けも反テレポートも無い場合に限り `per = per * 2 / 3`（約67%）に軽減される。詳細は [虚無 / VOID_MAGIC](Analysis-AttributeType-VOID_MAGIC)。
+- **深淵（`ABYSS`）**: `calc_abyss_damage_rate()` の 1.25倍増加は「浮遊なし かつ 反テレポート」が条件のため、浮遊しているとこの増加を受けない（ただし軽減もしない）。詳細は [深淵 / ABYSS](Analysis-AttributeType-ABYSS)。
+
 ## 補足
 
 `CAN_FLY` 地形は、浮遊があれば通行可能になる。逆に、移動処理では `MOVE` を持たず `CAN_FLY` を持つ地形に対し、浮遊していない場合は「空を飛ばないと行けない」として移動を止める。
@@ -93,4 +100,4 @@ damage = damage / 100 + evaluate_percent(damage % 100)
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player/player-damage.cpp`, `src/player/player-status-resist.cpp`, `src/player/player-status-flags.cpp` ほか）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 09:52 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 13:36 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

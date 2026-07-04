@@ -33,6 +33,18 @@ CALC_RAND の randrate(4, 7, mode) は randint1(4) * 100 + 7 * 100。耐性あ�
 | 既に盲目でない、かつ !has_resist_blind()、かつ !(has_resist_dark() || has_immune_dark())、かつ !check_multishadow() | randint1(5) + 2 の盲目を加算 |
 | has_resist_dark() または has_immune_dark() | 上記の暗黒による盲目付与を防ぐ |
 
+## 深淵（ABYSS）ダメージへの軽減
+
+暗黒耐性は、深淵属性（`AttributeType::ABYSS`）ダメージの**唯一の軽減手段**でもある。`calc_abyss_damage_rate()` は `has_resist_dark()` が真のとき、暗黒と同じ式で倍率を下げる。
+
+    per = 100;
+    if (has_resist_dark(player_ptr)) {
+        per *= 400;
+        per /= randrate(4, 7, mode);
+    }
+
+すなわち深淵ダメージも `400 / (1d4 + 7)` ≒ 36〜50%（平均約42%）に軽減される。暗黒耐性が無い場合、深淵には他に軽減手段が無い（浮遊なし＋反テレポートではむしろ1.25倍に増える）。詳細は [深淵 / ABYSS](Analysis-AttributeType-ABYSS) を参照。
+
 ## 一時耐性・補足
 
 has_resist_dark() は通常耐性に加えて TR_IM_DARK、ult_res、tim_res_dark、tim_imm_dark を耐性要因に含める。
