@@ -97,6 +97,7 @@ After generating, `git add -A && git commit && git push` publishes to the wiki.
 | `specs.json` | 各カテゴリの表設計・列・enum値の日英対応・解説文 / per-category table design, columns, bilingual enum legends, intros |
 | `monster-readings.json` | モンスター名の読み（id→ひらがな）。五十音索引 `Monsters-by-Name` の並べ替えに使用 / kana readings for the gojūon name index |
 | `build-readings.mjs` | 上記の読みを生成するスクリプト（kuromoji形態素解析）。**通常の生成では不要**、読みを更新したい時だけ実行 / regenerates the readings (needs kuromoji); not part of normal generation |
+| `spell-effects.json` | 各呪文の「詳細効果」（`領域\|呪文タグ`→JP文）。`src/realm/realm-*.cpp` を読んで手動導出。`Spell-<領域>` ページの詳細効果列に使用 / source-derived per-spell detailed effects for the `Spell-<Realm>` pages |
 
 ### 読み（五十音索引）の更新 / Refreshing readings
 
