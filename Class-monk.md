@@ -12,8 +12,8 @@
 
 | 能力 | 最低Lv | 消費 | 能力値 | 難度 | 効果 |
 |---|---:|---:|---|---:|---|
-| 構える | 25 | 0 | DEX | 0% | 型に構えて特殊な能力を得る。 |
-| 百裂拳 | 30 | 30 | STR | 20% | 対象に対して2回の打撃を行う。 |
+| 構える | 25 | 0 | DEX | 0 | 型に構えて特殊な能力を得る。 |
+| 百裂拳 | 30 | 30 | STR | 20 | 対象に対して2回の打撃を行う。 |
 
 修行僧の型は `stances-table.cpp` の `monk_stances` に定義される。使用できる型は玄武、白虎、青竜、朱雀で、`構える` から切り替える。混乱中は選択できず、素手でなくなると型は解除される。
 
@@ -224,4 +224,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 20:48 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 21:09 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

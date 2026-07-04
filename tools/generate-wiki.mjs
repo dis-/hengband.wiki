@@ -121,29 +121,42 @@ const SMITH_CATEGORY_JA = {
   WEAPON_ATTR: "武器属性", RESISTANCE: "耐性", ABILITY: "能力", PVAL: "数値",
   SLAYING: "スレイ", ESP: "ESP", ETC: "その他", ACTIVATION: "発動", ENCHANT: "武器防具強化",
 };
-const { SMITH_ESSENCES, SMITH_EFFECTS } = (() => {
+const { SMITH_ESSENCES, SMITH_EFFECTS, SMITH_DRAIN } = (() => {
   const essences = [];
   const effects = [];
+  const drain = [];
   const nameMap = new Map();
+  const flagJa = new Map(); // TR_flag -> a JA property name (from the 付加 effect table)
   let src = "";
   try {
     src = readSource("src/smith/smith-tables.cpp");
   } catch {
-    return { SMITH_ESSENCES: essences, SMITH_EFFECTS: effects };
+    return { SMITH_ESSENCES: essences, SMITH_EFFECTS: effects, SMITH_DRAIN: drain };
   }
   // Essence name table: `{ SmithEssenceType::X, _("ja", "en") }` (essence immediately followed by _()).
   for (const m of src.matchAll(/SmithEssenceType::(\w+),\s*_\("([^"]+)",\s*"([^"]*)"\)/g)) {
     nameMap.set(m[1], m[2]);
     essences.push({ token: m[1], ja: m[2], en: m[3] });
   }
-  // Effect definitions (basic / activation / enchant / sustain all share the first 5 args).
-  const re = /make_\w+(?:<\w+>)?\(SmithEffectType::\w+,\s*_\("([^"]+)",\s*"[^"]*"\),\s*SmithCategoryType::(\w+),\s*\{([^}]*)\},\s*(\d+)/g;
+  // Effect definitions (basic / activation / enchant / sustain share the first 5 args; basic ones
+  // end with a trailing `{ TR_... }` flag group used to gloss the extraction flags).
+  const re = /make_\w+(?:<\w+>)?\(SmithEffectType::\w+,\s*_\("([^"]+)",\s*"[^"]*"\),\s*SmithCategoryType::(\w+),\s*\{([^}]*)\},\s*(\d+)(?:,\s*\{([^}]*)\})?/g;
   for (const m of src.matchAll(re)) {
     if (m[2] === "NONE") continue; // 「なし」プレースホルダと無効化された効果（邪悪倍倍打）を除外
     const ess = [...m[3].matchAll(/SmithEssenceType::(\w+)/g)].map((e) => nameMap.get(e[1]) || e[1]);
     effects.push({ ja: m[1], category: m[2], essences: ess, cost: Number(m[4]) });
+    for (const fm of (m[5] || "").matchAll(/TR_(\w+)/g)) if (!flagJa.has(`TR_${fm[1]}`)) flagJa.set(`TR_${fm[1]}`, m[1]);
   }
-  return { SMITH_ESSENCES: essences, SMITH_EFFECTS: effects };
+  // Extraction (drain) table: `{ TR_FLAG, { essences }, amount }` (amount>0 yields essence).
+  const dblock = src.slice(src.indexOf("essence_drain_info_table"));
+  for (const m of dblock.matchAll(/\{\s*(TR_\w+),\s*\{([^}]*)\},\s*(-?\d+)\s*\}/g)) {
+    const amount = Number(m[3]);
+    if (amount <= 0) continue;
+    const ess = [...m[2].matchAll(/SmithEssenceType::(\w+)/g)].map((e) => nameMap.get(e[1]) || e[1]);
+    if (!ess.length) continue;
+    drain.push({ flag: m[1], ja: flagJa.get(m[1]) || null, essences: ess, amount });
+  }
+  return { SMITH_ESSENCES: essences, SMITH_EFFECTS: effects, SMITH_DRAIN: drain };
 })();
 
 // ---------- generic helpers ----------
@@ -2283,6 +2296,26 @@ function buildClassPages() {
         "",
         essRows
       );
+      // 抽出量の明細（essence_drain_info_table）: 装備の各能力フラグ→得られるエッセンス＋基準量。
+      if (SMITH_DRAIN.length) {
+        const dRows = [...SMITH_DRAIN]
+          .sort((a, b) => b.amount - a.amount || [...new Set(a.essences)].join("").localeCompare([...new Set(b.essences)].join("")))
+          .map((d) => {
+            const uniq = [...new Set(d.essences)];
+            const need = uniq.length <= 1 ? `${uniq[0]} ×${d.amount}` : `${uniq.join("・")} 各×${d.amount}`;
+            return [esc(d.ja ? `${d.ja}（\`${d.flag}\`）` : `\`${d.flag}\``), esc(need)];
+          });
+        out.push(
+          "",
+          "## エッセンス抽出量（能力別）",
+          "",
+          `どの装備能力（フラグ）から何のエッセンスがどれだけ取れるかの明細（\`essence_drain_info_table\`）。**量は基準値**で、実際の抽出量は次のように決まる: **能力値・加速など pval を持つ能力は「量 × その pval」**、スレイ・耐性・発動などの二値フラグは「量 × 1」。命中・ダメージ・打撃ダイスの増加分は \`攻撃\` を、AC・AC修正の増加分は \`防御\` を、増加1につき10ぶん得る。免疫は1つにつき \`免疫\` を100得る。最後に個数を掛け、呪い・マイナス効果の係数（\`dec/4\`）を掛け、矢弾はさらに1/10される。フラグが無い/抽出量0の能力（\`TR_IGNORE_*\`・発動・呪い等）はエッセンスにならない。`,
+          "",
+          `<details>\n<summary>抽出量の明細（全 ${dRows.length} 能力）</summary>\n\n` +
+            mdTable(["装備の能力（フラグ）", "得られるエッセンス（基準量）"], dRows) +
+            `\n\n</details>`
+        );
+      }
     }
 
     out.push(
