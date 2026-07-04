@@ -56,10 +56,10 @@ Spellbooks and spells of the Chaos realm.
 | 28 | 自己変容<br>Polymorph Self | 自分を変身させようとする。<br>Polymorphs yourself. | 自分自身を変身させる（確認あり・危険）。 |
 | 29 | 魔力の嵐<br>Mana Storm | 非常に強力で巨大な純粋な魔力の球を放つ。<br>Fires an extremely powerful huge ball of pure mana. | 巨大な魔力のボール。ダメージ 300+Lv×4、半径4。 |
 | 30 | ログルスのブレス<br>Breathe Logrus | 非常に強力なカオスの球を放つ。<br>Fires an extremely powerful ball of chaos. | カオスのボール。ダメージ＝現在HP、半径2。 |
-| 31 | 虚無召来<br>Call the Void | 自分の周囲に向かって、ロケット、純粋な魔力の球、放射性廃棄物の球を放つ。ただし、壁に隣接して使用すると広範囲を破壊する。<br>Fires rockets, mana balls and nuclear waste balls in all directions if you are not adjacent to any walls. Otherwise \*destroys\* huge area. | 虚無を呼び出す。ダメージ 3×175（周囲が壁だと自分に跳ね返り危険）。 |
+| 31 | 虚無召来<br>Call the Void | 自分の周囲に向かって、ロケット、純粋な魔力の球、放射性廃棄物の球を放つ。ただし、壁に隣接して使用すると広範囲を破壊する。<br>Fires rockets, mana balls and nuclear waste balls in all directions if you are not adjacent to any walls. Otherwise \*destroys\* huge area. | 周囲8マスのいずれにも射線を通さない壁が隣接していなければ（永久壁は壁として扱わない）、全8方向へ3巡してボールを放つ: ロケット（威力175・半径2）×8、純粋な魔力（MANA、威力175・半径3）×8、放射性廃棄物（NUKE、威力175・半径4）×8の計24発。壁に隣接して唱えると暴発し、地上または固定クエスト階では「地面が揺れた」だけで不発。通常の階では大爆発を起こし、1/666でダンジョンそのものが消滅（vanish_dungeon）、それ以外は半径 15+Lv+randint0(11)（＝15+Lv〜25+Lv）を破壊（destroy_area）する。暴発時はいずれの場合も自分が 100+randint1(150)（＝101〜250）の回避不能ダメージ（「自殺的な虚無招来」）を受ける。 |
 
 ---
 
 > 🤖 このページは `lib/edit/SpellDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/SpellDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 23:58 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
