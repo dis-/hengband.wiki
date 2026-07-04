@@ -11,6 +11,8 @@
 | [射撃攻撃](Analysis-Shooting) | 弓・弩の射撃ダメージ・命中・射程・矢弾破損 |
 | [会心の一撃](Analysis-Critical) | 近接・射撃のクリティカル判定式と威力倍率 |
 | [攻撃回数](Analysis-Blows) | 近接の攻撃回数（num_blow）の決定ルール |
+| [魔術属性攻撃](Analysis-MagicAttribute) | 武器の魔術属性(TR_BRAND_MAGIC)のランダム発動効果 |
+| [カオス的効果](Analysis-ChaosEffect) | カオスブランド武器が起こすランダム効果 |
 
 ## 👹 モンスター / Monsters
 
@@ -20,6 +22,7 @@
 | [モンスターの攻撃魔法](Analysis-MonsterSpells) | ブレス/ボルト/ボール等のダメージ式 |
 | [モンスターフラグ](Analysis-MonsterFlags) | 種族フラグの分類と意味 |
 | [モンスター死亡処理](Analysis-MonsterDeath) | 死亡時のドロップ・召喚・クエスト処理 |
+| [敵打撃の充填魔力吸収処理](Analysis-DrainCharge) | 敵打撃による杖・魔法棒・MPの吸収 |
 
 ## 🧙 キャラクター / Character
 
@@ -35,10 +38,33 @@
 | [魔法防御](Analysis-SavingThrow) | セービングスローの算出式と抵抗判定 |
 | [突然変異](Analysis-Mutation) | 突然変異の分類・獲得契機・効果 |
 | [呪い](Analysis-Curse) | 装備の呪いの種類と効果 |
+| [アンドロイドのレベル](Analysis-Android) | 経験値でなく装備の価値で決まるレベル |
+| [オートローラー](Analysis-Autoroller) | 能力値のダイスと自動振り直しの仕組み |
+| [カオスパトロンからの報酬](Analysis-ChaosPatron) | カオスの守護悪魔が与える報酬・懲罰 |
+| [暗黒領域の失敗ペナルティ](Analysis-DarkRealmPenalty) | 死の領域などの詠唱失敗時の副作用 |
+| [最大MPへの装備重量ペナルティ](Analysis-ArmorManaPenalty) | 装備重量・籠手による最大MP減少 |
+| [騎乗時処理](Analysis-Riding) | 騎乗の速度・落馬判定・戦闘への影響 |
 
-※ 旧 Wiki の全項目を順次移植中です。関連: [スコアの算出方法](Score) ・ [鉄人オプション](Ironman)。
+## 🎒 アイテム / Items
+
+| 項目 | 内容 |
+| --- | --- |
+| [アイテムレベルが決まるルール](Analysis-ItemLevel) | アイテムの抽選深度と強化度を決める生成レベル |
+| [折れた武器修復](Analysis-WeaponRepair) | 折れた武器・アーティファクトの修復サービス |
+
+## ⚙️ システム・その他 / System
+
+| 項目 | 内容 |
+| --- | --- |
+| [店舗](Analysis-Store) | 店の在庫更新と売買価格の計算 |
+| [自動拾い](Analysis-Autopick) | 自動拾い設定の書式とマッチング判定 |
+| [ガラス地形](Analysis-Glass) | ガラス地形の性質（視線・破壊・通過） |
+| [太古の怨念](Analysis-AncientGrudge) | TY_CURSE が起こす凶悪なランダム効果 |
+| [ウィザードコマンド](Analysis-WizardCommand) | デバッグ用ウィザードコマンド一覧 |
+
+※ 旧 Wiki「解析」の全項目を移植し、現行ソースで再検証・再導出済みです。関連: [スコアの算出方法](Score) ・ [鉄人オプション](Ironman)。
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `mars.kmc.gr.jp/~dis/heng_wiki` 解析/* を現行ソースで再検証）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 03:28 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:31 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

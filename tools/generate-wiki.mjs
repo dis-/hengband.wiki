@@ -2015,6 +2015,22 @@ function buildAnalysis() {
     { file: "Analysis-SavingThrow", ja: "魔法防御", cat: "chara", desc: "セービングスローの算出式と抵抗判定", src: "`src/player/player-status.cpp`, `src/spell/spells-diceroll.cpp`" },
     { file: "Analysis-Mutation", ja: "突然変異", cat: "chara", desc: "突然変異の分類・獲得契機・効果", src: "`src/mutation/`" },
     { file: "Analysis-Curse", ja: "呪い", cat: "chara", desc: "装備の呪いの種類と効果", src: "`src/inventory/inventory-curse.cpp`, `src/object-enchant/object-curse.cpp`" },
+    { file: "Analysis-MagicAttribute", ja: "魔術属性攻撃", cat: "combat", desc: "武器の魔術属性(TR_BRAND_MAGIC)のランダム発動効果", src: "`src/player-attack/player-attack.cpp`, `src/player-attack/attack-chaos-effect.cpp`" },
+    { file: "Analysis-ChaosEffect", ja: "カオス的効果", cat: "combat", desc: "カオスブランド武器が起こすランダム効果", src: "`src/player-attack/attack-chaos-effect.cpp`" },
+    { file: "Analysis-DrainCharge", ja: "敵打撃の充填魔力吸収処理", cat: "monster", desc: "敵打撃による杖・魔法棒・MPの吸収", src: "`src/monster-attack/monster-eating.cpp`, `src/monster-attack/monster-attack-switcher.cpp`" },
+    { file: "Analysis-Android", ja: "アンドロイドのレベル", cat: "chara", desc: "経験値でなく装備の価値で決まるレベル", src: "`src/racial/racial-android.cpp`, `src/player/player-status.cpp`" },
+    { file: "Analysis-Autoroller", ja: "オートローラー", cat: "chara", desc: "能力値のダイスと自動振り直しの仕組み", src: "`src/birth/auto-roller.cpp`, `src/birth/birth-stat.cpp`" },
+    { file: "Analysis-ChaosPatron", ja: "カオスパトロンからの報酬", cat: "chara", desc: "カオスの守護悪魔が与える報酬・懲罰", src: "`src/player/patron.cpp`" },
+    { file: "Analysis-DarkRealmPenalty", ja: "暗黒領域の失敗ペナルティ", cat: "chara", desc: "死の領域などの詠唱失敗時の副作用", src: "`src/cmd-action/cmd-spell.cpp`, `src/realm/realm-death.cpp`" },
+    { file: "Analysis-ArmorManaPenalty", ja: "最大MPへの装備重量ペナルティ", cat: "chara", desc: "装備重量・籠手による最大MP減少", src: "`src/player/player-status.cpp`（calc_mana）" },
+    { file: "Analysis-Riding", ja: "騎乗時処理", cat: "chara", desc: "騎乗の速度・落馬判定・戦闘への影響", src: "`src/pet/pet-fall-off.cpp`, `src/mind/mind-cavalry.cpp`" },
+    { file: "Analysis-ItemLevel", ja: "アイテムレベルが決まるルール", cat: "item", desc: "アイテムの抽選深度と強化度を決める生成レベル", src: "`src/floor/floor-object.cpp`, `src/object-enchant/item-magic-applier.cpp`" },
+    { file: "Analysis-WeaponRepair", ja: "折れた武器修復", cat: "item", desc: "折れた武器・アーティファクトの修復サービス", src: "`src/market/building-craft-fix.cpp`" },
+    { file: "Analysis-Store", ja: "店舗", cat: "system", desc: "店の在庫更新と売買価格の計算", src: "`src/store/`" },
+    { file: "Analysis-Autopick", ja: "自動拾い", cat: "system", desc: "自動拾い設定の書式とマッチング判定", src: "`src/autopick/`" },
+    { file: "Analysis-Glass", ja: "ガラス地形", cat: "system", desc: "ガラス地形の性質（視線・破壊・通過）", src: "`lib/edit/TerrainDefinitions.jsonc`, `src/system/enums/terrain/terrain-characteristics.h`" },
+    { file: "Analysis-AncientGrudge", ja: "太古の怨念", cat: "system", desc: "TY_CURSE が起こす凶悪なランダム効果", src: "`src/spell-kind/spells-random.cpp`" },
+    { file: "Analysis-WizardCommand", ja: "ウィザードコマンド", cat: "system", desc: "デバッグ用ウィザードコマンド一覧", src: "`src/wizard/`" },
   ];
 
   const readBody = (file) => readFileSync(join(__dirname, "analysis", `${file}.md`), "utf8").replace(/\r?\n/g, "\n").trim();
@@ -2028,6 +2044,8 @@ function buildAnalysis() {
     ["combat", "⚔️ 戦闘 / Combat"],
     ["monster", "👹 モンスター / Monsters"],
     ["chara", "🧙 キャラクター / Character"],
+    ["item", "🎒 アイテム / Items"],
+    ["system", "⚙️ システム・その他 / System"],
   ];
   const idx = [
     "# 解析 / Analysis",
@@ -2042,7 +2060,7 @@ function buildAnalysis() {
     for (const e of rows) idx.push(`| [${e.ja}](${e.file}) | ${e.desc} |`);
     idx.push("");
   }
-  idx.push("※ 旧 Wiki の全項目を順次移植中です。関連: [スコアの算出方法](Score) ・ [鉄人オプション](Ironman)。");
+  idx.push("※ 旧 Wiki「解析」の全項目を移植し、現行ソースで再検証・再導出済みです。関連: [スコアの算出方法](Score) ・ [鉄人オプション](Ironman)。");
   const analysisIndex = idx.join("\n") + guideFooter("`mars.kmc.gr.jp/~dis/heng_wiki` 解析/* を現行ソースで再検証");
 
   return [{ file: "Analysis.md", content: analysisIndex }, ...analysisPages];
@@ -2119,7 +2137,23 @@ function buildSidebar() {
     `  - [一時的効果](Analysis-TimedEffects)\n` +
     `  - [魔法防御](Analysis-SavingThrow)\n` +
     `  - [突然変異](Analysis-Mutation)\n` +
-    `  - [呪い](Analysis-Curse)\n`;
+    `  - [呪い](Analysis-Curse)\n` +
+    `  - [魔術属性攻撃](Analysis-MagicAttribute)\n` +
+    `  - [カオス的効果](Analysis-ChaosEffect)\n` +
+    `  - [敵打撃の充填魔力吸収](Analysis-DrainCharge)\n` +
+    `  - [アンドロイドのレベル](Analysis-Android)\n` +
+    `  - [オートローラー](Analysis-Autoroller)\n` +
+    `  - [カオスパトロンからの報酬](Analysis-ChaosPatron)\n` +
+    `  - [暗黒領域の失敗ペナルティ](Analysis-DarkRealmPenalty)\n` +
+    `  - [最大MPへの装備重量ペナルティ](Analysis-ArmorManaPenalty)\n` +
+    `  - [騎乗時処理](Analysis-Riding)\n` +
+    `  - [アイテムレベル](Analysis-ItemLevel)\n` +
+    `  - [折れた武器修復](Analysis-WeaponRepair)\n` +
+    `  - [店舗](Analysis-Store)\n` +
+    `  - [自動拾い](Analysis-Autopick)\n` +
+    `  - [ガラス地形](Analysis-Glass)\n` +
+    `  - [太古の怨念](Analysis-AncientGrudge)\n` +
+    `  - [ウィザードコマンド](Analysis-WizardCommand)\n`;
   return [{ file: "_Sidebar.md", content }];
 }
 

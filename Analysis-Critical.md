@@ -62,4 +62,4 @@ power ＝ skill_thb ＋ (経験値補正 ＋ ボーナス) × BTH_PLUS_ADJ
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/combat/attack-criticality.cpp`, `src/combat/shoot.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 03:28 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:31 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
