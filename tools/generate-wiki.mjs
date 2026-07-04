@@ -949,23 +949,41 @@ function buildBaseitem() {
     if (!groups.has(tv)) groups.set(tv, []);
     groups.get(tv).push(it);
   }
-  let body = "";
-  for (const tv of [...groups.keys()].sort((a, b) => a - b)) {
+  const tvals = [...groups.keys()].sort((a, b) => a - b);
+  const typeLabel = (tv) => (L.itemType && L.itemType.get(String(tv))) || { ja: `tval ${tv}`, en: `tval ${tv}` };
+  const typeTarget = (tv) => `Items-${tv}-${slugify(typeLabel(tv).en)}`;
+  const files = [];
+  const idxRows = [];
+  for (const tv of tvals) {
     const list = groups
       .get(tv)
       .sort((a, b) => (getPath(a, "itemkind.subtype_value") - getPath(b, "itemkind.subtype_value")) || (a.id - b.id));
-    body += `\n## ${bothOf(L, "itemType", String(tv))} (tval ${tv})\n\n` + renderTable("Baseitem", cols, list, L) + "\n";
-  }
-  return [
-    {
-      file: "Items.md",
+    const lg = typeLabel(tv);
+    files.push({
+      file: `${typeTarget(tv)}.md`,
       content:
-        pageHead("ベースアイテム一覧", "Base Item List", SPEC.Baseitem.pageIntroJa, SPEC.Baseitem.pageIntroEn) +
-        body +
+        pageHead(
+          `${lg.ja}（tval ${tv}）`,
+          `${lg.en} (tval ${tv})`,
+          `種別「${lg.ja} / ${lg.en}」のベースアイテム（${list.length} 種）。`,
+          `Base items of type ${lg.ja} / ${lg.en} (tval ${tv}) — ${list.length} entries.`
+        ) +
+        `\n[← アイテム種別一覧 / All item types](Items) · [🏠 ホーム / Home](Home)\n\n` +
+        renderTable("Baseitem", cols, list, L) +
         legendBlocks("Baseitem") +
         footer("Baseitem"),
-    },
-  ];
+    });
+    idxRows.push(`| [${bothOf(L, "itemType", String(tv))}](${typeTarget(tv)}) | ${tv} | [${list.length}](${typeTarget(tv)}) |`);
+  }
+  files.push({
+    file: "Items.md",
+    content:
+      pageHead("ベースアイテム一覧", "Base Item List", SPEC.Baseitem.pageIntroJa, SPEC.Baseitem.pageIntroEn) +
+      `\n全 ${items.length} 種を種別(tval)ごとのページに分割しています。種別名をクリックで各ページへ。 / ${items.length} base items, split into one page per item type (tval).\n\n` +
+      `| 種別 / Type | tval | 種数 / Count |\n| --- | --- | --- |\n${idxRows.join("\n")}\n` +
+      footer("Baseitem"),
+  });
+  return files;
 }
 
 function buildFlatSingle(cat, file, titleJa, titleEn) {
