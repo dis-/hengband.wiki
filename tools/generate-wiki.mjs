@@ -129,13 +129,21 @@ const TILE_W = 32;
 const TILE_H = 46;
 const GLYPH_FS = 36;
 
+// Glyph colours that are nearly invisible on black (contrast < ~3:1). For these the
+// tile background uses the in-game torch-lit floor colour instead of black:
+// floor's standard colour is White and lighting_colours[TERM_WHITE][0] = TERM_YELLOW
+// (src/grid/lighting-colors-table.cpp), so a lit floor is yellow.
+const DARK_GLYPH = new Set(["Black", "Dark Gray", "Brown"]);
+const LIT_FLOOR_BG = "#FFFF00";
+
 function svgFor(color, ch) {
   const hex = COLOR_HEX[color] || "#FFFFFF";
+  const bg = DARK_GLYPH.has(color) ? LIT_FLOOR_BG : "#000000";
   const glyph = ch === " " ? "" : xmlText(ch);
   const y = Math.round(TILE_H * 0.72);
   return (
     `<svg xmlns="http://www.w3.org/2000/svg" width="${TILE_W}" height="${TILE_H}" viewBox="0 0 ${TILE_W} ${TILE_H}">` +
-    `<rect width="${TILE_W}" height="${TILE_H}" fill="#000000"/>` +
+    `<rect width="${TILE_W}" height="${TILE_H}" fill="${bg}"/>` +
     (glyph
       ? `<text x="${TILE_W / 2}" y="${y}" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="${GLYPH_FS}" fill="${hex}" text-anchor="middle">${glyph}</text>`
       : "") +
