@@ -2889,6 +2889,7 @@ function buildAnalysis() {
     { file: "Analysis-ItemLevel", ja: "アイテムレベルが決まるルール", cat: "item", desc: "アイテムの抽選深度と強化度を決める生成レベル", src: "`src/floor/floor-object.cpp`, `src/object-enchant/item-magic-applier.cpp`" },
     { file: "Analysis-WeaponRepair", ja: "折れた武器修復", cat: "item", desc: "折れた武器・アーティファクトの修復サービス", src: "`src/market/building-craft-fix.cpp`" },
     { file: "Analysis-Store", ja: "店舗", cat: "system", desc: "店の在庫更新と売買価格の計算", src: "`src/store/`" },
+    { file: "Analysis-Rumor", ja: "噂", cat: "system", desc: "噂の階級・種類・取得方法（宿屋/店主/巻物）と副次効果（街解禁・帰還・知識）", src: "`src/rumor/`, `src/store/rumor.cpp`, `src/store/say-comments.cpp`, `src/cmd-building/cmd-inn.cpp`" },
     { file: "Analysis-Autopick", ja: "自動拾い", cat: "system", desc: "自動拾い設定の書式とマッチング判定", src: "`src/autopick/`" },
     { file: "Analysis-Glass", ja: "ガラス地形", cat: "system", desc: "ガラス地形の性質（視線・破壊・通過）", src: "`lib/edit/TerrainDefinitions.jsonc`, `src/system/enums/terrain/terrain-characteristics.h`" },
     { file: "Analysis-AncientGrudge", ja: "太古の怨念", cat: "system", desc: "TY_CURSE が起こす凶悪なランダム効果", src: "`src/spell-kind/spells-random.cpp`" },
