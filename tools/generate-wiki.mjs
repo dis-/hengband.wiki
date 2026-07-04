@@ -1448,6 +1448,16 @@ function buildRace() {
     const male = `身長 ${r.male[0]}±${r.male[1]}%, 体重 ${r.male[2]}±${r.male[3]}%`;
     const female = `身長 ${r.female[0]}±${r.female[1]}%, 体重 ${r.female[2]}±${r.female[3]}%`;
     const classes = r.classes.length === D.ClassMagic.length ? "全職業 / All classes" : esc(r.classes.join(", "));
+    const basics = [
+      `記号 \`${esc(r.symbol)}\``,
+      `HD ${r.hp}`,
+      `経験 ${r.exp}%`,
+      `赤外線 ${r.infra * 10}ft`,
+      `生命 ${japanesePart(LIFE_LABEL[r.life] || r.life)}`,
+      `食料 ${japanesePart(FOOD_LABEL[r.food] || r.food)}`,
+    ].join(", ");
+    const stats = RACE_STAT.map((label, index) => `${japanesePart(label)} ${statCell(r, index)}`).join(", ");
+    const skills = skillHead.slice(1).map((label, index) => `${label} ${sgn(r.skills[index])}`).join(", ");
     const powerRows = r.powers.map((p) => [
       esc(p.name.ja),
       esc(p.min || ""),
@@ -1462,6 +1472,9 @@ function buildRace() {
       `### ${esc(r.title.ja)} / ${esc(r.title.en)}\n\n` +
       (r.explanation.ja || r.explanation.en ? `> ${esc(r.explanation.ja)}<br>${esc(r.explanation.en)}\n\n` : "") +
       `- **内部ID / Token**: \`${r.token}\` (${r.id})\n` +
+      `- **基本値 / Basics**: ${basics}\n` +
+      `- **能力値 / Stats**: ${stats}\n` +
+      `- **技能 / Skills**: ${skills}\n` +
       `- **年齢 / Age**: ${age}\n` +
       `- **体格 / Body**: 男性 ${esc(male)} / 女性 ${esc(female)}\n` +
       `- **選択可能職業 / Legal classes**: ${classes}\n` +
