@@ -50,7 +50,7 @@ Spellbooks and spells of the Arcane realm.
 | No. | 呪文名 / Spell | 効果 / Effect | 詳細効果（ソース準拠） |
 | --- | --- | --- | --- |
 | 24 | 透明視認<br>See Invisible | 一定時間、透明なものが見えるようになる。<br>Gives see invisible for a while. | 一定時間、透明なものを見られるようになる。期間 24+1d24 ターン。 |
-| 25 | エレメンタル召喚<br>Conjure Elemental | 1体のエレメンタルを召喚する。<br>Summons an elemental. | エレメンタルを1体（味方として）召喚する。 |
+| 25 | エレメンタル召喚<br>Conjure Elemental | 1体のエレメンタルを召喚する。<br>Summons an elemental. | エレメンタルを1体召喚する（常に味方、敵対なし）。 |
 | 26 | テレポート・レベル<br>Teleport Level | 瞬時に上か下の階にテレポートする。<br>Instantly teleports you up or down a level. | 一つ上か下の階へ移動する（確認あり）。 |
 | 27 | テレポート・モンスター<br>Teleport Away | モンスターをテレポートさせるビームを放つ。抵抗されると無効。<br>Teleports all monsters on the line away unless resisted. | ビームで対象モンスターを遠くへテレポートさせる。抵抗判定の威力 Lv。 |
 | 28 | 元素の球<br>Elemental Ball | 炎、電撃、冷気、酸のどれかの球を放つ。<br>Fires a ball of some elements. | 火・電撃・冷気・酸のいずれか（ランダム）のボール。ダメージ 75+Lv、半径2。 |
@@ -62,4 +62,4 @@ Spellbooks and spells of the Arcane realm.
 
 > 🤖 このページは `lib/edit/SpellDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/SpellDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 04:12 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

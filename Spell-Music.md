@@ -29,7 +29,7 @@ Spellbooks and spells of the Music realm.
 | 11 | 隠遁の歌<br>Hiding Tune | 隠密行動能力を上昇させる。<br>Gives improved stealth. | 【歌】歌い続ける間、隠密力が上昇する。 |
 | 12 | 幻影の旋律<br>Illusion Pattern | 視界内の全てのモンスターを混乱させる。抵抗されると無効。<br>Attempts to confuse all monsters in sight. | 【歌】歌い続ける間、視界内の敵を毎ターン混乱させる。威力 Lv×2。 |
 | 13 | 破滅の叫び<br>Doomcall | 視界内の全てのモンスターに対して轟音攻撃を行う。<br>Damages all monsters in sight with booming sound. | 【歌】歌い続ける間、視界内の敵に毎ターン轟音ダメージ (10+Lv/5)d7。 |
-| 14 | フィリエルの歌<br>Firiel's Song | 周囲の死体や骨を生き返す。<br>Resurrects nearby corpses and skeletons. And makes them your pets. | 【単発】周囲の死体・骨を蘇らせて使い魔にする。 |
+| 14 | フィリエルの歌<br>Firiel's Song | 周囲の死体や骨を生き返す。<br>Resurrects nearby corpses and skeletons. And makes them your pets. | 【単発】周囲の死体・骨を蘇らせる（常に味方、敵対なし）。 |
 | 15 | 旅の仲間<br>Fellowship Chant | 視界内の全てのモンスターを魅了する。抵抗されると無効。<br>Attempts to charm all monsters in sight. | 【歌】歌い続ける間、視界内の敵を毎ターン魅了する。威力 (10+Lv/15)d6。 |
 
 ## [リヴェンデルの竪琴] / [Harps of Rivendell]
@@ -62,4 +62,4 @@ Spellbooks and spells of the Music realm.
 
 > 🤖 このページは `lib/edit/SpellDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/SpellDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 04:12 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

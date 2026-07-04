@@ -39,7 +39,7 @@ Spellbooks and spells of the Hex realm.
 | 16 | 衝撃のクローク<br>Cloak of shock | 電気のオーラを身にまとい、動きが速くなる。<br>Gives lightning aura and a bonus to speed. | 【呪術】かけ続ける間、稲妻のオーラを纏う（触れた敵に電撃・加速）。 |
 | 17 | 致命傷の治癒<br>Cure critical wounds | 体力や傷を回復させる。<br>Heals cuts and HP greatly. | 【呪術】かけ続ける間、毎ターン体力を 4d10 回復し、傷を治す。 |
 | 18 | 呪力封入<br>Recharging | 魔法の道具に魔力を再充填する。<br>Recharges a magic device. | 【単発】魔法棒・杖・ロッドに充填する。威力 Lv×2。 |
-| 19 | 死者復活<br>Animate Dead | 死体を蘇らせてペットにする。<br>Raises corpses and skeletons from dead. | 【呪術】かけ続ける間、毎ターン周囲の死体・骨を蘇らせて使い魔にする。 |
+| 19 | 死者復活<br>Animate Dead | 死体を蘇らせてペットにする。<br>Raises corpses and skeletons from dead. | 【呪術】かけ続ける間、毎ターン周囲の死体・骨を蘇らせる（常に味方、敵対なし）。 |
 | 20 | 防具呪縛<br>Curse armor | 装備している防具に呪いをかける。<br>Curse a piece of armour that you are wielding. | 【単発】装備中の防具を呪う（呪いを付与し、稀に強い呪い）。 |
 | 21 | 影のクローク<br>Cloak of shadow | 影のオーラを身にまとい、敵に影のダメージを与える。<br>Gives aura of shadow. | 【呪術】呪われたクロークを装備中、影のオーラを纏う。 |
 | 22 | 苦痛を魔力に<br>Pain to mana | 視界内のモンスターに精神ダメージ与え、魔力を吸い取る。<br>Deals psychic damage to all monsters in sight and drains some mana. | 【呪術】かけ続ける間、毎ターン視界内の敵の精神を削り、自分のMPに変換する。ダメージ 1d(Lv×3/2)。 |
@@ -62,4 +62,4 @@ Spellbooks and spells of the Hex realm.
 
 > 🤖 このページは `lib/edit/SpellDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/SpellDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 04:12 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

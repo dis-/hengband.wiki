@@ -23,7 +23,7 @@ Spellbooks and spells of the Chaos realm.
 
 | No. | 呪文名 / Spell | 効果 / Effect | 詳細効果（ソース準拠） |
 | --- | --- | --- | --- |
-| 8 | ワンダー<br>Wonder | モンスターにランダムな効果を与える。<br>Fires something with random effects. | ランダムな効果を発生させる。 |
+| 8 | ワンダー<br>Wonder | モンスターにランダムな効果を与える。<br>Fires something with random effects. | ランダムな効果を発生させる。判定値=1d100+Lv/5（幸運の徳で増減）。低い順に、モンスター増殖(<8)／加速(<14)／敵を回復4d6(<26)／変身(<31)／魔力の矢(<36)／混乱(<41)／毒球20+Lv/2(<46)／光の線(<51)／電撃・冷気・酸・火炎のボルト(<71)／吸収75(<76)／電撃球(<81)・酸球(<86)・氷球(<91)・火炎球(<96)／吸収100+Lv(<101)／地震(<104)／周辺破壊(<106)／シンボル抹殺(<108)／全体退散120(<110)／退散150+減速+睡眠+HP300回復。低い目は無害〜敵を強化する事もあり、高い目ほど強力。 |
 | 9 | カオス・ボルト<br>Chaos Bolt | カオスのボルトもしくはビームを放つ。<br>Fires a bolt or ball of chaos. | カオスのボルト（またはビーム）。ダメージ (10+(Lv-5)/4)d8。 |
 | 10 | ソニック・ブーム<br>Sonic Boom | 自分を中心とした轟音の球を発生させる。<br>Generates a ball of sound centered on you. | 自分中心に轟音のボール。ダメージ 60+Lv、半径 Lv/10+2。 |
 | 11 | 破滅の矢<br>Doom Bolt | 純粋な魔力のビームを放つ。<br>Fires a beam of pure mana. | 魔力のビーム。ダメージ (11+(Lv-5)/4)d8。 |
@@ -43,7 +43,7 @@ Spellbooks and spells of the Chaos realm.
 | 20 | 現実変容<br>Alter Reality | 現在の階を再構成する。<br>Recreates current dungeon level. | 現在の階を再生成する。発動まで 15+1d20 ターン。 |
 | 21 | マジック・ロケット<br>Magic Rocket | ロケットを発射する。<br>Fires a magic rocket. | ロケットを発射する。ダメージ 120+Lv×2、半径2。 |
 | 22 | 混沌の刃<br>Chaos Branding | 武器にカオスの属性をつける。<br>Makes current weapon a Chaotic weapon. | 武器にカオスの属性を付与する。 |
-| 23 | 悪魔召喚<br>Summon Demon | 悪魔を1体召喚する。<br>Summons a demon. | 悪魔を召喚して使い魔にしようとする。威力 Lv×3/2。 |
+| 23 | 悪魔召喚<br>Summon Demon | 悪魔を1体召喚する。<br>Summons a demon. | 悪魔を召喚する（2/3で味方、1/3で敵対）。召喚Lv Lv×3/2。 |
 
 ## [ハルマゲドン大全] / [Armageddon Tome]
 
@@ -52,7 +52,7 @@ Spellbooks and spells of the Chaos realm.
 | 24 | 重力光線<br>Beam of Gravity | 重力のビームを放つ。<br>Fires a beam of gravity. | 重力のビーム。ダメージ (9+(Lv-5)/4)d8。 |
 | 25 | 流星群<br>Meteor Swarm | 自分の周辺に隕石を落とす。<br>Causes meteorites to fall down on nearby random locations. | 隕石を降らせる。1発ダメージ Lv×2、半径2。 |
 | 26 | 焔の一撃<br>Flame Strike | 自分を中心とした超巨大な炎の球を発生させる。<br>Generates a huge ball of fire centered on you. | 自分中心に火炎のボール。ダメージ 300+3×Lv、半径8。 |
-| 27 | 混沌召来<br>Call Chaos | ランダムな属性の球やビームを発生させる。<br>Generates random kinds of balls or beams. | 無作為なカオスの効果を呼ぶ。ダメージ 150 または 250。 |
+| 27 | 混沌召来<br>Call Chaos | ランダムな属性の球やビームを発生させる。<br>Generates random kinds of balls or beams. | 32属性（電撃・毒・酸・冷気・火炎・魔力の矢・プラズマ・聖なる火・水・光・闇・フォース・慣性・魔力・隕石・氷・カオス・地獄・劣化・破片・轟音・因果混乱・混乱・時間逆転・重力・ロケット・放射性廃棄物・地獄の劫火・分解・光の剣・虚無・深淵）から1つをランダムに選択。1/4でビーム化。1/6で全8方向へ威力150、さらに1/3で自己中心の威力500（半径8）、それ以外は指定方向へ威力250（半径3+Lv/35）。 |
 | 28 | 自己変容<br>Polymorph Self | 自分を変身させようとする。<br>Polymorphs yourself. | 自分自身を変身させる（確認あり・危険）。 |
 | 29 | 魔力の嵐<br>Mana Storm | 非常に強力で巨大な純粋な魔力の球を放つ。<br>Fires an extremely powerful huge ball of pure mana. | 巨大な魔力のボール。ダメージ 300+Lv×4、半径4。 |
 | 30 | ログルスのブレス<br>Breathe Logrus | 非常に強力なカオスの球を放つ。<br>Fires an extremely powerful ball of chaos. | カオスのボール。ダメージ＝現在HP、半径2。 |
@@ -62,4 +62,4 @@ Spellbooks and spells of the Chaos realm.
 
 > 🤖 このページは `lib/edit/SpellDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/SpellDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 04:12 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

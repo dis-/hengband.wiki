@@ -42,7 +42,7 @@ Spellbooks and spells of the Craft realm.
 | 19 | スピード<br>Haste Self | 一定時間、加速する。<br>Hastes you for a while. | 一定時間、加速する。期間 Lv + 1d(20+Lv) ターン。 |
 | 20 | 壁抜け<br>Walk through Wall | 一定時間、半物質化し壁を通り抜けられるようになる。<br>Gives ability to pass walls for a while. | 一定時間、壁を通り抜けられる。期間 Lv/2 + 1d(Lv/2) ターン。 |
 | 21 | 盾磨き<br>Polish Shield | 盾に反射の属性をつける。<br>Makes a shield a shield of reflection. | 盾を磨いて反射能力を付与する。 |
-| 22 | ゴーレム製造<br>Create Golem | 1体のゴーレムを製造する。<br>Creates a golem. | ゴーレムを作る（使い魔）。 |
+| 22 | ゴーレム製造<br>Create Golem | 1体のゴーレムを製造する。<br>Creates a golem. | ゴーレムを作る（常に味方、敵対なし）。 |
 | 23 | 魔法の鎧<br>Magical armor | 一定時間、魔法防御力とACが上がり、混乱と盲目の耐性、反射能力、麻痺知らず、浮遊を得る。<br>Gives resistance to magic, bonus to AC, resistance to confusion, blindness, reflection, free action and levitation for a while. | 一定時間、魔法防御力が上昇する。期間 20+1d20 ターン。 |
 
 ## [悟りの書] / [Spiritual Enlightenment]
@@ -62,4 +62,4 @@ Spellbooks and spells of the Craft realm.
 
 > 🤖 このページは `lib/edit/SpellDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/SpellDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 04:12 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

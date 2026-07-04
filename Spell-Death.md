@@ -29,7 +29,7 @@ Spellbooks and spells of the Death realm.
 | 11 | モンスター消滅<br>Genocide One | モンスター1体を消し去る。経験値やアイテムは手に入らない。抵抗されると無効。<br>Attempts to eradicate one monster. | 対象1体を抹殺する。威力 Lv+50。 |
 | 12 | 毒の刃<br>Poison Branding | 武器に毒の属性をつける。<br>Makes current weapon poison branded. | 武器に毒の属性を付与する。 |
 | 13 | 吸血の矢<br>Vampiric Bolt | ボルトによりモンスター1体から生命力を吸いとる。吸いとった生命力によって満腹度が上がる。<br>Fires a bolt which transfers HP from a monster to you. You will also gain nutritional sustenance from this. | 生命力吸収のボルト。ダメージ Lv×2 + 1d(Lv×2)。与えたダメージ分だけHP回復＋満腹。 |
-| 14 | 反魂の術<br>Animate dead | 周囲の死体や骨を生き返す。<br>Resurrects nearby corpses and skeletons. And makes them your pets. | 周囲の死体・骨を蘇らせて使い魔にする。 |
+| 14 | 反魂の術<br>Animate dead | 周囲の死体や骨を生き返す。<br>Resurrects nearby corpses and skeletons. And makes them your pets. | 周囲(半径5)の死体・骨を蘇らせる（常に味方、敵対なし）。死体は約80%、骨格は約60%で復活。 |
 | 15 | 抹殺<br>Genocide | 指定した文字のモンスターを現在の階から消し去る。抵抗されると無効。<br>Eliminates an entire class of monster, exhausting you. Powerful or unique monsters may resist. | 指定した文字（シンボル）のモンスターを抹殺する。威力 Lv+50。 |
 
 ## [暗黒魔導] / [Black Channels]
@@ -37,7 +37,7 @@ Spellbooks and spells of the Death realm.
 | No. | 呪文名 / Spell | 効果 / Effect | 詳細効果（ソース準拠） |
 | --- | --- | --- | --- |
 | 16 | 狂戦士化<br>Berserk | 狂戦士化し、恐怖を除去する。<br>Gives a bonus to hit and HP, immunity to fear for a while. But decreases AC. | 狂戦士化して体力を回復する。期間 25+1d25 ターン。 |
-| 17 | 悪霊召喚<br>Invoke Spirits | ランダムで様々な効果が起こる。<br>Causes random effects. | 死霊を呼び出しランダムな効果を起こす。 |
+| 17 | 悪霊召喚<br>Invoke Spirits | ランダムで様々な効果が起こる。<br>Causes random effects. | 死者の力を招集し、ランダムな効果を起こす。判定値=1d100+Lv/5。低い目は術者に不利：敵対アンデッド召喚(<8)／恐怖4+1d4(<14)／混乱4+1d4(<26)。以降はワンダーと同様の攻撃：変身(<31)／魔力の矢〜各種ボルト・ボール／地震(<104)／周辺破壊(<106)／シンボル抹殺(<108)／全体退散(<110)／退散150+減速+睡眠+HP300回復。高い目ほど強力。 |
 | 18 | 暗黒の矢<br>Dark Bolt | 暗黒のボルトもしくはビームを放つ。<br>Fires a bolt or beam of darkness. | 暗黒のボルト（またはビーム）。ダメージ (4+(Lv-5)/4)d8。 |
 | 19 | 狂乱戦士<br>Battle Frenzy | 狂戦士化し、恐怖を除去し、加速する。<br>Gives another bonus to hit and HP, immunity to fear for a while. Hastes you. But decreases AC. | 狂戦士化（期間 25+1d25）と加速（期間 Lv/2 + 1d(20+Lv/2)）。 |
 | 20 | 吸血の刃<br>Vampiric Branding | 武器に吸血の属性をつける。<br>Makes current weapon Vampiric. | 武器に吸血の属性を付与する。 |
@@ -50,7 +50,7 @@ Spellbooks and spells of the Death realm.
 | No. | 呪文名 / Spell | 効果 / Effect | 詳細効果（ソース準拠） |
 | --- | --- | --- | --- |
 | 24 | 死の光線<br>Death Ray | 死の光線を放つ。<br>Fires a beam of death. | 対象1体にデス・レイ（即死級）。威力 Lv。 |
-| 25 | 死者召喚<br>Raise the Dead | 1体のアンデッドを召喚する。<br>Summons an undead monster. | アンデッドを召喚して使い魔にしようとする。威力 Lv×3/2。 |
+| 25 | 死者召喚<br>Raise the Dead | 1体のアンデッドを召喚する。<br>Summons an undead monster. | アンデッドを召喚する（1/3で味方、2/3で敵対。敵対時はユニークの可能性）。召喚Lv Lv×3/2。Lv48以上で上級アンデッド。 |
 | 26 | 死者の秘伝<br>Secrets of the Dead | アイテムを1つ識別する。レベルが高いとアイテムの能力を完全に知ることができる。<br>Identifies or, at higher levels, *identifies* an item. | アイテムを鑑定する（Lvが高いほど＊鑑定＊になりやすい）。 |
 | 27 | 吸血鬼変化<br>Polymorph Vampire | 一定時間、吸血鬼に変化する。変化している間は本来の種族の能力を失い、代わりに吸血鬼としての能力を得る。<br>Causes you to mimic a vampire for a while. You lose the abilities of your original race and get the abilities of a vampire for that time. | 一定時間、吸血鬼に変身する。期間 (10+Lv/2) + 1d(10+Lv/2) ターン。 |
 | 28 | 経験値復活<br>Restore Life | 失った経験値を回復する。<br>Restores lost experience. | 失った経験値（レベル）を回復する。 |
@@ -62,4 +62,4 @@ Spellbooks and spells of the Death realm.
 
 > 🤖 このページは `lib/edit/SpellDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/SpellDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 04:12 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

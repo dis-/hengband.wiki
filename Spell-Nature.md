@@ -29,7 +29,7 @@ Spellbooks and spells of the Nature realm.
 | 11 | ファイア・ボルト<br>Fire Bolt | 火炎のボルトもしくはビームを放つ。<br>Fires a bolt or beam of fire. | 火炎のボルト（またはビーム）。ダメージ (5+(Lv-5)/4)d8。 |
 | 12 | 太陽光線<br>Ray of Sunlight | 光線を放つ。光りを嫌うモンスターに効果がある。<br>Fires a beam of light which damages light-sensitive monsters. | 太陽光線を放つ。ダメージ 6d8。通路を照らし、光に弱い敵に有効。 |
 | 13 | 足かせ<br>Entangle | 視界内の全てのモンスターを減速させる。抵抗されると無効。<br>Attempts to slow all monsters in sight. | 視界内のモンスターを減速させる。威力 Lv。 |
-| 14 | 動物召喚<br>Summon Animal | 動物を1体召喚する。<br>Summons an animal. | 動物を1体（味方として）召喚する。 |
+| 14 | 動物召喚<br>Summon Animal | 動物を1体召喚する。<br>Summons an animal. | 動物を1体召喚する（常に味方、敵対なし）。 |
 | 15 | 薬草治療<br>Herbal Healing | 体力を大幅に回復させ、負傷、朦朧状態、毒から全快する。<br>Heals HP greatly. Completely cures cuts, poisons and being stunned. | 体力を 500 回復し、切り傷・朦朧などを治す。 |
 
 ## [自然の恵み] / [Nature's Gifts]
@@ -62,4 +62,4 @@ Spellbooks and spells of the Nature realm.
 
 > 🤖 このページは `lib/edit/SpellDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/SpellDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 04:12 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
