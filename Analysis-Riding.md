@@ -229,7 +229,7 @@ is_tamer（騎兵・獣王）のとき:
 
 ### 素手・格闘への影響
 
-モンク・練気術師・狂戦士の素手格闘は、利き手が空いていても騎乗中は発動しない（`riding` 中は monk_attack を有効化しない）。
+修行僧・練気術師・狂戦士の素手格闘は、利き手が空いていても騎乗中は発動しない（`riding` 中は monk_attack を有効化しない）。
 
 ### ランスの攻撃回数・ダメージダイス
 
@@ -262,4 +262,4 @@ is_tamer（騎兵・獣王）のとき:
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/pet/pet-fall-off.cpp`, `src/mind/mind-cavalry.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 04:03 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

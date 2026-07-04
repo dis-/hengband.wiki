@@ -62,7 +62,7 @@
 | 一時赤外線視力 | tim_infra | 赤外線視力 +3 |
 | 一時浮遊 | tim_levitation | 浮遊できるようになる |
 | 一時隠密 | tim_stealth | 隠密が大幅に向上する（+999、上限適用後は最大値に張り付く） |
-| 一時再生 | tim_regen | 再生能力を得る |
+| 一時急速回復 | tim_regen | 一時的に急速回復の能力を得る |
 | 一時反射 | tim_reflect | 飛び道具を反射する |
 
 - 赤外線視力の加算は `src/player-status/player-infravision.cpp` で +3 と定義されています。
@@ -117,4 +117,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/status/buff-setter.cpp` ほか）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 04:03 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

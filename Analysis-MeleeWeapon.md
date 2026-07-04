@@ -102,7 +102,7 @@ sides = 武器のダイス面数(o_ptr->damage_dice.sides)
 
 | 条件 | 補正 |
 | --- | --- |
-| サムライの必殺技（mult_hissatsu） | 技に応じた倍率へ引き上げ |
+| 剣術家の必殺技（mult_hissatsu） | 技に応じた倍率へ引き上げ |
 | フォース武器(TR_FORCE_WEAPON)でMPが `ダイス最大値/5` を超過 | MPを消費し `mult = mult * 3 / 2 + 20` |
 | ノーサング装備でファフニールと交戦 | `mult = 150`（固定） |
 | 素手(tval == NONE) | `mult = (mult - 10) / 2 + 10`（スレイ強化分を半減） |
@@ -160,15 +160,15 @@ while one_in_(vorpal_chance):
 | 士気の薬(狂戦士化) | `+3 + lev/5` |
 | 朦朧(stun)ペナルティ | ダメージ減算 |
 | プリースト（非祝福の剣・ポールアーム） | -2 |
-| バーサーカー | `+lev/6`（片手/両手持ちで更に `+lev/6`） |
-| ソーサラー | 適さない武器で -200 等 |
-| フォーストレーナー(格闘時) | `+(気)/5` |
+| 狂戦士 | `+lev/6`（片手/両手持ちで更に `+lev/6`） |
+| スペルマスター | 適さない武器で -200 等 |
+| 練気術師(格闘時) | `+(気)/5` |
 
 （このほか装備の to_d 合計などは別途 `to_d_misc` として集計され `to_d[hand]` に含まれる）
 
 ## 7. 剣術（必殺技）による補正
 
-`apply_damage_bonus` および `apply_damage_negative_effect` にて、サムライの発動中剣術（`mode`）に応じた補正が入る。
+`apply_damage_bonus` および `apply_damage_negative_effect` にて、剣術家の発動中剣術（`mode`）に応じた補正が入る。
 
 | 剣術(mode) | 補正 |
 | --- | --- |
@@ -197,7 +197,7 @@ while one_in_(vorpal_chance):
 | DIMINISH_MAX_DAMAGE を持ち、ダメージ>HP/10 | `max(HP/10, maxHP*7/500)` に抑制 |
 | 無敵状態（is_invulnerable） | サイ・スピア等の貫通でなければ、1/PENETRATE_INVULNERABILITY の確率でのみ通る |
 
-デスサイス、およびバーサーカーが1/2で発動する暴走時は、この処理に特別扱いのフラグ（`is_psy_spear`相当）が渡され、無敵貫通の扱いになる。
+デスサイス、および狂戦士が1/2で発動する暴走時は、この処理に特別扱いのフラグ（`is_psy_spear`相当）が渡され、無敵貫通の扱いになる。
 
 ## まとめ（1打撃のダメージ式）
 
@@ -214,4 +214,4 @@ while one_in_(vorpal_chance):
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-attack/player-attack.cpp`, `src/combat/slaying.cpp` ほか）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 04:03 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

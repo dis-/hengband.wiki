@@ -58,7 +58,7 @@
 | 一時赤外線視力 | tim_infra | 赤外線視力 +3 |
 | 一時浮遊 | tim_levitation | 浮遊できるようになる |
 | 一時隠密 | tim_stealth | 隠密が大幅に向上する（+999、上限適用後は最大値に張り付く） |
-| 一時再生 | tim_regen | 再生能力を得る |
+| 一時急速回復 | tim_regen | 一時的に急速回復の能力を得る |
 | 一時反射 | tim_reflect | 飛び道具を反射する |
 
 - 赤外線視力の加算は `src/player-status/player-infravision.cpp` で +3 と定義されています。

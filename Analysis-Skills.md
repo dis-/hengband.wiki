@@ -102,7 +102,7 @@
 
 ## 二刀流技能
 
-二刀流の熟練度（`skill_exp[TWO_WEAPON]`）。上限は職業依存（戦士・盗賊・侍・狂戦士などは上限8000）。
+二刀流の熟練度（`skill_exp[TWO_WEAPON]`）。上限は職業依存（戦士・盗賊・剣術家・狂戦士などは上限8000）。
 
 - 上昇契機: 両手に武器を持って攻撃した際、`(skill_exp - 1000) / 200 < monrace.level` を満たすときに上昇する。
 - 上昇量: [初心者]帯80、[入門者]帯4、[熟練者]帯1、[エキスパート]帯は1/3の確率で1。
@@ -147,4 +147,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player/player-skill.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 04:03 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
