@@ -7,7 +7,7 @@
 import MarkdownIt from "markdown-it";
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, copyFileSync } from "node:fs";
 import { join, basename } from "node:path";
-import { parseJsonc } from "../jsonc.mjs";
+import { parseJsonc } from "./jsonc.mjs";
 
 const arg = (k, d) => (process.argv.find((a) => a.startsWith(`--${k}=`)) || `--${k}=${d}`).split("=").slice(1).join("=");
 const WIKI = arg("wiki", "C:/Users/user/AppData/Local/Temp/claude/C--hengband/41b657df-2bf4-42dd-aecc-e2a1962477c9/scratchpad/hengband.wiki");
@@ -21,6 +21,7 @@ const NAV = [
   ["index.html", "🏠 ホーム"], ["Monsters.html", "👹 モンスター"], ["Items.html", "🗡️ アイテム"],
   ["Artifacts.html", "💎 アーティファクト"], ["Dungeons.html", "🏰 ダンジョン"], ["Terrain.html", "🌲 地形"],
   ["Spells.html", "✨ 呪文"], ["Class-Magic.html", "🎓 クラス別魔法"],
+  ["Score.html", "🧮 スコア"], ["Nightmare.html", "🌙 悪夢モード"],
 ];
 
 const STYLE = `:root{--bg:#fff;--fg:#1f2328;--muted:#656d76;--line:#d0d7de;--head:#f6f8fa;--link:#0969da}

@@ -14,8 +14,13 @@ Bilingual (Japanese / English) reference tables auto-generated from Hengband's g
 - ✨ **[呪文 / Spells](Spells)** — 13 領域 / realms
 - 🎓 **[クラス別魔法 / Class Magic](Class-Magic)** — 29 職業 / classes
 
+## 解説 / Guides
+
+- 🧮 **[スコアの算出方法 / Scoring](Score)** — ハイスコアの計算式
+- 🌙 **[悪夢モードの詳細 / Nightmare mode](Nightmare)** — ironman_nightmare の効果
+
 ---
 
 > 🤖 全ページ自動生成。手動編集しないでください（`tools/generate-wiki.mjs` で再生成）。
 > All pages auto-generated — do not edit by hand (regenerate via `tools/generate-wiki.mjs`).
-> 生成 / Generated: 2026-07-04 00:47 UTC · hengband `5ebae9734`
+> 生成 / Generated: 2026-07-04 00:56 UTC · hengband `5ebae9734`

@@ -1147,6 +1147,142 @@ function buildClassMagic() {
   ];
 }
 
+// ---- hand-authored guide pages (game mechanics prose, not table data) ----
+// These are NOT derived from lib/edit/*.jsonc; they explain logic that lives in
+// the C++ source. Still generated here so the wiki/site stays regenerable and the
+// "do not hand-edit the output" rule holds (edit this script to change them).
+
+function guideFooter(sourceNote) {
+  return (
+    // Leading blank line is required: without it a trailing paragraph directly
+    // above the `---` would be parsed as a Setext (===/---) heading.
+    "\n\n---\n\n" +
+    "> 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: " +
+    sourceNote +
+    "）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。\n" +
+    `> 生成 / Generated: ${STAMP}${COMMIT ? ` · hengband \`${COMMIT}\`` : ""} · \`tools/generate-wiki.mjs\`\n`
+  );
+}
+
+function buildGuides() {
+  const score =
+    [
+      "# スコアの算出方法",
+      "",
+      "変愚蛮怒のハイスコアは **「基礎点 × 難易度倍率」＋「闘技場ボーナス」** を柱に、最後に特殊補正を掛けて算出されます。実装は `src/player/player-status.cpp` の `calc_score()` にまとまっています。",
+      "",
+      "## 難易度倍率（mult）",
+      "",
+      "基準値 100 に対し、有効なゲームオプションに応じて加減算されます。",
+      "",
+      "| 条件 | 倍率変化 | 意味 |",
+      "| --- | --- | --- |",
+      "| `preserve_mode` が無効 | +10 | アーティファクト再生成なし |",
+      "| `autoroller` が無効 | +10 | オートローラー未使用 |",
+      "| `smart_learn` が無効 | −20 | モンスターが賢く立ち回らない |",
+      "| `smart_cheat` が有効 | +30 | モンスターが手の内を読む |",
+      "| `ironman_shops` が有効 | +50 | 鉄人モード（店なし） |",
+      "| `ironman_smallest_floor` が有効 | +10 | 最小フロア |",
+      "| `ironman_force_arena_floor` が有効 | +20 | 闘技場フロア強制 |",
+      "| `powerup_home` が無効 | +50 | 我が家強化なし |",
+      "| `ironman_rooms` が有効 | +100 | 常に特殊な部屋を生成 |",
+      "| `ironman_nightmare` が有効 | +100 | [悪夢モード](Nightmare) |",
+      "",
+      "計算後、`mult` が 5 未満なら 5 に切り上げられます。",
+      "",
+      "## 基礎点と倍率の適用",
+      "",
+      "```",
+      "基礎点 ＝ max_max_exp ＋ 100 × 到達した最深ダンジョンレベル",
+      "スコア ＝ 基礎点 × mult ÷ 100",
+      "```",
+      "",
+      "- **`max_max_exp`** … 生涯で得た最大経験値。上限は `PY_MAX_EXP = 99,999,999`。",
+      "- **最深ダンジョンレベル** … 全ダンジョンを通じての最深到達階。上限は実質 127（`MAX_DEPTH = 128`）。",
+      "",
+      "実際のコードは 16 ビットずつに分割して計算していますが、これは 32 ビット整数のオーバーフロー回避のためのテクニックで、数学的には上式と等価です。倍率適用前の基礎点の最大値は `99,999,999 ＋ 100 × 127 ＝ 100,012,699` です。",
+      "",
+      "## 闘技場ボーナス",
+      "",
+      "闘技場に一度でも挑戦していれば、勝利数に応じて加点されます。",
+      "",
+      "```",
+      "スコア ＋= 勝利数² × （勝利数 > 29 なら 1000、それ以外は 100）",
+      "```",
+      "",
+      "連勝するほど二次関数的に伸び、30 勝以降は係数が 100 → 1000 に跳ね上がります。",
+      "",
+      "## 最終補正",
+      "",
+      "適用順に次の補正が掛かります。",
+      "",
+      "- **`ironman_downward`（一方通行）** … スコアを **2 倍**。",
+      "- **ベルセルカー × 幽霊（スペクター）種族** … スコアを **1/5**。強力すぎる組み合わせへのペナルティ。",
+      "- **性格「マンチキン」** … スコアを **1** に固定（勝利者なら 2）。ネタ性格でのスコア稼ぎを封じる措置。",
+      "",
+      "## 保存と表示",
+      "",
+      "`calc_score()` の戻り値（`uint32_t`）は `%9u` 書式の 9 桁文字列としてハイスコアファイル `lib/apex/scores.raw` に記録され、スコアサーバへの登録にも同じ値が使われます。`max_max_exp` が約 1 億で頭打ちのため、通常プレイでこの桁数を超えることはありません。",
+      "",
+      "## まとめ",
+      "",
+      "経験値と潜った深さを稼ぎ、ハードなオプションを有効にし、闘技場で連勝するほど高得点になります。難易度を下げる設定や、一部の強力なキャラクター構成・ネタ性格には抑制が掛かる設計です。",
+    ].join("\n") + guideFooter("`src/player/player-status.cpp` の `calc_score()`");
+
+  const nightmare =
+    [
+      "# 悪夢モードの詳細",
+      "",
+      "**悪夢モード**（`ironman_nightmare`）はキャラクター作成時に設定する「鉄人用」オプションのひとつです。ゲーム内の説明文は「(鉄人用)悪夢モード(これは全く不条理です！)」で、名前どおり理不尽な難易度になります。",
+      "",
+      "## モンスターの強化",
+      "",
+      "| 効果 | 内容 |",
+      "| --- | --- |",
+      "| HP が 2 倍 | 生成時・進化時・再計算時のいずれでも最大 HP が 2 倍（上限 `MONSTER_MAXHP`）。 |",
+      "| 速度 +5 | 常時加速状態。 |",
+      "| 初期エネルギーが 2 倍速 | 出現直後から早く行動を開始する。 |",
+      "| 覚醒判定が 2 倍敏感 | 睡眠中でもプレイヤーに気づきやすい。 |",
+      "| 初期状態で眠らない | 出現時に睡眠状態を持たない。 |",
+      "| 即座に魔法を撃つ | 出現直後の魔法抑制が付かない。 |",
+      "| 格上モンスターが頻出 | 階層より強いモンスターが出やすくなる。 |",
+      "| クエスト対象扱いが拡大 | クエスト指定外のモンスターも逃げにくくなる。 |",
+      "| 自然回復が 2 倍 | モンスターの体力回復が速い。 |",
+      "| 呪文ダメージが 2 倍 | HP 最大ロール基準の呪文ダメージが倍化する。 |",
+      "",
+      "## プレイヤーへの不利・悪夢演出",
+      "",
+      "| 効果 | 内容 |",
+      "| --- | --- |",
+      "| 眠ると正気度崩壊 | 宿屋での宿泊・睡眠効果・睡眠トラップで「悪夢」を見て正気度が削られる。 |",
+      "| 真夜中の凶兆 | 23 時台に不気味な鐘が鳴り、凶悪な呪い `TY_CURSE` が発動する。 |",
+      "| 維持を貫通する能力減少 | 能力値ドレインが維持（sustain）を無視して減少させることがある。 |",
+      "| 帰還時の階層跳躍 | 帰還（リコール）時、稀（1/666）に到達階が大きく跳ね上がる。 |",
+      "| 図鑑表示の変化 | モンスター図鑑（思い出）が悪夢モード補正の表示になる。 |",
+      "",
+      "### 帰還時の階層跳躍",
+      "",
+      "アングバンドでの帰還時、1/666 の確率で到達階が次のように変化します。",
+      "",
+      "- 50 階未満 … 深さが **2 倍** に。",
+      "- 50〜98 階 … （現在階 ＋ 99）÷ 2 へ。",
+      "- 100 階超 … そのダンジョンの **最深 − 1 階** へ。",
+      "",
+      "## スコアへの影響",
+      "",
+      "悪夢モードはスコア倍率に **+100** の加点を与えます。これは `ironman_rooms`（+100）と並ぶ最大級のボーナスで、この理不尽な難易度がスコアで報われる設計になっています。詳しくは [スコアの算出方法](Score) を参照してください。",
+      "",
+      "## まとめ",
+      "",
+      "敵は倍の HP・常時加速・即魔法・格上頻出、眠れば発狂、夜中に呪い、帰還で奈落へ、という正気では勧められない最高難度モードです。",
+    ].join("\n") + guideFooter("`ironman_nightmare` 関連処理（各所）");
+
+  return [
+    { file: "Score.md", content: score },
+    { file: "Nightmare.md", content: nightmare },
+  ];
+}
+
 function buildHome() {
   const n = (cat, f = (e) => e.id !== 0) => D[cat].filter(f).length;
   const content =
@@ -1161,6 +1297,9 @@ function buildHome() {
     `- 🌲 **[地形 / Terrain](Terrain)** — ${D.Terrain.length}\n` +
     `- ✨ **[呪文 / Spells](Spells)** — ${D.Spell.length} 領域 / realms\n` +
     `- 🎓 **[クラス別魔法 / Class Magic](Class-Magic)** — ${D.ClassMagic.length} 職業 / classes\n` +
+    `\n## 解説 / Guides\n\n` +
+    `- 🧮 **[スコアの算出方法 / Scoring](Score)** — ハイスコアの計算式\n` +
+    `- 🌙 **[悪夢モードの詳細 / Nightmare mode](Nightmare)** — ironman_nightmare の効果\n` +
     `\n---\n\n` +
     `> 🤖 全ページ自動生成。手動編集しないでください（\`tools/generate-wiki.mjs\` で再生成）。\n` +
     `> All pages auto-generated — do not edit by hand (regenerate via \`tools/generate-wiki.mjs\`).\n` +
@@ -1180,7 +1319,10 @@ function buildSidebar() {
     `- [🏰 ダンジョン / Dungeons](Dungeons)\n` +
     `- [🌲 地形 / Terrain](Terrain)\n` +
     `- [✨ 呪文 / Spells](Spells)\n` +
-    `- [🎓 クラス別魔法 / Class Magic](Class-Magic)\n`;
+    `- [🎓 クラス別魔法 / Class Magic](Class-Magic)\n` +
+    `\n### 📘 解説 / Guides\n\n` +
+    `- [🧮 スコアの算出方法 / Scoring](Score)\n` +
+    `- [🌙 悪夢モードの詳細 / Nightmare mode](Nightmare)\n`;
   return [{ file: "_Sidebar.md", content }];
 }
 
@@ -1197,6 +1339,7 @@ const outputs = [
   ...buildFlatSingle("Terrain", "Terrain.md", "地形一覧", "Terrain List"),
   ...buildSpell(),
   ...buildClassMagic(),
+  ...buildGuides(),
   ...buildHome(),
   ...buildSidebar(),
 ];
