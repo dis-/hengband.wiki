@@ -8,29 +8,29 @@
 
 ## 効果
 
-ダメージ倍率は calc_lite_damage_rate() の per で計算され、最終ダメージは dam * per / 100 になる。
+ダメージ倍率は calc_lite_damage_rate() の per で計算され、最終ダメージは dam \* per / 100 になる。
 
     per = 100;
     if (has_immune_lite(player_ptr)) return 0;
     if (race.tr_flags().has(TR_VUL_LITE)) {
-        if (race.life() == PlayerRaceLifeType::UNDEAD) per *= 2;
-        else per = per * 4 / 3;
+        if (race.life() == PlayerRaceLifeType::UNDEAD) per \*= 2;
+        else per = per \* 4 / 3;
     }
     if (has_resist_lite(player_ptr)) {
-        per *= 400;
+        per \*= 400;
         per /= randrate(4, 7, mode);
     }
-    if (player_ptr->wraith_form) per *= 2;
+    if (player_ptr->wraith_form) per \*= 2;
 
-CALC_RAND の randrate(4, 7, mode) は randint1(4) * 100 + 7 * 100。耐性ありの倍率は per * 400 / (800..1100) になる。
+CALC_RAND の randrate(4, 7, mode) は randint1(4) \* 100 + 7 \* 100。耐性ありの倍率は per \* 400 / (800..1100) になる。
 
 | 条件 | 効果 |
 |---|---|
 | has_immune_lite() | ダメージ倍率 0 |
-| TR_VUL_LITE かつ PlayerRaceLifeType::UNDEAD | per *= 2 |
-| TR_VUL_LITE かつアンデッド以外 | per = per * 4 / 3 |
-| has_resist_lite() | per *= 400; per /= randrate(4, 7, mode) |
-| player_ptr->wraith_form | per *= 2 |
+| TR_VUL_LITE かつ PlayerRaceLifeType::UNDEAD | per \*= 2 |
+| TR_VUL_LITE かつアンデッド以外 | per = per \* 4 / 3 |
+| has_resist_lite() | per \*= 400; per /= randrate(4, 7, mode) |
+| player_ptr->wraith_form | per \*= 2 |
 
 閃光属性の盲目付与は effect_player_lite() で処理される。
 
@@ -57,4 +57,4 @@ has_immune_lite() は TR_IM_LITE と MimicKindType::DEMIGOD を参照する。ef
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player/player-damage.cpp`, `src/player/player-status-resist.cpp`, `src/player/player-status-flags.cpp` ほか）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 09:52 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 20:48 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

@@ -10,7 +10,7 @@
 
 修行僧は素手打撃と型を中心に戦う職業で、通常の武器攻撃とは別にマーシャルアーツ系の処理を利用する。
 
-| 能力 | 最低Lv | 消費 | 能力値 | 失敗率 | 効果 |
+| 能力 | 最低Lv | 消費 | 能力値 | 難度 | 効果 |
 |---|---:|---:|---|---:|---|
 | 構える | 25 | 0 | DEX | 0% | 型に構えて特殊な能力を得る。 |
 | 百裂拳 | 30 | 30 | STR | 20% | 対象に対して2回の打撃を行う。 |
@@ -195,7 +195,7 @@
 
 レベルに応じて職業から**恒常的に**付与される耐性・能力（`src/player-base/player-class.cpp` の `tr_flags`）。装備や一時効果とは別に、条件を満たす限り常に有効。
 
-- Lv10〜: 加速（重い鎧を装備していない時）
+- Lv10〜: 加速 **+レベル/10**（重い鎧を装備しておらず、他に加速源が無い時）
 - Lv25〜: 麻痺知らず（重い鎧を装備していない時）
 
 ## 称号 / Titles
@@ -224,4 +224,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 19:44 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 20:48 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

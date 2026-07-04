@@ -76,7 +76,7 @@
 
 「し」コマンドから発動でき、最低レベル・消費MP・失敗率・関連能力値を持つ（`src/racial/mutation-racial-selector.cpp`）。ダメージ等はプレイヤーレベル `lvl` に依存する。
 
-| 変異 | 効果 | 最低Lv | 消費MP | 能力値 | 失敗率 |
+| 変異 | 効果 | 最低Lv | 消費MP | 能力値 | 難度 |
 |---|---|---|---|---|---|
 | 酸の唾 (SPIT_ACID) | 酸のボール（威力 `lvl`） | 9 | 9 | DEX | 15 |
 | 炎のブレス (BR_FIRE) | 火炎ブレス（威力 `lvl*2`） | 20 | `lvl` | CON | 18 |
@@ -144,4 +144,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/mutation/`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 13:20 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 20:48 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

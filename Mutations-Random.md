@@ -22,7 +22,7 @@
 | HORNS/ツノ | process_world_aux_mutation() 内に時間経過発動判定なし | 近接攻撃時の自然攻撃。2d6、重量15、通常攻撃属性で攻撃する。 |
 | BEAK/クチバシ | process_world_aux_mutation() 内に時間経過発動判定なし | 近接攻撃時の自然攻撃。2d4、重量5、通常攻撃属性で攻撃する。 |
 | ATT_DEMON/デーモンを引き付ける | randint1(6666)==666 | 反魔法でなければデーモンを召喚する。1/6 でペット、それ以外はユニーク許可かつ非ペット。召喚成功時に行動を妨害する。 |
-| PROD_MANA/制御できない魔力 | one_in_(9000) | 反魔法でなければ行動を妨害し、方向指定して魔力属性のボールを威力 レベル*2、半径3で放つ。方向が取れない場合は自分中心。 |
+| PROD_MANA/制御できない魔力 | one_in_(9000) | 反魔法でなければ行動を妨害し、方向指定して魔力属性のボールを威力 レベル\*2、半径3で放つ。方向が取れない場合は自分中心。 |
 | SPEED_FLUX/ランダムな加減速 | one_in_(6000) | 行動を妨害する。1/2 で減速側: 加速中なら加速を0、そうでなければ減速を randint1(30)+10 ターン。1/2 で加速側: 減速中なら減速を0、そうでなければ加速を randint1(30)+10 ターン。 |
 | BANISH_ALL/ランダムなモンスター消滅 | one_in_(9000) | 行動を妨害し、半径100のモンスターを消滅させる。地上の街なら自宅と博物館以外の店を1つ選び、店主メッセージ後に store_shuffle する。 |
 | EAT_LIGHT/光源喰い | one_in_(3000) | 現在グリッドが CAVE_GLOW かつ CAVE_MNDK でなければ HP10 回復。装備光源が通常光源で燃料ありなら燃料/20 回復し燃料半減。tim_emission があればその値だけ回復して0にする。半径10を暗くし、影響モンスターに50ダメージ。 |
@@ -48,4 +48,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/mutation/mutation-flag-types.h`, `src/racial/mutation-racial-selector.cpp`, `src/mutation/mutation-processor.cpp`, `src/io/mutations-dump.cpp` ほか）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 13:20 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 20:48 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

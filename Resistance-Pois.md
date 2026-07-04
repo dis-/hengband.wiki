@@ -14,7 +14,7 @@
 per = 100;
 if (has_resist_pois(player_ptr)) per = (per + 2) / 3;
 if (is_oppose_pois(player_ptr)) per = (per + 2) / 3;
-dam = dam * per / 100;
+dam = dam \* per / 100;
 ~~~
 
 | 条件 | 効果 |
@@ -31,8 +31,8 @@ dam = dam * per / 100;
 病気打撃 calc_blow_disease() は毒属性ダメージ倍率とは別に、毒耐性と一時毒耐性をそれぞれ乱数式で軽減する。
 
 ~~~cpp
-if (has_resist_pois(player_ptr)) damage = damage * (randint1(4) + 4) / 9;
-if (is_oppose_pois(player_ptr)) damage = damage * (randint1(4) + 4) / 9;
+if (has_resist_pois(player_ptr)) damage = damage \* (randint1(4) + 4) / 9;
+if (is_oppose_pois(player_ptr)) damage = damage \* (randint1(4) + 4) / 9;
 
 if (!(has_resist_pois(player_ptr) || is_oppose_pois(player_ptr)))
     BadStatusSetter(player_ptr).mod_poison(randint1(monap_ptr->rlev) + 5);
@@ -44,8 +44,8 @@ calc_nuke_damage_rate() は通常毒耐性・一時毒耐性ごとに次の式�
 
 ~~~cpp
 per = 100;
-if (has_resist_pois(player_ptr)) per = (2 * per + 2) / 5;
-if (is_oppose_pois(player_ptr)) per = (2 * per + 2) / 5;
+if (has_resist_pois(player_ptr)) per = (2 \* per + 2) / 5;
+if (is_oppose_pois(player_ptr)) per = (2 \* per + 2) / 5;
 ~~~
 
 ## 一時耐性・補足
@@ -66,4 +66,4 @@ set_oppose_pois() は継続時間 v を 0 から 10000 に丸める。PlayerClas
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player/player-damage.cpp`, `src/player/player-status-resist.cpp`, `src/player/player-status-flags.cpp` ほか）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 09:52 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 20:48 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

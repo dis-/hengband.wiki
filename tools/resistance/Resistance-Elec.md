@@ -12,13 +12,13 @@ if (has_immune_elec(player_ptr)) return 0;
 
 for each flag in has_vuln_elec(player_ptr):
     if flag == FLAG_CAUSE_MUTATION:
-        per *= 2;
+        per \*= 2;
     else:
         per += per / 3;
 
 if (has_resist_elec(player_ptr)) per = (per + 2) / 3;
 if (is_oppose_elec(player_ptr)) per = (per + 2) / 3;
-dam = dam * per / 100;
+dam = dam \* per / 100;
 ~~~
 
 | 条件 | 効果 |

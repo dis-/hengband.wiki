@@ -8,19 +8,19 @@
 
 ## 効果
 
-ダメージ倍率は calc_chaos_damage_rate() の per で計算され、最終ダメージは dam * per / 100 になる。
+ダメージ倍率は calc_chaos_damage_rate() の per で計算され、最終ダメージは dam \* per / 100 になる。
 
     per = 100;
     if (has_resist_chaos(player_ptr)) {
-        per *= 600;
+        per \*= 600;
         per /= randrate(4, 7, mode);
     }
 
-CALC_RAND の randrate(4, 7, mode) は randint1(4) * 100 + 7 * 100。耐性ありの倍率は 60000 / (800..1100)、すなわち 54%..75% 相当になる。
+CALC_RAND の randrate(4, 7, mode) は randint1(4) \* 100 + 7 \* 100。耐性ありの倍率は 60000 / (800..1100)、すなわち 54%..75% 相当になる。
 
 | 条件 | 効果 |
 |---|---|
-| has_resist_chaos() | per *= 600; per /= randrate(4, 7, mode) |
+| has_resist_chaos() | per \*= 600; per /= randrate(4, 7, mode) |
 
 カオス属性の副次効果は effect_player_chaos() で処理される。check_multishadow() で回避した場合、ダメージ処理だけ行って副次効果へ進まない。
 
@@ -55,4 +55,4 @@ has_resist_chaos() は通常耐性に加えて ult_res を耐性要因に含め�
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player/player-damage.cpp`, `src/player/player-status-resist.cpp`, `src/player/player-status-flags.cpp` ほか）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 09:52 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 20:48 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

@@ -8,9 +8,9 @@
 
 ## 固有システム・特殊能力
 
-鍛冶師は職業能力として「目利き」を得る。最低レベル5、消費15、判定能力値は知能、失敗率20%で、武器・矢弾・防具を鑑定する。
+鍛冶師は職業能力として「目利き」を得る。最低レベル5、消費15、判定能力値は知能、難度20%で、武器・矢弾・防具を鑑定する。
 
-| 能力 | 最低レベル | 消費 | 判定能力値 | 失敗率 | 効果 |
+| 能力 | 最低レベル | 消費 | 判定能力値 | 難度 | 効果 |
 |---|---:|---:|---|---:|---|
 | 目利き | 5 | 15 | 知能 | 20% | 武器・矢弾・防具を鑑定する。 |
 
@@ -279,4 +279,4 @@ pval を持つ能力は、旧 pval が正なら差分ぶんだけ抽出量が増
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 20:07 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 20:48 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

@@ -10,13 +10,13 @@ cold_dam() は has_immune_cold(player_ptr) || (dam <= 0) なら 0 を返す。ca
 // cold_dam()
 if (has_immune_cold(player_ptr) || (dam <= 0)) return 0;
 
-dam = dam * calc_cold_damage_rate(player_ptr) / 100;
+dam = dam \* calc_cold_damage_rate(player_ptr) / 100;
 
 // calc_cold_damage_rate()
 per = 100;
 for each flag in has_vuln_cold(player_ptr):
     if flag == FLAG_CAUSE_MUTATION:
-        per *= 2;
+        per \*= 2;
     else:
         per += per / 3;
 

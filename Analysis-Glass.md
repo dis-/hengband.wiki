@@ -50,14 +50,14 @@
 | ID | キー | 名称（日本語） | 記号 | 主なフラグ | 破壊後の地形 |
 |---|---|---|---|---|---|
 | 199 | GLASS_FLOOR | ガラスの床 | `.` | LOS, PROJECTION, MOVE, FLOOR, CAN_FLY, CAN_DISINTEGRATE, TELEPORTABLE, GLASS | DARK_PIT（暗い落とし穴） |
-| 200 | OPEN_GLASS_DOOR | 開いたガラスのドア | `'` | LOS, CLOSE, CAN_FLY, CAN_DISINTEGRATE, TELEPORTABLE, GLASS | *FLOOR* |
-| 201 | BROKEN_GLASS_DOOR | 壊れたガラスのドア | `'` | LOS, CLOSE, CAN_FLY, CAN_DISINTEGRATE, TELEPORTABLE, GLASS | *FLOOR* |
-| 202 | CLOSED_GLASS_DOOR | ガラスのドア | `+` | LOS, OPEN, BASH, SPIKE, STONE, CAN_PASS, CAN_DISINTEGRATE, GLASS | *FLOOR* |
-| 203 | LOCKED_GLASS_DOOR_1 | 鍵のかかったガラスのドア | `+`（外見はガラスのドア） | LOS, OPEN, BASH, SPIKE, STONE, CAN_PASS, CAN_DISINTEGRATE, GLASS | *FLOOR* |
-| 204 | LOCKED_GLASS_DOOR_2 | 鍵のかかったガラスのドア | `+`（同上） | 同上 | *FLOOR* |
-| 205 | LOCKED_GLASS_DOOR_3 | 鍵のかかったガラスのドア | `+`（同上） | 同上 | *FLOOR* |
-| 206 | LOCKED_GLASS_DOOR_4 | 鍵のかかったガラスのドア | `+`（同上） | 同上 | *FLOOR* |
-| 218 | GLASS_WALL | ガラスの壁 | `#` | LOS, WALL, STONE, CAN_PASS, CAN_DISINTEGRATE, GLASS | *FLOOR* |
+| 200 | OPEN_GLASS_DOOR | 開いたガラスのドア | `'` | LOS, CLOSE, CAN_FLY, CAN_DISINTEGRATE, TELEPORTABLE, GLASS | \*FLOOR\* |
+| 201 | BROKEN_GLASS_DOOR | 壊れたガラスのドア | `'` | LOS, CLOSE, CAN_FLY, CAN_DISINTEGRATE, TELEPORTABLE, GLASS | \*FLOOR\* |
+| 202 | CLOSED_GLASS_DOOR | ガラスのドア | `+` | LOS, OPEN, BASH, SPIKE, STONE, CAN_PASS, CAN_DISINTEGRATE, GLASS | \*FLOOR\* |
+| 203 | LOCKED_GLASS_DOOR_1 | 鍵のかかったガラスのドア | `+`（外見はガラスのドア） | LOS, OPEN, BASH, SPIKE, STONE, CAN_PASS, CAN_DISINTEGRATE, GLASS | \*FLOOR\* |
+| 204 | LOCKED_GLASS_DOOR_2 | 鍵のかかったガラスのドア | `+`（同上） | 同上 | \*FLOOR\* |
+| 205 | LOCKED_GLASS_DOOR_3 | 鍵のかかったガラスのドア | `+`（同上） | 同上 | \*FLOOR\* |
+| 206 | LOCKED_GLASS_DOOR_4 | 鍵のかかったガラスのドア | `+`（同上） | 同上 | \*FLOOR\* |
+| 218 | GLASS_WALL | ガラスの壁 | `#` | LOS, WALL, STONE, CAN_PASS, CAN_DISINTEGRATE, GLASS | \*FLOOR\* |
 | 219 | PERMANENT_GLASS_WALL | 永久ガラスの壁 | `#` | LOS, WALL, PERMANENT, GLASS | （UNPERM 時に GLASS_WALL 化） |
 | 226 | GLASS_WALL_ON_SHALLOW_WATER | ガラスの壁 | `#` | LOS, WALL, STONE, CAN_PASS, CAN_DISINTEGRATE, GLASS | SHALLOW_WATER（浅い水） |
 | 239 | GLASS_WALL_ON_DEEP_WATER | ガラスの壁 | `#` | LOS, WALL, STONE, CAN_PASS, CAN_DISINTEGRATE, GLASS | DEEP_WATER（深い水） |
@@ -81,4 +81,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/TerrainDefinitions.jsonc`, `src/system/enums/terrain/terrain-characteristics.h`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 20:48 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

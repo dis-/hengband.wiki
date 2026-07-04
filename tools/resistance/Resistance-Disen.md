@@ -4,23 +4,23 @@
 
 ## 効果
 
-ダメージ倍率は calc_disenchant_damage_rate() の per で計算され、最終ダメージは dam * per / 100 になる。
+ダメージ倍率は calc_disenchant_damage_rate() の per で計算され、最終ダメージは dam \* per / 100 になる。
 
     per = 100;
     if (has_resist_disen(player_ptr)) {
-        per *= 600;
+        per \*= 600;
         per /= randrate(4, 7, mode);
     }
 
-CALC_RAND の randrate(4, 7, mode) は randint1(4) * 100 + 7 * 100。耐性ありの倍率は 60000 / (800..1100)、すなわち 54%..75% 相当になる。
+CALC_RAND の randrate(4, 7, mode) は randint1(4) \* 100 + 7 \* 100。耐性ありの倍率は 60000 / (800..1100)、すなわち 54%..75% 相当になる。
 
 | 条件 | 効果 |
 |---|---|
-| has_resist_disen() | per *= 600; per /= randrate(4, 7, mode) |
+| has_resist_disen() | per \*= 600; per /= randrate(4, 7, mode) |
 
 劣化属性の副次効果は effect_player_disenchant() で処理される。
 
-    ep_ptr->dam = ep_ptr->dam * calc_disenchant_damage_rate(player_ptr, CALC_RAND) / 100;
+    ep_ptr->dam = ep_ptr->dam \* calc_disenchant_damage_rate(player_ptr, CALC_RAND) / 100;
     if (!has_resist_disen(player_ptr) && !check_multishadow(player_ptr)) {
         apply_disenchant(player_ptr, 0);
     }

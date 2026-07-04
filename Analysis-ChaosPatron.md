@@ -83,7 +83,7 @@
 | 経験値減少（REW_LOSE_EXP） | 現在経験値の6分の1を失う。アンドロイドには無効。 |
 | 武器の呪縛（REW_CURSE_WP） | 装備中の近接武器を呪い、破壊する。 |
 | 防具の呪縛（REW_CURSE_AR） | 装備中の胴体防具を呪い、破壊する。 |
-| ダンジョン*破壊*（REW_DESTRUCT） | 周囲を*破壊*する。 |
+| ダンジョン\*破壊\*（REW_DESTRUCT） | 周囲を\*破壊\*する。 |
 
 ## 混沌の武器について
 
@@ -119,4 +119,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player/patron.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 20:48 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

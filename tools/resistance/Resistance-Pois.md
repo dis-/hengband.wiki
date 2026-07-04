@@ -10,7 +10,7 @@
 per = 100;
 if (has_resist_pois(player_ptr)) per = (per + 2) / 3;
 if (is_oppose_pois(player_ptr)) per = (per + 2) / 3;
-dam = dam * per / 100;
+dam = dam \* per / 100;
 ~~~
 
 | 条件 | 効果 |
@@ -27,8 +27,8 @@ dam = dam * per / 100;
 病気打撃 calc_blow_disease() は毒属性ダメージ倍率とは別に、毒耐性と一時毒耐性をそれぞれ乱数式で軽減する。
 
 ~~~cpp
-if (has_resist_pois(player_ptr)) damage = damage * (randint1(4) + 4) / 9;
-if (is_oppose_pois(player_ptr)) damage = damage * (randint1(4) + 4) / 9;
+if (has_resist_pois(player_ptr)) damage = damage \* (randint1(4) + 4) / 9;
+if (is_oppose_pois(player_ptr)) damage = damage \* (randint1(4) + 4) / 9;
 
 if (!(has_resist_pois(player_ptr) || is_oppose_pois(player_ptr)))
     BadStatusSetter(player_ptr).mod_poison(randint1(monap_ptr->rlev) + 5);
@@ -40,8 +40,8 @@ calc_nuke_damage_rate() は通常毒耐性・一時毒耐性ごとに次の式�
 
 ~~~cpp
 per = 100;
-if (has_resist_pois(player_ptr)) per = (2 * per + 2) / 5;
-if (is_oppose_pois(player_ptr)) per = (2 * per + 2) / 5;
+if (has_resist_pois(player_ptr)) per = (2 \* per + 2) / 5;
+if (is_oppose_pois(player_ptr)) per = (2 \* per + 2) / 5;
 ~~~
 
 ## 一時耐性・補足

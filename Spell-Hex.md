@@ -8,7 +8,7 @@ Spellbooks and spells of the Hex realm.
 
 ## [呪術入門] / [Handbook of Hex]
 
-| No. | 呪文名 / Spell | 習得Lv | 消費MP | 失率% | 効果 / Effect | 詳細効果（ソース準拠） |
+| No. | 呪文名 / Spell | 習得Lv | 消費MP | 難度 | 効果 / Effect | 詳細効果（ソース準拠） |
 | --- | --- | --- | --- | --- | --- | --- |
 | 0 | 邪なる祝福<br>Evily blessing | 1 | 2 | 20 | 祝福により攻撃精度と防御力が上がる。<br>Attempts to increase +to_hit of a weapon and AC | 【呪術】かけ続ける間、邪悪な祝福（命中率・ACにボーナス）を得る。 |
 | 1 | 軽傷の治癒<br>Cure light wounds | 1 | 2 | 20 | HPや傷を少し回復させる。<br>Heals cuts and HP a little. | 【呪術】かけ続ける間、毎ターン体力を 1d10 回復し、軽い切り傷を治す。 |
@@ -21,7 +21,7 @@ Spellbooks and spells of the Hex realm.
 
 ## [上級呪法] / [High Curse]
 
-| No. | 呪文名 / Spell | 習得Lv | 消費MP | 失率% | 効果 / Effect | 詳細効果（ソース準拠） |
+| No. | 呪文名 / Spell | 習得Lv | 消費MP | 難度 | 効果 / Effect | 詳細効果（ソース準拠） |
 | --- | --- | --- | --- | --- | --- | --- |
 | 8 | 氷の鎧<br>Armor of ice | 12 | 8 | 40 | 氷のオーラを身にまとい、防御力が上昇する。<br>Surrounds you with an icy aura and gives a bonus to AC. | 【呪術】かけ続ける間、氷の鎧を纏う（AC上昇・冷気オーラ）。 |
 | 9 | 重傷の治癒<br>Cure serious wounds | 12 | 9 | 35 | 体力や傷を多少回復させる。<br>Heals cuts and HP. | 【呪術】かけ続ける間、毎ターン体力を 2d10 回復し、切り傷を治す。 |
@@ -34,7 +34,7 @@ Spellbooks and spells of the Hex realm.
 
 ## [怨恨呪縛] / [Curse and Spelling]
 
-| No. | 呪文名 / Spell | 習得Lv | 消費MP | 失率% | 効果 / Effect | 詳細効果（ソース準拠） |
+| No. | 呪文名 / Spell | 習得Lv | 消費MP | 難度 | 効果 / Effect | 詳細効果（ソース準拠） |
 | --- | --- | --- | --- | --- | --- | --- |
 | 16 | 衝撃のクローク<br>Cloak of shock | 15 | 8 | 20 | 電気のオーラを身にまとい、動きが速くなる。<br>Gives lightning aura and a bonus to speed. | 【呪術】かけ続ける間、稲妻のオーラを纏う（触れた敵に電撃・加速）。 |
 | 17 | 致命傷の治癒<br>Cure critical wounds | 18 | 15 | 50 | 体力や傷を回復させる。<br>Heals cuts and HP greatly. | 【呪術】かけ続ける間、毎ターン体力を 4d10 回復し、傷を治す。 |
@@ -47,7 +47,7 @@ Spellbooks and spells of the Hex realm.
 
 ## [禁呪法大全] / [Forbidden Cursebook]
 
-| No. | 呪文名 / Spell | 習得Lv | 消費MP | 失率% | 効果 / Effect | 詳細効果（ソース準拠） |
+| No. | 呪文名 / Spell | 習得Lv | 消費MP | 難度 | 効果 / Effect | 詳細効果（ソース準拠） |
 | --- | --- | --- | --- | --- | --- | --- |
 | 24 | 反増殖結界<br>Anti multiply barrier | 5 | 6 | 35 | その階の増殖するモンスターの増殖を阻止する。<br>Obstructs all multiplying by monsters on entire floor. | 【呪術】かけ続ける間、モンスターの増殖を阻止する。 |
 | 25 | 全復活<br>Restoration | 22 | 24 | 70 | 経験値を徐々に復活し、減少した能力値を回復させる。<br>Restores experience and status. | 【呪術】かけ続ける間、毎ターン低下した能力値と経験値を回復する（全回復で自動終了）。 |
@@ -62,4 +62,4 @@ Spellbooks and spells of the Hex realm.
 
 > 🤖 このページは `lib/edit/SpellDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/SpellDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 19:24 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 20:48 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

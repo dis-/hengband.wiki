@@ -8,21 +8,21 @@
 
 ## 効果
 
-ダメージ倍率は calc_dark_damage_rate() の per で計算され、最終ダメージは dam * per / 100 になる。
+ダメージ倍率は calc_dark_damage_rate() の per で計算され、最終ダメージは dam \* per / 100 になる。
 
     per = 100;
     if (has_immune_dark(player_ptr)) return 0;
     if (has_resist_dark(player_ptr)) {
-        per *= 400;
+        per \*= 400;
         per /= randrate(4, 7, mode);
     }
 
-CALC_RAND の randrate(4, 7, mode) は randint1(4) * 100 + 7 * 100。耐性ありの倍率は 40000 / (800..1100)、すなわち 36%..50% 相当になる。
+CALC_RAND の randrate(4, 7, mode) は randint1(4) \* 100 + 7 \* 100。耐性ありの倍率は 40000 / (800..1100)、すなわち 36%..50% 相当になる。
 
 | 条件 | 効果 |
 |---|---|
 | has_immune_dark() | ダメージ倍率 0 |
-| has_resist_dark() | per *= 400; per /= randrate(4, 7, mode) |
+| has_resist_dark() | per \*= 400; per /= randrate(4, 7, mode) |
 
 暗黒属性の盲目付与は effect_player_dark() で処理される。
 
@@ -43,7 +43,7 @@ CALC_RAND の randrate(4, 7, mode) は randint1(4) * 100 + 7 * 100。耐性あ�
 
     per = 100;
     if (has_resist_dark(player_ptr)) {
-        per *= 400;
+        per \*= 400;
         per /= randrate(4, 7, mode);
     }
 
@@ -63,4 +63,4 @@ has_immune_dark() は TR_IM_DARK に加え、wraith_form または tim_imm_dark 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player/player-damage.cpp`, `src/player/player-status-resist.cpp`, `src/player/player-status-flags.cpp` ほか）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 13:36 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 20:48 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

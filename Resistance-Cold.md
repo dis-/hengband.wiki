@@ -14,13 +14,13 @@ cold_dam() は has_immune_cold(player_ptr) || (dam <= 0) なら 0 を返す。ca
 // cold_dam()
 if (has_immune_cold(player_ptr) || (dam <= 0)) return 0;
 
-dam = dam * calc_cold_damage_rate(player_ptr) / 100;
+dam = dam \* calc_cold_damage_rate(player_ptr) / 100;
 
 // calc_cold_damage_rate()
 per = 100;
 for each flag in has_vuln_cold(player_ptr):
     if flag == FLAG_CAUSE_MUTATION:
-        per *= 2;
+        per \*= 2;
     else:
         per += per / 3;
 
@@ -56,4 +56,4 @@ set_oppose_cold() は継続時間 v を 0 から 10000 に丸める。既に opp
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player/player-damage.cpp`, `src/player/player-status-resist.cpp`, `src/player/player-status-flags.cpp` ほか）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 09:52 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 20:48 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

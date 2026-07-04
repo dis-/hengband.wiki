@@ -104,10 +104,10 @@ const MONSTER_POWERS = (() => {
     return out;
   }
   for (const line of src.split(/\r?\n/)) {
-    // fields: level, smana(MP), %fail(=難度), manedam(威力基準), %manefail, use_stat, name
-    const m = line.match(/MonsterAbilityType::(\w+),\s*\{\s*(\d+),\s*(\d+),\s*(\d+),\s*(\d+),.*?_\("([^"]*)",\s*"([^"]*)"\)/);
+    // fields: level, smana(MP), %fail(=難度), manedam(威力基準), %manefail(ものまね難度), use_stat, name
+    const m = line.match(/MonsterAbilityType::(\w+),\s*\{\s*(\d+),\s*(\d+),\s*(\d+),\s*(\d+),\s*(\d+),.*?_\("([^"]*)",\s*"([^"]*)"\)/);
     if (m && !m[1].startsWith("XXX") && m[1] !== "SPECIAL") {
-      out.push({ token: m[1], level: Number(m[2]), mana: Number(m[3]), fail: Number(m[4]), manedam: Number(m[5]), ja: m[6], en: m[7] });
+      out.push({ token: m[1], level: Number(m[2]), mana: Number(m[3]), fail: Number(m[4]), manedam: Number(m[5]), manefail: Number(m[6]), ja: m[7], en: m[8] });
     }
   }
   return out;
@@ -1802,7 +1802,7 @@ function buildSpell() {
     for (const book of realm.books || []) {
       rbody += `\n## ${esc(book.name && book.name.ja)} / ${esc(book.name && book.name.en)}\n\n`;
       const headers = tech
-        ? ["No.", "呪文名 / Spell", "習得Lv", "消費MP", "失率%", "効果 / Effect", "詳細効果（ソース準拠）"]
+        ? ["No.", "呪文名 / Spell", "習得Lv", "消費MP", "難度", "効果 / Effect", "詳細効果（ソース準拠）"]
         : ["No.", "呪文名 / Spell", "効果 / Effect", "詳細効果（ソース準拠）"];
       const rows = (book.spells || []).map((s) => {
         count++;
@@ -1996,18 +1996,18 @@ const CLASS_TRAITS = {
   SAMURAI: ["Lv30〜: 恐怖耐性"],
   PALADIN: ["Lv40〜: 恐怖耐性"],
   CHAOS_WARRIOR: ["Lv30〜: カオス耐性", "Lv40〜: 恐怖耐性"],
-  MONK: ["Lv10〜: 加速（重い鎧を装備していない時）", "Lv25〜: 麻痺知らず（重い鎧を装備していない時）"],
-  FORCETRAINER: ["Lv10〜: 加速（重い鎧を装備していない時）", "Lv25〜: 麻痺知らず（重い鎧を装備していない時）"],
+  MONK: ["Lv10〜: 加速 **+レベル/10**（重い鎧を装備しておらず、他に加速源が無い時）", "Lv25〜: 麻痺知らず（重い鎧を装備していない時）"],
+  FORCETRAINER: ["Lv10〜: 加速 **+レベル/10**（重い鎧を装備しておらず、他に加速源が無い時）", "Lv25〜: 麻痺知らず（重い鎧を装備していない時）"],
   NINJA: [
     "常時: 遅消化、恐怖耐性、暗視（夜目・光源なしでも周囲が見える）",
-    "軽装時: 忍者の加速（レベルに応じて増加）。重い鎧を着ると別途加速が付くが軽快さは失われる",
+    "軽装時（両手が空くか攻撃可能）: 加速 **+3**、さらに他の加速源が無ければ **+レベル/10**。逆に重い鎧を着ると加速 **−レベル/10** のペナルティ",
     "Lv20〜: 毒耐性",
     "Lv25〜: 麻痺知らず（両手ともふさわしい武器の時）、器用さ維持",
     "Lv30〜: 透明視認",
   ],
   MINDCRAFTER: ["Lv10〜: 恐怖耐性", "Lv20〜: 賢さ維持", "Lv30〜: 混乱耐性", "Lv40〜: テレパシー"],
   BARD: ["常時: 轟音耐性"],
-  BERSERKER: ["常時: 腕力・器用さ・耐久の維持、急速回復、麻痺知らず、加速", "Lv40〜: 反射"],
+  BERSERKER: ["常時: 腕力・器用さ・耐久の維持、急速回復、麻痺知らず、加速 **+2**", "Lv40〜: 反射"],
   MIRROR_MASTER: ["Lv40〜: 反射"],
   ELEMENTALIST: [
     "選択した元素系統に応じて耐性・免疫を得る（Lv1で耐性、Lv30で免疫または上位耐性）:",
@@ -2195,6 +2195,23 @@ function buildClassPages() {
     const out = [`# ${esc(lbl.ja)} / ${esc(lbl.en)}`, "", nav, "", "## 概要", "", esc(classExps[i]?.ja || "")];
     const prose = readClassProse(token);
     if (prose) out.push("", prose);
+
+    // ものまね師: ものまね難度表（monster_powers の manefail=ものまね基本失敗率、manedam=威力）。
+    if (token === "IMITATOR" && MONSTER_POWERS.length) {
+      const imRows = [...MONSTER_POWERS]
+        .sort((a, b) => a.manefail - b.manefail || a.ja.localeCompare(b.ja))
+        .map((p) => [esc(p.ja), esc(p.manedam > 0 ? p.manedam : "-"), esc(p.manefail)]);
+      out.push(
+        "",
+        "## ものまね難度表",
+        "",
+        "ものまね（マネ）で再現できるモンスター能力ごとの **難度** と **威力**（`src/mspell/monster-power-table.cpp` の `monster_powers`）。**難度**は `manefail`（ものまねの基本失敗率）で、実際の失敗率はここから器用さ・レベル差・朦朧などで増減する（`倍返し` は威力を2倍にして再現）。**威力**は `manedam`（再現時の基準ダメージ、0 は非ダメージ能力）。",
+        "",
+        `<details>\n<summary>全 ${imRows.length} 種のものまね難度を表示（難度順）</summary>\n\n` +
+          mdTable(["能力 / Ability", "威力", "難度"], imRows) +
+          `\n\n</details>`
+      );
+    }
 
     // 青魔道師: full blue-magic list with learn level / MP / fail (monster_powers).
     if (token === "BLUE_MAGE" && MONSTER_POWERS.length) {

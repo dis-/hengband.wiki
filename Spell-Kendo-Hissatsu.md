@@ -8,7 +8,7 @@ Spellbooks and spells of the Kendo (Hissatsu) realm.
 
 ## [武芸諸譜] / [Bugei Shofu]
 
-| No. | 呪文名 / Spell | 習得Lv | 消費MP | 失率% | 効果 / Effect | 詳細効果（ソース準拠） |
+| No. | 呪文名 / Spell | 習得Lv | 消費MP | 難度 | 効果 / Effect | 詳細効果（ソース準拠） |
 | --- | --- | --- | --- | --- | --- | --- |
 | 0 | 飛飯綱<br>Tobi-Izuna | 1 | 15 | 0 | 2マス離れたところにいるモンスターを攻撃する。<br>Attacks a monster two squares away. | 2マス離れた敵に居合斬りを放つ（2倍打）。 |
 | 1 | 五月雨斬り<br>3-Way Attack | 3 | 10 | 0 | 3方向に対して攻撃する。<br>Attacks in 3 directions at one time. | 正面と左右斜めの3方向を攻撃する。 |
@@ -21,7 +21,7 @@ Spellbooks and spells of the Kendo (Hissatsu) realm.
 
 ## [柳生武芸帳] / [Yagyuu Bugeichou]
 
-| No. | 呪文名 / Spell | 習得Lv | 消費MP | 失率% | 効果 / Effect | 詳細効果（ソース準拠） |
+| No. | 呪文名 / Spell | 習得Lv | 消費MP | 難度 | 効果 / Effect | 詳細効果（ソース準拠） |
 | --- | --- | --- | --- | --- | --- | --- |
 | 8 | サーペンツタン<br>Serpent's Tongue | 19 | 10 | 0 | 毒耐性のないモンスターに大ダメージを与える。<br>Attacks a monster with more damage unless it has resistance to poison. | 毒属性の一撃。毒に弱い敵に大ダメージ。 |
 | 9 | 斬魔剣弐の太刀<br>Zammaken | 22 | 20 | 0 | 生命のない邪悪なモンスターに大ダメージを与えるが、他のモンスターには全く効果がない。<br>Attacks an evil unliving monster with great damage. Has no effect on other monsters. | 非生物・悪魔に特効の一撃（生命あるものには無効）。 |
@@ -34,7 +34,7 @@ Spellbooks and spells of the Kendo (Hissatsu) realm.
 
 ## [五輪書] / [Gorinnosho]
 
-| No. | 呪文名 / Spell | 習得Lv | 消費MP | 失率% | 効果 / Effect | 詳細効果（ソース準拠） |
+| No. | 呪文名 / Spell | 習得Lv | 消費MP | 難度 | 効果 / Effect | 詳細効果（ソース準拠） |
 | --- | --- | --- | --- | --- | --- | --- |
 | 16 | 捨て身<br>Desperate Attack | 18 | 40 | 0 | 強力な攻撃を繰り出す。次のターンまでの間、食らうダメージが増える。<br>Attacks with all of your power, but all damage you take will be doubled for one turn. | 全力の一撃。以後しばらく防御が下がる。 |
 | 17 | 雷撃鷲爪斬<br>Lightning Eagle | 22 | 22 | 0 | 電撃耐性のないモンスターに非常に大きいダメージを与える。<br>Attacks a monster with more damage unless it has resistance to electricity. | 電撃属性の一撃。電撃に弱い敵に大ダメージ。 |
@@ -47,7 +47,7 @@ Spellbooks and spells of the Kendo (Hissatsu) realm.
 
 ## [北辰一刀流皆伝] / [Hokusin Ittouryuu Kaiden]
 
-| No. | 呪文名 / Spell | 習得Lv | 消費MP | 失率% | 効果 / Effect | 詳細効果（ソース準拠） |
+| No. | 呪文名 / Spell | 習得Lv | 消費MP | 難度 | 効果 / Effect | 詳細効果（ソース準拠） |
 | --- | --- | --- | --- | --- | --- | --- |
 | 24 | 吸血鬼の牙<br>Vampire's Fang | 26 | 20 | 0 | 攻撃した相手の体力を吸いとり、自分の体力を回復させる。生命を持たないモンスターには通じない。<br>Attacks with vampiric strikes which absorb HP from a monster and heal you. Has no effect on unliving monsters. | 攻撃で敵のHPを吸収する一撃。 |
 | 25 | 幻惑<br>Moon Dazzling | 29 | 40 | 0 | 視界内の起きている全モンスターに朦朧、混乱、眠りを与えようとする。<br>Attempts to stun, confuse and put to sleep all waking monsters. | 武器を揺らし、視界内の敵に幻月の一撃。威力 Lv×4（眠り・混乱の敵に特効）。 |
@@ -62,4 +62,4 @@ Spellbooks and spells of the Kendo (Hissatsu) realm.
 
 > 🤖 このページは `lib/edit/SpellDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/SpellDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 19:24 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 20:48 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

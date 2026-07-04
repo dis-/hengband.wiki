@@ -10,7 +10,7 @@
 
 パラディンの**第一領域は破邪または暗黒のみ**から選択する（`realm1_choices`、`src/player/player-realm.cpp`）。第二領域は持たない。`U` コマンド能力はこの第一領域が善良な属性（＝破邪）か否かで分岐するため、実質的に破邪か暗黒かで決まる。呪文の詳細は [クラス別魔法: パラディン](Class-Magic-paladin) を参照。
 
-| 第一領域 | 能力 | 最低Lv | 消費 | 能力値 | 失敗率 | 効果 |
+| 第一領域 | 能力 | 最低Lv | 消費 | 能力値 | 難度 | 効果 |
 |---|---|---:|---:|---|---:|---|
 | 破邪（善良な属性） | ホーリー・ランス | 30 | 30 | 賢さ | 30% | ダメージ レベル×3 の聖なる炎のビームを放つ。 |
 | 暗黒 | ヘル・ランス | 30 | 30 | 賢さ | 30% | ダメージ レベル×3 の地獄の業火のビームを放つ。 |
@@ -206,4 +206,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 19:44 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 20:48 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

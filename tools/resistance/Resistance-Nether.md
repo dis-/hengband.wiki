@@ -4,21 +4,21 @@
 
 ## 効果
 
-ダメージ倍率は calc_nether_damage_rate() の per で計算され、最終ダメージは dam * per / 100 になる。
+ダメージ倍率は calc_nether_damage_rate() の per で計算され、最終ダメージは dam \* per / 100 になる。
 
     per = 100;
     if (has_resist_neth(player_ptr)) {
-        if (!PlayerRace(player_ptr).equals(PlayerRaceType::SPECTRE)) per *= 6;
-        per *= 100;
+        if (!PlayerRace(player_ptr).equals(PlayerRaceType::SPECTRE)) per \*= 6;
+        per \*= 100;
         per /= randrate(4, 7, mode);
     }
 
-CALC_RAND の randrate(4, 7, mode) は randint1(4) * 100 + 7 * 100。
+CALC_RAND の randrate(4, 7, mode) は randint1(4) \* 100 + 7 \* 100。
 
 | 条件 | 効果 |
 |---|---|
-| has_resist_neth() かつ種族が SPECTRE ではない | per *= 6; per *= 100; per /= randrate(4, 7, mode) |
-| has_resist_neth() かつ種族が SPECTRE | per *= 100; per /= randrate(4, 7, mode) |
+| has_resist_neth() かつ種族が SPECTRE ではない | per \*= 6; per \*= 100; per /= randrate(4, 7, mode) |
+| has_resist_neth() かつ種族が SPECTRE | per \*= 100; per /= randrate(4, 7, mode) |
 
 地獄属性の副次効果は effect_player_nether() で処理される。
 

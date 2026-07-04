@@ -8,7 +8,7 @@ Spellbooks and spells of the Music realm.
 
 ## [見習い教本] / [Apprentice Handbook]
 
-| No. | 呪文名 / Spell | 習得Lv | 消費MP | 失率% | 効果 / Effect | 詳細効果（ソース準拠） |
+| No. | 呪文名 / Spell | 習得Lv | 消費MP | 難度 | 効果 / Effect | 詳細効果（ソース準拠） |
 | --- | --- | --- | --- | --- | --- | --- |
 | 0 | 遅鈍の歌<br>Song of Holding | 1 | 1 | 10 | 視界内の全てのモンスターを減速させる。抵抗されると無効。<br>Attempts to slow all monsters in sight. | 【歌】歌い続ける間、視界内の敵を毎ターン減速させる。威力 Lv。 |
 | 1 | 祝福の歌<br>Song of Blessing | 2 | 1 | 10 | 命中率とACのボーナスを得る。<br>Gives a bonus to hit and AC for a few turns. | 【歌】歌い続ける間、祝福（命中率・ACにボーナス）を得る。 |
@@ -21,7 +21,7 @@ Spellbooks and spells of the Music realm.
 
 ## [詩人楽曲集] / [Minstrel's Music]
 
-| No. | 呪文名 / Spell | 習得Lv | 消費MP | 失率% | 効果 / Effect | 詳細効果（ソース準拠） |
+| No. | 呪文名 / Spell | 習得Lv | 消費MP | 難度 | 効果 / Effect | 詳細効果（ソース準拠） |
 | --- | --- | --- | --- | --- | --- | --- |
 | 8 | 霊的知覚<br>Clairaudience | 12 | 3 | 40 | 近くの罠/扉/階段を感知する。レベル15で全てのモンスター、20で財宝とアイテムを感知できるようになる。レベル25で周辺の地形を感知し、40でその階全体を永久に照らし、ダンジョン内のすべてのアイテムを感知する。この効果は歌い続けることで順に起こる。<br>Detects traps, doors and stairs in your vicinity. And detects all monsters at level 15, treasures and items at level 20. Maps nearby area at level 25. Lights and know the whole level at level 40. These effects accumulate as the song continues. | 【歌】歌い続けるほど感知範囲が拡大。半径30の罠・扉・階段感知から始まり、継続で敵・アイテム・地形・千里眼まで広がる。 |
 | 9 | 魂の歌<br>Soul Shriek | 15 | 16 | 42 | 視界内の全てのモンスターに対して精神攻撃を行う。<br>Damages all monsters in sight with PSI damages. | 【歌】歌い続ける間、視界内の敵に毎ターン精神攻撃。ダメージ 1d(Lv×3/2)。 |
@@ -34,7 +34,7 @@ Spellbooks and spells of the Music realm.
 
 ## [リヴェンデルの竪琴] / [Harps of Rivendell]
 
-| No. | 呪文名 / Spell | 習得Lv | 消費MP | 失率% | 効果 / Effect | 詳細効果（ソース準拠） |
+| No. | 呪文名 / Spell | 習得Lv | 消費MP | 難度 | 効果 / Effect | 詳細効果（ソース準拠） |
 | --- | --- | --- | --- | --- | --- | --- |
 | 16 | フルゥの行進曲<br>Hru's March | 10 | 4 | 20 | 壁を掘り進む。自分の足元のアイテムは蒸発する。<br>Makes you be able to burrow into walls. Objects under your feet evaporate. | 【歌】歌い続ける間、自分の周囲の壁を毎ターン分解する。 |
 | 17 | フィンロドの護り<br>Finrod's Resistance | 22 | 5 | 30 | 酸、電撃、炎、冷気、毒に対する耐性を得る。装備による耐性に累積する。<br>Gives resistance to fire, cold, electricity, acid and poison. These resistances can be added to those from equipment for more powerful resistances. | 【歌】歌い続ける間、酸・電撃・火炎・冷気・毒の全耐性を得る。 |
@@ -47,7 +47,7 @@ Spellbooks and spells of the Music realm.
 
 ## [ベレリアンドの詩] / [Lays of Beleriand]
 
-| No. | 呪文名 / Spell | 習得Lv | 消費MP | 失率% | 効果 / Effect | 詳細効果（ソース準拠） |
+| No. | 呪文名 / Spell | 習得Lv | 消費MP | 難度 | 効果 / Effect | 詳細効果（ソース準拠） |
 | --- | --- | --- | --- | --- | --- | --- |
 | 24 | 破壊の旋律<br>Wrecking Pattern | 23 | 18 | 20 | 周囲のダンジョンを揺らし、壁と床をランダムに入れ変える。<br>Shakes dungeon structure, and results in random swapping of floors and walls. | 【歌】歌い続ける間、毎ターン周囲に地震を起こす（半径10）。 |
 | 25 | 停滞の歌<br>Stationary Shriek | 30 | 30 | 30 | 視界内の全てのモンスターを麻痺させようとする。抵抗されると無効。<br>Attempts to freeze all monsters in sight. | 【歌】歌い続ける間、視界内の敵を毎ターン拘束（麻痺）する。威力 Lv×4。 |
@@ -62,4 +62,4 @@ Spellbooks and spells of the Music realm.
 
 > 🤖 このページは `lib/edit/SpellDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/SpellDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 19:24 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 20:48 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

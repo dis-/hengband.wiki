@@ -4,19 +4,19 @@
 
 ## 効果
 
-ダメージ倍率は calc_sound_damage_rate() の per で計算され、最終ダメージは dam * per / 100 になる。
+ダメージ倍率は calc_sound_damage_rate() の per で計算され、最終ダメージは dam \* per / 100 になる。
 
     per = 100;
     if (has_resist_sound(player_ptr)) {
-        per *= 500;
+        per \*= 500;
         per /= randrate(4, 7, mode);
     }
 
-CALC_RAND の randrate(4, 7, mode) は randint1(4) * 100 + 7 * 100。耐性ありの倍率は 50000 / (800..1100)、すなわち 45%..62% 相当になる。
+CALC_RAND の randrate(4, 7, mode) は randint1(4) \* 100 + 7 \* 100。耐性ありの倍率は 50000 / (800..1100)、すなわち 45%..62% 相当になる。
 
 | 条件 | 効果 |
 |---|---|
-| has_resist_sound() | per *= 500; per /= randrate(4, 7, mode) |
+| has_resist_sound() | per \*= 500; per /= randrate(4, 7, mode) |
 
 轟音属性の副次効果は effect_player_sound() で処理される。
 
@@ -37,7 +37,7 @@ CALC_RAND の randrate(4, 7, mode) は randint1(4) * 100 + 7 * 100。耐性あ�
 | 処理 | 条件 | 効果 |
 |---|---|---|
 | effect_player_plasma() | !has_resist_sound() かつ !check_multishadow() かつ dam > 40 | randnum1<short>(35) の朦朧 |
-| effect_player_plasma() | !has_resist_sound() かつ !check_multishadow() かつ dam <= 40 | randnum1<short>(dam * 3 / 4 + 5) の朦朧 |
+| effect_player_plasma() | !has_resist_sound() かつ !check_multishadow() かつ dam <= 40 | randnum1<short>(dam \* 3 / 4 + 5) の朦朧 |
 | effect_player_water() | !has_resist_sound() かつ !has_resist_water() かつ !check_multishadow() | randnum1<short>(40) の朦朧 |
 | effect_player_force() | !has_resist_sound() かつ !check_multishadow() | randnum1<short>(20) の朦朧 |
 | effect_player_rocket() | !has_resist_sound() かつ !check_multishadow() | randnum1<short>(20) の朦朧 |
