@@ -26,7 +26,6 @@
 
 ### [🔬 解析 / Analysis](Analysis)
 
-- [🧮 スコアの算出方法 / Scoring](Score)
 - ⚔️ 戦闘 / Combat
   - [近接武器攻撃](Analysis-MeleeWeapon)
   - [近接素手攻撃](Analysis-MartialArts)
@@ -63,6 +62,7 @@
   - [アイテムレベルが決まるルール](Analysis-ItemLevel)
   - [折れた武器修復](Analysis-WeaponRepair)
 - ⚙️ システム・その他 / System
+  - [スコアの算出方法 / Scoring](Score)
   - [店舗](Analysis-Store)
   - [自動拾い](Analysis-Autopick)
   - [ガラス地形](Analysis-Glass)

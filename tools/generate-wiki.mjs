@@ -2978,7 +2978,6 @@ function buildSidebar() {
     `  - [悪夢モード / Nightmare](Nightmare)\n` +
     `  - [帰還・上り階段なし / Downward](Ironman-Downward)\n` +
     `\n### [🔬 解析 / Analysis](Analysis)\n\n` +
-    `- [🧮 スコアの算出方法 / Scoring](Score)\n` +
     `- ⚔️ 戦闘 / Combat\n` +
     `  - [近接武器攻撃](Analysis-MeleeWeapon)\n` +
     `  - [近接素手攻撃](Analysis-MartialArts)\n` +
@@ -3015,6 +3014,7 @@ function buildSidebar() {
     `  - [アイテムレベルが決まるルール](Analysis-ItemLevel)\n` +
     `  - [折れた武器修復](Analysis-WeaponRepair)\n` +
     `- ⚙️ システム・その他 / System\n` +
+    `  - [スコアの算出方法 / Scoring](Score)\n` +
     `  - [店舗](Analysis-Store)\n` +
     `  - [自動拾い](Analysis-Autopick)\n` +
     `  - [ガラス地形](Analysis-Glass)\n` +
