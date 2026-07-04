@@ -56,15 +56,26 @@
 
 ## 習熟度の上限
 
-各技能で到達できる熟練度の最高ランク（`lib/edit/ClassSkillDefinitions.txt`）。武器全般は全武器種のうち最も高く到達できるランク。
+各技能で到達できる熟練度の最高ランク（`lib/edit/ClassSkillDefinitions.txt`）。武器種ごとの内訳は次節「武器熟練度」を参照。
 
 | 技能 / Skill | 上限ランク / Cap |
 | --- | --- |
-| 武器全般 / Weapons | [初心者] |
 | 素手（マーシャルアーツ） / Martial arts | [初心者] |
 | 二刀流 / Dual wielding | [初心者] |
 | 乗馬 / Riding | [初心者] |
 | 盾 / Shield | [初心者] |
+
+## 武器熟練度
+
+武器種ごとの初期ランクと到達できる上限ランク（`lib/edit/ClassSkillDefinitions.txt` の `W:` 定義）。ランクは [初心者] < [入門者] < [熟練者] < [エキスパート] < [達人]。
+
+<details>
+<summary>全 0 種の武器熟練度を表示</summary>
+
+| 分類 / Category | 武器 / Weapon | 初期 / Initial | 上限 / Cap |
+| --- | --- | --- | --- |
+
+</details>
 
 ## 魔法・特殊能力
 
@@ -98,4 +109,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 15:28 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 18:31 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

@@ -1937,12 +1937,31 @@ function parseClassSkillCaps() {
     const block = blocks[i + 1] || "";
     const s = {};
     for (const m of block.matchAll(/^S:(\d+):(\d+):(\d+)/gm)) s[Number(m[1])] = Number(m[3]);
+    // Full per-weapon caps: key "tvalOffset|sval" -> {start, max} (rank index 0-4).
+    const weapons = new Map();
     let maxWeaponRank = 0;
-    for (const m of block.matchAll(/^W:\d+:\d+:(\d+):(\d+)/gm)) maxWeaponRank = Math.max(maxWeaponRank, Number(m[2]));
-    out.set(name, { sude: s[0] ?? 0, nitouryu: s[1] ?? 0, riding: s[2] ?? 0, shield: s[3] ?? 0, maxWeaponRank });
+    for (const m of block.matchAll(/^W:(\d+):(\d+):(\d+):(\d+)/gm)) {
+      weapons.set(`${m[1]}|${m[2]}`, { start: Number(m[3]), max: Number(m[4]) });
+      maxWeaponRank = Math.max(maxWeaponRank, Number(m[4]));
+    }
+    out.set(name, { sude: s[0] ?? 0, nitouryu: s[1] ?? 0, riding: s[2] ?? 0, shield: s[3] ?? 0, maxWeaponRank, weapons });
   }
   return out;
 }
+
+// Real weapon baseitems (tval BOW..SWORD = 19..23) for the per-class weapon-proficiency list,
+// grouped by category (label, tval). W: lines key weapons by "tvalOffset|sval" (offset = tval-19).
+const WEAPON_CATEGORIES = [
+  ["弓・射撃 / Bows", 19],
+  ["掘削具 / Diggers", 20],
+  ["鈍器 / Hafted", 21],
+  ["長柄 / Polearms", 22],
+  ["剣 / Swords", 23],
+];
+const WEAPON_ITEMS = D.Baseitem
+  .filter((b) => b.itemkind && b.itemkind.type_value >= 19 && b.itemkind.type_value <= 23)
+  .map((b) => ({ tval: b.itemkind.type_value, sval: b.itemkind.subtype_value, ja: b.name?.ja || "", en: b.name?.en || "" }))
+  .sort((a, b) => a.tval - b.tval || a.sval - b.sval);
 
 function parsePersonalities() {
   const src = readSource("src/player/player-personality.cpp");
@@ -2027,6 +2046,17 @@ function buildClassPages() {
     const magicStat = bothOf(L, "magicStatus", c.magic_status);
     const realms = c.realms?.length ? c.realms.map((r) => bothOf(L, "realmLabel", r.name)).join(", ") : "-";
 
+    // Full per-weapon proficiency list (initial + cap rank), grouped by category.
+    const weaponRows = [];
+    for (const [catLabel, tval] of WEAPON_CATEGORIES) {
+      for (const it of WEAPON_ITEMS) {
+        if (it.tval !== tval) continue;
+        const cap = caps.weapons?.get(`${tval - 19}|${it.sval}`);
+        if (!cap) continue;
+        weaponRows.push([catLabel, esc(it.ja), SKILL_RANKS[cap.start] ?? "-", SKILL_RANKS[cap.max] ?? "-"]);
+      }
+    }
+
     const out = [`# ${esc(lbl.ja)} / ${esc(lbl.en)}`, "", nav, "", "## 概要", "", esc(classExps[i]?.ja || "")];
     const prose = readClassProse(token);
     if (prose) out.push("", prose);
@@ -2056,18 +2086,25 @@ function buildClassPages() {
       "",
       "## 習熟度の上限",
       "",
-      "各技能で到達できる熟練度の最高ランク（`lib/edit/ClassSkillDefinitions.txt`）。武器全般は全武器種のうち最も高く到達できるランク。",
+      "各技能で到達できる熟練度の最高ランク（`lib/edit/ClassSkillDefinitions.txt`）。武器種ごとの内訳は次節「武器熟練度」を参照。",
       "",
       mdTable(
         ["技能 / Skill", "上限ランク / Cap"],
         [
-          ["武器全般 / Weapons", SKILL_RANKS[caps.maxWeaponRank ?? 0]],
           ["素手（マーシャルアーツ） / Martial arts", weaponExpRank(caps.sude ?? 0)],
           ["二刀流 / Dual wielding", weaponExpRank(caps.nitouryu ?? 0)],
           ["乗馬 / Riding", ridingExpRank(caps.riding ?? 0)],
           ["盾 / Shield", weaponExpRank(caps.shield ?? 0)],
         ]
       ),
+      "",
+      "## 武器熟練度",
+      "",
+      "武器種ごとの初期ランクと到達できる上限ランク（`lib/edit/ClassSkillDefinitions.txt` の `W:` 定義）。ランクは [初心者] < [入門者] < [熟練者] < [エキスパート] < [達人]。",
+      "",
+      `<details>\n<summary>全 ${weaponRows.length} 種の武器熟練度を表示</summary>\n\n` +
+        mdTable(["分類 / Category", "武器 / Weapon", "初期 / Initial", "上限 / Cap"], weaponRows) +
+        `\n\n</details>`,
       "",
       "## 魔法・特殊能力",
       "",
