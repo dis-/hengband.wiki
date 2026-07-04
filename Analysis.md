@@ -62,11 +62,18 @@
 | [ガラス地形](Analysis-Glass) | ガラス地形の性質（視線・破壊・通過） |
 | [太古の怨念](Analysis-AncientGrudge) | TY_CURSE が起こす凶悪なランダム効果 |
 | [ウィザードコマンド](Analysis-WizardCommand) | デバッグ用ウィザードコマンド一覧 |
-| [AttributeType 一覧](Analysis-AttributeTypes) | 投射・ブレス・ボルト等で使う効果属性IDと対象別処理先 |
+
+## 🗂️ 逆引き・一覧 / Catalogs
+
+| 項目 | 内容 |
+| --- | --- |
+| [AttributeType 一覧](Analysis-AttributeTypes) | 効果属性ID（酸・火炎…）別の対象別処理（属性→効果の順引き） |
+| [プレイヤー耐性一覧](Resistances) | 耐性・免疫・弱点・能力値維持・防御能力の具体的効果（耐性→軽減の逆引き） |
+| [突然変異一覧](Mutations) | 発動型・ランダム発動型・常時型の全96種を種類別に分類 |
 
 ※ 旧 Wiki「解析」の全項目を移植し、現行ソースで再検証・再導出済みです。関連: [スコアの算出方法](Score) ・ [鉄人オプション](Ironman)。
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `mars.kmc.gr.jp/~dis/heng_wiki` 解析/* を現行ソースで再検証）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 07:52 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 13:43 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

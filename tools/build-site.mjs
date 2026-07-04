@@ -21,7 +21,7 @@ const NAV = [
   ["index.html", "🏠 ホーム"], ["Races.html", "🧬 種族"], ["Monsters.html", "👹 モンスター"], ["Items.html", "🗡️ アイテム"],
   ["Artifacts.html", "💎 アーティファクト"], ["Dungeons.html", "🏰 ダンジョン"], ["Terrain.html", "🌲 地形"],
   ["Spells.html", "✨ 呪文"], ["Class-Magic.html", "🎓 クラス別魔法"],
-  ["Score.html", "🧮 スコア"], ["Ironman.html", "🛡️ 鉄人"], ["Analysis.html", "🔬 解析"], ["Resistances.html", "🛡️ 耐性"], ["Mutations.html", "🧬 変異"],
+  ["Score.html", "🧮 スコア"], ["Ironman.html", "🛡️ 鉄人"], ["Analysis.html", "🔬 解析"],
 ];
 
 const STYLE = `:root{--bg:#fff;--fg:#1f2328;--muted:#656d76;--line:#d0d7de;--head:#f6f8fa;--link:#0969da}

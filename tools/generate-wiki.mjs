@@ -2895,7 +2895,9 @@ function buildAnalysis() {
     { file: "Analysis-WizardCommand", ja: "ウィザードコマンド", cat: "system", desc: "デバッグ用ウィザードコマンド一覧", src: "`src/wizard/`" },
   ];
   const GENERATED_ANALYSIS = [
-    { file: "Analysis-AttributeTypes", ja: "AttributeType 一覧", cat: "system", desc: "投射・ブレス・ボルト等で使う効果属性IDと対象別処理先", src: "`src/effect/attribute-types.h`, `src/effect/effect-*-switcher.cpp`" },
+    { file: "Analysis-AttributeTypes", ja: "AttributeType 一覧", cat: "catalog", desc: "効果属性ID（酸・火炎…）別の対象別処理（属性→効果の順引き）", src: "`src/effect/attribute-types.h`, `src/effect/effect-*-switcher.cpp`" },
+    { file: "Resistances", ja: "プレイヤー耐性一覧", cat: "catalog", desc: "耐性・免疫・弱点・能力値維持・防御能力の具体的効果（耐性→軽減の逆引き）", src: "`src/object-enchant/tr-types.h`" },
+    { file: "Mutations", ja: "突然変異一覧", cat: "catalog", desc: "発動型・ランダム発動型・常時型の全96種を種類別に分類", src: "`src/mutation/mutation-flag-types.h`" },
   ];
   const ALL_ANALYSIS = [...ANALYSIS, ...GENERATED_ANALYSIS];
 
@@ -2913,6 +2915,7 @@ function buildAnalysis() {
     ["chara", "🧙 キャラクター / Character"],
     ["item", "🎒 アイテム / Items"],
     ["system", "⚙️ システム・その他 / System"],
+    ["catalog", "🗂️ 逆引き・一覧 / Catalogs"],
   ];
   const idx = [
     "# 解析 / Analysis",
@@ -3065,9 +3068,8 @@ function buildHome() {
     `- 🧮 **[スコアの算出方法 / Scoring](Score)** — ハイスコアの計算式\n` +
     `- 🛡️ **[鉄人オプション / Ironman Options](Ironman)** — 高難度オプション各種\n` +
     `  - [店を使用しない](Ironman-Shops) ・ [最小フロア](Ironman-SmallestFloor) ・ [アリーナフロア強制](Ironman-ForceArenaFloor) ・ [常に特殊な部屋](Ironman-Rooms) ・ [悪夢モード](Nightmare) ・ [帰還・上り階段なし](Ironman-Downward)\n` +
-    `- 🔬 **[解析 / Analysis](Analysis)** — ソースコードから再導出したゲーム内部仕様の解説（戦闘・モンスター・キャラクター）\n` +
-    `- 🛡️ **[プレイヤー耐性一覧 / Resistances](Resistances)** — 各耐性・免疫・弱点・能力値維持・防御能力の具体的効果\n` +
-    `- 🧬 **[突然変異一覧 / Mutations](Mutations)** — 発動型・ランダム発動型・常時型の全96種を種類別に分類\n` +
+    `- 🔬 **[解析 / Analysis](Analysis)** — ソースコードから再導出したゲーム内部仕様の解説（戦闘・モンスター・キャラクター・システム）\n` +
+    `  - 🗂️ 逆引き・一覧: [AttributeType 一覧](Analysis-AttributeTypes) ・ [🛡️ プレイヤー耐性一覧](Resistances) ・ [🧬 突然変異一覧](Mutations)\n` +
     `\n---\n\n` +
     `> 🤖 全ページ自動生成。手動編集しないでください（\`tools/generate-wiki.mjs\` で再生成）。\n` +
     `> All pages auto-generated — do not edit by hand (regenerate via \`tools/generate-wiki.mjs\`).\n` +
@@ -3145,15 +3147,10 @@ function buildSidebar() {
     `  - [太古の怨念](Analysis-AncientGrudge)\n` +
     `  - [ウィザードコマンド](Analysis-WizardCommand)\n` +
     `  - [AttributeType 一覧](Analysis-AttributeTypes)\n` +
-    `\n### [🛡️ プレイヤー耐性 / Resistances](Resistances)\n\n` +
-    `- [🔥 元素耐性](Resistances)\n` +
-    `- [🌀 上位・状態異常耐性](Resistances)\n` +
-    `- [🛡️ 免疫](Resistances) ・ [⚠️ 弱点](Resistances)\n` +
-    `- [💪 能力値維持](Resistances) ・ [✨ 防御能力](Resistances)\n` +
-    `\n### [🧬 突然変異一覧 / Mutations](Mutations)\n\n` +
-    `- [発動型](Mutations-Activatable)\n` +
-    `- [ランダム発動型](Mutations-Random)\n` +
-    `- [常時型](Mutations-Constant)\n`;
+    `- 🛡️ [プレイヤー耐性一覧 / Resistances](Resistances)\n` +
+    `  - [元素耐性](Resistances) ・ [上位・状態異常](Resistances) ・ [免疫](Resistances) ・ [弱点](Resistances) ・ [能力値維持](Resistances) ・ [防御能力](Resistances)\n` +
+    `- 🧬 [突然変異一覧 / Mutations](Mutations)\n` +
+    `  - [発動型](Mutations-Activatable) ・ [ランダム発動型](Mutations-Random) ・ [常時型](Mutations-Constant)\n`;
   return [{ file: "_Sidebar.md", content }];
 }
 
