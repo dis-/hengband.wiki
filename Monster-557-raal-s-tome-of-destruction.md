@@ -2,26 +2,36 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-63.svg" width="32" height="46" alt="?" title="? · Red"> · ID 557 · [モンスター索引 / Index](Monsters) · [Lv30-39 一覧](Monsters-Lv30-39)
 
-| 項目 / Field | 値 / Value |
+**［生きていない/Nonliving］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 50d10（固定 500） | 150 | +10（120） | 15 | 20（200ft） | 36 | 4 | 1500 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 36 |
-| 希少度 / Rarity | 4 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 50d10 |
-| AC / AC | 150 |
-| 経験値 / Exp | 1500 |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 15 |
+| 行動 / Behavior | 移動しない/Never Move ・ 冷血/Cold Blood ・ テレパシー感知不可/Not sensed by telepathy |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/2）
 
-移動しない/Never Move, 生きていない/Nonliving, 邪悪/Evil, 冷血/Cold Blood, EMPTY_MIND, 最大体力固定/Force Max HP, 混乱しない/No Confuse, 恐怖しない/No Fear, 眠らない/No Sleep, 酸免疫/Immune Acid, 毒免疫/Immune Poison, 冷気免疫/Immune Cold, 電撃免疫/Immune Elec, HURT_FIRE, RES_NETH, RES_TELE
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 火炎のブレス/Breathe Fire ・ 冷気のブレス/Breathe Cold ・ 毒のブレス/Breathe Poison ・ 地獄のブレス/Breathe Nether |
+| 攻撃魔法 / Attack spells | 酸のボルト/acid bolt ・ 魔力のボルト/mana bolt ・ 水のボルト/water bolt ・ 毒のボール/poison ball |
 
-## 発動能力 / Abilities （使用確率 1/2）
+## 耐性・無効 / Resistances
 
-BO_ACID, 火炎のブレス/Breathe Fire, BO_MANA, 冷気のブレス/Breathe Cold, 毒のブレス/Breathe Poison, BO_WATE, BA_POIS, 地獄のブレス/Breathe Nether
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 酸/acid ・ 毒/poison ・ 冷気/frost ・ 電撃/lightning |
+| 耐性 / Resistance | 地獄/nether |
+| 無効 / Nullifies | 混乱/confusion ・ 恐怖/fear ・ 睡眠/sleep ・ テレポート/teleport |
+| 弱点 / Weak to | 火炎/fire |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 意識を持った秘密の書で、悪意を持って呪文を唱えてくる。
 
@@ -31,4 +41,4 @@ BO_ACID, 火炎のブレス/Breathe Fire, BO_MANA, 冷気のブレス/Breathe Co
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

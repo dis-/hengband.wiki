@@ -2,31 +2,44 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-108.svg" width="32" height="46" alt="l" title="l · Blue"> · ID 1345 · [モンスター索引 / Index](Monsters) · [Lv70-99 一覧](Monsters-Lv70-99)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［生きていない/Nonliving］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 110d100（固定 11000） | 120 | +20（130） | 20 | 14（140ft） | 70 | 3 | 42000 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 70 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 130 (+20) |
-| 体力 / HP | 110d100 |
-| AC / AC | 120 |
-| 経験値 / Exp | 42000 |
-| 感知範囲 / Vision | 14 |
-| 警戒度 / Alertness | 20 |
+| 行動 / Behavior | テレパシー感知不可/Not sensed by telepathy ・ 飛行/Can Fly ・ 強力/Powerful ・ 扉を打ち破る/Bash Door |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| その他 / Other | 話す/Speaks |
+
+## ドロップ / Drops
+
+- アイテム4d2個/4d2 items ・ 上質以上を落とす/Drops good
 
 ## 打撃 / Blows
 
 - 押し潰す/Crush · 地震/Shatter — 15d10
 - 押し潰す/Crush · 地震/Shatter — 15d10
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/2）
 
-ユニーク/Unique, 最大体力固定/Force Max HP, DROP_4D2, DROP_GOOD, EMPTY_MIND, 生きていない/Nonliving, RES_LITE, RES_DARK, RES_NETH, RES_WATE, RES_PLAS, RES_SHAR, RES_SOUN, RES_CHAO, RES_NEXU, RES_DISE, RES_WALL, RES_INER, RES_TIME, RES_GRAV, RES_TELE, 恐怖しない/No Fear, 朦朧しない/No Stun, 混乱しない/No Confuse, 眠らない/No Sleep, 飛行/Can Fly, SPEAK_ALL, 強力/Powerful, 扉を打ち破る/Bash Door
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 発射 / Missiles | ロケット/Rocket |
+| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt ・ プラズマのボルト/plasma bolt ・ 電撃のボルト/lightning bolt ・ 光の剣/Psycho-spear ・ ファイアボール/Fire Ball ・ マジックミサイル/Magic Missile |
 
-## 発動能力 / Abilities （使用確率 1/2）
+## 耐性・無効 / Resistances
 
-BO_MANA, BO_PLAS, BO_ELEC, ロケット/Rocket, PSY_SPEAR, ファイアボール/Fire Ball, マジックミサイル/Magic Missile
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 耐性 / Resistance | 閃光/light ・ 暗黒/darkness ・ 地獄/nether ・ 水/water ・ プラズマ/plasma ・ 破片/shards ・ 轟音/sound ・ カオス/chaos ・ 因果混乱/nexus ・ 劣化/disenchant ・ 岩石/rock ・ 遅鈍/inertia ・ 時間逆転/time ・ 重力/gravity |
+| 無効 / Nullifies | テレポート/teleport ・ 恐怖/fear ・ 朦朧/stun ・ 混乱/confusion ・ 睡眠/sleep |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > マッコウクジラに形状の似た大型旗艦。敵母星に駐留しており、全艦隊を指揮する旗艦である。文字通り敵の中枢として機能し、その圧倒的な火力、耐久力からベルサーを代表する存在となっている。(ダライアスバースト タイトー)
 
@@ -36,4 +49,4 @@ BO_MANA, BO_PLAS, BO_ELEC, ロケット/Rocket, PSY_SPEAR, ファイアボール
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

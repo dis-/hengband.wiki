@@ -2,16 +2,23 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-black-46.svg" width="32" height="46" alt="." title=". · Black"> · ID 803 · [モンスター索引 / Index](Monsters) · [Lv70-99 一覧](Monsters-Lv70-99)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［量子生物/Quantum］** **［生きていない/Nonliving］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 65d100（固定 6500） | 100 | +15（125） | 20 | 30（300ft） | 72 | 2 | 32500 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 72 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 125 (+15) |
-| 体力 / HP | 65d100 |
-| AC / AC | 100 |
-| 経験値 / Exp | 32500 |
-| 感知範囲 / Vision | 30 |
-| 警戒度 / Alertness | 20 |
+| 行動 / Behavior | 壁抜け/Pass Wall ・ 飛行/Can Fly ・ 賢い/Smart ・ 狂気を誘う/Sanity-blasting ・ 不規則移動(25%)/Erratic (25%) ・ 急速回復/Regenerate |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| 光源 / Light | 暗黒纏い(弱)/Shrouded in dark (weak) ・ 暗黒纏い(強)/Shrouded in dark (strong) |
+
+## ドロップ / Drops
+
+- アイテムのみ落とす/Drops only items ・ アイテム3d2個/3d2 items ・ アイテム4d2個/4d2 items ・ 特別品を落とす/Drops great
 
 ## 打撃 / Blows
 
@@ -20,15 +27,24 @@
 - 触る/Touch · 充填吸収/Drain Charges — 8d16
 - 触る/Touch · 魔力吸収/Drain Mana — 8d16
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/4）
 
-ユニーク/Unique, 最大体力固定/Force Max HP, 壁抜け/Pass Wall, 生きていない/Nonliving, 酸免疫/Immune Acid, 飛行/Can Fly, ONLY_ITEM, DROP_3D2, DROP_4D2, DROP_GREAT, 賢い/Smart, 邪悪/Evil, 狂気を誘う/Sanity-blasting, 冷気免疫/Immune Cold, RES_NETH, RES_DARK, 混乱しない/No Confuse, 眠らない/No Sleep, 朦朧しない/No Stun, 量子生物/Quantum, RAND_25, 急速回復/Regenerate, SELF_DARK_1, SELF_DARK_2
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 地獄のブレス/Breathe Nether ・ 深淵のブレス/abyss breath ・ 虚無のブレス/void breath |
+| 攻撃魔法 / Attack spells | 脳攻撃/Brain Smash ・ 魔力吸収/Drain Mana ・ 深淵のボルト/abyss bolt ・ 虚無のボルト/void bolt ・ 虚無のボール/void ball ・ 深淵のボール/abyss ball |
+| 召喚魔法 / Summoning | アンデッド召喚/Summon Undead ・ 強力なアンデッド召喚/Summon Greater Undead |
+| その他魔法 / Other spells | 恐怖/Scare ・ 治癒/Heal Self ・ 死者復活/Animate dead |
 
-## 発動能力 / Abilities （使用確率 1/4）
+## 耐性・無効 / Resistances
 
-地獄のブレス/Breathe Nether, 脳攻撃/Brain Smash, 恐怖/Scare, アンデッド召喚/Summon Undead, 強力なアンデッド召喚/Summon Greater Undead, 魔力吸収/Drain Mana, 治癒/Heal Self, ANIM_DEAD, BO_ABYSS, BO_VOID, BR_ABYSS, BR_VOID, BA_VOID, BA_ABYSS
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 酸/acid ・ 冷気/frost |
+| 耐性 / Resistance | 地獄/nether ・ 暗黒/darkness |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep ・ 朦朧/stun |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 現実という生地に空いた黒い穴。これは「無」だ。
 
@@ -38,4 +54,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

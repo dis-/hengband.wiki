@@ -2,17 +2,23 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> · ID 1393 · [モンスター索引 / Index](Monsters) · [Lv30-39 一覧](Monsters-Lv30-39)
 
-| 項目 / Field | 値 / Value |
+**［人間/Human］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 15d10 | 100 | +20（130） | 40 | 30（300ft） | 32 | 4 | 350 |
+
+性別 / Sex: 男性/Male
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 32 |
-| 希少度 / Rarity | 4 |
-| 速度 / Speed | 130 (+20) |
-| 体力 / HP | 15d10 |
-| AC / AC | 100 |
-| 経験値 / Exp | 350 |
-| 性別 / Sex | 男性/Male |
-| 感知範囲 / Vision | 30 |
-| 警戒度 / Alertness | 40 |
+| 行動 / Behavior | アイテムを拾う/Take Item ・ 扉を開ける/Open Door ・ 扉を打ち破る/Bash Door |
+
+## ドロップ / Drops
+
+- アイテム2d2個/2d2 items ・ アイテム4d2個/4d2 items ・ アイテムのみ落とす/Drops only items ・ 上質以上を落とす/Drops good ・ 骨を残す/Leaves skeleton ・ 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
@@ -21,21 +27,25 @@
 - 殴る/Hit · アイテムを盗む/Eat Item — 2d8
 - 殴る/Hit · アイテムを盗む/Eat Item — 2d8
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/4）
 
-人間/Human, DROP_2D2, DROP_4D2, ONLY_ITEM, DROP_GOOD, DROP_SKELETON, DROP_CORPSE, アイテムを拾う/Take Item, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, 火炎免疫/Immune Fire, 冷気免疫/Immune Cold, 混乱しない/No Confuse, 眠らない/No Sleep, 邪悪/Evil
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 発射 / Missiles | 射撃/Shoot 9d5 |
+| その他魔法 / Other spells | ショートテレポート/Blink ・ 引き寄せ/Teleport To ・ テレポートアウェイ/Teleport Away ・ テレポート/Teleport ・ 加速/Haste Self |
 
-## 発動能力 / Abilities （使用確率 1/4）
+## 耐性・無効 / Resistances
 
-ショートテレポート/Blink, 引き寄せ/Teleport To, テレポートアウェイ/Teleport Away, テレポート/Teleport, 加速/Haste Self
-
-射撃ダメージ / Shoot: 9d5
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 火炎/fire ・ 冷気/frost |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep |
 
 ## 進化 / Evolution
 
 12000 exp → [ブラックマーケットの上級エージェント / Master agent of black market](Monster-1394-master-agent-of-black-market)
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 彼はダンジョンのあらゆるところから商品を「拾って」くることを生業としている。
 
@@ -45,4 +55,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

@@ -2,18 +2,25 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-83.svg" width="32" height="46" alt="S" title="S · Dark Gray"> · ID 808 · [モンスター索引 / Index](Monsters) · [Lv70-99 一覧](Monsters-Lv70-99)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［自然界の動物/Animal］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 130d100（固定 13000） | 160 | +10（120） | 80 | 8（80ft） | 75 | 1 | 30000 |
+
+性別 / Sex: 女性/Female ・ 闘技場オッズ補正 / Arena odds: 60
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 75 |
-| 希少度 / Rarity | 1 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 130d100 |
-| AC / AC | 160 |
-| 経験値 / Exp | 30000 |
-| 性別 / Sex | 女性/Female |
-| 感知範囲 / Vision | 8 |
-| 警戒度 / Alertness | 80 |
-| 闘技場オッズ補正 / Arena odds | 60 |
+| 行動 / Behavior | 賢い/Smart ・ 扉を打ち破る/Bash Door |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| 光源 / Light | 暗黒纏い(弱)/Shrouded in dark (weak) ・ 暗黒纏い(強)/Shrouded in dark (strong) |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse ・ アイテムのみ落とす/Drops only items ・ アイテム4d2個/4d2 items ・ 上質以上を落とす/Drops good
 
 ## 打撃 / Blows
 
@@ -22,15 +29,25 @@
 - 刺す/Sting · 毒/Poison — 2d5
 - 刺す/Sting · 毒/Poison — 2d5
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/3）
 
-ユニーク/Unique, 最大体力固定/Force Max HP, DROP_CORPSE, SELF_DARK_1, SELF_DARK_2, ONLY_ITEM, DROP_4D2, DROP_GOOD, 賢い/Smart, 扉を打ち破る/Bash Door, 自然界の動物/Animal, 邪悪/Evil, 毒免疫/Immune Poison, RES_DARK, HURT_LITE, 混乱しない/No Confuse, 眠らない/No Sleep
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 毒のブレス/Breathe Poison ・ 暗黒のブレス/Breathe Dark |
+| 攻撃魔法 / Attack spells | 暗黒のボール/darkness ball |
+| 召喚魔法 / Summoning | 蜘蛛召喚/Summon spiders |
+| その他魔法 / Other spells | 治癒/Heal Self ・ 盲目/Blind ・ 減速/Slow ・ 混乱/Confuse ・ 恐怖/Scare ・ 暗闇/Create darkness |
 
-## 発動能力 / Abilities （使用確率 1/3）
+## 耐性・無効 / Resistances
 
-治癒/Heal Self, 盲目/Blind, 減速/Slow, 混乱/Confuse, 恐怖/Scare, DARKNESS, BA_DARK, 毒のブレス/Breathe Poison, 暗黒のブレス/Breathe Dark, S_SPIDER
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 毒/poison |
+| 耐性 / Resistance | 暗黒/darkness |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep |
+| 弱点 / Weak to | 閃光/light |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > この広大で見るも恐ろしい空虚な存在は、巨大な蜘蛛のような姿をしている。彼女は光なき闇で覆われており、全ての光をその膨れた腹に吸い込んでしまう。彼女は常に飢えきっており、飢餓を避けるためには自分の体でさえも食べようとする。彼女は不潔で忌まわしいブレスを吐くと言われている。
 
@@ -40,4 +57,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

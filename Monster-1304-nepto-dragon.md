@@ -2,16 +2,22 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-108.svg" width="32" height="46" alt="l" title="l · Light Blue"> · ID 1304 · [モンスター索引 / Index](Monsters) · [Lv70-99 一覧](Monsters-Lv70-99)
 
-| 項目 / Field | 値 / Value |
+**［ドラゴン/Dragon］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 250d100（固定 25000） | 200 | +15（125） | 255 | 5（50ft） | 79 | 3 | 20000 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 79 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 125 (+15) |
-| 体力 / HP | 250d100 |
-| AC / AC | 200 |
-| 経験値 / Exp | 20000 |
-| 感知範囲 / Vision | 5 |
-| 警戒度 / Alertness | 255 |
+| 行動 / Behavior | 水棲/Aquatic ・ 泳ぐ/Can Swim ・ 急速回復/Regenerate |
+| 出現 / Spawning | 最大体力固定/Force Max HP ・ 荒野のみ/Wilderness only ・ 海洋/Ocean |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse ・ 金のみ落とす/Drops only gold ・ アイテム4d2個/4d2 items ・ アイテム3d2個/3d2 items ・ アイテム2d2個/2d2 items
 
 ## 打撃 / Blows
 
@@ -20,11 +26,13 @@
 - 噛む/Bite · 痛恨の一撃/Super Hurt — 1d255
 - 押し潰す/Crush · 減速/Inertia — 1d255
 
-## フラグ / Flags
+## 耐性・無効 / Resistances
 
-ドラゴン/Dragon, 最大体力固定/Force Max HP, DROP_CORPSE, 水棲/Aquatic, 泳ぐ/Can Swim, WILD_ONLY, WILD_OCEAN, RES_WATE, ONLY_GOLD, DROP_4D2, DROP_3D2, DROP_2D2, 急速回復/Regenerate
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 耐性 / Resistance | 水/water |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > それは冒険者の進軍をどこまでも阻む。
 
@@ -34,4 +42,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

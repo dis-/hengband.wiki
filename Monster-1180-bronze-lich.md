@@ -2,16 +2,22 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-76.svg" width="32" height="46" alt="L" title="L · Light Blue"> · ID 1180 · [モンスター索引 / Index](Monsters) · [Lv40-49 一覧](Monsters-Lv40-49)
 
-| 項目 / Field | 値 / Value |
+**［アンデッド/Undead］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 95d20（固定 1900） | 85 | +10（120） | 10 | 30（300ft） | 47 | 3 | 14000 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 47 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 95d20 |
-| AC / AC | 85 |
-| 経験値 / Exp | 14000 |
-| 感知範囲 / Vision | 30 |
-| 警戒度 / Alertness | 10 |
+| 行動 / Behavior | 冷血/Cold Blood ・ 扉を打ち破る/Bash Door ・ 賢い/Smart ・ 飛行/Can Fly |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+
+## ドロップ / Drops
+
+- 60%で1個/1 item (60%) ・ 90%で1個/1 item (90%) ・ アイテム2d2個/2d2 items ・ 上質以上を落とす/Drops good
 
 ## 打撃 / Blows
 
@@ -19,19 +25,28 @@
 - 角で突く/Butt · 火炎/Fire — 4d6
 - 角で突く/Butt · 電撃/Elec — 4d6
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/3）
 
-最大体力固定/Force Max HP, 反射/Reflecting, 冷血/Cold Blood, 扉を打ち破る/Bash Door, 邪悪/Evil, アンデッド/Undead, 賢い/Smart, DROP_60, DROP_90, DROP_2D2, DROP_GOOD, 飛行/Can Fly, 火炎免疫/Immune Fire, 冷気免疫/Immune Cold, 電撃免疫/Immune Elec, 毒免疫/Immune Poison, RES_NETH, RES_TELE, 混乱しない/No Confuse, 眠らない/No Sleep
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 火炎のブレス/Breathe Fire |
+| 攻撃魔法 / Attack spells | 水のボルト/water bolt ・ 水のボール/water ball ・ 極寒のボルト/ice bolt ・ 電撃のボール/lightning ball ・ アイスボール/Cold Ball ・ 致命傷の呪い/Cause critical wounds ・ 致命傷の呪い/Cause Mortal Wounds ・ 魔力吸収/Drain Mana ・ 脳攻撃/Brain Smash ・ 精神攻撃/Mind Blast |
+| 召喚魔法 / Summoning | アンデッド召喚/Summon Undead |
+| その他魔法 / Other spells | ショートテレポート/Blink |
 
-## 発動能力 / Abilities （使用確率 1/3）
+## 耐性・無効 / Resistances
 
-BO_WATE, BA_WATE, 火炎のブレス/Breathe Fire, BO_ICEE, BA_ELEC, アイスボール/Cold Ball, CAUSE_3, 致命傷の呪い/Cause Mortal Wounds, 魔力吸収/Drain Mana, 脳攻撃/Brain Smash, 精神攻撃/Mind Blast, アンデッド召喚/Summon Undead, ショートテレポート/Blink
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 反射/reflection ・ 火炎/fire ・ 冷気/frost ・ 電撃/lightning ・ 毒/poison |
+| 耐性 / Resistance | 地獄/nether |
+| 無効 / Nullifies | テレポート/teleport ・ 混乱/confusion ・ 睡眠/sleep |
 
 ## 進化 / Evolution
 
 35000 exp → [アイアン・リッチ / Iron lich](Monster-1181-iron-lich)
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > この骸骨は長い年月を経ても小ざっぱりしている法衣を着ていて、長年使い込んだ青銅の杖から強力な魔法を繰り出してくる。
 
@@ -41,4 +56,4 @@ BO_WATE, BA_WATE, 火炎のブレス/Breathe Fire, BO_ICEE, BA_ELEC, アイス�
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

@@ -2,32 +2,48 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-104.svg" width="32" height="46" alt="h" title="h · Violet"> · ID 628 · [モンスター索引 / Index](Monsters) · [Lv40-49 一覧](Monsters-Lv40-49)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 25d100（固定 2500） | 70 | +15（125） | 10 | 20（200ft） | 47 | 2 | 7500 |
+
+性別 / Sex: 男性/Male
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 47 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 125 (+15) |
-| 体力 / HP | 25d100 |
-| AC / AC | 70 |
-| 経験値 / Exp | 7500 |
-| 性別 / Sex | 男性/Male |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 10 |
+| 行動 / Behavior | 急速回復/Regenerate ・ 賢い/Smart ・ 扉を開ける/Open Door ・ 扉を打ち破る/Bash Door |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| その他 / Other | 話す/Speaks |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse ・ アイテムのみ落とす/Drops only items ・ 90%で1個/1 item (90%) ・ アイテム2d2個/2d2 items ・ 特別品を落とす/Drops great
 
 ## 打撃 / Blows
 
 - 殴る/Hit — 12d9
 - 殴る/Hit — 12d9
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/2）
 
-急速回復/Regenerate, ユニーク/Unique, SPEAK_ALL, 最大体力固定/Force Max HP, DROP_CORPSE, ONLY_ITEM, DROP_90, DROP_2D2, DROP_GREAT, 賢い/Smart, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, 邪悪/Evil, HURT_LITE, RES_DARK, 混乱しない/No Confuse, 眠らない/No Sleep, 朦朧しない/No Stun
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause critical wounds ・ 地獄のボール/nether ball ・ 精神攻撃/Mind Blast |
+| 召喚魔法 / Summoning | モンスター召喚/Summon a monster ・ モンスター複数召喚/Summon Monsters ・ デーモン召喚/Summon Demon ・ 同族召喚/Summon Kin |
+| その他魔法 / Other spells | 治癒/Heal Self ・ 引き寄せ/Teleport To ・ 盲目/Blind ・ 混乱/Confuse ・ 暗闇/Create darkness ・ 記憶消去/Forget ・ 麻痺/Paralyze ・ テレポート/Teleport |
 
-## 発動能力 / Abilities （使用確率 1/2）
+## 耐性・無効 / Resistances
 
-治癒/Heal Self, 引き寄せ/Teleport To, 盲目/Blind, 混乱/Confuse, CAUSE_3, DARKNESS, FORGET, 麻痺/Paralyze, S_MONSTER, モンスター複数召喚/Summon Monsters, デーモン召喚/Summon Demon, テレポート/Teleport, BA_NETH, 精神攻撃/Mind Blast, 同族召喚/Summon Kin
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 耐性 / Resistance | 暗黒/darkness |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep ・ 朦朧/stun |
+| 弱点 / Weak to | 閃光/light |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 最も古くから生きていて、最も強力なダークエルフのうちの一人である『マレキス』は、悪に身を捧げた魔法の達人である。顔の左半分は青白く、右半分は黒い。髪は長くて白い。
 
@@ -37,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

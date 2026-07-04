@@ -2,27 +2,28 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-67.svg" width="32" height="46" alt="C" title="C · Violet"> · ID 1392 · [モンスター索引 / Index](Monsters) · [Lv00-04 一覧](Monsters-Lv00-04)
 
-| 項目 / Field | 値 / Value |
+**［デーモン/Demon］** **［自然界の動物/Animal］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 3d5 | 12 | +5（115） | 0 | 40（400ft） | 4 | 3 | 24 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 4 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 115 (+5) |
-| 体力 / HP | 3d5 |
-| AC / AC | 12 |
-| 経験値 / Exp | 24 |
-| 感知範囲 / Vision | 40 |
-| 警戒度 / Alertness | 0 |
+| 行動 / Behavior | 扉を打ち破る/Bash Door |
+
+## ドロップ / Drops
+
+- 骨を残す/Leaves skeleton ・ 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
 - 噛む/Bite · 毒/Poison — 1d4
 - 噛む/Bite · 毒/Poison — 1d4
 
-## フラグ / Flags
-
-扉を打ち破る/Bash Door, DROP_SKELETON, DROP_CORPSE, 自然界の動物/Animal, デーモン/Demon
-
-## 解説 / Flavor
+## 解説 / Lore
 
 > 魔界の貴族に人気の可愛らしいペットだ。だが一噛みで一般人を殺せる毒を持つ。
 
@@ -32,4 +33,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

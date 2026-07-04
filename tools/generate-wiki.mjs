@@ -425,29 +425,250 @@ function monListTable(list) {
   return mdTable(headers, rows);
 }
 
+// ---- detail pages mirror the in-game monster-recall (思い出) layout:
+//      kind tags → one-line stats → 特性 → ドロップ → 打撃 → 特技(分類) → 耐性/無効 → lore.
+
+const KIND_TAGS = ["UNIQUE", "QUESTOR", "HUMAN", "ORC", "TROLL", "GIANT", "DRAGON", "DEMON", "UNDEAD", "ANGEL", "AMBERITE", "QUANTUM", "ANIMAL", "NONLIVING", "EVIL", "GOOD"];
+
+const BEHAVIOR_SET = new Set([
+  "CAN_FLY", "CAN_SWIM", "AQUATIC", "PASS_WALL", "KILL_WALL", "REGENERATE", "INVISIBLE",
+  "MULTIPLY", "POWERFUL", "COLD_BLOOD", "SMART", "STUPID", "NEVER_MOVE", "NEVER_BLOW",
+  "OPEN_DOOR", "BASH_DOOR", "TAKE_ITEM", "KILL_ITEM", "MOVE_BODY", "KILL_BODY", "RIDING",
+  "ELDRITCH_HORROR", "RAND_25", "RAND_50", "SHAPECHANGER", "EMPTY_MIND", "WEIRD_MIND",
+]);
+const SPAWN_SET = new Set(["FORCE_DEPTH", "FORCE_MAXHP", "FORCE_SLEEP", "FRIENDS", "ESCORT", "ESCORTS", "CHAMELEON", "KAGE", "TANUKI"]);
+
+// Bilingual [ja, en] labels supplementing the specs.json legend (legend wins on conflict).
+const SUP_LABEL = {
+  MOVE_BODY: ["弱い敵を押しのける", "Pushes past weaker foes"],
+  KILL_BODY: ["弱い敵を倒して進む", "Tramples weaker foes"],
+  KILL_ITEM: ["アイテムを破壊", "Destroys items"],
+  NEVER_BLOW: ["打撃を行わない", "Never attacks"],
+  EMPTY_MIND: ["テレパシー感知不可", "Not sensed by telepathy"],
+  WEIRD_MIND: ["テレパシー感知が稀", "Rarely sensed by telepathy"],
+  RAND_25: ["不規則移動(25%)", "Erratic (25%)"],
+  RAND_50: ["不規則移動(50%)", "Erratic (50%)"],
+  SHAPECHANGER: ["姿を変える", "Shapechanger"],
+  SPEAK_ALL: ["話す", "Speaks"],
+  SPEAK_BATTLE: ["戦闘時に話す", "Speaks in battle"],
+  SPEAK_FEAR: ["恐怖時に話す", "Speaks when afraid"],
+  SPEAK_FRIEND: ["友好時に話す", "Speaks when friendly"],
+  SPEAK_DEATH: ["死亡時に話す", "Speaks on death"],
+  SPEAK_SPAWN: ["出現時に話す", "Speaks on spawn"],
+  ATTR_MULTI: ["色が変化する", "Multi-hued"],
+  ATTR_ANY: ["色不定", "Any color"],
+  ATTR_CLEAR: ["周囲に紛れる色", "Clear color"],
+  CHAR_CLEAR: ["周囲に紛れる文字", "Clear glyph"],
+  ATTR_SEMIRAND: ["色が準ランダム", "Semi-random color"],
+  FORCE_SLEEP: ["出現時は眠っている", "Spawns asleep"],
+  FORCE_DEPTH: ["深度固定", "Force depth"],
+  FORCE_MAXHP: ["最大体力固定", "Force max HP"],
+  ESCORTS: ["護衛多数", "Has many escorts"],
+  CHAMELEON: ["カメレオン", "Chameleon"],
+  KAGE: ["あやしい影", "Shadowy (kage)"],
+  TANUKI: ["擬態(たぬき)", "Mimic (tanuki)"],
+  AURA_FIRE: ["火炎", "Fire"],
+  AURA_COLD: ["冷気", "Cold"],
+  AURA_ELEC: ["電撃", "Elec"],
+  HAS_LITE_1: ["光源(弱)", "Carries light (weak)"],
+  HAS_LITE_2: ["光源(強)", "Carries light (strong)"],
+  SELF_LITE_1: ["発光(弱)", "Glows (weak)"],
+  SELF_LITE_2: ["発光(強)", "Glows (strong)"],
+  HAS_DARK_1: ["暗黒(弱)", "Carries darkness (weak)"],
+  HAS_DARK_2: ["暗黒(強)", "Carries darkness (strong)"],
+  SELF_DARK_1: ["暗黒纏い(弱)", "Shrouded in dark (weak)"],
+  SELF_DARK_2: ["暗黒纏い(強)", "Shrouded in dark (strong)"],
+  WILD_ONLY: ["荒野のみ", "Wilderness only"],
+  WILD_TOWN: ["街", "Town"],
+  WILD_ALL: ["荒野全域", "All wilderness"],
+  WILD_WOOD: ["森", "Woods"],
+  WILD_VOLCANO: ["火山", "Volcano"],
+  WILD_MOUNTAIN: ["山", "Mountains"],
+  WILD_SHORE: ["海岸", "Shore"],
+  WILD_OCEAN: ["海洋", "Ocean"],
+  WILD_GRASS: ["草原", "Grass"],
+  WILD_SWAMP: ["沼", "Swamp"],
+  ONLY_GOLD: ["金のみ落とす", "Drops only gold"],
+  ONLY_ITEM: ["アイテムのみ落とす", "Drops only items"],
+  DROP_60: ["60%で1個", "1 item (60%)"],
+  DROP_90: ["90%で1個", "1 item (90%)"],
+  DROP_1D2: ["アイテム1d2個", "1d2 items"],
+  DROP_2D2: ["アイテム2d2個", "2d2 items"],
+  DROP_3D2: ["アイテム3d2個", "3d2 items"],
+  DROP_4D2: ["アイテム4d2個", "4d2 items"],
+  DROP_GOOD: ["上質以上を落とす", "Drops good"],
+  DROP_GREAT: ["特別品を落とす", "Drops great"],
+  DROP_CORPSE: ["死体を残す", "Leaves corpse"],
+  DROP_SKELETON: ["骨を残す", "Leaves skeleton"],
+  DROP_COPPER: ["銅を落とす", "Drops copper"],
+  DROP_SILVER: ["銀を落とす", "Drops silver"],
+  DROP_GARNET: ["ガーネットを落とす", "Drops garnet"],
+  DROP_GOLD: ["金塊を落とす", "Drops gold nugget"],
+  DROP_OPAL: ["オパールを落とす", "Drops opal"],
+  DROP_SAPPHIRE: ["サファイアを落とす", "Drops sapphire"],
+  DROP_RUBY: ["ルビーを落とす", "Drops ruby"],
+  DROP_DIAMOND: ["ダイヤモンドを落とす", "Drops diamond"],
+  DROP_EMERALD: ["エメラルドを落とす", "Drops emerald"],
+  DROP_MITHRIL: ["ミスリルを落とす", "Drops mithril"],
+  DROP_ADAMANTITE: ["アダマンタイトを落とす", "Drops adamantite"],
+  DROP_OBSIDIAN: ["黒曜石を落とす", "Drops obsidian"],
+  WILD_WASTE: ["荒地", "Wasteland"],
+  ONLY_ONE: ["1体のみ出現", "Only one exists"],
+  NO_QUEST: ["クエスト対象外", "Never a quest target"],
+  DIMINISH_MAX_DAMAGE: ["被ダメージ上限", "Caps damage taken per hit"],
+};
+
+// Summon-spell targets (S_<suffix>); legend labels win, this fills the rest.
+const SUMMON = {
+  MONSTER: ["モンスター", "a monster"], MONSTERS: ["モンスター複数", "monsters"], KIN: ["同族", "kin"],
+  ANT: ["蟻", "ants"], SPIDER: ["蜘蛛", "spiders"], HOUND: ["ハウンド", "hounds"], HYDRA: ["ヒドラ", "hydras"],
+  ANGEL: ["天使", "an angel"], DEMON: ["悪魔", "a demon"], UNDEAD: ["アンデッド", "undead"], DRAGON: ["ドラゴン", "a dragon"],
+  HI_UNDEAD: ["強力なアンデッド", "greater undead"], HI_DRAGON: ["古代ドラゴン", "ancient dragons"],
+  CYBER: ["サイバーデーモン", "cyberdemons"], AMBERITES: ["アンバーの王族", "Amberites"],
+  UNIQUE: ["ユニーク", "a unique"], DEAD_UNIQUE: ["撃破済ユニーク", "a dead unique"],
+};
+
+const ELEMENT = {
+  ACID: ["酸", "acid"], ELEC: ["電撃", "lightning"], FIRE: ["火炎", "fire"], COLD: ["冷気", "frost"],
+  POIS: ["毒", "poison"], NETH: ["地獄", "nether"], LITE: ["閃光", "light"], DARK: ["暗黒", "darkness"],
+  CONF: ["混乱", "confusion"], SOUN: ["轟音", "sound"], CHAO: ["カオス", "chaos"], DISE: ["劣化", "disenchant"],
+  NEXU: ["因果混乱", "nexus"], TIME: ["時間逆転", "time"], INER: ["遅鈍", "inertia"], GRAV: ["重力", "gravity"],
+  SHAR: ["破片", "shards"], PLAS: ["プラズマ", "plasma"], FORC: ["フォース", "force"], MANA: ["魔力", "mana"],
+  NUKE: ["放射性廃棄物", "toxic waste"], DISI: ["分解", "disintegration"], VOID: ["虚無", "void"],
+  ABYSS: ["深淵", "abyss"], WATE: ["水", "water"], ICEE: ["極寒", "ice"], METEOR: ["メテオ", "meteor"],
+  DEATH: ["死", "death"], ROCK: ["岩石溶解", "rock remover"], WALL: ["岩石", "rock"],
+};
+const STATUS_LBL = {
+  CONF: ["混乱", "confusion"], SLEEP: ["睡眠", "sleep"], FEAR: ["恐怖", "fear"], STUN: ["朦朧", "stun"],
+  TELE: ["テレポート", "teleport"], INSTANTLY_DEATH: ["即死", "instant death"],
+};
+const SUP_ABILITY = {
+  CAUSE_2: ["重傷の呪い", "Cause serious wounds"], CAUSE_3: ["致命傷の呪い", "Cause critical wounds"],
+  DISPEL: ["魔力消去", "Dispel magic"], PSY_SPEAR: ["光の剣", "Psycho-spear"],
+  FORGET: ["記憶消去", "Forget"], DARKNESS: ["暗闇", "Create darkness"], TRAPS: ["トラップ生成", "Create traps"],
+  ANIM_DEAD: ["死者復活", "Animate dead"], SPECIAL: ["特別な行動", "Special"],
+};
+
+function flagLabel(L, t) {
+  const hit = L.monsterFlag && L.monsterFlag.get(t);
+  if (hit) return `${hit.ja}/${hit.en}`;
+  if (SUP_LABEL[t]) return `${SUP_LABEL[t][0]}/${SUP_LABEL[t][1]}`;
+  return t;
+}
+const elemPair = (suf) => (ELEMENT[suf] ? `${ELEMENT[suf][0]}/${ELEMENT[suf][1]}` : null);
+function abilityLabel(L, t) {
+  const hit = L.ability && L.ability.get(t);
+  if (hit) return `${hit.ja}/${hit.en}`;
+  if (SUP_ABILITY[t]) return `${SUP_ABILITY[t][0]}/${SUP_ABILITY[t][1]}`;
+  if (t.startsWith("S_")) {
+    const s = SUMMON[t.slice(2)];
+    return s ? `${s[0]}召喚/Summon ${s[1]}` : t;
+  }
+  const mm = t.match(/^(BR|BA|BO)_(.+)$/);
+  if (mm && ELEMENT[mm[2]]) {
+    const [ja, en] = ELEMENT[mm[2]];
+    if (mm[1] === "BR") return `${ja}のブレス/${en} breath`;
+    if (mm[1] === "BA") return `${ja}のボール/${en} ball`;
+    return `${ja}のボルト/${en} bolt`;
+  }
+  return t;
+}
+
+function categorizeFlags(flags) {
+  const cat = { kind: [], aura: [], behavior: [], spawn: [], light: [], immune: [], resist: [], nullify: [], weak: [], drop: [], other: [] };
+  for (const t of flags) {
+    if (KIND_TAGS.includes(t)) cat.kind.push(t);
+    else if (t.startsWith("AURA_")) cat.aura.push(t);
+    else if (t === "RES_ALL" || t === "REFLECTING" || t.startsWith("IM_")) cat.immune.push(t);
+    else if (t === "RES_TELE") cat.nullify.push(t);
+    else if (t.startsWith("RES_")) cat.resist.push(t);
+    else if (/^NO_(CONF|FEAR|SLEEP|STUN)$/.test(t)) cat.nullify.push(t);
+    else if (t.startsWith("HURT_")) cat.weak.push(t);
+    else if (t.startsWith("DROP_") || t === "ONLY_GOLD" || t === "ONLY_ITEM") cat.drop.push(t);
+    else if (t.startsWith("WILD_") || SPAWN_SET.has(t)) cat.spawn.push(t);
+    else if (/^(HAS_LITE|SELF_LITE|HAS_DARK|SELF_DARK)_/.test(t)) cat.light.push(t);
+    else if (BEHAVIOR_SET.has(t)) cat.behavior.push(t);
+    else cat.other.push(t);
+  }
+  cat.kind.sort((a, b) => KIND_TAGS.indexOf(a) - KIND_TAGS.indexOf(b));
+  return cat;
+}
+const resistItem = (L, t) =>
+  t === "RES_ALL" ? "全て/everything"
+  : t === "REFLECTING" ? "反射/reflection"
+  : t.startsWith("IM_") ? (elemPair(t.slice(3)) || flagLabel(L, t))
+  : t.startsWith("RES_") ? (elemPair(t.slice(4)) || flagLabel(L, t))
+  : flagLabel(L, t);
+const nullifyItem = (t) => {
+  const k = t === "RES_TELE" ? "TELE" : t.replace(/^NO_/, "");
+  return STATUS_LBL[k] ? `${STATUS_LBL[k][0]}/${STATUS_LBL[k][1]}` : t;
+};
+const weakItem = (t) => elemPair(t.replace(/^HURT_/, "")) || t;
+
+// Two-column category table; rows with no items are dropped.
+function catTable(rows) {
+  const rs = rows.filter(([, items]) => items && items.length);
+  if (!rs.length) return "";
+  return mdTable(["分類 / Category", "内容 / Details"], rs.map(([lab, items]) => [lab, esc(items.join(" ・ "))])) + "\n";
+}
+
 function monDetail(m, L) {
   const band = bandOf(m.level);
   const nav =
     `${symbolCell(m)} · ID ${m.id} · [モンスター索引 / Index](Monsters)` +
     (band ? ` · [${band} 一覧](Monsters-${band})` : "");
-  const stat = [];
-  const add = (ja, en, v) => {
-    if (v !== "" && v != null) stat.push([`${ja} / ${en}`, v]);
-  };
-  add("階層", "Level", m.level);
-  add("希少度", "Rarity", m.rarity);
-  add("速度", "Speed", `${110 + (m.speed || 0)} (${sgn(m.speed || 0)})`);
-  add("体力", "HP", m.hit_point);
-  add("AC", "AC", m.armor_class);
-  add("経験値", "Exp", m.exp);
-  add("性別", "Sex", m.sex ? bothOf(L, "sex", m.sex) : "");
-  add("感知範囲", "Vision", m.vision);
-  add("警戒度", "Alertness", m.alertness);
-  if (m.start_hp_percentage != null) add("初期体力", "Start HP %", `${m.start_hp_percentage}%`);
-  if (m.odds_correction_ratio != null) add("闘技場オッズ補正", "Arena odds", m.odds_correction_ratio);
+  const flags = Array.isArray(m.flags) ? m.flags : [];
+  const cat = categorizeFlags(flags);
 
   let body = `# ${monNameJaEn(m)}\n\n${nav}\n\n`;
-  body += mdTable(["項目 / Field", "値 / Value"], stat.map((r) => [esc(r[0]), esc(r[1])])) + "\n";
+
+  // ［ユニーク/Unique］［邪悪/Evil］… kind tags, game-style
+  if (cat.kind.length) body += cat.kind.map((t) => `**［${flagLabel(L, t)}］**`).join(" ") + "\n\n";
+
+  // one-line stat table (思い出の先頭行に対応)
+  const dm = String(m.hit_point || "").match(/^(\d+)d(\d+)$/);
+  const hpCell =
+    esc(m.hit_point) + (flags.includes("FORCE_MAXHP") && dm ? `（固定 ${Number(dm[1]) * Number(dm[2])}）` : "");
+  body +=
+    mdTable(
+      ["体力 / HP", "AC", "速度 / Spd", "警戒度 / Alert", "感知 / Vision", "出現階 / Lv", "希少度 / Rar", "経験値 / Exp"],
+      [[
+        hpCell,
+        esc(m.armor_class),
+        `${sgn(m.speed || 0)}（${110 + (m.speed || 0)}）`,
+        esc(m.alertness),
+        `${esc(m.vision)}（${(m.vision || 0) * 10}ft）`,
+        esc(m.level),
+        esc(m.rarity),
+        esc(m.exp),
+      ]]
+    ) + "\n";
+
+  const notes = [];
+  if (m.sex) notes.push(`性別 / Sex: ${bothOf(L, "sex", m.sex)}`);
+  if (m.start_hp_percentage != null) notes.push(`初期体力 / Start HP: ${m.start_hp_percentage}%`);
+  if (m.odds_correction_ratio != null) notes.push(`闘技場オッズ補正 / Arena odds: ${m.odds_correction_ratio}`);
+  if (notes.length) body += `\n${notes.join(" ・ ")}\n`;
+
+  const traitTbl = catTable([
+    ["オーラ / Aura", cat.aura.map((t) => flagLabel(L, t))],
+    ["行動 / Behavior", cat.behavior.map((t) => flagLabel(L, t))],
+    ["出現 / Spawning", cat.spawn.map((t) => flagLabel(L, t))],
+    ["光源 / Light", cat.light.map((t) => flagLabel(L, t))],
+    ["その他 / Other", cat.other.map((t) => flagLabel(L, t))],
+  ]);
+  if (traitTbl) body += `\n## 特性 / Traits\n\n` + traitTbl;
+
+  const dropBits = cat.drop.map((t) => flagLabel(L, t));
+  if (dropBits.length || (m.artifacts || []).length) {
+    body += `\n## ドロップ / Drops\n\n`;
+    if (dropBits.length) body += `- ${esc(dropBits.join(" ・ "))}\n`;
+    for (const ad of m.artifacts || []) {
+      const art = ART_BY_ID.get(ad.drop_artifact_id);
+      const an = art ? `${esc(art.name && art.name.ja)} / ${esc(art.name && art.name.en)}` : `#${ad.drop_artifact_id}`;
+      body += `- ★ ${an} — ${esc(ad.drop_probability)}%\n`;
+    }
+  }
 
   if (Array.isArray(m.blows) && m.blows.length) {
     body += `\n## 打撃 / Blows\n\n`;
@@ -458,15 +679,41 @@ function monDetail(m, L) {
       body += `- ${esc(s)}\n`;
     }
   }
-  if (Array.isArray(m.flags) && m.flags.length) {
-    body += `\n## フラグ / Flags\n\n` + esc(m.flags.map((t) => bothOf(L, "monsterFlag", t)).join(", ")) + "\n";
+
+  const sk = m.skill || {};
+  const abil = Array.isArray(sk.list) ? sk.list : [];
+  if (abil.length || sk.shoot) {
+    const ac = { shoot: [], breath: [], attack: [], summon: [], other: [] };
+    for (const t of abil) {
+      if (t === "ROCKET") ac.shoot.push(abilityLabel(L, t));
+      else if (t.startsWith("BR_")) ac.breath.push(abilityLabel(L, t));
+      else if (t.startsWith("BA_") || t.startsWith("BO_") || t.startsWith("CAUSE_") ||
+               ["MISSILE", "MIND_BLAST", "BRAIN_SMASH", "PSY_SPEAR", "HAND_DOOM", "DRAIN_MANA"].includes(t))
+        ac.attack.push(abilityLabel(L, t));
+      else if (t.startsWith("S_")) ac.summon.push(abilityLabel(L, t));
+      else ac.other.push(abilityLabel(L, t));
+    }
+    if (sk.shoot) ac.shoot.unshift(`射撃/Shoot ${sk.shoot}`);
+    const p = sk.probability ? `（使用率 / Rate: ${String(sk.probability).replace("_IN_", "/")}）` : "";
+    body +=
+      `\n## 特技 / Abilities ${p}\n\n` +
+      catTable([
+        ["発射 / Missiles", ac.shoot],
+        ["ブレス / Breaths", ac.breath],
+        ["攻撃魔法 / Attack spells", ac.attack],
+        ["召喚魔法 / Summoning", ac.summon],
+        ["その他魔法 / Other spells", ac.other],
+      ]);
   }
-  const sk = m.skill;
-  if (sk && Array.isArray(sk.list) && sk.list.length) {
-    const p = sk.probability ? `（使用確率 ${String(sk.probability).replace("_IN_", "/")}）` : "";
-    body += `\n## 発動能力 / Abilities ${p}\n\n` + esc(sk.list.map((t) => bothOf(L, "ability", t)).join(", ")) + "\n";
-    if (sk.shoot) body += `\n射撃ダメージ / Shoot: ${esc(sk.shoot)}\n`;
-  }
+
+  const resTbl = catTable([
+    ["免疫 / Immunity", cat.immune.map((t) => resistItem(L, t))],
+    ["耐性 / Resistance", cat.resist.map((t) => resistItem(L, t))],
+    ["無効 / Nullifies", cat.nullify.map(nullifyItem)],
+    ["弱点 / Weak to", cat.weak.map(weakItem)],
+  ]);
+  if (resTbl) body += `\n## 耐性・無効 / Resistances\n\n` + resTbl;
+
   if (m.evolve && m.evolve.to != null) {
     const tgt = MON_BY_ID.get(m.evolve.to);
     body += `\n## 進化 / Evolution\n\n${m.evolve.need_exp} exp → ${tgt ? monLink(tgt) : `#${m.evolve.to}`}\n`;
@@ -478,16 +725,21 @@ function monDetail(m, L) {
       body += `- ${tgt ? monLink(tgt) : `#${es.escorts_id}`} ×${esc(es.escort_num)}\n`;
     }
   }
-  if (Array.isArray(m.artifacts) && m.artifacts.length) {
-    body += `\n## 固定アーティファクト / Fixed artifact drops\n\n`;
-    for (const ad of m.artifacts) {
-      const art = ART_BY_ID.get(ad.drop_artifact_id);
-      const an = art ? `${esc(art.name && art.name.ja)} / ${esc(art.name && art.name.en)}` : `#${ad.drop_artifact_id}`;
-      body += `- ${an} — ${esc(ad.drop_probability)}%\n`;
+  if (Array.isArray(m.final_summon) && m.final_summon.length) {
+    body += `\n## 死亡時召喚 / On-death summons\n\n`;
+    for (const fs of m.final_summon) {
+      const tgt = MON_BY_ID.get(fs.id);
+      const num =
+        fs.min_num != null && fs.max_num != null
+          ? fs.min_num === fs.max_num ? ` ×${fs.min_num}` : ` ×${fs.min_num}〜${fs.max_num}`
+          : "";
+      const prob = fs.probability != null ? ` — ${fs.probability}%` : "";
+      body += `- ${tgt ? monLink(tgt) : `#${fs.id}`}${num}${prob}\n`;
     }
   }
+
   if (m.flavor && (m.flavor.ja || m.flavor.en)) {
-    body += `\n## 解説 / Flavor\n\n`;
+    body += `\n## 解説 / Lore\n\n`;
     if (m.flavor.ja) body += `> ${esc(m.flavor.ja)}\n\n`;
     if (m.flavor.en) body += `> ${esc(m.flavor.en)}\n`;
   }

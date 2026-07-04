@@ -2,18 +2,25 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-112.svg" width="32" height="46" alt="p" title="p · Orange"> · ID 967 · [モンスター索引 / Index](Monsters) · [Lv20-29 一覧](Monsters-Lv20-29)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［人間/Human］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 100d10（固定 1000） | 100 | +0（110） | 20 | 16（160ft） | 29 | 3 | 500 |
+
+性別 / Sex: 男性/Male ・ 闘技場オッズ補正 / Arena odds: 150
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 29 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 110 (+0) |
-| 体力 / HP | 100d10 |
-| AC / AC | 100 |
-| 経験値 / Exp | 500 |
-| 性別 / Sex | 男性/Male |
-| 感知範囲 / Vision | 16 |
-| 警戒度 / Alertness | 20 |
-| 闘技場オッズ補正 / Arena odds | 150 |
+| 行動 / Behavior | 扉を開ける/Open Door ・ 扉を打ち破る/Bash Door ・ アイテムを拾う/Take Item ・ 弱い敵を押しのける/Pushes past weaker foes |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| 光源 / Light | 光源(強)/Carries light (strong) |
+
+## ドロップ / Drops
+
+- 骨を残す/Leaves skeleton ・ 死体を残す/Leaves corpse ・ アイテム2d2個/2d2 items ・ 金のみ落とす/Drops only gold
 
 ## 打撃 / Blows
 
@@ -22,15 +29,19 @@
 - 殴る/Hit — 4d5
 - 押し潰す/Crush — 20d2
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/5）
 
-ユニーク/Unique, DROP_SKELETON, DROP_CORPSE, 人間/Human, 最大体力固定/Force Max HP, HAS_LITE_2, DROP_2D2, ONLY_GOLD, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, アイテムを拾う/Take Item, MOVE_BODY, RES_SOUN
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 轟音のブレス/sound breath |
 
-## 発動能力 / Abilities （使用確率 1/5）
+## 耐性・無効 / Resistances
 
-BR_SOUN
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 耐性 / Resistance | 轟音/sound |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > お前のものは俺のもの。俺のものは俺のもの。
 
@@ -40,4 +51,4 @@ BR_SOUN
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

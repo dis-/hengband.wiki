@@ -2,16 +2,21 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-106.svg" width="32" height="46" alt="j" title="j · Gray"> · ID 871 · [モンスター索引 / Index](Monsters) · [Lv70-99 一覧](Monsters-Lv70-99)
 
-| 項目 / Field | 値 / Value |
+**［生きていない/Nonliving］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 3d2 | 10000 | +80（190） | 0 | 200（2000ft） | 80 | 10 | 400000 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 80 |
-| 希少度 / Rarity | 10 |
-| 速度 / Speed | 190 (+80) |
-| 体力 / HP | 3d2 |
-| AC / AC | 10000 |
-| 経験値 / Exp | 400000 |
-| 感知範囲 / Vision | 200 |
-| 警戒度 / Alertness | 0 |
+| 行動 / Behavior | 泳ぐ/Can Swim ・ 賢い/Smart ・ 冷血/Cold Blood ・ 強力/Powerful ・ テレパシー感知不可/Not sensed by telepathy |
+
+## ドロップ / Drops
+
+- アイテムのみ落とす/Drops only items ・ アイテム1d2個/1d2 items ・ アイテム2d2個/2d2 items ・ アイテム3d2個/3d2 items ・ 特別品を落とす/Drops great
 
 ## 打撃 / Blows
 
@@ -20,15 +25,21 @@
 - 触る/Touch · 充填吸収/Drain Charges
 - 触る/Touch · 充填吸収/Drain Charges
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/1）
 
-ONLY_ITEM, DROP_1D2, DROP_2D2, DROP_3D2, DROP_GREAT, 泳ぐ/Can Swim, 賢い/Smart, 生きていない/Nonliving, 冷血/Cold Blood, 全属性耐性/Resist All, 強力/Powerful, 混乱しない/No Confuse, 眠らない/No Sleep, 朦朧しない/No Stun, EMPTY_MIND, RES_TELE
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt ・ 純ログルス/Invoke Logrus ・ ファイアボール/Fire Ball ・ 光の剣/Psycho-spear |
+| その他魔法 / Other spells | ショートテレポート/Blink ・ テレポート/Teleport |
 
-## 発動能力 / Abilities （使用確率 1/1）
+## 耐性・無効 / Resistances
 
-ショートテレポート/Blink, BO_MANA, 純ログルス/Invoke Logrus, ファイアボール/Fire Ball, テレポート/Teleport, PSY_SPEAR
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 全て/everything |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep ・ 朦朧/stun ・ テレポート/teleport |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 硬い金属に包まれたスライムだ。
 
@@ -38,4 +49,4 @@ ONLY_ITEM, DROP_1D2, DROP_2D2, DROP_3D2, DROP_GREAT, 泳ぐ/Can Swim, 賢い/Sma
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

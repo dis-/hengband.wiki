@@ -2,22 +2,17 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-78.svg" width="32" height="46" alt="N" title="N · Dark Gray"> · ID 964 · [モンスター索引 / Index](Monsters) · [Lv00-04 一覧](Monsters-Lv00-04)
 
-| 項目 / Field | 値 / Value |
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1d1 | 0 | +0（110） | 0 | 0（0ft） | 1 | 255 | 0 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 1 |
-| 希少度 / Rarity | 255 |
-| 速度 / Speed | 110 (+0) |
-| 体力 / HP | 1d1 |
-| AC / AC | 0 |
-| 経験値 / Exp | 0 |
-| 感知範囲 / Vision | 0 |
-| 警戒度 / Alertness | 0 |
+| 出現 / Spawning | あやしい影/Shadowy (kage) |
 
-## フラグ / Flags
-
-KAGE
-
-## 解説 / Flavor
+## 解説 / Lore
 
 > その正体は誰も知らない。
 
@@ -27,4 +22,4 @@ KAGE
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

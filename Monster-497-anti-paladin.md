@@ -2,17 +2,23 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> · ID 497 · [モンスター索引 / Index](Monsters) · [Lv30-39 一覧](Monsters-Lv30-39)
 
-| 項目 / Field | 値 / Value |
+**［人間/Human］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 30d20 | 50 | +10（120） | 30 | 30（300ft） | 33 | 2 | 450 |
+
+性別 / Sex: 男性/Male
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 33 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 30d20 |
-| AC / AC | 50 |
-| 経験値 / Exp | 450 |
-| 性別 / Sex | 男性/Male |
-| 感知範囲 / Vision | 30 |
-| 警戒度 / Alertness | 30 |
+| 行動 / Behavior | 扉を開ける/Open Door ・ 扉を打ち破る/Bash Door ・ アイテムを拾う/Take Item |
+
+## ドロップ / Drops
+
+- アイテム1d2個/1d2 items ・ アイテムのみ落とす/Drops only items ・ 骨を残す/Leaves skeleton ・ 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
@@ -20,19 +26,25 @@
 - 殴る/Hit — 1d6
 - 殴る/Hit — 1d6
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/4）
 
-人間/Human, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, アイテムを拾う/Take Item, DROP_1D2, ONLY_ITEM, 邪悪/Evil, 毒免疫/Immune Poison, 冷気免疫/Immune Cold, 混乱しない/No Confuse, 眠らない/No Sleep, DROP_SKELETON, DROP_CORPSE
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause critical wounds |
+| その他魔法 / Other spells | 麻痺/Paralyze ・ 恐怖/Scare ・ 盲目/Blind ・ トラップ生成/Create traps ・ 暗闇/Create darkness ・ 記憶消去/Forget ・ 加速/Haste Self |
 
-## 発動能力 / Abilities （使用確率 1/4）
+## 耐性・無効 / Resistances
 
-麻痺/Paralyze, 恐怖/Scare, 盲目/Blind, CAUSE_3, TRAPS, DARKNESS, FORGET, 加速/Haste Self
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 毒/poison ・ 冷気/frost |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep |
 
 ## 進化 / Evolution
 
 5000 exp → [死の騎士 / Death knight](Monster-597-death-knight)
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > あらゆる主枢悪徳の体現者で、あなたを軽蔑した目つきで見つめている。
 
@@ -42,4 +54,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

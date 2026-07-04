@@ -2,17 +2,25 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-71.svg" width="32" height="46" alt="G" title="G · Green"> · ID 1068 · [モンスター索引 / Index](Monsters) · [Lv50-69 一覧](Monsters-Lv50-69)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［アンデッド/Undead］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10d100（固定 1000） | 162 | +44（154） | 40 | 100（1000ft） | 55 | 7 | 10000 |
+
+性別 / Sex: 男性/Male
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 55 |
-| 希少度 / Rarity | 7 |
-| 速度 / Speed | 154 (+44) |
-| 体力 / HP | 10d100 |
-| AC / AC | 162 |
-| 経験値 / Exp | 10000 |
-| 性別 / Sex | 男性/Male |
-| 感知範囲 / Vision | 100 |
-| 警戒度 / Alertness | 40 |
+| 行動 / Behavior | 飛行/Can Fly ・ 不規則移動(25%)/Erratic (25%) ・ 不規則移動(50%)/Erratic (50%) ・ 賢い/Smart ・ 急速回復/Regenerate ・ アイテムを拾う/Take Item ・ 透明/Invisible ・ 壁抜け/Pass Wall |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| その他 / Other | 話す/Speaks |
+
+## ドロップ / Drops
+
+- アイテムのみ落とす/Drops only items ・ 90%で1個/1 item (90%) ・ 特別品を落とす/Drops great ・ 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
@@ -20,17 +28,22 @@
 - 斬る/Slash · 生命力吸収/Drain Life — 6d8
 - 触る/Touch · アイテムを盗む/Eat Item
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/2）
 
-ユニーク/Unique, 飛行/Can Fly, RAND_25, RAND_50, 最大体力固定/Force Max HP, SPEAK_ALL, 賢い/Smart, 急速回復/Regenerate, 混乱しない/No Confuse, 朦朧しない/No Stun, 酸免疫/Immune Acid, 電撃免疫/Immune Elec, 火炎免疫/Immune Fire, 毒免疫/Immune Poison, 冷気免疫/Immune Cold, RES_LITE, RES_NETH, RES_SHAR, RES_SOUN, RES_CHAO, RES_NEXU, RES_DISE, ONLY_ITEM, DROP_90, DROP_GREAT, アイテムを拾う/Take Item, DROP_CORPSE, 透明/Invisible, 壁抜け/Pass Wall, アンデッド/Undead, 邪悪/Evil
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 発射 / Missiles | 射撃/Shoot 16d6 |
+| その他魔法 / Other spells | テレポートアウェイ/Teleport Away ・ テレポート/Teleport ・ 加速/Haste Self ・ ショートテレポート/Blink ・ 治癒/Heal Self |
 
-## 発動能力 / Abilities （使用確率 1/2）
+## 耐性・無効 / Resistances
 
-テレポートアウェイ/Teleport Away, テレポート/Teleport, 加速/Haste Self, ショートテレポート/Blink, 治癒/Heal Self
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 酸/acid ・ 電撃/lightning ・ 火炎/fire ・ 毒/poison ・ 冷気/frost |
+| 耐性 / Resistance | 閃光/light ・ 地獄/nether ・ 破片/shards ・ 轟音/sound ・ カオス/chaos ・ 因果混乱/nexus ・ 劣化/disenchant |
+| 無効 / Nullifies | 混乱/confusion ・ 朦朧/stun |
 
-射撃ダメージ / Shoot: 16d6
-
-## 解説 / Flavor
+## 解説 / Lore
 
 > 彼はこの世界で最も偉大ないかさま師だ。いかなる剣の達人も彼に深い傷を負わせる事は不可能であり、死角を付いて嵐のように射ち出される彼の聖なる矢は幾多の犠牲者を葬ってきた。
 
@@ -40,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

@@ -2,17 +2,25 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-73.svg" width="32" height="46" alt="I" title="I · Light Gray"> · ID 1063 · [モンスター索引 / Index](Monsters) · [Lv05-09 一覧](Monsters-Lv05-09)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［人間/Human］** **［自然界の動物/Animal］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11d11（固定 121） | 10 | +20（130） | 10 | 8（80ft） | 9 | 3 | 100 |
+
+性別 / Sex: 男性/Male
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 9 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 130 (+20) |
-| 体力 / HP | 11d11 |
-| AC / AC | 10 |
-| 経験値 / Exp | 100 |
-| 性別 / Sex | 男性/Male |
-| 感知範囲 / Vision | 8 |
-| 警戒度 / Alertness | 10 |
+| 行動 / Behavior | 不規則移動(50%)/Erratic (50%) ・ 不規則移動(25%)/Erratic (25%) ・ 飛行/Can Fly ・ テレパシー感知が稀/Rarely sensed by telepathy |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| その他 / Other | 話す/Speaks |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse ・ アイテムのみ落とす/Drops only items ・ アイテム1d2個/1d2 items ・ 上質以上を落とす/Drops good
 
 ## 打撃 / Blows
 
@@ -21,15 +29,13 @@
 - 噛む/Bite — 1d5
 - 噛む/Bite · 魅力減少/Lose CHR — 1d5
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/6）
 
-ユニーク/Unique, SPEAK_ALL, 人間/Human, RAND_50, RAND_25, 最大体力固定/Force Max HP, DROP_CORPSE, 飛行/Can Fly, WEIRD_MIND, 自然界の動物/Animal, ONLY_ITEM, DROP_1D2, DROP_GOOD
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 召喚魔法 / Summoning | 同族召喚/Summon Kin |
 
-## 発動能力 / Abilities （使用確率 1/6）
-
-同族召喚/Summon Kin
-
-## 解説 / Flavor
+## 解説 / Lore
 
 > この巨大なシラミはシラミを愛するあまりシラミになってしまった哀れな人間のなれの果てだ。
 
@@ -39,4 +45,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

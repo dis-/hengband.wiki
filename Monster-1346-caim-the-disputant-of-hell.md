@@ -2,16 +2,24 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-66.svg" width="32" height="46" alt="B" title="B · Dark Gray"> · ID 1346 · [モンスター索引 / Index](Monsters) · [Lv40-49 一覧](Monsters-Lv40-49)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［デーモン/Demon］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 24d100（固定 2400） | 120 | +10（120） | 20 | 40（400ft） | 48 | 4 | 18000 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 48 |
-| 希少度 / Rarity | 4 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 24d100 |
-| AC / AC | 120 |
-| 経験値 / Exp | 18000 |
-| 感知範囲 / Vision | 40 |
-| 警戒度 / Alertness | 20 |
+| オーラ / Aura | 火炎/Fire |
+| 行動 / Behavior | 賢い/Smart ・ 扉を開ける/Open Door ・ 弱い敵を押しのける/Pushes past weaker foes ・ アイテムを拾う/Take Item ・ 飛行/Can Fly |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| その他 / Other | 話す/Speaks |
+
+## ドロップ / Drops
+
+- アイテムのみ落とす/Drops only items ・ アイテム1d2個/1d2 items ・ アイテム4d2個/4d2 items ・ 上質以上を落とす/Drops good
 
 ## 打撃 / Blows
 
@@ -20,15 +28,24 @@
 - 噛む/Bite — 4d7
 - 斬る/Slash · 知能減少/Lose INT — 4d12
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/4）
 
-ユニーク/Unique, 最大体力固定/Force Max HP, ONLY_ITEM, DROP_1D2, DROP_4D2, DROP_GOOD, 賢い/Smart, SPEAK_ALL, AURA_FIRE, 扉を開ける/Open Door, MOVE_BODY, アイテムを拾う/Take Item, 邪悪/Evil, デーモン/Demon, 混乱しない/No Confuse, 眠らない/No Sleep, 飛行/Can Fly, 火炎免疫/Immune Fire, RES_NETH, RES_TELE
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 混乱のブレス/Breathe Confusion |
+| 攻撃魔法 / Attack spells | ファイアボール/Fire Ball ・ 精神攻撃/Mind Blast ・ 脳攻撃/Brain Smash ・ 地獄のボルト/nether bolt ・ 光の剣/Psycho-spear |
+| 召喚魔法 / Summoning | 同族召喚/Summon Kin ・ デーモン召喚/Summon Demon |
+| その他魔法 / Other spells | 叫び(仲間を呼ぶ)/Shriek ・ 混乱/Confuse ・ 減速/Slow ・ 加速/Haste Self |
 
-## 発動能力 / Abilities （使用確率 1/4）
+## 耐性・無効 / Resistances
 
-叫び(仲間を呼ぶ)/Shriek, 混乱のブレス/Breathe Confusion, ファイアボール/Fire Ball, 精神攻撃/Mind Blast, 脳攻撃/Brain Smash, BO_NETH, 混乱/Confuse, 減速/Slow, 加速/Haste Self, PSY_SPEAR, 同族召喚/Summon Kin, デーモン召喚/Summon Demon
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 火炎/fire |
+| 耐性 / Resistance | 地獄/nether |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep ・ テレポート/teleport |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 翼から生えた二本の腕を持つ、巨大な鳥が、魔法のサーベルを携えている。この地獄の大議長は、弁舌巧みに人心を惑わす。
 
@@ -38,4 +55,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

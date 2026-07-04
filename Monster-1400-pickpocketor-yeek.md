@@ -2,27 +2,34 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-121.svg" width="32" height="46" alt="y" title="y · Dark Gray"> · ID 1400 · [モンスター索引 / Index](Monsters) · [Lv05-09 一覧](Monsters-Lv05-09)
 
-| 項目 / Field | 値 / Value |
+**［自然界の動物/Animal］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 3d4 | 10 | +5（115） | 5 | 18（180ft） | 9 | 1 | 16 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 9 |
-| 希少度 / Rarity | 1 |
-| 速度 / Speed | 115 (+5) |
-| 体力 / HP | 3d4 |
-| AC / AC | 10 |
-| 経験値 / Exp | 16 |
-| 感知範囲 / Vision | 18 |
-| 警戒度 / Alertness | 5 |
+| 行動 / Behavior | 扉を開ける/Open Door |
+
+## ドロップ / Drops
+
+- 60%で1個/1 item (60%) ・ 90%で1個/1 item (90%) ・ 金のみ落とす/Drops only gold
 
 ## 打撃 / Blows
 
 - 触る/Touch · 金を盗む/Eat Gold — 1d3
 - 触る/Touch · 金を盗む/Eat Gold — 1d3
 
-## フラグ / Flags
+## 耐性・無効 / Resistances
 
-自然界の動物/Animal, DROP_60, DROP_90, ONLY_GOLD, 扉を開ける/Open Door, 酸免疫/Immune Acid
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 酸/acid |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > イークこそ泥団の一員だ。
 
@@ -32,4 +39,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

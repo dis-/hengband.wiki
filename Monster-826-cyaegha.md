@@ -2,16 +2,24 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-101.svg" width="32" height="46" alt="e" title="e · Dark Gray"> · ID 826 · [モンスター索引 / Index](Monsters) · [Lv70-99 一覧](Monsters-Lv70-99)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［デーモン/Demon］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 64d100（固定 6400） | 120 | +20（130） | 10 | 90（900ft） | 80 | 3 | 44444 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 80 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 130 (+20) |
-| 体力 / HP | 64d100 |
-| AC / AC | 120 |
-| 経験値 / Exp | 44444 |
-| 感知範囲 / Vision | 90 |
-| 警戒度 / Alertness | 10 |
+| 行動 / Behavior | 狂気を誘う/Sanity-blasting ・ 飛行/Can Fly ・ 賢い/Smart ・ 冷血/Cold Blood ・ 扉を開ける/Open Door ・ 扉を打ち破る/Bash Door ・ 弱い敵を押しのける/Pushes past weaker foes |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| 光源 / Light | 暗黒纏い(弱)/Shrouded in dark (weak) ・ 暗黒纏い(強)/Shrouded in dark (strong) |
+| その他 / Other | 話す/Speaks |
+
+## ドロップ / Drops
+
+- アイテムのみ落とす/Drops only items ・ アイテム2d2個/2d2 items ・ アイテム4d2個/4d2 items ・ 特別品を落とす/Drops great
 
 ## 打撃 / Blows
 
@@ -20,15 +28,24 @@
 - 押し潰す/Crush — 15d15
 - 押し潰す/Crush — 15d15
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/3）
 
-ユニーク/Unique, SPEAK_ALL, RES_TELE, 狂気を誘う/Sanity-blasting, 飛行/Can Fly, 最大体力固定/Force Max HP, 賢い/Smart, SELF_DARK_1, SELF_DARK_2, ONLY_ITEM, DROP_2D2, DROP_4D2, DROP_GREAT, 冷血/Cold Blood, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, MOVE_BODY, 邪悪/Evil, デーモン/Demon, 酸免疫/Immune Acid, 電撃免疫/Immune Elec, RES_DARK, 冷気免疫/Immune Cold, 毒免疫/Immune Poison, 混乱しない/No Confuse, 眠らない/No Sleep
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 暗黒のブレス/Breathe Dark ・ 地獄のブレス/Breathe Nether |
+| 攻撃魔法 / Attack spells | 脳攻撃/Brain Smash ・ 暗黒のボール/darkness ball ・ 破滅の手/Hand of Doom |
+| 召喚魔法 / Summoning | 強力なアンデッド召喚/Summon Greater Undead ・ デーモン召喚/Summon Demon ・ モンスター複数召喚/Summon Monsters ・ ヒドラ召喚/Summon hydras |
+| その他魔法 / Other spells | テレポートアウェイ/Teleport Away ・ 盲目/Blind ・ 麻痺/Paralyze ・ 恐怖/Scare ・ 記憶消去/Forget |
 
-## 発動能力 / Abilities （使用確率 1/3）
+## 耐性・無効 / Resistances
 
-テレポートアウェイ/Teleport Away, 盲目/Blind, 麻痺/Paralyze, 恐怖/Scare, 脳攻撃/Brain Smash, 暗黒のブレス/Breathe Dark, BA_DARK, 地獄のブレス/Breathe Nether, 破滅の手/Hand of Doom, FORGET, 強力なアンデッド召喚/Summon Greater Undead, デーモン召喚/Summon Demon, モンスター複数召喚/Summon Monsters, S_HYDRA
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 酸/acid ・ 電撃/lightning ・ 冷気/frost ・ 毒/poison |
+| 耐性 / Resistance | 暗黒/darkness |
+| 無効 / Nullifies | テレポート/teleport ・ 混乱/confusion ・ 睡眠/sleep |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 外見は長い触手に取り囲まれた、大きな緑色の一つ目である。一度シアエガが解放されると、彼は付近のものを手当たり次第に触手で探り出し、行き当たりばったりに人間を拾い上げると、押しつぶしたり握り潰したりする。出自や詳細の判らない存在の一つ。「それは彼らを見下ろす巨大な眼だった。その眼の周りで空は裂け、暗黒をしたたらせる深い裂け目が口を開け、夜よりも黒いその暗黒はネバネバした数本の触手となって這い下り、徐々に形を成し、はっきりした姿を成した...何かが、黒い空に縁どられ、暗黒の触手と緑に光る眼を持つ何かが立っていた。」（バーティン「我が名は暗黒」）
 
@@ -38,4 +55,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

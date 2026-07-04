@@ -2,32 +2,47 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-112.svg" width="32" height="46" alt="p" title="p · Yellow"> · ID 1309 · [モンスター索引 / Index](Monsters) · [Lv30-39 一覧](Monsters-Lv30-39)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［人間/Human］** **［アンデッド/Undead］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 50d30（固定 1500） | 80 | +10（120） | 20 | 20（200ft） | 36 | 3 | 3000 |
+
+性別 / Sex: 男性/Male
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 36 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 50d30 |
-| AC / AC | 80 |
-| 経験値 / Exp | 3000 |
-| 性別 / Sex | 男性/Male |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 20 |
+| 行動 / Behavior | 冷血/Cold Blood ・ 賢い/Smart |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| その他 / Other | FRIENDLY |
+
+## ドロップ / Drops
+
+- 上質以上を落とす/Drops good ・ アイテム4d2個/4d2 items ・ アイテム3d2個/3d2 items ・ アイテム2d2個/2d2 items ・ アイテム1d2個/1d2 items ・ 60%で1個/1 item (60%) ・ 90%で1個/1 item (90%) ・ 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
 - うめく/Moan — 4d10
 - 体の上を這い回る/Crawl — 4d10
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/6）
 
-ユニーク/Unique, 最大体力固定/Force Max HP, 人間/Human, アンデッド/Undead, 冷血/Cold Blood, FRIENDLY, DROP_GOOD, DROP_4D2, DROP_3D2, DROP_2D2, DROP_1D2, DROP_60, DROP_90, DROP_CORPSE, 賢い/Smart, 電撃免疫/Immune Elec, 冷気免疫/Immune Cold, 毒免疫/Immune Poison, RES_NETH, RES_WATE
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 電撃のブレス/Breathe Elec |
+| 攻撃魔法 / Attack spells | 電撃のボルト/lightning bolt ・ 電撃のボール/lightning ball ・ 軽傷の呪い/Cause Light Wounds ・ 重傷の呪い/Cause serious wounds ・ 致命傷の呪い/Cause critical wounds |
+| 召喚魔法 / Summoning | 同族召喚/Summon Kin |
 
-## 発動能力 / Abilities （使用確率 1/6）
+## 耐性・無効 / Resistances
 
-同族召喚/Summon Kin, BO_ELEC, BA_ELEC, 電撃のブレス/Breathe Elec, 軽傷の呪い/Cause Light Wounds, CAUSE_2, CAUSE_3
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 電撃/lightning ・ 冷気/frost ・ 毒/poison |
+| 耐性 / Resistance | 地獄/nether ・ 水/water |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 彼は汚泥の底に沈められたことを未だに恨んでいる。
 
@@ -37,4 +52,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

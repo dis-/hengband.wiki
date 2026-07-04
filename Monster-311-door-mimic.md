@@ -2,16 +2,15 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-43.svg" width="32" height="46" alt="+" title="+ · Light Brown"> · ID 311 · [モンスター索引 / Index](Monsters) · [Lv10-19 一覧](Monsters-Lv10-19)
 
-| 項目 / Field | 値 / Value |
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10d10 | 30 | +0（110） | 0 | 25（250ft） | 18 | 6 | 70 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 18 |
-| 希少度 / Rarity | 6 |
-| 速度 / Speed | 110 (+0) |
-| 体力 / HP | 10d10 |
-| AC / AC | 30 |
-| 経験値 / Exp | 70 |
-| 感知範囲 / Vision | 25 |
-| 警戒度 / Alertness | 0 |
+| 行動 / Behavior | 移動しない/Never Move ・ テレパシー感知不可/Not sensed by telepathy ・ 冷血/Cold Blood |
 
 ## 打撃 / Blows
 
@@ -19,15 +18,20 @@
 - 殴る/Hit · 混乱/Confuse — 2d3
 - 殴る/Hit · 麻痺/Paralyze — 2d3
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/6）
 
-移動しない/Never Move, EMPTY_MIND, 冷血/Cold Blood, 混乱しない/No Confuse, 眠らない/No Sleep, 恐怖しない/No Fear
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 攻撃魔法 / Attack spells | 重傷の呪い/Cause serious wounds ・ 冷気のボルト/frost bolt |
+| その他魔法 / Other spells | 盲目/Blind ・ 混乱/Confuse ・ 恐怖/Scare |
 
-## 発動能力 / Abilities （使用確率 1/6）
+## 耐性・無効 / Resistances
 
-盲目/Blind, 混乱/Confuse, 恐怖/Scare, CAUSE_2, BO_COLD
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep ・ 恐怖/fear |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > ドアに化けている奇妙な生物で愚かな冒険者がその毒のある爪の射程に入るのを待ち構えている。
 
@@ -37,4 +41,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

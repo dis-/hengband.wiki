@@ -2,17 +2,25 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-112.svg" width="32" height="46" alt="p" title="p · Yellow"> · ID 1081 · [モンスター索引 / Index](Monsters) · [Lv05-09 一覧](Monsters-Lv05-09)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［人間/Human］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 14d14（固定 196） | 30 | +10（120） | 20 | 20（200ft） | 9 | 10 | 150 |
+
+性別 / Sex: 男性/Male
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 9 |
-| 希少度 / Rarity | 10 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 14d14 |
-| AC / AC | 30 |
-| 経験値 / Exp | 150 |
-| 性別 / Sex | 男性/Male |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 20 |
+| 行動 / Behavior | アイテムを拾う/Take Item ・ 扉を開ける/Open Door ・ 扉を打ち破る/Bash Door |
+| 出現 / Spawning | 最大体力固定/Force Max HP ・ 森/Woods |
+| その他 / Other | 話す/Speaks |
+
+## ドロップ / Drops
+
+- アイテムのみ落とす/Drops only items ・ アイテム1d2個/1d2 items ・ 特別品を落とす/Drops great ・ 骨を残す/Leaves skeleton ・ 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
@@ -20,17 +28,14 @@
 - 殴る/Hit — 1d6
 - 殴る/Hit — 1d6
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/4）
 
-ユニーク/Unique, 最大体力固定/Force Max HP, SPEAK_ALL, 人間/Human, ONLY_ITEM, DROP_1D2, DROP_GREAT, WILD_WOOD, アイテムを拾う/Take Item, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, 邪悪/Evil, DROP_SKELETON, DROP_CORPSE
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 発射 / Missiles | 射撃/Shoot 5d6 |
+| その他魔法 / Other spells | ショートテレポート/Blink |
 
-## 発動能力 / Abilities （使用確率 1/4）
-
-ショートテレポート/Blink
-
-射撃ダメージ / Shoot: 5d6
-
-## 解説 / Flavor
+## 解説 / Lore
 
 > アルファガン、ビジュームベルト、スカイロッドなどの破壊兵器を所持し、毎日のようにジュラル星人を大量虐殺している小学生だ。 「チャージマン！殺してやる！」「それは僕が言う言葉だ！」（『チャージマン研！』アニメ第３６話・『戦慄!悪魔の病院』）
 
@@ -40,4 +45,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

@@ -2,35 +2,50 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-79.svg" width="32" height="46" alt="O" title="O · Brown"> · ID 1131 · [モンスター索引 / Index](Monsters) · [Lv40-49 一覧](Monsters-Lv40-49)
 
-| 項目 / Field | 値 / Value |
+**［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 40d20（固定 800） | 80 | +5（115） | 10 | 25（250ft） | 45 | 2 | 1100 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 45 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 115 (+5) |
-| 体力 / HP | 40d20 |
-| AC / AC | 80 |
-| 経験値 / Exp | 1100 |
-| 感知範囲 / Vision | 25 |
-| 警戒度 / Alertness | 10 |
+| 行動 / Behavior | 扉を打ち破る/Bash Door ・ 弱い敵を押しのける/Pushes past weaker foes ・ 透明/Invisible |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse ・ 骨を残す/Leaves skeleton ・ 90%で1個/1 item (90%)
 
 ## 打撃 / Blows
 
 - 押し潰す/Crush · 痛恨の一撃/Super Hurt — 10d4
 - 押し潰す/Crush · 痛恨の一撃/Super Hurt — 10d4
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/7）
 
-最大体力固定/Force Max HP, 扉を打ち破る/Bash Door, MOVE_BODY, 邪悪/Evil, 透明/Invisible, DROP_CORPSE, DROP_SKELETON, 火炎免疫/Immune Fire, RES_DARK, RES_NETH, 恐怖しない/No Fear, 混乱しない/No Confuse, 眠らない/No Sleep, DROP_90
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | フォースのブレス/force breath ・ プラズマのブレス/plasma breath |
+| 攻撃魔法 / Attack spells | 地獄のボール/nether ball |
+| 召喚魔法 / Summoning | デーモン召喚/Summon Demon |
+| その他魔法 / Other spells | 恐怖/Scare ・ 盲目/Blind ・ 混乱/Confuse ・ 麻痺/Paralyze |
 
-## 発動能力 / Abilities （使用確率 1/7）
+## 耐性・無効 / Resistances
 
-恐怖/Scare, 盲目/Blind, 混乱/Confuse, 麻痺/Paralyze, BR_FORC, BA_NETH, BR_PLAS, デーモン召喚/Summon Demon
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 火炎/fire |
+| 耐性 / Resistance | 暗黒/darkness ・ 地獄/nether |
+| 無効 / Nullifies | 恐怖/fear ・ 混乱/confusion ・ 睡眠/sleep |
 
 ## 護衛 / Escorts
 
 - [赤鬼 / Red ogre](Monster-1125-red-ogre) ×5d3
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 土気色の肌をした鬼だ。それは罪人を処罰すると同時に、下級の鬼達を統率している。
 
@@ -40,4 +55,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

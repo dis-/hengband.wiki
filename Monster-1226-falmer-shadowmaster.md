@@ -2,16 +2,21 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-104.svg" width="32" height="46" alt="h" title="h · Gray"> · ID 1226 · [モンスター索引 / Index](Monsters) · [Lv50-69 一覧](Monsters-Lv50-69)
 
-| 項目 / Field | 値 / Value |
+**［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 75d49 | 100 | +10（120） | 50 | 10（100ft） | 52 | 3 | 10000 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 52 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 75d49 |
-| AC / AC | 100 |
-| 経験値 / Exp | 10000 |
-| 感知範囲 / Vision | 10 |
-| 警戒度 / Alertness | 50 |
+| 行動 / Behavior | 扉を打ち破る/Bash Door |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse ・ 骨を残す/Leaves skeleton ・ アイテム1d2個/1d2 items ・ アイテム2d2個/2d2 items ・ アイテムのみ落とす/Drops only items
 
 ## 打撃 / Blows
 
@@ -19,21 +24,27 @@
 - 斬る/Slash · 毒/Poison — 14d11
 - 斬る/Slash · 毒/Poison — 14d11
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/6）
 
-邪悪/Evil, DROP_CORPSE, DROP_SKELETON, 扉を打ち破る/Bash Door, DROP_1D2, DROP_2D2, ONLY_ITEM, 毒免疫/Immune Poison, RES_LITE, RES_DARK
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 発射 / Missiles | 射撃/Shoot 18d10 |
+| ブレス / Breaths | 毒のブレス/Breathe Poison |
+| 攻撃魔法 / Attack spells | 電撃のボール/lightning ball ・ 毒のボール/poison ball |
+| その他魔法 / Other spells | 混乱/Confuse ・ 麻痺/Paralyze ・ 盲目/Blind |
 
-## 発動能力 / Abilities （使用確率 1/6）
+## 耐性・無効 / Resistances
 
-BA_ELEC, BA_POIS, 毒のブレス/Breathe Poison, 混乱/Confuse, 麻痺/Paralyze, 盲目/Blind
-
-射撃ダメージ / Shoot: 18d10
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 毒/poison |
+| 耐性 / Resistance | 閃光/light ・ 暗黒/darkness |
 
 ## 進化 / Evolution
 
 140000 exp → [グレーター・ファルメル・シャドウマスター / Greater falmer shadowmaster](Monster-1231-greater-falmer-shadowmaster)
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 魔術すら身に着けたファルメルだ。迂闊には近寄らない方がいい。
 
@@ -43,4 +54,4 @@ BA_ELEC, BA_POIS, 毒のブレス/Breathe Poison, 混乱/Confuse, 麻痺/Paralyz
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

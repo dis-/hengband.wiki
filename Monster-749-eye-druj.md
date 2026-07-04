@@ -2,16 +2,18 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-115.svg" width="32" height="46" alt="s" title="s · Red"> · ID 749 · [モンスター索引 / Index](Monsters) · [Lv50-69 一覧](Monsters-Lv50-69)
 
-| 項目 / Field | 値 / Value |
+**［アンデッド/Undead］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10d100（固定 1000） | 90 | +20（130） | 10 | 20（200ft） | 55 | 4 | 12000 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 55 |
-| 希少度 / Rarity | 4 |
-| 速度 / Speed | 130 (+20) |
-| 体力 / HP | 10d100 |
-| AC / AC | 90 |
-| 経験値 / Exp | 12000 |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 10 |
+| 行動 / Behavior | 移動しない/Never Move ・ 賢い/Smart ・ 冷血/Cold Blood ・ 泳ぐ/Can Swim |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
 
 ## 打撃 / Blows
 
@@ -20,19 +22,26 @@
 - にらむ/Gaze · 魔力吸収/Drain Mana — 5d10
 - にらむ/Gaze · 魔力吸収/Drain Mana — 5d10
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/1）
 
-最大体力固定/Force Max HP, 移動しない/Never Move, RES_TELE, 賢い/Smart, 冷血/Cold Blood, 邪悪/Evil, アンデッド/Undead, 泳ぐ/Can Swim, 火炎免疫/Immune Fire, 冷気免疫/Immune Cold, 毒免疫/Immune Poison, RES_NETH, 混乱しない/No Confuse, 眠らない/No Sleep, 恐怖しない/No Fear
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt ・ 地獄のボルト/nether bolt ・ 地獄のボール/nether ball |
+| 召喚魔法 / Summoning | アンデッド召喚/Summon Undead |
 
-## 発動能力 / Abilities （使用確率 1/1）
+## 耐性・無効 / Resistances
 
-BO_MANA, BO_NETH, BA_NETH, アンデッド召喚/Summon Undead
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 火炎/fire ・ 冷気/frost ・ 毒/poison |
+| 耐性 / Resistance | 地獄/nether |
+| 無効 / Nullifies | テレポート/teleport ・ 混乱/confusion ・ 睡眠/sleep ・ 恐怖/fear |
 
 ## 進化 / Evolution
 
 50000 exp → [頭蓋のドルジ / Skull druj](Monster-750-skull-druj)
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > それは宙に浮かぶ血走った目玉だ。無害だと思ったのも無理はないが…。
 
@@ -42,4 +51,4 @@ BO_MANA, BO_NETH, BA_NETH, アンデッド召喚/Summon Undead
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

@@ -2,16 +2,19 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-115.svg" width="32" height="46" alt="s" title="s · Orange"> · ID 750 · [モンスター索引 / Index](Monsters) · [Lv50-69 一覧](Monsters-Lv50-69)
 
-| 項目 / Field | 値 / Value |
+**［アンデッド/Undead］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 14d100（固定 1400） | 120 | +20（130） | 10 | 20（200ft） | 65 | 4 | 12500 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 65 |
-| 希少度 / Rarity | 4 |
-| 速度 / Speed | 130 (+20) |
-| 体力 / HP | 14d100 |
-| AC / AC | 120 |
-| 経験値 / Exp | 12500 |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 10 |
+| 行動 / Behavior | 移動しない/Never Move ・ 賢い/Smart ・ 冷血/Cold Blood ・ 泳ぐ/Can Swim |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| 光源 / Light | 発光(弱)/Glows (weak) |
 
 ## 打撃 / Blows
 
@@ -20,15 +23,23 @@
 - 噛む/Bite · 知能減少/Lose INT — 4d4
 - 噛む/Bite · 賢さ減少/Lose WIS — 4d4
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/1）
 
-最大体力固定/Force Max HP, 移動しない/Never Move, RES_TELE, 賢い/Smart, 冷血/Cold Blood, 邪悪/Evil, アンデッド/Undead, 泳ぐ/Can Swim, 火炎免疫/Immune Fire, 冷気免疫/Immune Cold, 毒免疫/Immune Poison, RES_NETH, 混乱しない/No Confuse, 眠らない/No Sleep, 恐怖しない/No Fear, SELF_LITE_1
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds ・ 精神攻撃/Mind Blast ・ 脳攻撃/Brain Smash ・ プラズマのボルト/plasma bolt ・ 地獄のボルト/nether bolt ・ 水のボール/water ball |
+| 召喚魔法 / Summoning | アンデッド召喚/Summon Undead |
+| その他魔法 / Other spells | 減速/Slow ・ トラップ生成/Create traps |
 
-## 発動能力 / Abilities （使用確率 1/1）
+## 耐性・無効 / Resistances
 
-減速/Slow, 致命傷の呪い/Cause Mortal Wounds, 精神攻撃/Mind Blast, 脳攻撃/Brain Smash, TRAPS, BO_PLAS, BO_NETH, BA_WATE, アンデッド召喚/Summon Undead
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 火炎/fire ・ 冷気/frost ・ 毒/poison |
+| 耐性 / Resistance | 地獄/nether |
+| 無効 / Nullifies | テレポート/teleport ・ 混乱/confusion ・ 睡眠/sleep ・ 恐怖/fear |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > それは発光する頭蓋骨で、ソーサラーの力によって動かされている。動く必要がなく、強力な魔法で攻撃してくるのみである。
 
@@ -38,4 +49,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

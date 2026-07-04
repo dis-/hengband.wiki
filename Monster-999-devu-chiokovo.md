@@ -2,16 +2,22 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-66.svg" width="32" height="46" alt="B" title="B · Yellow"> · ID 999 · [モンスター索引 / Index](Monsters) · [Lv40-49 一覧](Monsters-Lv40-49)
 
-| 項目 / Field | 値 / Value |
+**［自然界の動物/Animal］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 35d100（固定 3500） | 180 | -5（105） | 255 | 17（170ft） | 43 | 9 | 2500 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 43 |
-| 希少度 / Rarity | 9 |
-| 速度 / Speed | 105 (-5) |
-| 体力 / HP | 35d100 |
-| AC / AC | 180 |
-| 経験値 / Exp | 2500 |
-| 感知範囲 / Vision | 17 |
-| 警戒度 / Alertness | 255 |
+| 行動 / Behavior | 扉を打ち破る/Bash Door ・ アイテムを拾う/Take Item ・ 不規則移動(50%)/Erratic (50%) ・ 急速回復/Regenerate ・ 騎乗可能/Rideable |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse ・ 骨を残す/Leaves skeleton ・ 60%で1個/1 item (60%) ・ 90%で1個/1 item (90%) ・ アイテム1d2個/1d2 items ・ アイテム2d2個/2d2 items ・ アイテム3d2個/3d2 items ・ アイテム4d2個/4d2 items
 
 ## 打撃 / Blows
 
@@ -20,12 +26,8 @@
 - 噛む/Bite — 10d12
 - 押し潰す/Crush · 地震/Shatter — 12d12
 
-## フラグ / Flags
-
-自然界の動物/Animal, 最大体力固定/Force Max HP, 扉を打ち破る/Bash Door, アイテムを拾う/Take Item, RAND_50, DROP_CORPSE, DROP_SKELETON, 急速回復/Regenerate, DROP_60, DROP_90, DROP_1D2, DROP_2D2, DROP_3D2, DROP_4D2, 騎乗可能/Rideable
-
 ---
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

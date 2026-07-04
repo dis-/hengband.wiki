@@ -2,17 +2,25 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-113.svg" width="32" height="46" alt="q" title="q · Violet"> · ID 1355 · [モンスター索引 / Index](Monsters) · [Lv30-39 一覧](Monsters-Lv30-39)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［巨人/Giant］** **［量子生物/Quantum］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 30d40（固定 1200） | 100 | +10（120） | 0 | 20（200ft） | 35 | 3 | 6000 |
+
+性別 / Sex: 男性/Male
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 35 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 30d40 |
-| AC / AC | 100 |
-| 経験値 / Exp | 6000 |
-| 性別 / Sex | 男性/Male |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 0 |
+| 行動 / Behavior | 狂気を誘う/Sanity-blasting ・ 弱い敵を倒して進む/Tramples weaker foes ・ 扉を打ち破る/Bash Door ・ 冷血/Cold Blood ・ テレパシー感知が稀/Rarely sensed by telepathy |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| その他 / Other | 色が変化する/Multi-hued |
+
+## ドロップ / Drops
+
+- アイテム4d2個/4d2 items ・ 上質以上を落とす/Drops good ・ アイテムのみ落とす/Drops only items
 
 ## 打撃 / Blows
 
@@ -21,11 +29,14 @@
 - 殴る/Hit · カオス/Chaos — 7d6
 - 殴る/Hit · カオス/Chaos — 7d6
 
-## フラグ / Flags
+## 耐性・無効 / Resistances
 
-ユニーク/Unique, 狂気を誘う/Sanity-blasting, 量子生物/Quantum, 最大体力固定/Force Max HP, 巨人/Giant, RES_CHAO, KILL_BODY, 扉を打ち破る/Bash Door, 冷血/Cold Blood, WEIRD_MIND, ATTR_MULTI, DROP_4D2, DROP_GOOD, ONLY_ITEM, 混乱しない/No Confuse, 眠らない/No Sleep
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 耐性 / Resistance | カオス/chaos |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > アメイジング・デジタル・サーカスで出口を求め続け限界を迎えた者の末路だ。地下室に送られてもなお徘徊しており、彼に触れられバグる者の姿も時々見える。
 
@@ -35,4 +46,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

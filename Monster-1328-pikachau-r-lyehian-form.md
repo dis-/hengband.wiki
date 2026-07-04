@@ -2,16 +2,24 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-114.svg" width="32" height="46" alt="r" title="r · Light Green"> · ID 1328 · [モンスター索引 / Index](Monsters) · [Lv70-99 一覧](Monsters-Lv70-99)
 
-| 項目 / Field | 値 / Value |
+**［自然界の動物/Animal］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 80d30 | 90 | +20（130） | 90 | 30（300ft） | 80 | 3 | 5500 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 80 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 130 (+20) |
-| 体力 / HP | 80d30 |
-| AC / AC | 90 |
-| 経験値 / Exp | 5500 |
-| 感知範囲 / Vision | 30 |
-| 警戒度 / Alertness | 90 |
+| オーラ / Aura | 電撃/Elec |
+| 行動 / Behavior | 狂気を誘う/Sanity-blasting ・ 泳ぐ/Can Swim |
+| 出現 / Spawning | 群れで出現/Appears in Groups |
+| 光源 / Light | 発光(弱)/Glows (weak) |
+
+## ドロップ / Drops
+
+- アイテム1d2個/1d2 items ・ 90%で1個/1 item (90%) ・ アイテムのみ落とす/Drops only items
 
 ## 打撃 / Blows
 
@@ -20,15 +28,22 @@
 - 押し潰す/Crush · 電撃/Elec — 3d33
 - 押し潰す/Crush · 電撃/Elec — 3d33
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/5）
 
-AURA_ELEC, SELF_LITE_1, 狂気を誘う/Sanity-blasting, 邪悪/Evil, 自然界の動物/Animal, DROP_1D2, DROP_90, ONLY_ITEM, 群れで出現/Appears in Groups, 泳ぐ/Can Swim, 混乱しない/No Confuse, 眠らない/No Sleep, 毒免疫/Immune Poison, 冷気免疫/Immune Cold, 酸免疫/Immune Acid, 電撃免疫/Immune Elec
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 酸のブレス/Breathe Acid ・ 電撃のブレス/Breathe Elec |
+| 攻撃魔法 / Attack spells | 電撃のボール/lightning ball ・ 酸のボール/acid ball |
+| 召喚魔法 / Summoning | 同族召喚/Summon Kin |
 
-## 発動能力 / Abilities （使用確率 1/5）
+## 耐性・無効 / Resistances
 
-酸のブレス/Breathe Acid, 電撃のブレス/Breathe Elec, BA_ELEC, BA_ACID, 同族召喚/Summon Kin
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 毒/poison ・ 冷気/frost ・ 酸/acid ・ 電撃/lightning |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 名状しがたい外見をしているが、油断すると思わぬ衝撃を受けるだろう。
 
@@ -38,4 +53,4 @@ AURA_ELEC, SELF_LITE_1, 狂気を誘う/Sanity-blasting, 邪悪/Evil, 自然界�
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

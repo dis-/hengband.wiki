@@ -2,18 +2,27 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-112.svg" width="32" height="46" alt="p" title="p · Light Red"> · ID 873 · [モンスター索引 / Index](Monsters) · [Lv70-99 一覧](Monsters-Lv70-99)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［人間/Human］** **［善良/Good］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 20d100（固定 2000） | 350 | +60（170） | 0 | 100（1000ft） | 85 | 2 | 70000 |
+
+性別 / Sex: 男性/Male ・ 闘技場オッズ補正 / Arena odds: 900
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 85 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 170 (+60) |
-| 体力 / HP | 20d100 |
-| AC / AC | 350 |
-| 経験値 / Exp | 70000 |
-| 性別 / Sex | 男性/Male |
-| 感知範囲 / Vision | 100 |
-| 警戒度 / Alertness | 0 |
-| 闘技場オッズ補正 / Arena odds | 900 |
+| 行動 / Behavior | 扉を開ける/Open Door ・ 強力/Powerful ・ 弱い敵を押しのける/Pushes past weaker foes ・ 泳ぐ/Can Swim |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| 光源 / Light | 光源(強)/Carries light (strong) |
+| その他 / Other | 話す/Speaks |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse ・ アイテムのみ落とす/Drops only items ・ アイテム1d2個/1d2 items ・ アイテム3d2個/3d2 items ・ 特別品を落とす/Drops great
+- ★ 『クリムゾン』 / 'Crimson' — 50%
 
 ## 打撃 / Blows
 
@@ -22,19 +31,22 @@
 - 蹴る/Kick — 7d10
 - 殴る/Hit · 充填吸収/Drain Charges — 7d8
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/2）
 
-ユニーク/Unique, HAS_LITE_2, 人間/Human, 最大体力固定/Force Max HP, DROP_CORPSE, SPEAK_ALL, ONLY_ITEM, DROP_1D2, DROP_3D2, DROP_GREAT, 扉を開ける/Open Door, 強力/Powerful, MOVE_BODY, 泳ぐ/Can Swim, 善良/Good, 酸免疫/Immune Acid, 電撃免疫/Immune Elec, 火炎免疫/Immune Fire, 冷気免疫/Immune Cold, 毒免疫/Immune Poison, RES_LITE, RES_DARK, RES_NETH, RES_WATE, RES_PLAS, RES_SHAR, RES_SOUN, RES_CHAO, RES_NEXU, RES_DISE, RES_WALL, RES_INER, RES_TIME, RES_GRAV, RES_TELE, 混乱しない/No Confuse, 眠らない/No Sleep, 朦朧しない/No Stun
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 発射 / Missiles | ロケット/Rocket |
+| その他魔法 / Other spells | 治癒/Heal Self ・ ショートテレポート/Blink ・ 無敵化/Invulnerability |
 
-## 発動能力 / Abilities （使用確率 1/2）
+## 耐性・無効 / Resistances
 
-ロケット/Rocket, 治癒/Heal Self, ショートテレポート/Blink, 無敵化/Invulnerability
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 酸/acid ・ 電撃/lightning ・ 火炎/fire ・ 冷気/frost ・ 毒/poison |
+| 耐性 / Resistance | 閃光/light ・ 暗黒/darkness ・ 地獄/nether ・ 水/water ・ プラズマ/plasma ・ 破片/shards ・ 轟音/sound ・ カオス/chaos ・ 因果混乱/nexus ・ 劣化/disenchant ・ 岩石/rock ・ 遅鈍/inertia ・ 時間逆転/time ・ 重力/gravity |
+| 無効 / Nullifies | テレポート/teleport ・ 混乱/confusion ・ 睡眠/sleep ・ 朦朧/stun |
 
-## 固定アーティファクト / Fixed artifact drops
-
-- 『クリムゾン』 / 'Crimson' — 50%
-
-## 解説 / Flavor
+## 解説 / Lore
 
 > 好きな食べ物は焼きビーフン。抑えてはいるが、冒険心旺盛な一匹狼。正義感、勇気とも平均以上だがカッとしやすい所もある。計画的人生より行き当たりばったりの人生を選んでしまうタイプで、女性の扱いは苦手。
 
@@ -44,4 +56,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

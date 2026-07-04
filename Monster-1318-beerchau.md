@@ -2,16 +2,23 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-114.svg" width="32" height="46" alt="r" title="r · Yellow"> · ID 1318 · [モンスター索引 / Index](Monsters) · [Lv20-29 一覧](Monsters-Lv20-29)
 
-| 項目 / Field | 値 / Value |
+**［自然界の動物/Animal］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 23d15 | 45 | +5（115） | 15 | 20（200ft） | 29 | 3 | 350 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 29 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 115 (+5) |
-| 体力 / HP | 23d15 |
-| AC / AC | 45 |
-| 経験値 / Exp | 350 |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 15 |
+| オーラ / Aura | 電撃/Elec |
+| 行動 / Behavior | 不規則移動(25%)/Erratic (25%) |
+| 光源 / Light | 発光(弱)/Glows (weak) |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse ・ 金のみ落とす/Drops only gold ・ アイテム2d2個/2d2 items
 
 ## 打撃 / Blows
 
@@ -19,19 +26,24 @@
 - 噛む/Bite · 電撃/Elec — 6d5
 - ひっかく/Claw · 電撃/Elec — 6d5
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/5）
 
-DROP_CORPSE, ONLY_GOLD, DROP_2D2, 電撃免疫/Immune Elec, 自然界の動物/Animal, AURA_ELEC, SELF_LITE_1, RAND_25
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 電撃のブレス/Breathe Elec |
+| 攻撃魔法 / Attack spells | 電撃のボルト/lightning bolt |
 
-## 発動能力 / Abilities （使用確率 1/5）
+## 耐性・無効 / Resistances
 
-電撃のブレス/Breathe Elec, BO_ELEC
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 電撃/lightning |
 
 ## 進化 / Evolution
 
 4000 exp → [アルチャウ / Alchau](Monster-1319-alchau)
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 世界中で大人気のゲーム、パチパチモンスター略してパチモンのキャラだ。それは家だけでなく職場でもこっそり酒を飲んでいる。
 
@@ -41,4 +53,4 @@ DROP_CORPSE, ONLY_GOLD, DROP_2D2, 電撃免疫/Immune Elec, 自然界の動物/A
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

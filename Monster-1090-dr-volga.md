@@ -2,26 +2,35 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-116.svg" width="32" height="46" alt="t" title="t · White"> · ID 1090 · [モンスター索引 / Index](Monsters) · [Lv00-04 一覧](Monsters-Lv00-04)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［生きていない/Nonliving］** **［善良/Good］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 3d10（固定 30） | 150 | -1（109） | 12 | 10（100ft） | 0 | 10 | 200 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 0 |
-| 希少度 / Rarity | 10 |
-| 速度 / Speed | 109 (-1) |
-| 体力 / HP | 3d10 |
-| AC / AC | 150 |
-| 経験値 / Exp | 200 |
-| 感知範囲 / Vision | 10 |
-| 警戒度 / Alertness | 12 |
+| 行動 / Behavior | テレパシー感知不可/Not sensed by telepathy ・ 扉を開ける/Open Door ・ 扉を打ち破る/Bash Door |
+| 出現 / Spawning | 最大体力固定/Force Max HP ・ 街/Town |
+| その他 / Other | 話す/Speaks |
+
+## ドロップ / Drops
+
+- 特別品を落とす/Drops great ・ アイテムのみ落とす/Drops only items ・ 90%で1個/1 item (90%)
 
 ## 打撃 / Blows
 
 - 爆発する/Explode · 地震/Shatter — 15d8
 
-## フラグ / Flags
+## 耐性・無効 / Resistances
 
-善良/Good, DROP_GREAT, ONLY_ITEM, DROP_90, 最大体力固定/Force Max HP, ユニーク/Unique, EMPTY_MIND, WILD_TOWN, SPEAK_ALL, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, 生きていない/Nonliving, RES_TELE
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 無効 / Nullifies | テレポート/teleport |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > ジュラル星人の魔の手により爆弾を頭に仕込まれた西ドイツの科学者だ。「ボルガ博士、あなたは殺されたんです。その頭の中に爆弾を仕掛けられて、今のあなたは人間ロボットなんだ！」（『チャージマン研！』アニメ第３５話・『頭の中にダイナマイト』）
 
@@ -31,4 +40,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

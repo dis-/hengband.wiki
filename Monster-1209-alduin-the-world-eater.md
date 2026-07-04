@@ -2,16 +2,23 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-68.svg" width="32" height="46" alt="D" title="D · Violet"> · ID 1209 · [モンスター索引 / Index](Monsters) · [Lv70-99 一覧](Monsters-Lv70-99)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［ドラゴン/Dragon］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 90d100（固定 9000） | 180 | +15（125） | 10 | 45（450ft） | 73 | 3 | 38000 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 73 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 125 (+15) |
-| 体力 / HP | 90d100 |
-| AC / AC | 180 |
-| 経験値 / Exp | 38000 |
-| 感知範囲 / Vision | 45 |
-| 警戒度 / Alertness | 10 |
+| 行動 / Behavior | 飛行/Can Fly ・ 扉を打ち破る/Bash Door ・ 弱い敵を倒して進む/Tramples weaker foes ・ 騎乗可能/Rideable |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| その他 / Other | 色が変化する/Multi-hued |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse ・ 骨を残す/Leaves skeleton ・ アイテム3d2個/3d2 items ・ アイテム4d2個/4d2 items ・ 特別品を落とす/Drops great ・ アイテムのみ落とす/Drops only items
 
 ## 打撃 / Blows
 
@@ -20,15 +27,23 @@
 - ひっかく/Claw — 13d9
 - 押し潰す/Crush — 1d79
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/3）
 
-ユニーク/Unique, 最大体力固定/Force Max HP, DROP_CORPSE, DROP_SKELETON, ATTR_MULTI, DROP_3D2, DROP_4D2, DROP_GREAT, ONLY_ITEM, 飛行/Can Fly, 邪悪/Evil, 冷気免疫/Immune Cold, 火炎免疫/Immune Fire, 電撃免疫/Immune Elec, RES_SOUN, 扉を打ち破る/Bash Door, KILL_BODY, ドラゴン/Dragon, 混乱しない/No Confuse, 眠らない/No Sleep, 恐怖しない/No Fear, 騎乗可能/Rideable
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 電撃のブレス/Breathe Elec ・ 火炎のブレス/Breathe Fire ・ 冷気のブレス/Breathe Cold ・ 轟音のブレス/sound breath ・ フォースのブレス/force breath ・ 魔力のブレス/Breathe Mana |
+| 召喚魔法 / Summoning | ドラゴン召喚/Summon Dragon ・ 古代ドラゴン召喚/Summon Ancient Dragons ・ 同族召喚/Summon Kin |
+| その他魔法 / Other spells | 叫び(仲間を呼ぶ)/Shriek ・ 死者復活/Animate dead |
 
-## 発動能力 / Abilities （使用確率 1/3）
+## 耐性・無効 / Resistances
 
-叫び(仲間を呼ぶ)/Shriek, ドラゴン召喚/Summon Dragon, 古代ドラゴン召喚/Summon Ancient Dragons, 同族召喚/Summon Kin, ANIM_DEAD, 電撃のブレス/Breathe Elec, 火炎のブレス/Breathe Fire, 冷気のブレス/Breathe Cold, BR_SOUN, BR_FORC, 魔力のブレス/Breathe Mana
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 冷気/frost ・ 火炎/fire ・ 電撃/lightning |
+| 耐性 / Resistance | 轟音/sound |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep ・ 恐怖/fear |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 多元世界の一つにおいて最初に創造されたドラゴンだ。人の魂を喰らい、次元を消滅させんばかりにあらゆるものを破壊して回っている。あまりの強さに長い間封印されていたが、ついに解き放たれてしまった。この恐るべきドラゴンを討ち滅ぼすことができるのはあなただけだ！
 
@@ -38,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

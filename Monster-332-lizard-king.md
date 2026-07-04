@@ -2,17 +2,24 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-104.svg" width="32" height="46" alt="h" title="h · Light Red"> · ID 332 · [モンスター索引 / Index](Monsters) · [Lv20-29 一覧](Monsters-Lv20-29)
 
-| 項目 / Field | 値 / Value |
+**［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 18d11（固定 198） | 40 | +10（120） | 20 | 20（200ft） | 20 | 3 | 150 |
+
+性別 / Sex: 男性/Male
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 20 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 18d11 |
-| AC / AC | 40 |
-| 経験値 / Exp | 150 |
-| 性別 / Sex | 男性/Male |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 20 |
+| 行動 / Behavior | 泳ぐ/Can Swim ・ 扉を開ける/Open Door ・ 扉を打ち破る/Bash Door |
+| 出現 / Spawning | 海岸/Shore ・ 最大体力固定/Force Max HP |
+
+## ドロップ / Drops
+
+- 60%で1個/1 item (60%) ・ アイテム1d2個/1d2 items ・ 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
@@ -20,11 +27,13 @@
 - 殴る/Hit — 5d5
 - 泣き叫ぶ/Wail · 恐怖/Terrify
 
-## フラグ / Flags
+## 耐性・無効 / Resistances
 
-泳ぐ/Can Swim, 酸免疫/Immune Acid, 毒免疫/Immune Poison, WILD_SHORE, DROP_60, DROP_1D2, DROP_CORPSE, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, 邪悪/Evil, 最大体力固定/Force Max HP
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 酸/acid ・ 毒/poison |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 彼はリザードマン達の王だ。
 
@@ -34,4 +43,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

@@ -2,32 +2,40 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-46.svg" width="32" height="46" alt="." title=". · Light Blue"> · ID 889 · [モンスター索引 / Index](Monsters) · [Lv70-99 一覧](Monsters-Lv70-99)
 
-| 項目 / Field | 値 / Value |
+**［生きていない/Nonliving］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 40d15（固定 600） | 10 | +10（120） | 10 | 50（500ft） | 70 | 6 | 2000 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 70 |
-| 希少度 / Rarity | 6 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 40d15 |
-| AC / AC | 10 |
-| 経験値 / Exp | 2000 |
-| 感知範囲 / Vision | 50 |
-| 警戒度 / Alertness | 10 |
+| 行動 / Behavior | 移動しない/Never Move ・ 愚か/Stupid |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| その他 / Other | 周囲に紛れる文字/Clear glyph ・ 周囲に紛れる色/Clear color |
 
 ## 打撃 / Blows
 
 - 爆発する/Explode — 15d5
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/3）
 
-CHAR_CLEAR, ATTR_CLEAR, 移動しない/Never Move, 毒免疫/Immune Poison, 生きていない/Nonliving, 酸免疫/Immune Acid, RES_CHAO, 愚か/Stupid, 最大体力固定/Force Max HP
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 発射 / Missiles | 射撃/Shoot 15d10 ・ ロケット/Rocket |
+| ブレス / Breaths | 毒のブレス/Breathe Poison ・ カオスのブレス/Breathe Chaos ・ 因果混乱のブレス/nexus breath |
+| その他魔法 / Other spells | ショートテレポート/Blink |
 
-## 発動能力 / Abilities （使用確率 1/3）
+## 耐性・無効 / Resistances
 
-ロケット/Rocket, ショートテレポート/Blink, 毒のブレス/Breathe Poison, カオスのブレス/Breathe Chaos, BR_NEXU
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 毒/poison ・ 酸/acid |
+| 耐性 / Resistance | カオス/chaos |
 
-射撃ダメージ / Shoot: 15d10
-
-## 解説 / Flavor
+## 解説 / Lore
 
 > それは侵入者に対して使用するために置かれている。
 
@@ -37,4 +45,4 @@ CHAR_CLEAR, ATTR_CLEAR, 移動しない/Never Move, 毒免疫/Immune Poison, 生
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

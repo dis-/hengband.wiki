@@ -2,16 +2,22 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-76.svg" width="32" height="46" alt="L" title="L · Red"> · ID 1182 · [モンスター索引 / Index](Monsters) · [Lv40-49 一覧](Monsters-Lv40-49)
 
-| 項目 / Field | 値 / Value |
+**［アンデッド/Undead］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 70d39 | 80 | +10（120） | 15 | 25（250ft） | 46 | 3 | 10000 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 46 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 70d39 |
-| AC / AC | 80 |
-| 経験値 / Exp | 10000 |
-| 感知範囲 / Vision | 25 |
-| 警戒度 / Alertness | 15 |
+| 行動 / Behavior | 冷血/Cold Blood ・ 賢い/Smart ・ 扉を打ち破る/Bash Door |
+| 光源 / Light | 暗黒(弱)/Carries darkness (weak) |
+
+## ドロップ / Drops
+
+- 骨を残す/Leaves skeleton ・ アイテムのみ落とす/Drops only items ・ 上質以上を落とす/Drops good ・ アイテム2d2個/2d2 items
 
 ## 打撃 / Blows
 
@@ -20,15 +26,23 @@
 - パンチする/Punch · 恐怖/Terrify — 25d1
 - 蹴る/Kick · 恐怖/Terrify — 25d1
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/5）
 
-アンデッド/Undead, 邪悪/Evil, 冷血/Cold Blood, DROP_SKELETON, 賢い/Smart, HAS_DARK_1, ONLY_ITEM, DROP_GOOD, DROP_2D2, 扉を打ち破る/Bash Door, 冷気免疫/Immune Cold, 毒免疫/Immune Poison, RES_NETH, 混乱しない/No Confuse, 眠らない/No Sleep
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 攻撃魔法 / Attack spells | ファイアボール/Fire Ball ・ 暗黒のボール/darkness ball ・ 純ログルス/Invoke Logrus ・ 致命傷の呪い/Cause critical wounds ・ 精神攻撃/Mind Blast |
+| 召喚魔法 / Summoning | アンデッド召喚/Summon Undead |
+| その他魔法 / Other spells | ショートテレポート/Blink ・ 引き寄せ/Teleport To ・ 盲目/Blind ・ 麻痺/Paralyze ・ 混乱/Confuse ・ 恐怖/Scare ・ 死者復活/Animate dead |
 
-## 発動能力 / Abilities （使用確率 1/5）
+## 耐性・無効 / Resistances
 
-ファイアボール/Fire Ball, BA_DARK, 純ログルス/Invoke Logrus, CAUSE_3, 精神攻撃/Mind Blast, ショートテレポート/Blink, 引き寄せ/Teleport To, 盲目/Blind, 麻痺/Paralyze, 混乱/Confuse, 恐怖/Scare, ANIM_DEAD, アンデッド召喚/Summon Undead
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 冷気/frost ・ 毒/poison |
+| 耐性 / Resistance | 地獄/nether |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 生前は文武両道だった髑髏だ。強さに拘泥し死してなお血を求め続けている。
 
@@ -38,4 +52,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

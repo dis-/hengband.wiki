@@ -2,17 +2,27 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> · ID 763 · [モンスター索引 / Index](Monsters) · [Lv50-69 一覧](Monsters-Lv50-69)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［人間/Human］** **［アンバーの王族/Amberite］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 100d48（固定 4800） | 195 | +20（130） | 10 | 25（250ft） | 56 | 2 | 22200 |
+
+性別 / Sex: 男性/Male
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 56 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 130 (+20) |
-| 体力 / HP | 100d48 |
-| AC / AC | 195 |
-| 経験値 / Exp | 22200 |
-| 性別 / Sex | 男性/Male |
-| 感知範囲 / Vision | 25 |
-| 警戒度 / Alertness | 10 |
+| 行動 / Behavior | 姿を変える/Shapechanger ・ 飛行/Can Fly ・ 扉を開ける/Open Door ・ 扉を打ち破る/Bash Door |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| 光源 / Light | 光源(強)/Carries light (strong) |
+| その他 / Other | 話す/Speaks ・ 色が変化する/Multi-hued ・ 色不定/Any color |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse ・ アイテムのみ落とす/Drops only items ・ アイテム1d2個/1d2 items ・ アイテム4d2個/4d2 items ・ 上質以上を落とす/Drops good
+- ★ 審判の / of Judgement — 20%
 
 ## 打撃 / Blows
 
@@ -21,19 +31,23 @@
 - 殴る/Hit · 麻痺/Paralyze — 5d6
 - 殴る/Hit · 盲目/Blind — 4d8
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/4）
 
-ユニーク/Unique, アンバーの王族/Amberite, DROP_CORPSE, HAS_LITE_2, 人間/Human, 最大体力固定/Force Max HP, SHAPECHANGER, SPEAK_ALL, ONLY_ITEM, DROP_1D2, DROP_4D2, DROP_GOOD, 飛行/Can Fly, RES_CHAO, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, ATTR_MULTI, RES_DISE, ATTR_ANY, RES_TELE, 酸免疫/Immune Acid, 火炎免疫/Immune Fire, 冷気免疫/Immune Cold, 電撃免疫/Immune Elec, 毒免疫/Immune Poison, 混乱しない/No Confuse, 眠らない/No Sleep
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds ・ 脳攻撃/Brain Smash ・ 純ログルス/Invoke Logrus |
+| 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters ・ デーモン召喚/Summon Demon |
+| その他魔法 / Other spells | 治癒/Heal Self ・ 盲目/Blind ・ 混乱/Confuse ・ 恐怖/Scare ・ 記憶消去/Forget ・ ショートテレポート/Blink ・ テレポート/Teleport ・ 引き寄せ/Teleport To ・ テレポートアウェイ/Teleport Away |
 
-## 発動能力 / Abilities （使用確率 1/4）
+## 耐性・無効 / Resistances
 
-治癒/Heal Self, 盲目/Blind, 混乱/Confuse, 恐怖/Scare, 致命傷の呪い/Cause Mortal Wounds, 脳攻撃/Brain Smash, FORGET, モンスター複数召喚/Summon Monsters, 純ログルス/Invoke Logrus, ショートテレポート/Blink, テレポート/Teleport, 引き寄せ/Teleport To, テレポートアウェイ/Teleport Away, デーモン召喚/Summon Demon
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 酸/acid ・ 火炎/fire ・ 冷気/frost ・ 電撃/lightning ・ 毒/poison |
+| 耐性 / Resistance | カオス/chaos ・ 劣化/disenchant |
+| 無効 / Nullifies | テレポート/teleport ・ 混乱/confusion ・ 睡眠/sleep |
 
-## 固定アーティファクト / Fixed artifact drops
-
-- 審判の / of Judgement — 20%
-
-## 解説 / Flavor
+## 解説 / Lore
 
 > この今では小人のような男が審判の宝石を使ってこの宇宙を作り上げた。少なくともあなたはそう聞かされてきた。彼はたとえ今でもその力を持っていたとしても、もう理性をほとんど失っている。”かれは小さな男だった。いや、ちっちゃなといった方がいいかもしれない。身長150センチぐらいで、せむしだ。ぼくと同じように、頭髪もひげももじゃもじゃに伸びている。そのものすごい毛のかたまりの中で、唯一の特長は、長い鈎鼻と、ほとんど真っ黒な目だ。今は、光がまぶしくて、その目をしかめている。…ドワーキン「こっちはオベロン様の捕虜だから」　コーウィン：「へーえ？　父があんたを監禁したなんて、だれも知らなかった」　かれがすすり泣くのが聞こえた。「うん」かれはしばらくして、いった。「あの方はわしを信用してなかった」「なぜ？」「アンバーを破壊する方法を思いついたといったのさ。それを詳しく説明したら、監禁されちまった」”（ロジャー・ゼラズニイ、岡部宏之訳「アンバーの九王子」早川書房、pp.263-264）
 
@@ -43,4 +57,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

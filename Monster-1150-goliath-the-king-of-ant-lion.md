@@ -2,31 +2,41 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-83.svg" width="32" height="46" alt="S" title="S · Red"> · ID 1150 · [モンスター索引 / Index](Monsters) · [Lv10-19 一覧](Monsters-Lv10-19)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［自然界の動物/Animal］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 20d10（固定 200） | 30 | +0（110） | 20 | 30（300ft） | 10 | 2 | 180 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 10 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 110 (+0) |
-| 体力 / HP | 20d10 |
-| AC / AC | 30 |
-| 経験値 / Exp | 180 |
-| 感知範囲 / Vision | 30 |
-| 警戒度 / Alertness | 20 |
+| 出現 / Spawning | 最大体力固定/Force Max HP ・ 護衛を伴う/Has Escort |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse ・ 骨を残す/Leaves skeleton ・ 60%で1個/1 item (60%) ・ 90%で1個/1 item (90%) ・ アイテムのみ落とす/Drops only items ・ 上質以上を落とす/Drops good
 
 ## 打撃 / Blows
 
 - 噛む/Bite — 2d10
 - 刺す/Sting — 2d10
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/10）
 
-ユニーク/Unique, 最大体力固定/Force Max HP, 邪悪/Evil, DROP_CORPSE, DROP_SKELETON, 護衛を伴う/Has Escort, DROP_60, DROP_90, ONLY_ITEM, DROP_GOOD, 眠らない/No Sleep, 自然界の動物/Animal
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 召喚魔法 / Summoning | 同族召喚/Summon Kin |
+| その他魔法 / Other spells | 盲目/Blind |
 
-## 発動能力 / Abilities （使用確率 1/10）
+## 耐性・無効 / Resistances
 
-同族召喚/Summon Kin, 盲目/Blind
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 無効 / Nullifies | 睡眠/sleep |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > それはあらゆる生き物を餌食にしようと待ち構えている。
 
@@ -36,4 +46,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

@@ -2,16 +2,22 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-35.svg" width="32" height="46" alt="#" title="# · Green"> · ID 329 · [モンスター索引 / Index](Monsters) · [Lv10-19 一覧](Monsters-Lv10-19)
 
-| 項目 / Field | 値 / Value |
+**［自然界の動物/Animal］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 50d10 | 45 | +0（110） | 20 | 40（400ft） | 19 | 1 | 75 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 19 |
-| 希少度 / Rarity | 1 |
-| 速度 / Speed | 110 (+0) |
-| 体力 / HP | 50d10 |
-| AC / AC | 45 |
-| 経験値 / Exp | 75 |
-| 感知範囲 / Vision | 40 |
-| 警戒度 / Alertness | 20 |
+| 行動 / Behavior | テレパシー感知が稀/Rarely sensed by telepathy ・ 移動しない/Never Move |
+| 出現 / Spawning | 荒野のみ/Wilderness only ・ 森/Woods |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse ・ 60%で1個/1 item (60%)
 
 ## 打撃 / Blows
 
@@ -20,19 +26,26 @@
 - 押し潰す/Crush — 3d6
 - 押し潰す/Crush — 3d6
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/9）
 
-DROP_CORPSE, DROP_60, 眠らない/No Sleep, 混乱しない/No Confuse, 自然界の動物/Animal, WEIRD_MIND, 邪悪/Evil, RES_WATE, 冷気免疫/Immune Cold, HURT_FIRE, 移動しない/Never Move, WILD_ONLY, WILD_WOOD
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| その他魔法 / Other spells | ショートテレポート/Blink ・ 引き寄せ/Teleport To |
 
-## 発動能力 / Abilities （使用確率 1/9）
+## 耐性・無効 / Resistances
 
-ショートテレポート/Blink, 引き寄せ/Teleport To
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 冷気/frost |
+| 耐性 / Resistance | 水/water |
+| 無効 / Nullifies | 睡眠/sleep ・ 混乱/confusion |
+| 弱点 / Weak to | 火炎/fire |
 
 ## 進化 / Evolution
 
 15000 exp → [エント / Ent](Monster-708-ent)
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 非常に強い、半ば意識を持った樹で、人間の形をした生物に敵意を抱くようになっている。もとはエントだったといわれている。
 
@@ -42,4 +55,4 @@ DROP_CORPSE, DROP_60, 眠らない/No Sleep, 混乱しない/No Confuse, 自然�
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

@@ -2,16 +2,22 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-113.svg" width="32" height="46" alt="q" title="q · Gray"> · ID 407 · [モンスター索引 / Index](Monsters) · [Lv20-29 一覧](Monsters-Lv20-29)
 
-| 項目 / Field | 値 / Value |
+**［自然界の動物/Animal］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 20d15 | 50 | +0（110） | 25 | 12（120ft） | 26 | 2 | 95 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 26 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 110 (+0) |
-| 体力 / HP | 20d15 |
-| AC / AC | 50 |
-| 経験値 / Exp | 95 |
-| 感知範囲 / Vision | 12 |
-| 警戒度 / Alertness | 25 |
+| オーラ / Aura | 冷気/Cold |
+| 行動 / Behavior | 不規則移動(25%)/Erratic (25%) ・ 扉を開ける/Open Door ・ 扉を打ち破る/Bash Door ・ 騎乗可能/Rideable |
+
+## ドロップ / Drops
+
+- 90%で1個/1 item (90%) ・ 60%で1個/1 item (60%) ・ 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
@@ -19,15 +25,20 @@
 - ひっかく/Claw · 冷気/Cold — 2d4
 - 角で突く/Butt — 2d9
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/8）
 
-RAND_25, DROP_90, DROP_60, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, AURA_COLD, 冷気免疫/Immune Cold, 自然界の動物/Animal, DROP_CORPSE, 邪悪/Evil, 騎乗可能/Rideable
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 冷気のブレス/Breathe Cold |
+| 攻撃魔法 / Attack spells | 極寒のボルト/ice bolt ・ 冷気のボルト/frost bolt ・ アイスボール/Cold Ball |
 
-## 発動能力 / Abilities （使用確率 1/8）
+## 耐性・無効 / Resistances
 
-冷気のブレス/Breathe Cold, BO_ICEE, BO_COLD, アイスボール/Cold Ball
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 冷気/frost |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 鋭い角をもった怪物：「２本足でも４本足でも６本足でも歩くとされる、グリーンランドの氷に住む神話上の生物、毛むくじゃらの」(ヘイゼル・ヒールド、東谷真知子訳「博物館の恐怖」『クトゥルー１』、青心社文庫、p.239)
 
@@ -37,4 +48,4 @@ RAND_25, DROP_90, DROP_60, 扉を開ける/Open Door, 扉を打ち破る/Bash Do
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

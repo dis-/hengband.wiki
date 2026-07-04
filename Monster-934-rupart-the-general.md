@@ -2,17 +2,25 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-112.svg" width="32" height="46" alt="p" title="p · Red"> · ID 934 · [モンスター索引 / Index](Monsters) · [Lv70-99 一覧](Monsters-Lv70-99)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［人間/Human］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 35d100（固定 3500） | 170 | +20（130） | 0 | 100（1000ft） | 71 | 255 | 18000 |
+
+性別 / Sex: 男性/Male
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 71 |
-| 希少度 / Rarity | 255 |
-| 速度 / Speed | 130 (+20) |
-| 体力 / HP | 35d100 |
-| AC / AC | 170 |
-| 経験値 / Exp | 18000 |
-| 性別 / Sex | 男性/Male |
-| 感知範囲 / Vision | 100 |
-| 警戒度 / Alertness | 0 |
+| 行動 / Behavior | 賢い/Smart ・ 急速回復/Regenerate ・ 扉を開ける/Open Door ・ 強力/Powerful ・ 飛行/Can Fly |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| その他 / Other | 話す/Speaks |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse ・ アイテムのみ落とす/Drops only items ・ アイテム4d2個/4d2 items ・ 上質以上を落とす/Drops good
 
 ## 打撃 / Blows
 
@@ -21,15 +29,22 @@
 - 殴る/Hit — 13d13
 - 殴る/Hit — 13d13
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/3）
 
-ユニーク/Unique, DROP_CORPSE, 最大体力固定/Force Max HP, 人間/Human, ONLY_ITEM, DROP_4D2, DROP_GOOD, SPEAK_ALL, 反射/Reflecting, 賢い/Smart, 急速回復/Regenerate, 扉を開ける/Open Door, 邪悪/Evil, 冷気免疫/Immune Cold, 火炎免疫/Immune Fire, 電撃免疫/Immune Elec, 混乱しない/No Confuse, 朦朧しない/No Stun, 眠らない/No Sleep, RES_TELE, RES_NETH, RES_NEXU, 強力/Powerful, 飛行/Can Fly
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt ・ 脳攻撃/Brain Smash ・ 光の剣/Psycho-spear |
+| その他魔法 / Other spells | 盲目/Blind ・ 治癒/Heal Self ・ 引き寄せ/Teleport To ・ 混乱/Confuse ・ 特別な行動/Special |
 
-## 発動能力 / Abilities （使用確率 1/3）
+## 耐性・無効 / Resistances
 
-盲目/Blind, 治癒/Heal Self, 引き寄せ/Teleport To, 混乱/Confuse, BO_MANA, 脳攻撃/Brain Smash, PSY_SPEAR, SPECIAL
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 反射/reflection ・ 冷気/frost ・ 火炎/fire ・ 電撃/lightning |
+| 耐性 / Resistance | 地獄/nether ・ 因果混乱/nexus |
+| 無効 / Nullifies | 混乱/confusion ・ 朦朧/stun ・ 睡眠/sleep ・ テレポート/teleport |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 「『書を守る者』…か。おまえが。」「残念だったな。私はルパート。またの名を…バーノール公という。」（聖悠紀、超人ロック「書を守る者」）
 
@@ -38,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

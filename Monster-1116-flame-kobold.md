@@ -2,31 +2,41 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-107.svg" width="32" height="46" alt="k" title="k · Red"> · ID 1116 · [モンスター索引 / Index](Monsters) · [Lv20-29 一覧](Monsters-Lv20-29)
 
-| 項目 / Field | 値 / Value |
+**［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 20d10 | 40 | +0（110） | 20 | 25（250ft） | 23 | 1 | 240 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 23 |
-| 希少度 / Rarity | 1 |
-| 速度 / Speed | 110 (+0) |
-| 体力 / HP | 20d10 |
-| AC / AC | 40 |
-| 経験値 / Exp | 240 |
-| 感知範囲 / Vision | 25 |
-| 警戒度 / Alertness | 20 |
+| 行動 / Behavior | 扉を開ける/Open Door ・ 扉を打ち破る/Bash Door ・ 泳ぐ/Can Swim |
+| 出現 / Spawning | 群れで出現/Appears in Groups |
+
+## ドロップ / Drops
+
+- 60%で1個/1 item (60%) ・ 骨を残す/Leaves skeleton ・ 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
 - 殴る/Hit · 火炎/Fire — 8d6
 - 殴る/Hit · 火炎/Fire — 8d6
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/10）
 
-DROP_60, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, DROP_SKELETON, DROP_CORPSE, 邪悪/Evil, 毒免疫/Immune Poison, 泳ぐ/Can Swim, 火炎免疫/Immune Fire, 群れで出現/Appears in Groups
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 火炎のブレス/Breathe Fire |
 
-## 発動能力 / Abilities （使用確率 1/10）
+## 耐性・無効 / Resistances
 
-火炎のブレス/Breathe Fire
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 毒/poison ・ 火炎/fire |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 大木を焼き尽くすほどの強力な炎を吐き出すことができるようになったコボルドだ。コボルド仲間の間でも暑苦しいと煙たがれることがある。
 
@@ -36,4 +46,4 @@ DROP_60, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, DROP_SKELETON,
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

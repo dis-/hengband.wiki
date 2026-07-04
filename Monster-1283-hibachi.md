@@ -2,16 +2,23 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-73.svg" width="32" height="46" alt="I" title="I · Red"> · ID 1283 · [モンスター索引 / Index](Monsters) · [Lv70-99 一覧](Monsters-Lv70-99)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［生きていない/Nonliving］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 8d1111（固定 8888） | 88 | +24（134） | 0 | 88（880ft） | 88 | 8 | 42541 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 88 |
-| 希少度 / Rarity | 8 |
-| 速度 / Speed | 134 (+24) |
-| 体力 / HP | 8d1111 |
-| AC / AC | 88 |
-| 経験値 / Exp | 42541 |
-| 感知範囲 / Vision | 88 |
-| 警戒度 / Alertness | 0 |
+| 行動 / Behavior | 扉を打ち破る/Bash Door ・ 弱い敵を倒して進む/Tramples weaker foes ・ 壁破壊/Kill Wall ・ 飛行/Can Fly ・ 不規則移動(25%)/Erratic (25%) ・ 愚か/Stupid ・ 強力/Powerful |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| 光源 / Light | 光源(強)/Carries light (strong) |
+
+## ドロップ / Drops
+
+- アイテム4d2個/4d2 items ・ アイテム3d2個/3d2 items ・ アイテム2d2個/2d2 items ・ 特別品を落とす/Drops great
 
 ## 打撃 / Blows
 
@@ -19,15 +26,24 @@
 - 押し潰す/Crush · 火炎/Fire — 15d15
 - 押し潰す/Crush · 痛恨の一撃/Super Hurt — 13d13
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/2）
 
-ユニーク/Unique, 最大体力固定/Force Max HP, 扉を打ち破る/Bash Door, KILL_BODY, 壁破壊/Kill Wall, 飛行/Can Fly, RAND_25, 混乱しない/No Confuse, 眠らない/No Sleep, 朦朧しない/No Stun, 恐怖しない/No Fear, HAS_LITE_2, 愚か/Stupid, 強力/Powerful, 生きていない/Nonliving, 邪悪/Evil, DROP_4D2, DROP_3D2, DROP_2D2, DROP_GREAT, 火炎免疫/Immune Fire, 冷気免疫/Immune Cold, 電撃免疫/Immune Elec, 毒免疫/Immune Poison, RES_PLAS
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 発射 / Missiles | ロケット/Rocket |
+| ブレス / Breaths | 電撃のブレス/Breathe Elec ・ 火炎のブレス/Breathe Fire ・ 閃光のブレス/Breathe Light ・ 破片のブレス/shards breath ・ プラズマのブレス/plasma breath |
+| 攻撃魔法 / Attack spells | ファイアボルト/Fire Bolt ・ 電撃のボルト/lightning bolt ・ 水のボルト/water bolt ・ 電撃のボール/lightning ball ・ 水のボール/water ball ・ 魔力のボルト/mana bolt ・ プラズマのボルト/plasma bolt ・ 光の剣/Psycho-spear ・ ファイアボール/Fire Ball ・ 閃光のボール/light ball |
+| その他魔法 / Other spells | 無敵化/Invulnerability |
 
-## 発動能力 / Abilities （使用確率 1/2）
+## 耐性・無効 / Resistances
 
-電撃のブレス/Breathe Elec, ファイアボルト/Fire Bolt, BO_ELEC, BO_WATE, BA_ELEC, BA_WATE, BO_MANA, BO_PLAS, ロケット/Rocket, PSY_SPEAR, 無敵化/Invulnerability, ファイアボール/Fire Ball, BA_LITE, 火炎のブレス/Breathe Fire, 閃光のブレス/Breathe Light, BR_SHAR, BR_PLAS
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 火炎/fire ・ 冷気/frost ・ 電撃/lightning ・ 毒/poison |
+| 耐性 / Resistance | プラズマ/plasma |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep ・ 朦朧/stun ・ 恐怖/fear |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 炎に包まれた蜂の姿をした飛行物体だ。ある偉大な人物があなたを抹殺するために遣わした。死　ぬ　が　よ　い　。（怒首領蜂　ケイブ／アトラス）
 
@@ -37,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

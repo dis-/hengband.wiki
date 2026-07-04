@@ -2,16 +2,19 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-82.svg" width="32" height="46" alt="R" title="R · Brown"> · ID 695 · [モンスター索引 / Index](Monsters) · [Lv40-49 一覧](Monsters-Lv40-49)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 25d100（固定 2500） | 50 | +10（120） | 50 | 12（120ft） | 45 | 4 | 18000 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 45 |
-| 希少度 / Rarity | 4 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 25d100 |
-| AC / AC | 50 |
-| 経験値 / Exp | 18000 |
-| 感知範囲 / Vision | 12 |
-| 警戒度 / Alertness | 50 |
+| 行動 / Behavior | 不規則移動(25%)/Erratic (25%) ・ 泳ぐ/Can Swim ・ 狂気を誘う/Sanity-blasting ・ アイテムを破壊/Destroys items ・ 扉を打ち破る/Bash Door ・ 強力/Powerful |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| その他 / Other | 話す/Speaks |
 
 ## 打撃 / Blows
 
@@ -20,15 +23,22 @@
 - 噛む/Bite · 器用さ減少/Lose DEX — 2d10
 - 噛む/Bite · 耐久減少/Lose CON — 2d10
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/5）
 
-ユニーク/Unique, SPEAK_ALL, 最大体力固定/Force Max HP, RAND_25, 泳ぐ/Can Swim, 狂気を誘う/Sanity-blasting, KILL_ITEM, 扉を打ち破る/Bash Door, 強力/Powerful, 邪悪/Evil, 酸免疫/Immune Acid, 冷気免疫/Immune Cold, 電撃免疫/Immune Elec, 毒免疫/Immune Poison, 混乱しない/No Confuse, 眠らない/No Sleep, 恐怖しない/No Fear
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds ・ 地獄のボール/nether ball ・ 毒のボール/poison ball ・ 酸のボール/acid ball ・ 致命傷の呪い/Cause critical wounds ・ 精神攻撃/Mind Blast |
+| 召喚魔法 / Summoning | モンスター召喚/Summon a monster ・ ヒドラ召喚/Summon hydras ・ 蜘蛛召喚/Summon spiders |
+| その他魔法 / Other spells | 恐怖/Scare ・ 麻痺/Paralyze |
 
-## 発動能力 / Abilities （使用確率 1/5）
+## 耐性・無効 / Resistances
 
-S_MONSTER, 恐怖/Scare, 致命傷の呪い/Cause Mortal Wounds, S_HYDRA, S_SPIDER, BA_NETH, BA_POIS, BA_ACID, CAUSE_3, 麻痺/Paralyze, 精神攻撃/Mind Blast
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 酸/acid ・ 冷気/frost ・ 電撃/lightning ・ 毒/poison |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep ・ 恐怖/fear |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > ルルイエの館に棲む邪悪な旧支配者。円錐系の体をしており、先端にトカゲのような頭がついている。頭からは太い触手が無数に固まって生えており、首の付け根からはヒトデの腕のような太い偽足が４本突き出している。世界中にある自分の姿を刻んだ像の一つから姿を現すことができ、目に入った人間をすべて襲って殺そうとする。（カーター「ゾス＝オムモグ」）
 
@@ -38,4 +48,4 @@ S_MONSTER, 恐怖/Scare, 致命傷の呪い/Cause Mortal Wounds, S_HYDRA, S_SPID
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

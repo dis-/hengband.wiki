@@ -2,17 +2,25 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-65.svg" width="32" height="46" alt="A" title="A · Light Blue"> · ID 1124 · [モンスター索引 / Index](Monsters) · [Lv30-39 一覧](Monsters-Lv30-39)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［天使/Angel］** **［善良/Good］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 30d30（固定 900） | 60 | +5（115） | 20 | 20（200ft） | 30 | 2 | 1300 |
+
+性別 / Sex: 女性/Female
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 30 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 115 (+5) |
-| 体力 / HP | 30d30 |
-| AC / AC | 60 |
-| 経験値 / Exp | 1300 |
-| 性別 / Sex | 女性/Female |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 20 |
+| 行動 / Behavior | 飛行/Can Fly ・ 扉を打ち破る/Bash Door |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+
+## ドロップ / Drops
+
+- 特別品を落とす/Drops great ・ アイテムのみ落とす/Drops only items ・ アイテム1d2個/1d2 items
+- ★ トゲトゲバット『エスカリボルグ』 / 'Excaliborg, the *thorny* bat' — 10%
 
 ## 打撃 / Blows
 
@@ -21,19 +29,22 @@
 - 体の上を這い回る/Crawl · 痛恨の一撃/Super Hurt — 15d2
 - 刺す/Sting · 痛恨の一撃/Super Hurt — 15d2
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/6）
 
-ユニーク/Unique, 最大体力固定/Force Max HP, 善良/Good, 天使/Angel, 火炎免疫/Immune Fire, RES_LITE, RES_GRAV, 飛行/Can Fly, 扉を打ち破る/Bash Door, 眠らない/No Sleep, 混乱しない/No Confuse, 恐怖しない/No Fear, DROP_GREAT, ONLY_ITEM, DROP_1D2
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 攻撃魔法 / Attack spells | 閃光のボール/light ball ・ 致命傷の呪い/Cause critical wounds |
+| その他魔法 / Other spells | 死者復活/Animate dead ・ 混乱/Confuse ・ 麻痺/Paralyze ・ 盲目/Blind ・ 叫び(仲間を呼ぶ)/Shriek ・ ショートテレポート/Blink |
 
-## 発動能力 / Abilities （使用確率 1/6）
+## 耐性・無効 / Resistances
 
-ANIM_DEAD, BA_LITE, CAUSE_3, 混乱/Confuse, 麻痺/Paralyze, 盲目/Blind, 叫び(仲間を呼ぶ)/Shriek, ショートテレポート/Blink
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 火炎/fire |
+| 耐性 / Resistance | 閃光/light ・ 重力/gravity |
+| 無効 / Nullifies | 睡眠/sleep ・ 混乱/confusion ・ 恐怖/fear |
 
-## 固定アーティファクト / Fixed artifact drops
-
-- トゲトゲバット『エスカリボルグ』 / 'Excaliborg, the *thorny* bat' — 10%
-
-## 解説 / Flavor
+## 解説 / Lore
 
 > あなたはユニークな存在だ。あなたの死体は蘇ることなく灰になるだろう。
 
@@ -43,4 +54,4 @@ ANIM_DEAD, BA_LITE, CAUSE_3, 混乱/Confuse, 麻痺/Paralyze, 盲目/Blind, 叫�
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

@@ -2,27 +2,30 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-104.svg" width="32" height="46" alt="h" title="h · Brown"> · ID 1298 · [モンスター索引 / Index](Monsters) · [Lv00-04 一覧](Monsters-Lv00-04)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［デーモン/Demon］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1d1（固定 1） | 0 | +0（110） | 25 | 10（100ft） | 2 | 1 | 35 |
+
+性別 / Sex: 男性/Male
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 2 |
-| 希少度 / Rarity | 1 |
-| 速度 / Speed | 110 (+0) |
-| 体力 / HP | 1d1 |
-| AC / AC | 0 |
-| 経験値 / Exp | 35 |
-| 性別 / Sex | 男性/Male |
-| 感知範囲 / Vision | 10 |
-| 警戒度 / Alertness | 25 |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| その他 / Other | 話す/Speaks |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse ・ アイテム3d2個/3d2 items ・ 金のみ落とす/Drops only gold ・ 骨を残す/Leaves skeleton
 
 ## 打撃 / Blows
 
 - 殴る/Hit — 2d4
 
-## フラグ / Flags
-
-ユニーク/Unique, 最大体力固定/Force Max HP, DROP_CORPSE, デーモン/Demon, DROP_3D2, ONLY_GOLD, SPEAK_ALL, 邪悪/Evil, DROP_SKELETON
-
-## 解説 / Flavor
+## 解説 / Lore
 
 > 四天王の中で最弱の男であり、魔族の面汚しだ。
 
@@ -32,4 +35,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

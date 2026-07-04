@@ -2,16 +2,23 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-72.svg" width="32" height="46" alt="H" title="H · Light Red"> · ID 778 · [モンスター索引 / Index](Monsters) · [Lv50-69 一覧](Monsters-Lv50-69)
 
-| 項目 / Field | 値 / Value |
+**［自然界の動物/Animal］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 32d100（固定 3200） | 125 | +20（130） | 255 | 35（350ft） | 65 | 4 | 19000 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 65 |
-| 希少度 / Rarity | 4 |
-| 速度 / Speed | 130 (+20) |
-| 体力 / HP | 32d100 |
-| AC / AC | 125 |
-| 経験値 / Exp | 19000 |
-| 感知範囲 / Vision | 35 |
-| 警戒度 / Alertness | 255 |
+| 行動 / Behavior | 扉を打ち破る/Bash Door ・ 飛行/Can Fly ・ 騎乗可能/Rideable |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| その他 / Other | 色が変化する/Multi-hued |
+
+## ドロップ / Drops
+
+- アイテムのみ落とす/Drops only items ・ 60%で1個/1 item (60%) ・ 90%で1個/1 item (90%) ・ 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
@@ -20,15 +27,21 @@
 - 噛む/Bite — 10d10
 - 噛む/Bite — 10d10
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/5）
 
-ATTR_MULTI, 邪悪/Evil, 最大体力固定/Force Max HP, RES_TELE, ONLY_ITEM, DROP_60, DROP_90, 扉を打ち破る/Bash Door, 飛行/Can Fly, DROP_CORPSE, 騎乗可能/Rideable, 自然界の動物/Animal, RES_CHAO
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | カオスのブレス/Breathe Chaos |
+| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds |
 
-## 発動能力 / Abilities （使用確率 1/5）
+## 耐性・無効 / Resistances
 
-致命傷の呪い/Cause Mortal Wounds, カオスのブレス/Breathe Chaos
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 耐性 / Resistance | カオス/chaos |
+| 無効 / Nullifies | テレポート/teleport |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 「わが子よ，ジャバーウォックに油断するなかれ！食らいつくその顎，かきむしるその爪！」
 
@@ -38,4 +51,4 @@ ATTR_MULTI, 邪悪/Evil, 最大体力固定/Force Max HP, RES_TELE, ONLY_ITEM, D
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

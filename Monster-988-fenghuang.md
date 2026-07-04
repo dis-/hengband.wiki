@@ -2,17 +2,26 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-66.svg" width="32" height="46" alt="B" title="B · Light Red"> · ID 988 · [モンスター索引 / Index](Monsters) · [Lv70-99 一覧](Monsters-Lv70-99)
 
-| 項目 / Field | 値 / Value |
+**［生きていない/Nonliving］** **［善良/Good］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 50d80（固定 4000） | 190 | +20（130） | 20 | 50（500ft） | 76 | 5 | 30000 |
+
+闘技場オッズ補正 / Arena odds: 133
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 76 |
-| 希少度 / Rarity | 5 |
-| 速度 / Speed | 130 (+20) |
-| 体力 / HP | 50d80 |
-| AC / AC | 190 |
-| 経験値 / Exp | 30000 |
-| 感知範囲 / Vision | 50 |
-| 警戒度 / Alertness | 20 |
-| 闘技場オッズ補正 / Arena odds | 133 |
+| オーラ / Aura | 火炎/Fire |
+| 行動 / Behavior | 弱い敵を押しのける/Pushes past weaker foes ・ 扉を開ける/Open Door ・ 賢い/Smart ・ 強力/Powerful ・ 飛行/Can Fly ・ 騎乗可能/Rideable |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| 光源 / Light | 発光(強)/Glows (strong) |
+
+## ドロップ / Drops
+
+- 上質以上を落とす/Drops good ・ アイテムのみ落とす/Drops only items ・ アイテム1d2個/1d2 items ・ アイテム2d2個/2d2 items
 
 ## 打撃 / Blows
 
@@ -21,15 +30,24 @@
 - ひっかく/Claw · 混乱/Confuse — 8d10
 - 噛む/Bite · 充填吸収/Drain Charges — 8d10
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/3）
 
-善良/Good, DROP_GOOD, MOVE_BODY, 生きていない/Nonliving, AURA_FIRE, SELF_LITE_2, 最大体力固定/Force Max HP, ONLY_ITEM, DROP_1D2, DROP_2D2, 扉を開ける/Open Door, 賢い/Smart, 強力/Powerful, 飛行/Can Fly, 酸免疫/Immune Acid, 火炎免疫/Immune Fire, 冷気免疫/Immune Cold, 電撃免疫/Immune Elec, 毒免疫/Immune Poison, RES_TELE, RES_DISE, RES_NEXU, RES_NETH, RES_PLAS, RES_LITE, RES_SOUN, 朦朧しない/No Stun, 混乱しない/No Confuse, 眠らない/No Sleep, 騎乗可能/Rideable
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 火炎のブレス/Breathe Fire ・ 閃光のブレス/Breathe Light ・ 轟音のブレス/sound breath |
+| 攻撃魔法 / Attack spells | 脳攻撃/Brain Smash ・ 魔力吸収/Drain Mana |
+| 召喚魔法 / Summoning | 天使召喚/Summon an angel |
+| その他魔法 / Other spells | 恐怖/Scare ・ 治癒/Heal Self |
 
-## 発動能力 / Abilities （使用確率 1/3）
+## 耐性・無効 / Resistances
 
-恐怖/Scare, 脳攻撃/Brain Smash, 魔力吸収/Drain Mana, 火炎のブレス/Breathe Fire, 閃光のブレス/Breathe Light, BR_SOUN, 治癒/Heal Self, S_ANGEL
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 酸/acid ・ 火炎/fire ・ 冷気/frost ・ 電撃/lightning ・ 毒/poison |
+| 耐性 / Resistance | 劣化/disenchant ・ 因果混乱/nexus ・ 地獄/nether ・ プラズマ/plasma ・ 閃光/light ・ 轟音/sound |
+| 無効 / Nullifies | テレポート/teleport ・ 朦朧/stun ・ 混乱/confusion ・ 睡眠/sleep |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 伝説の聖なる鳥だ。前は鴻、後は麟、顎は燕、嘴は鶏、頸は蛇、尾は魚、額は鸛、顋は鴛、背は亀甲、羽は五采を備え、龍の紋様を持つと言う。
 
@@ -39,4 +57,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

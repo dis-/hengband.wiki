@@ -2,26 +2,24 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-67.svg" width="32" height="46" alt="C" title="C · Brown"> · ID 221 · [モンスター索引 / Index](Monsters) · [Lv10-19 一覧](Monsters-Lv10-19)
 
-| 項目 / Field | 値 / Value |
+**［自然界の動物/Animal］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 6d6 | 30 | +10（120） | 20 | 30（300ft） | 12 | 4 | 40 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 12 |
-| 希少度 / Rarity | 4 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 6d6 |
-| AC / AC | 30 |
-| 経験値 / Exp | 40 |
-| 感知範囲 / Vision | 30 |
-| 警戒度 / Alertness | 20 |
+| 行動 / Behavior | 不規則移動(50%)/Erratic (50%) ・ 扉を打ち破る/Bash Door |
+| 出現 / Spawning | 群れで出現/Appears in Groups |
 
 ## 打撃 / Blows
 
 - 爆発する/Explode — 6d6
 
-## フラグ / Flags
-
-RAND_50, 群れで出現/Appears in Groups, 扉を打ち破る/Bash Door, 自然界の動物/Animal
-
-## 解説 / Flavor
+## 解説 / Lore
 
 > この可哀想な動物には爆発物が取り付けられていて、目標を発見して爆破するように訓練されている。
 
@@ -31,4 +29,4 @@ RAND_50, 群れで出現/Appears in Groups, 扉を打ち破る/Bash Door, 自然
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

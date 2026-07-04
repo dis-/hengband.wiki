@@ -2,16 +2,22 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-98.svg" width="32" height="46" alt="b" title="b · Blue"> · ID 484 · [モンスター索引 / Index](Monsters) · [Lv30-39 一覧](Monsters-Lv30-39)
 
-| 項目 / Field | 値 / Value |
+**［自然界の動物/Animal］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 24d24 | 75 | +10（120） | 30 | 16（160ft） | 32 | 2 | 250 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 32 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 24d24 |
-| AC / AC | 75 |
-| 経験値 / Exp | 250 |
-| 感知範囲 / Vision | 16 |
-| 警戒度 / Alertness | 30 |
+| オーラ / Aura | 火炎/Fire |
+| 行動 / Behavior | テレパシー感知が稀/Rarely sensed by telepathy ・ 扉を打ち破る/Bash Door ・ 飛行/Can Fly |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
@@ -19,11 +25,13 @@
 - 噛む/Bite · 火炎/Fire — 5d4
 - 噛む/Bite · 火炎/Fire — 5d4
 
-## フラグ / Flags
+## 耐性・無効 / Resistances
 
-WEIRD_MIND, 扉を打ち破る/Bash Door, AURA_FIRE, 飛行/Can Fly, DROP_CORPSE, 火炎免疫/Immune Fire, 邪悪/Evil, 自然界の動物/Animal
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 火炎/fire |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 素早いカオスの怪物で、ゆらめく真紅の炎に包まれた巨大なコウモリだ。
 
@@ -33,4 +41,4 @@ WEIRD_MIND, 扉を打ち破る/Bash Door, AURA_FIRE, 飛行/Can Fly, DROP_CORPSE
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

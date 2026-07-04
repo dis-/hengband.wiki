@@ -2,27 +2,29 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-99.svg" width="32" height="46" alt="c" title="c · White"> · ID 24 · [モンスター索引 / Index](Monsters) · [Lv00-04 一覧](Monsters-Lv00-04)
 
-| 項目 / Field | 値 / Value |
+**［自然界の動物/Animal］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 3d5 | 10 | +0（110） | 40 | 7（70ft） | 1 | 1 | 4 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 1 |
-| 希少度 / Rarity | 1 |
-| 速度 / Speed | 110 (+0) |
-| 体力 / HP | 3d5 |
-| AC / AC | 10 |
-| 経験値 / Exp | 4 |
-| 感知範囲 / Vision | 7 |
-| 警戒度 / Alertness | 40 |
+| 行動 / Behavior | 不規則移動(50%)/Erratic (50%) ・ テレパシー感知が稀/Rarely sensed by telepathy ・ 扉を打ち破る/Bash Door |
+| 出現 / Spawning | 荒野全域/All wilderness |
+
+## ドロップ / Drops
+
+- 骨を残す/Leaves skeleton
 
 ## 打撃 / Blows
 
 - 噛む/Bite — 1d5
 - 刺す/Sting — 1d5
 
-## フラグ / Flags
-
-RAND_50, DROP_SKELETON, WEIRD_MIND, 扉を打ち破る/Bash Door, WILD_ALL, 自然界の動物/Animal
-
-## 解説 / Flavor
+## 解説 / Lore
 
 > それは長さが 1.5 メートル近くもある肉食生物だ。
 
@@ -32,4 +34,4 @@ RAND_50, DROP_SKELETON, WEIRD_MIND, 扉を打ち破る/Bash Door, WILD_ALL, 自�
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

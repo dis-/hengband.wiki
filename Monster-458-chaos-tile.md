@@ -2,31 +2,37 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-46.svg" width="32" height="46" alt="." title=". · Violet"> · ID 458 · [モンスター索引 / Index](Monsters) · [Lv20-29 一覧](Monsters-Lv20-29)
 
-| 項目 / Field | 値 / Value |
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 3d5 | 60 | +10（120） | 100 | 30（300ft） | 29 | 6 | 120 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 29 |
-| 希少度 / Rarity | 6 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 3d5 |
-| AC / AC | 60 |
-| 経験値 / Exp | 120 |
-| 感知範囲 / Vision | 30 |
-| 警戒度 / Alertness | 100 |
+| 行動 / Behavior | 移動しない/Never Move ・ 増殖する/Multiply ・ テレパシー感知不可/Not sensed by telepathy ・ 冷血/Cold Blood |
+| その他 / Other | 色が変化する/Multi-hued ・ 色不定/Any color |
 
 ## 打撃 / Blows
 
 - 殴る/Hit · 毒/Poison — 3d4
 - 殴る/Hit · 混乱/Confuse — 3d4
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/4）
 
-ATTR_MULTI, ATTR_ANY, 移動しない/Never Move, 増殖する/Multiply, EMPTY_MIND, 冷血/Cold Blood, 混乱しない/No Confuse, 眠らない/No Sleep, 恐怖しない/No Fear
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 攻撃魔法 / Attack spells | 重傷の呪い/Cause serious wounds |
+| 召喚魔法 / Summoning | モンスター召喚/Summon a monster |
+| その他魔法 / Other spells | 盲目/Blind ・ 混乱/Confuse ・ 恐怖/Scare ・ ショートテレポート/Blink |
 
-## 発動能力 / Abilities （使用確率 1/4）
+## 耐性・無効 / Resistances
 
-盲目/Blind, 混乱/Confuse, 恐怖/Scare, CAUSE_2, ショートテレポート/Blink, S_MONSTER
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep ・ 恐怖/fear |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > カオスに汚染された床のタイルだ。
 
@@ -36,4 +42,4 @@ ATTR_MULTI, ATTR_ANY, 移動しない/Never Move, 増殖する/Multiply, EMPTY_M
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

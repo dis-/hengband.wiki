@@ -2,16 +2,23 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-85.svg" width="32" height="46" alt="U" title="U · Gray"> · ID 39 · [モンスター索引 / Index](Monsters) · [Lv00-04 一覧](Monsters-Lv00-04)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 15d100（固定 1500） | 100 | +5（115） | 99 | 10（100ft） | 1 | 6 | 250 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 1 |
-| 希少度 / Rarity | 6 |
-| 速度 / Speed | 115 (+5) |
-| 体力 / HP | 15d100 |
-| AC / AC | 100 |
-| 経験値 / Exp | 250 |
-| 感知範囲 / Vision | 10 |
-| 警戒度 / Alertness | 99 |
+| 行動 / Behavior | 壁破壊/Kill Wall ・ 泳ぐ/Can Swim |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse
+- ★ 『GHB を倒したけどこんな嫌なＴシャツしか手に入らなかったよ！』 / 'I killed the GHB and all I got was this lousy t-shirt!' — 100%
 
 ## 打撃 / Blows
 
@@ -19,19 +26,20 @@
 - にらむ/Gaze
 - 押し潰す/Crush
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/9）
 
-邪悪/Evil, 酸免疫/Immune Acid, 電撃免疫/Immune Elec, 火炎免疫/Immune Fire, 毒免疫/Immune Poison, 冷気免疫/Immune Cold, ユニーク/Unique, RES_LITE, RES_DARK, RES_NETH, RES_WATE, RES_PLAS, RES_SHAR, RES_SOUN, RES_CHAO, RES_NEXU, RES_DISE, RES_WALL, RES_INER, RES_TIME, RES_GRAV, 壁破壊/Kill Wall, 最大体力固定/Force Max HP, 泳ぐ/Can Swim, DROP_CORPSE
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| その他魔法 / Other spells | テレポート/Teleport ・ ショートテレポート/Blink ・ テレポートアウェイ/Teleport Away |
 
-## 発動能力 / Abilities （使用確率 1/9）
+## 耐性・無効 / Resistances
 
-テレポート/Teleport, ショートテレポート/Blink, テレポートアウェイ/Teleport Away
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 酸/acid ・ 電撃/lightning ・ 火炎/fire ・ 毒/poison ・ 冷気/frost |
+| 耐性 / Resistance | 閃光/light ・ 暗黒/darkness ・ 地獄/nether ・ 水/water ・ プラズマ/plasma ・ 破片/shards ・ 轟音/sound ・ カオス/chaos ・ 因果混乱/nexus ・ 劣化/disenchant ・ 岩石/rock ・ 遅鈍/inertia ・ 時間逆転/time ・ 重力/gravity |
 
-## 固定アーティファクト / Fixed artifact drops
-
-- 『GHB を倒したけどこんな嫌なＴシャツしか手に入らなかったよ！』 / 'I killed the GHB and all I got was this lousy t-shirt!' — 100%
-
-## 解説 / Flavor
+## 解説 / Lore
 
 > この不浄な災いはあなたを押し潰すだろう。いまのうちに逃げろ！
 
@@ -41,4 +49,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

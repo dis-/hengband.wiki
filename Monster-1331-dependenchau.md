@@ -2,16 +2,23 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-114.svg" width="32" height="46" alt="r" title="r · Yellow"> · ID 1331 · [モンスター索引 / Index](Monsters) · [Lv30-39 一覧](Monsters-Lv30-39)
 
-| 項目 / Field | 値 / Value |
+**［自然界の動物/Animal］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 38d20 | 10 | +20（130） | 40 | 20（200ft） | 39 | 4 | 450 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 39 |
-| 希少度 / Rarity | 4 |
-| 速度 / Speed | 130 (+20) |
-| 体力 / HP | 38d20 |
-| AC / AC | 10 |
-| 経験値 / Exp | 450 |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 40 |
+| オーラ / Aura | 電撃/Elec |
+| 行動 / Behavior | 不規則移動(25%)/Erratic (25%) ・ 不規則移動(50%)/Erratic (50%) |
+| 光源 / Light | 発光(弱)/Glows (weak) |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse ・ 金のみ落とす/Drops only gold ・ 60%で1個/1 item (60%)
 
 ## 打撃 / Blows
 
@@ -19,15 +26,20 @@
 - 噛む/Bite · 電撃/Elec — 6d10
 - ひっかく/Claw · 電撃/Elec — 6d10
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/5）
 
-DROP_CORPSE, ONLY_GOLD, DROP_60, 電撃免疫/Immune Elec, 自然界の動物/Animal, AURA_ELEC, SELF_LITE_1, RAND_25, RAND_50
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 電撃のブレス/Breathe Elec |
+| 攻撃魔法 / Attack spells | 電撃のボルト/lightning bolt |
 
-## 発動能力 / Abilities （使用確率 1/5）
+## 耐性・無効 / Resistances
 
-電撃のブレス/Breathe Elec, BO_ELEC
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 電撃/lightning |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > とうとうスピードに手を出してしまったパチモンだ。それは常に虫が這いずる感覚と戦っている。
 
@@ -37,4 +49,4 @@ DROP_CORPSE, ONLY_GOLD, DROP_60, 電撃免疫/Immune Elec, 自然界の動物/An
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

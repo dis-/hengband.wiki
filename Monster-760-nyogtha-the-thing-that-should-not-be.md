@@ -2,16 +2,23 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-106.svg" width="32" height="46" alt="j" title="j · Dark Gray"> · ID 760 · [モンスター索引 / Index](Monsters) · [Lv50-69 一覧](Monsters-Lv50-69)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［生きていない/Nonliving］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 55d99（固定 5445） | 120 | +20（130） | 20 | 20（200ft） | 56 | 2 | 20000 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 56 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 130 (+20) |
-| 体力 / HP | 55d99 |
-| AC / AC | 120 |
-| 経験値 / Exp | 20000 |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 20 |
+| 行動 / Behavior | 狂気を誘う/Sanity-blasting ・ 賢い/Smart ・ 泳ぐ/Can Swim ・ 急速回復/Regenerate ・ アイテムを破壊/Destroys items ・ 扉を打ち破る/Bash Door ・ 弱い敵を倒して進む/Tramples weaker foes ・ 強力/Powerful |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| その他 / Other | 話す/Speaks |
+
+## ドロップ / Drops
+
+- アイテムのみ落とす/Drops only items ・ アイテム1d2個/1d2 items ・ アイテム4d2個/4d2 items ・ 上質以上を落とす/Drops good ・ アイテム2d2個/2d2 items ・ 90%で1個/1 item (90%) ・ 60%で1個/1 item (60%)
 
 ## 打撃 / Blows
 
@@ -20,15 +27,25 @@
 - 押し潰す/Crush · 酸/Acid — 10d6
 - 押し潰す/Crush — 16d16
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/5）
 
-ユニーク/Unique, 狂気を誘う/Sanity-blasting, 最大体力固定/Force Max HP, SPEAK_ALL, 賢い/Smart, 泳ぐ/Can Swim, ONLY_ITEM, DROP_1D2, DROP_4D2, DROP_GOOD, 急速回復/Regenerate, KILL_ITEM, DROP_2D2, DROP_90, DROP_60, 扉を打ち破る/Bash Door, 邪悪/Evil, 混乱しない/No Confuse, 眠らない/No Sleep, KILL_BODY, HURT_LITE, 強力/Powerful, RES_NETH, 生きていない/Nonliving, RES_DARK, 酸免疫/Immune Acid, 火炎免疫/Immune Fire, RES_PLAS, 毒免疫/Immune Poison, 冷気免疫/Immune Cold, 電撃免疫/Immune Elec, RES_TELE
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 暗黒のブレス/Breathe Dark ・ 放射性廃棄物のブレス/toxic waste breath ・ 酸のブレス/Breathe Acid ・ 毒のブレス/Breathe Poison |
+| 攻撃魔法 / Attack spells | 脳攻撃/Brain Smash ・ 精神攻撃/Mind Blast |
+| 召喚魔法 / Summoning | デーモン召喚/Summon Demon ・ アンデッド召喚/Summon Undead ・ 強力なアンデッド召喚/Summon Greater Undead ・ 同族召喚/Summon Kin |
+| その他魔法 / Other spells | 加速/Haste Self ・ テレポート/Teleport |
 
-## 発動能力 / Abilities （使用確率 1/5）
+## 耐性・無効 / Resistances
 
-脳攻撃/Brain Smash, 精神攻撃/Mind Blast, 加速/Haste Self, テレポート/Teleport, デーモン召喚/Summon Demon, アンデッド召喚/Summon Undead, 強力なアンデッド召喚/Summon Greater Undead, 同族召喚/Summon Kin, 暗黒のブレス/Breathe Dark, BR_NUKE, 酸のブレス/Breathe Acid, 毒のブレス/Breathe Poison
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 酸/acid ・ 火炎/fire ・ 毒/poison ・ 冷気/frost ・ 電撃/lightning |
+| 耐性 / Resistance | 地獄/nether ・ 暗黒/darkness ・ プラズマ/plasma |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep ・ テレポート/teleport |
+| 弱点 / Weak to | 閃光/light |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 巨大な黒いアメーバ状の神。「黒ぐろとした小さな指がその下からあらわれた... 液体でも固体でもない、虹色にかがやく黒ぐろとしたもの、怖るべきゼラチン状の塊が...」(ヘンリイ・カットナー、三宅初江訳「セイレムの恐怖」『クトゥルー７』、青心社文庫、p.223、p.224)
 
@@ -38,4 +55,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

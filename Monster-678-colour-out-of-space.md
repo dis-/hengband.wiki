@@ -2,31 +2,45 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-46.svg" width="32" height="46" alt="." title=". · Violet"> · ID 678 · [モンスター索引 / Index](Monsters) · [Lv40-49 一覧](Monsters-Lv40-49)
 
-| 項目 / Field | 値 / Value |
+**［量子生物/Quantum］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 12d100（固定 1200） | 100 | +10（120） | 10 | 20（200ft） | 43 | 2 | 8000 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 43 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 12d100 |
-| AC / AC | 100 |
-| 経験値 / Exp | 8000 |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 10 |
+| 行動 / Behavior | 不規則移動(25%)/Erratic (25%) ・ 透明/Invisible ・ 壁抜け/Pass Wall ・ 飛行/Can Fly ・ 賢い/Smart ・ 冷血/Cold Blood |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| その他 / Other | 色が変化する/Multi-hued ・ 色不定/Any color ・ 周囲に紛れる文字/Clear glyph |
+
+## ドロップ / Drops
+
+- アイテムのみ落とす/Drops only items ・ アイテム1d2個/1d2 items ・ アイテム4d2個/4d2 items
 
 ## 打撃 / Blows
 
 - 触る/Touch · 全能力減少/Lose All Stats — 7d6
 - 触る/Touch · 全能力減少/Lose All Stats — 7d6
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/9）
 
-最大体力固定/Force Max HP, RAND_25, 量子生物/Quantum, 透明/Invisible, 壁抜け/Pass Wall, 飛行/Can Fly, ONLY_ITEM, DROP_1D2, DROP_4D2, ATTR_MULTI, ATTR_ANY, CHAR_CLEAR, 賢い/Smart, 冷血/Cold Blood, 邪悪/Evil, 冷気免疫/Immune Cold, 火炎免疫/Immune Fire, 酸免疫/Immune Acid, 電撃免疫/Immune Elec, 毒免疫/Immune Poison, 朦朧しない/No Stun, 混乱しない/No Confuse, 眠らない/No Sleep
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 劣化のブレス/disenchant breath ・ 地獄のブレス/Breathe Nether |
+| 攻撃魔法 / Attack spells | 魔力吸収/Drain Mana |
+| その他魔法 / Other spells | テレポート/Teleport |
 
-## 発動能力 / Abilities （使用確率 1/9）
+## 耐性・無効 / Resistances
 
-魔力吸収/Drain Mana, BR_DISE, 地獄のブレス/Breathe Nether, テレポート/Teleport
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 冷気/frost ・ 火炎/fire ・ 酸/acid ・ 電撃/lightning ・ 毒/poison |
+| 無効 / Nullifies | 朦朧/stun ・ 混乱/confusion ・ 睡眠/sleep |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 「異次元の色彩」は外宇宙から飛来した、知覚力のある有機体だが、純粋な色として出現する。気体ではなく、非物質的な存在である。無定型のキラキラ輝く色の断片として知覚される。我々が知っているスペクトルとは異なる、奇妙な色合いでチカチカと明滅する。地面の上を流れるように移動したり、空を飛んだりする。非物質的で実態はないが、「色」に触れるとネバネバした不健康な蒸気に触れたような感じがする。強い光を嫌い、日中は暗くて涼しい隠れ家に身を潜めている。「井戸からもれる燐光は... もはや輝いているのではなかった。ほとばしっているのだ。そしていいようもない色の無定形の流れは井戸を離れると、直接空に昇っていくように見えた」(Ｈ・Ｐ・ラヴクラフト、大瀧啓裕訳「宇宙からの色」『ラヴクラフト全集４』、創元推理文庫、p.44)
 
@@ -36,4 +50,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

@@ -2,16 +2,23 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-46.svg" width="32" height="46" alt="." title=". · Light Gray"> · ID 393 · [モンスター索引 / Index](Monsters) · [Lv20-29 一覧](Monsters-Lv20-29)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 77d11（固定 847） | 80 | +0（110） | 25 | 25（250ft） | 26 | 3 | 800 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 26 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 110 (+0) |
-| 体力 / HP | 77d11 |
-| AC / AC | 80 |
-| 経験値 / Exp | 800 |
-| 感知範囲 / Vision | 25 |
-| 警戒度 / Alertness | 25 |
+| 行動 / Behavior | 透明/Invisible ・ 冷血/Cold Blood ・ テレパシー感知不可/Not sensed by telepathy ・ 賢い/Smart ・ 飛行/Can Fly |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| その他 / Other | 周囲に紛れる文字/Clear glyph ・ 周囲に紛れる色/Clear color ・ 話す/Speaks |
+
+## ドロップ / Drops
+
+- アイテムのみ落とす/Drops only items ・ 90%で1個/1 item (90%) ・ アイテム1d2個/1d2 items ・ 特別品を落とす/Drops great ・ 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
@@ -20,15 +27,22 @@
 - にらむ/Gaze · 経験値吸収(大)/Drain Exp 40
 - 触る/Touch · アイテムを盗む/Eat Item
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/4）
 
-ONLY_ITEM, DROP_90, DROP_1D2, DROP_GREAT, DROP_CORPSE, CHAR_CLEAR, ATTR_CLEAR, 透明/Invisible, 冷血/Cold Blood, 混乱しない/No Confuse, ユニーク/Unique, 最大体力固定/Force Max HP, 眠らない/No Sleep, SPEAK_ALL, 反射/Reflecting, 火炎免疫/Immune Fire, 電撃免疫/Immune Elec, EMPTY_MIND, 邪悪/Evil, 賢い/Smart, RES_TELE, 飛行/Can Fly
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 攻撃魔法 / Attack spells | 魔力吸収/Drain Mana |
+| 召喚魔法 / Summoning | アンデッド召喚/Summon Undead ・ モンスター召喚/Summon a monster ・ ヒドラ召喚/Summon hydras |
+| その他魔法 / Other spells | ショートテレポート/Blink ・ 盲目/Blind ・ 恐怖/Scare ・ 混乱/Confuse ・ 治癒/Heal Self ・ テレポートアウェイ/Teleport Away ・ 暗闇/Create darkness ・ トラップ生成/Create traps ・ 記憶消去/Forget ・ 引き寄せ/Teleport To ・ 叫び(仲間を呼ぶ)/Shriek |
 
-## 発動能力 / Abilities （使用確率 1/4）
+## 耐性・無効 / Resistances
 
-魔力吸収/Drain Mana, ショートテレポート/Blink, 盲目/Blind, 恐怖/Scare, 混乱/Confuse, アンデッド召喚/Summon Undead, S_MONSTER, 治癒/Heal Self, テレポートアウェイ/Teleport Away, DARKNESS, S_HYDRA, TRAPS, FORGET, 引き寄せ/Teleport To, 叫び(仲間を呼ぶ)/Shriek
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 反射/reflection ・ 火炎/fire ・ 電撃/lightning |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep ・ テレポート/teleport |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 誰も「それ」を見た者はいない。
 
@@ -38,4 +52,4 @@ ONLY_ITEM, DROP_90, DROP_1D2, DROP_GREAT, DROP_CORPSE, CHAR_CLEAR, ATTR_CLEAR, �
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

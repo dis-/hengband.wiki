@@ -2,16 +2,22 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-68.svg" width="32" height="46" alt="D" title="D · Blue"> · ID 782 · [モンスター索引 / Index](Monsters) · [Lv70-99 一覧](Monsters-Lv70-99)
 
-| 項目 / Field | 値 / Value |
+**［ドラゴン/Dragon］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 60d100（固定 6000） | 180 | +15（125） | 30 | 40（400ft） | 76 | 3 | 28000 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 76 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 125 (+15) |
-| 体力 / HP | 60d100 |
-| AC / AC | 180 |
-| 経験値 / Exp | 28000 |
-| 感知範囲 / Vision | 40 |
-| 警戒度 / Alertness | 30 |
+| 行動 / Behavior | 水棲/Aquatic ・ 騎乗可能/Rideable |
+| 出現 / Spawning | 最大体力固定/Force Max HP ・ 海洋/Ocean |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
@@ -20,15 +26,23 @@
 - 押し潰す/Crush — 6d15
 - 押し潰す/Crush — 6d15
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/9）
 
-最大体力固定/Force Max HP, 水棲/Aquatic, WILD_OCEAN, 邪悪/Evil, 火炎免疫/Immune Fire, 酸免疫/Immune Acid, 冷気免疫/Immune Cold, 毒免疫/Immune Poison, RES_WATE, RES_DARK, ドラゴン/Dragon, 混乱しない/No Confuse, 眠らない/No Sleep, 恐怖しない/No Fear, DROP_CORPSE, 騎乗可能/Rideable
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 火炎のブレス/Breathe Fire ・ 酸のブレス/Breathe Acid ・ 暗黒のブレス/Breathe Dark |
+| 召喚魔法 / Summoning | ドラゴン召喚/Summon Dragon ・ ヒドラ召喚/Summon hydras |
+| その他魔法 / Other spells | 治癒/Heal Self ・ 混乱/Confuse ・ 暗闇/Create darkness |
 
-## 発動能力 / Abilities （使用確率 1/9）
+## 耐性・無効 / Resistances
 
-火炎のブレス/Breathe Fire, 酸のブレス/Breathe Acid, 暗黒のブレス/Breathe Dark, ドラゴン召喚/Summon Dragon, S_HYDRA, 治癒/Heal Self, 混乱/Confuse, DARKNESS
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 火炎/fire ・ 酸/acid ・ 冷気/frost ・ 毒/poison |
+| 耐性 / Resistance | 水/water ・ 暗黒/darkness |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep ・ 恐怖/fear |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 巨大な悪の海龍だ。
 
@@ -38,4 +52,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

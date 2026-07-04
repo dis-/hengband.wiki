@@ -2,17 +2,23 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-110.svg" width="32" height="46" alt="n" title="n · White"> · ID 919 · [モンスター索引 / Index](Monsters) · [Lv20-29 一覧](Monsters-Lv20-29)
 
-| 項目 / Field | 値 / Value |
+**［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 30d10 | 50 | +0（110） | 10 | 10（100ft） | 26 | 1 | 60 |
+
+性別 / Sex: 女性/Female
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 26 |
-| 希少度 / Rarity | 1 |
-| 速度 / Speed | 110 (+0) |
-| 体力 / HP | 30d10 |
-| AC / AC | 50 |
-| 経験値 / Exp | 60 |
-| 性別 / Sex | 女性/Female |
-| 感知範囲 / Vision | 10 |
-| 警戒度 / Alertness | 10 |
+| 行動 / Behavior | 水棲/Aquatic ・ 賢い/Smart |
+
+## ドロップ / Drops
+
+- アイテムのみ落とす/Drops only items ・ 90%で1個/1 item (90%) ・ アイテム2d2個/2d2 items
 
 ## 打撃 / Blows
 
@@ -21,15 +27,21 @@
 - 噛む/Bite · 毒/Poison — 2d8
 - 噛む/Bite — 1d8
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/7）
 
-水棲/Aquatic, RES_WATE, ONLY_ITEM, DROP_90, DROP_2D2, 邪悪/Evil, 混乱しない/No Confuse, 眠らない/No Sleep, 賢い/Smart
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds ・ 極寒のボルト/ice bolt |
+| その他魔法 / Other spells | 暗闇/Create darkness |
 
-## 発動能力 / Abilities （使用確率 1/7）
+## 耐性・無効 / Resistances
 
-DARKNESS, 致命傷の呪い/Cause Mortal Wounds, BO_ICEE
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 耐性 / Resistance | 水/water |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 水中での生活に適応したナーガだ。魚のような尾ヒレとエラを持っている。
 
@@ -39,4 +51,4 @@ DARKNESS, 致命傷の呪い/Cause Mortal Wounds, BO_ICEE
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

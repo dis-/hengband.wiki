@@ -2,26 +2,34 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-74.svg" width="32" height="46" alt="J" title="J · Dark Gray"> · ID 210 · [モンスター索引 / Index](Monsters) · [Lv10-19 一覧](Monsters-Lv10-19)
 
-| 項目 / Field | 値 / Value |
+**［自然界の動物/Animal］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10d8 | 32 | +10（120） | 1 | 10（100ft） | 12 | 3 | 40 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 12 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 10d8 |
-| AC / AC | 32 |
-| 経験値 / Exp | 40 |
-| 感知範囲 / Vision | 10 |
-| 警戒度 / Alertness | 1 |
+| 行動 / Behavior | 不規則移動(50%)/Erratic (50%) ・ 扉を打ち破る/Bash Door ・ 泳ぐ/Can Swim |
+| 出現 / Spawning | 森/Woods ・ 草原/Grass ・ 沼/Swamp |
+
+## ドロップ / Drops
+
+- 骨を残す/Leaves skeleton ・ 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
 - 噛む/Bite · 毒/Poison — 4d4
 
-## フラグ / Flags
+## 耐性・無効 / Resistances
 
-RAND_50, 扉を打ち破る/Bash Door, 泳ぐ/Can Swim, WILD_WOOD, WILD_GRASS, WILD_SWAMP, 自然界の動物/Animal, 毒免疫/Immune Poison, DROP_SKELETON, DROP_CORPSE
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 毒/poison |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > それはキラキラと光る黒い皮膚、つやつやした体、長く巨大な牙を持っている。
 
@@ -31,4 +39,4 @@ RAND_50, 扉を打ち破る/Bash Door, 泳ぐ/Can Swim, WILD_WOOD, WILD_GRASS, W
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

@@ -2,18 +2,26 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-113.svg" width="32" height="46" alt="q" title="q · White"> · ID 859 · [モンスター索引 / Index](Monsters) · [Lv70-99 一覧](Monsters-Lv70-99)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［生きていない/Nonliving］** **［善良/Good］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 200d100（固定 20000） | 170 | +50（160） | 0 | 100（1000ft） | 99 | 1 | 130000 |
+
+性別 / Sex: 女性/Female ・ 闘技場オッズ補正 / Arena odds: 166
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 99 |
-| 希少度 / Rarity | 1 |
-| 速度 / Speed | 160 (+50) |
-| 体力 / HP | 200d100 |
-| AC / AC | 170 |
-| 経験値 / Exp | 130000 |
-| 性別 / Sex | 女性/Female |
-| 感知範囲 / Vision | 100 |
-| 警戒度 / Alertness | 0 |
-| 闘技場オッズ補正 / Arena odds | 166 |
+| オーラ / Aura | 冷気/Cold ・ 電撃/Elec |
+| 行動 / Behavior | 賢い/Smart ・ 弱い敵を倒して進む/Tramples weaker foes ・ 強力/Powerful ・ 急速回復/Regenerate ・ 飛行/Can Fly ・ 騎乗可能/Rideable |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| 光源 / Light | 発光(弱)/Glows (weak) |
+
+## ドロップ / Drops
+
+- アイテムのみ落とす/Drops only items ・ アイテム1d2個/1d2 items ・ アイテム2d2個/2d2 items ・ アイテム3d2個/3d2 items ・ アイテム4d2個/4d2 items ・ 特別品を落とす/Drops great
 
 ## 打撃 / Blows
 
@@ -22,15 +30,24 @@
 - 角で突く/Butt · 劣化(装備)/Disenchant — 12d12
 - 噛む/Bite · 時間逆転/Time — 11d11
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/3）
 
-ユニーク/Unique, 最大体力固定/Force Max HP, 反射/Reflecting, AURA_COLD, AURA_ELEC, ONLY_ITEM, DROP_1D2, DROP_2D2, DROP_3D2, DROP_4D2, DROP_GREAT, RES_LITE, RES_NETH, RES_WATE, RES_PLAS, RES_SOUN, RES_NEXU, RES_DISE, RES_WALL, RES_INER, RES_TIME, RES_GRAV, 賢い/Smart, KILL_BODY, 強力/Powerful, SELF_LITE_1, 急速回復/Regenerate, 生きていない/Nonliving, 飛行/Can Fly, 善良/Good, 酸免疫/Immune Acid, 火炎免疫/Immune Fire, 冷気免疫/Immune Cold, 電撃免疫/Immune Elec, 毒免疫/Immune Poison, 混乱しない/No Confuse, 眠らない/No Sleep, 恐怖しない/No Fear, 朦朧しない/No Stun, RES_TELE, 騎乗可能/Rideable
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 轟音のブレス/sound breath ・ 閃光のブレス/Breathe Light ・ 遅鈍のブレス/inertia breath ・ 時間逆転のブレス/time breath ・ 破片のブレス/shards breath ・ プラズマのブレス/plasma breath ・ 魔力のブレス/Breathe Mana ・ 分解のブレス/Breathe Disintegration |
+| 攻撃魔法 / Attack spells | 魔力吸収/Drain Mana |
+| 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters ・ 古代ドラゴン召喚/Summon Ancient Dragons ・ ユニーク召喚/Summon Unique ・ 天使召喚/Summon an angel |
+| その他魔法 / Other spells | 叫び(仲間を呼ぶ)/Shriek ・ 治癒/Heal Self ・ 加速/Haste Self ・ テレポートアウェイ/Teleport Away ・ ショートテレポート/Blink ・ テレポート/Teleport ・ 記憶消去/Forget ・ 魔力消去/Dispel magic |
 
-## 発動能力 / Abilities （使用確率 1/3）
+## 耐性・無効 / Resistances
 
-叫び(仲間を呼ぶ)/Shriek, BR_SOUN, 閃光のブレス/Breathe Light, BR_INER, BR_TIME, BR_SHAR, BR_PLAS, 魔力のブレス/Breathe Mana, 分解のブレス/Breathe Disintegration, 魔力吸収/Drain Mana, 治癒/Heal Self, 加速/Haste Self, テレポートアウェイ/Teleport Away, ショートテレポート/Blink, テレポート/Teleport, FORGET, DISPEL, モンスター複数召喚/Summon Monsters, 古代ドラゴン召喚/Summon Ancient Dragons, ユニーク召喚/Summon Unique, S_ANGEL
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 反射/reflection ・ 酸/acid ・ 火炎/fire ・ 冷気/frost ・ 電撃/lightning ・ 毒/poison |
+| 耐性 / Resistance | 閃光/light ・ 地獄/nether ・ 水/water ・ プラズマ/plasma ・ 轟音/sound ・ 因果混乱/nexus ・ 劣化/disenchant ・ 岩石/rock ・ 遅鈍/inertia ・ 時間逆転/time ・ 重力/gravity |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep ・ 恐怖/fear ・ 朦朧/stun ・ テレポート/teleport |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > かつて『混沌のサーペント』と闘い、その片目を奪いとった『秩序のユニコーン』は事の成行きを苦悩を募らせつつ見守っている。このユニコーンはあなたを不死なる者たちの問題に不用意に干渉する定命の者とみなし、抹殺しようとしている。
 
@@ -40,4 +57,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

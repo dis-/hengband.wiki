@@ -2,16 +2,22 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-72.svg" width="32" height="46" alt="H" title="H · Blue"> · ID 475 · [モンスター索引 / Index](Monsters) · [Lv30-39 一覧](Monsters-Lv30-39)
 
-| 項目 / Field | 値 / Value |
+**［自然界の動物/Animal］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 30d20 | 88 | +0（110） | 20 | 12（120ft） | 31 | 2 | 275 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 31 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 110 (+0) |
-| 体力 / HP | 30d20 |
-| AC / AC | 88 |
-| 経験値 / Exp | 275 |
-| 感知範囲 / Vision | 12 |
-| 警戒度 / Alertness | 20 |
+| 行動 / Behavior | 弱い敵を押しのける/Pushes past weaker foes ・ 扉を打ち破る/Bash Door ・ 騎乗可能/Rideable |
+| 出現 / Spawning | 森/Woods |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
@@ -20,15 +26,19 @@
 - 噛む/Bite · 毒/Poison — 1d10
 - 蹴る/Kick — 2d4
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/8）
 
-自然界の動物/Animal, MOVE_BODY, WILD_WOOD, 扉を打ち破る/Bash Door, 毒免疫/Immune Poison, 酸免疫/Immune Acid, DROP_CORPSE, 邪悪/Evil, 騎乗可能/Rideable
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 毒のブレス/Breathe Poison |
 
-## 発動能力 / Abilities （使用確率 1/8）
+## 耐性・無効 / Resistances
 
-毒のブレス/Breathe Poison
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 毒/poison ・ 酸/acid |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 鋼板のような硬い皮膚を持った牛のようなモンスターだ。危険なブレスに注意しろ!
 
@@ -38,4 +48,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

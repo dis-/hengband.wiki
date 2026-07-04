@@ -2,17 +2,25 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-111.svg" width="32" height="46" alt="o" title="o · Light Red"> · ID 330 · [モンスター索引 / Index](Monsters) · [Lv20-29 一覧](Monsters-Lv20-29)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［オーク/Orc］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 50d10（固定 500） | 50 | +5（115） | 20 | 20（200ft） | 20 | 4 | 800 |
+
+性別 / Sex: 男性/Male
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 20 |
-| 希少度 / Rarity | 4 |
-| 速度 / Speed | 115 (+5) |
-| 体力 / HP | 50d10 |
-| AC / AC | 50 |
-| 経験値 / Exp | 800 |
-| 性別 / Sex | 男性/Male |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 20 |
+| 行動 / Behavior | 扉を開ける/Open Door ・ 扉を打ち破る/Bash Door |
+| 出現 / Spawning | 最大体力固定/Force Max HP ・ 護衛を伴う/Has Escort |
+| その他 / Other | 話す/Speaks |
+
+## ドロップ / Drops
+
+- 骨を残す/Leaves skeleton ・ 死体を残す/Leaves corpse ・ アイテム2d2個/2d2 items ・ 上質以上を落とす/Drops good
 
 ## 打撃 / Blows
 
@@ -21,11 +29,14 @@
 - 殴る/Hit — 3d6
 - 殴る/Hit — 3d6
 
-## フラグ / Flags
+## 耐性・無効 / Resistances
 
-ユニーク/Unique, SPEAK_ALL, 最大体力固定/Force Max HP, 護衛を伴う/Has Escort, DROP_SKELETON, DROP_CORPSE, DROP_2D2, DROP_GOOD, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, 邪悪/Evil, オーク/Orc, 毒免疫/Immune Poison, RES_DARK
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 毒/poison |
+| 耐性 / Resistance | 暗黒/darkness |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 大きくて力の強いオークで、その姿は父親にそっくりだ。彼は背が高くて動きも素早いが、幸運にも脳味噌はオーク並である。
 
@@ -35,4 +46,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

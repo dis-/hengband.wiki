@@ -2,30 +2,27 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-73.svg" width="32" height="46" alt="I" title="I · Gray"> · ID 259 · [モンスター索引 / Index](Monsters) · [Lv10-19 一覧](Monsters-Lv10-19)
 
-| 項目 / Field | 値 / Value |
+**［自然界の動物/Animal］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1d2 | 7 | +10（120） | 10 | 6（60ft） | 14 | 1 | 3 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 14 |
-| 希少度 / Rarity | 1 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 1d2 |
-| AC / AC | 7 |
-| 経験値 / Exp | 3 |
-| 感知範囲 / Vision | 6 |
-| 警戒度 / Alertness | 10 |
+| 行動 / Behavior | 不規則移動(50%)/Erratic (50%) ・ 飛行/Can Fly ・ テレパシー感知が稀/Rarely sensed by telepathy ・ 増殖する/Multiply |
 
 ## 打撃 / Blows
 
 - 噛む/Bite — 1d2
 
-## フラグ / Flags
-
-RAND_50, 飛行/Can Fly, WEIRD_MIND, 増殖する/Multiply, 自然界の動物/Animal
-
 ## 進化 / Evolution
 
 200 exp → [ハマーホーン / Hummerhorn](Monster-289-hummerhorn)
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > それを見るだけで体がむずがゆくなってくる。
 
@@ -35,4 +32,4 @@ RAND_50, 飛行/Can Fly, WEIRD_MIND, 増殖する/Multiply, 自然界の動物/A
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

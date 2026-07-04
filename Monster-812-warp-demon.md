@@ -2,31 +2,46 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-85.svg" width="32" height="46" alt="U" title="U · Orange"> · ID 812 · [モンスター索引 / Index](Monsters) · [Lv70-99 一覧](Monsters-Lv70-99)
 
-| 項目 / Field | 値 / Value |
+**［デーモン/Demon］** **［生きていない/Nonliving］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 30d100（固定 3000） | 100 | +10（120） | 20 | 30（300ft） | 76 | 1 | 15000 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 76 |
-| 希少度 / Rarity | 1 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 30d100 |
-| AC / AC | 100 |
-| 経験値 / Exp | 15000 |
-| 感知範囲 / Vision | 30 |
-| 警戒度 / Alertness | 20 |
+| 行動 / Behavior | 透明/Invisible ・ 賢い/Smart ・ 壁抜け/Pass Wall ・ 飛行/Can Fly |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+
+## ドロップ / Drops
+
+- 上質以上を落とす/Drops good ・ 60%で1個/1 item (60%) ・ アイテム1d2個/1d2 items
 
 ## 打撃 / Blows
 
 - 殴る/Hit · 劣化(装備)/Disenchant — 14d11
 - 殴る/Hit · 充填吸収/Drain Charges — 14d11
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/4）
 
-最大体力固定/Force Max HP, 混乱しない/No Confuse, 眠らない/No Sleep, 透明/Invisible, DROP_GOOD, DROP_60, DROP_1D2, 賢い/Smart, 壁抜け/Pass Wall, RES_NEXU, RES_NETH, 生きていない/Nonliving, 飛行/Can Fly, 邪悪/Evil, 毒免疫/Immune Poison, 電撃免疫/Immune Elec, 冷気免疫/Immune Cold, 火炎免疫/Immune Fire, デーモン/Demon
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | プラズマのブレス/plasma breath |
+| 攻撃魔法 / Attack spells | 脳攻撃/Brain Smash ・ 魔力吸収/Drain Mana |
+| 召喚魔法 / Summoning | デーモン召喚/Summon Demon |
+| その他魔法 / Other spells | 治癒/Heal Self ・ テレポート/Teleport |
 
-## 発動能力 / Abilities （使用確率 1/4）
+## 耐性・無効 / Resistances
 
-治癒/Heal Self, テレポート/Teleport, デーモン召喚/Summon Demon, 脳攻撃/Brain Smash, 魔力吸収/Drain Mana, BR_PLAS
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 毒/poison ・ 電撃/lightning ・ 冷気/frost ・ 火炎/fire |
+| 耐性 / Resistance | 因果混乱/nexus ・ 地獄/nether |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 巨大な悪魔で、次元の扉を守っている。
 
@@ -36,4 +51,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

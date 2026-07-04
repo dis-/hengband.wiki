@@ -2,17 +2,24 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-112.svg" width="32" height="46" alt="p" title="p · Light Gray"> · ID 1336 · [モンスター索引 / Index](Monsters) · [Lv70-99 一覧](Monsters-Lv70-99)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［人間/Human］** **［巨人/Giant］** **［天使/Angel］** **［自然界の動物/Animal］** **［生きていない/Nonliving］** **［邪悪/Evil］** **［善良/Good］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 35d100（固定 3500） | 50 | +80（190） | 0 | 100（1000ft） | 78 | 3 | 558 |
+
+性別 / Sex: 女性/Female
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 78 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 190 (+80) |
-| 体力 / HP | 35d100 |
-| AC / AC | 50 |
-| 経験値 / Exp | 558 |
-| 性別 / Sex | 女性/Female |
-| 感知範囲 / Vision | 100 |
-| 警戒度 / Alertness | 0 |
+| 行動 / Behavior | 扉を開ける/Open Door ・ 扉を打ち破る/Bash Door ・ 賢い/Smart ・ 急速回復/Regenerate ・ 強力/Powerful ・ 飛行/Can Fly |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+
+## ドロップ / Drops
+
+- アイテム1d2個/1d2 items ・ アイテム2d2個/2d2 items ・ アイテム3d2個/3d2 items ・ 特別品を落とす/Drops great ・ 死体を残す/Leaves corpse ・ 骨を残す/Leaves skeleton
 
 ## 打撃 / Blows
 
@@ -20,21 +27,28 @@
 - 斬る/Slash · 充填吸収/Drain Charges — 13d13
 - 飲み込む/Engulf · 混乱/Confuse — 13d13
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/5）
 
-ユニーク/Unique, DROP_1D2, DROP_2D2, DROP_3D2, DROP_GREAT, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, DROP_CORPSE, DROP_SKELETON, 最大体力固定/Force Max HP, 邪悪/Evil, 善良/Good, 巨人/Giant, 人間/Human, 天使/Angel, 生きていない/Nonliving, 自然界の動物/Animal, 賢い/Smart, 急速回復/Regenerate, 反射/Reflecting, 冷気免疫/Immune Cold, 火炎免疫/Immune Fire, 電撃免疫/Immune Elec, RES_NEXU, RES_CHAO, 混乱しない/No Confuse, 朦朧しない/No Stun, 眠らない/No Sleep, RES_TELE, RES_NETH, RES_TIME, 強力/Powerful, 飛行/Can Fly
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 発射 / Missiles | 射撃/Shoot 13d13 |
+| ブレス / Breaths | 因果混乱のブレス/nexus breath ・ カオスのブレス/Breathe Chaos |
+| 攻撃魔法 / Attack spells | 脳攻撃/Brain Smash ・ 魔力のボルト/mana bolt ・ 光の剣/Psycho-spear |
+| その他魔法 / Other spells | テレポート/Teleport ・ 盲目/Blind ・ 引き寄せ/Teleport To ・ 麻痺/Paralyze ・ ショートテレポート/Blink ・ 治癒/Heal Self ・ 加速/Haste Self ・ 混乱/Confuse |
 
-## 発動能力 / Abilities （使用確率 1/5）
+## 耐性・無効 / Resistances
 
-BR_NEXU, カオスのブレス/Breathe Chaos, テレポート/Teleport, 盲目/Blind, 引き寄せ/Teleport To, 麻痺/Paralyze, ショートテレポート/Blink, 治癒/Heal Self, 加速/Haste Self, 混乱/Confuse, 脳攻撃/Brain Smash, BO_MANA, PSY_SPEAR
-
-射撃ダメージ / Shoot: 13d13
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 反射/reflection ・ 冷気/frost ・ 火炎/fire ・ 電撃/lightning |
+| 耐性 / Resistance | 因果混乱/nexus ・ カオス/chaos ・ 地獄/nether ・ 時間逆転/time |
+| 無効 / Nullifies | 混乱/confusion ・ 朦朧/stun ・ 睡眠/sleep ・ テレポート/teleport |
 
 ## 護衛 / Escorts
 
 - [混沌おばけキノコ / Chaos mushroom](Monster-904-chaos-mushroom) ×3d5
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 彼女が斬ったものはすべて彼女に肩代わりされる。今のうちに逃げろ！
 
@@ -44,4 +58,4 @@ BR_NEXU, カオスのブレス/Breathe Chaos, テレポート/Teleport, 盲目/B
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

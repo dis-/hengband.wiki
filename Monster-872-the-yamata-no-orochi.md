@@ -2,17 +2,26 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-77.svg" width="32" height="46" alt="M" title="M · Violet"> · ID 872 · [モンスター索引 / Index](Monsters) · [Lv50-69 一覧](Monsters-Lv50-69)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［自然界の動物/Animal］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 60d100（固定 6000） | 160 | +13（123） | 20 | 50（500ft） | 63 | 2 | 35000 |
+
+闘技場オッズ補正 / Arena odds: 150
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 63 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 123 (+13) |
-| 体力 / HP | 60d100 |
-| AC / AC | 160 |
-| 経験値 / Exp | 35000 |
-| 感知範囲 / Vision | 50 |
-| 警戒度 / Alertness | 20 |
-| 闘技場オッズ補正 / Arena odds | 150 |
+| 行動 / Behavior | 扉を開ける/Open Door ・ 扉を打ち破る/Bash Door ・ 強力/Powerful ・ 弱い敵を押しのける/Pushes past weaker foes ・ 泳ぐ/Can Swim |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| その他 / Other | 色が変化する/Multi-hued |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse ・ アイテムのみ落とす/Drops only items ・ アイテム2d2個/2d2 items ・ アイテム3d2個/3d2 items ・ 上質以上を落とす/Drops good
+- ★ 『草薙之剣』 / 'Kusanagi-no-tsurugi' — 25%
 
 ## 打撃 / Blows
 
@@ -21,19 +30,21 @@
 - ひっかく/Claw · 毒/Poison — 5d10
 - 押し潰す/Crush · 劣化(装備)/Disenchant — 5d12
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/2）
 
-ユニーク/Unique, ATTR_MULTI, 最大体力固定/Force Max HP, DROP_CORPSE, 自然界の動物/Animal, ONLY_ITEM, DROP_2D2, DROP_3D2, DROP_GOOD, RES_CHAO, RES_DARK, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, 強力/Powerful, MOVE_BODY, 泳ぐ/Can Swim, RES_WATE, 邪悪/Evil, 火炎免疫/Immune Fire, 冷気免疫/Immune Cold, 毒免疫/Immune Poison, 電撃免疫/Immune Elec, 混乱しない/No Confuse, 眠らない/No Sleep
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 火炎のブレス/Breathe Fire ・ 因果混乱のブレス/nexus breath ・ カオスのブレス/Breathe Chaos ・ 毒のブレス/Breathe Poison ・ 劣化のブレス/disenchant breath ・ プラズマのブレス/plasma breath ・ 放射性廃棄物のブレス/toxic waste breath ・ 暗黒のブレス/Breathe Dark |
 
-## 発動能力 / Abilities （使用確率 1/2）
+## 耐性・無効 / Resistances
 
-火炎のブレス/Breathe Fire, BR_NEXU, カオスのブレス/Breathe Chaos, 毒のブレス/Breathe Poison, BR_DISE, BR_PLAS, BR_NUKE, 暗黒のブレス/Breathe Dark
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 火炎/fire ・ 冷気/frost ・ 毒/poison ・ 電撃/lightning |
+| 耐性 / Resistance | カオス/chaos ・ 暗黒/darkness ・ 水/water |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep |
 
-## 固定アーティファクト / Fixed artifact drops
-
-- 『草薙之剣』 / 'Kusanagi-no-tsurugi' — 25%
-
-## 解説 / Flavor
+## 解説 / Lore
 
 > 出雲の国に棲む伝説の蛇で、八つの首と八つの尾を持つ。いけにえを拒むと洪水を起こして人々を全滅させる。
 
@@ -43,4 +54,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

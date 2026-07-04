@@ -2,16 +2,19 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-101.svg" width="32" height="46" alt="e" title="e · Light Blue"> · ID 488 · [モンスター索引 / Index](Monsters) · [Lv30-39 一覧](Monsters-Lv30-39)
 
-| 項目 / Field | 値 / Value |
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 20d10 | 1 | +0（110） | 5 | 30（300ft） | 32 | 3 | 150 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 32 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 110 (+0) |
-| 体力 / HP | 20d10 |
-| AC / AC | 1 |
-| 経験値 / Exp | 150 |
-| 感知範囲 / Vision | 30 |
-| 警戒度 / Alertness | 5 |
+| 行動 / Behavior | 愚か/Stupid ・ テレパシー感知不可/Not sensed by telepathy ・ 飛行/Can Fly |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
@@ -20,19 +23,24 @@
 - にらむ/Gaze · 劣化(装備)/Disenchant
 - にらむ/Gaze · 魔力吸収/Drain Mana — 1d10
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/6）
 
-愚か/Stupid, EMPTY_MIND, 飛行/Can Fly, DROP_CORPSE, 混乱しない/No Confuse, 眠らない/No Sleep, 恐怖しない/No Fear
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 攻撃魔法 / Attack spells | 重傷の呪い/Cause serious wounds |
+| その他魔法 / Other spells | 記憶消去/Forget ・ 麻痺/Paralyze ・ 減速/Slow |
 
-## 発動能力 / Abilities （使用確率 1/6）
+## 耐性・無効 / Resistances
 
-FORGET, CAUSE_2, 麻痺/Paralyze, 減速/Slow
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep ・ 恐怖/fear |
 
 ## 進化 / Evolution
 
 4000 exp → [ビホルダー / Beholder](Monster-603-beholder)
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > それは二本の小さな眼柄と中央に大きな目を持っている。
 
@@ -42,4 +50,4 @@ FORGET, CAUSE_2, 麻痺/Paralyze, 減速/Slow
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

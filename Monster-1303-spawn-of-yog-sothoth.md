@@ -2,16 +2,22 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-85.svg" width="32" height="46" alt="U" title="U · Gray"> · ID 1303 · [モンスター索引 / Index](Monsters) · [Lv30-39 一覧](Monsters-Lv30-39)
 
-| 項目 / Field | 値 / Value |
+**［デーモン/Demon］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 40d15 | 75 | +2（112） | 120 | 20（200ft） | 32 | 2 | 65 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 32 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 112 (+2) |
-| 体力 / HP | 40d15 |
-| AC / AC | 75 |
-| 経験値 / Exp | 65 |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 120 |
+| 行動 / Behavior | 透明/Invisible ・ 扉を打ち破る/Bash Door ・ 狂気を誘う/Sanity-blasting |
+| その他 / Other | 話す/Speaks |
+
+## ドロップ / Drops
+
+- 90%で1個/1 item (90%)
 
 ## 打撃 / Blows
 
@@ -20,16 +26,12 @@
 - 押し潰す/Crush — 4d8
 - 押し潰す/Crush — 4d8
 
-## フラグ / Flags
-
-透明/Invisible, 扉を打ち破る/Bash Door, DROP_90, 邪悪/Evil, デーモン/Demon, 狂気を誘う/Sanity-blasting, SPEAK_ALL
-
 ## 護衛 / Escorts
 
 - [混沌の獣人 / Chaos beastman](Monster-318-chaos-beastman) ×1d1
 - [悪魔崇拝者 / Demonologist](Monster-1008-demonologist) ×1d1
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > ヨグ=ソトートと定命のものの混血児だ。それは通常は目に見えないが、綱をよじり合わせたような、触手と目玉だらけの姿で、タコかムカデかクモに似ており、そこに定命のほうの血統が現れた外見をしている。これは定命の家族や定命の血が濃い兄弟に、人間社会から隠されながら育てられている。
 
@@ -39,4 +41,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

@@ -2,30 +2,40 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-82.svg" width="32" height="46" alt="R" title="R · Red"> · ID 143 · [モンスター索引 / Index](Monsters) · [Lv05-09 一覧](Monsters-Lv05-09)
 
-| 項目 / Field | 値 / Value |
+**［自然界の動物/Animal］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 6d7 | 40 | +0（110） | 1 | 6（60ft） | 8 | 1 | 50 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 8 |
-| 希少度 / Rarity | 1 |
-| 速度 / Speed | 110 (+0) |
-| 体力 / HP | 6d7 |
-| AC / AC | 40 |
-| 経験値 / Exp | 50 |
-| 感知範囲 / Vision | 6 |
-| 警戒度 / Alertness | 1 |
+| 行動 / Behavior | 不規則移動(25%)/Erratic (25%) ・ 泳ぐ/Can Swim |
+| 光源 / Light | 発光(弱)/Glows (weak) |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
 - 噛む/Bite · 火炎/Fire — 3d7
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/9）
 
-RAND_25, SELF_LITE_1, 自然界の動物/Animal, 火炎免疫/Immune Fire, 泳ぐ/Can Swim, DROP_CORPSE
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 火炎のブレス/Breathe Fire |
 
-## 発動能力 / Abilities （使用確率 1/9）
+## 耐性・無効 / Resistances
 
-火炎のブレス/Breathe Fire
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 火炎/fire |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 黒と黄色のまだらの大きなトカゲだ。逃げた方がいいぞ！
 
@@ -35,4 +45,4 @@ RAND_25, SELF_LITE_1, 自然界の動物/Animal, 火炎免疫/Immune Fire, 泳�
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

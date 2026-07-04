@@ -2,17 +2,25 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-69.svg" width="32" height="46" alt="E" title="E · Blue"> · ID 615 · [モンスター索引 / Index](Monsters) · [Lv30-39 一覧](Monsters-Lv30-39)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［人間/Human］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 20d100（固定 2000） | 40 | +10（120） | 50 | 12（120ft） | 39 | 3 | 3250 |
+
+性別 / Sex: 女性/Female
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 39 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 20d100 |
-| AC / AC | 40 |
-| 経験値 / Exp | 3250 |
-| 性別 / Sex | 女性/Female |
-| 感知範囲 / Vision | 12 |
-| 警戒度 / Alertness | 50 |
+| 行動 / Behavior | 不規則移動(25%)/Erratic (25%) ・ 泳ぐ/Can Swim ・ アイテムを破壊/Destroys items ・ 弱い敵を倒して進む/Tramples weaker foes ・ 扉を打ち破る/Bash Door ・ 強力/Powerful |
+| 出現 / Spawning | 最大体力固定/Force Max HP ・ 海洋/Ocean ・ 海岸/Shore ・ 沼/Swamp |
+| その他 / Other | 話す/Speaks |
+
+## ドロップ / Drops
+
+- アイテム1d2個/1d2 items ・ アイテム2d2個/2d2 items ・ アイテムのみ落とす/Drops only items ・ 上質以上を落とす/Drops good ・ 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
@@ -21,15 +29,20 @@
 - 殴る/Hit — 5d5
 - 殴る/Hit — 5d5
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/4）
 
-ユニーク/Unique, DROP_1D2, DROP_2D2, ONLY_ITEM, DROP_GOOD, 人間/Human, 最大体力固定/Force Max HP, RAND_25, DROP_CORPSE, SPEAK_ALL, 泳ぐ/Can Swim, WILD_OCEAN, KILL_ITEM, KILL_BODY, 扉を打ち破る/Bash Door, 強力/Powerful, 邪悪/Evil, 毒免疫/Immune Poison, WILD_SHORE, WILD_SWAMP, 混乱しない/No Confuse, 眠らない/No Sleep, 恐怖しない/No Fear
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 攻撃魔法 / Attack spells | 極寒のボルト/ice bolt ・ 水のボルト/water bolt ・ アイスボール/Cold Ball ・ 水のボール/water ball |
 
-## 発動能力 / Abilities （使用確率 1/4）
+## 耐性・無効 / Resistances
 
-BO_ICEE, BO_WATE, アイスボール/Cold Ball, BA_WATE
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 毒/poison |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep ・ 恐怖/fear |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 玉座に一人の女が座っていた。その髪はところどころに銀色のまじった緑色だった。その目は翡翠の月のようにまん丸く、その眉はオリーブ色のかもめの翼のように高く弧を描いていた。口は小さく、顎も小さく、頬は高く広く、丸かった。白金の飾り環がその眉を横切り、水晶のネックレスがその首に垂れ、その先のサファイヤが、露出した美しい乳房の間できらめいていた。乳首も緑色をしていた。青い鱗の半ズボンに、銀色のベルト。右手にピンク色の珊瑚の王笏。それぞれの指に、それぞれ色合いの異なる青い石のはまった指輪。彼女は口をきく時、笑顔を見せなかった。（ロジャー・ゼラズニイ、岡部宏之訳「アンバーの九王子」早川書房、p.131）
 
@@ -39,4 +52,4 @@ BO_ICEE, BO_WATE, アイスボール/Cold Ball, BA_WATE
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

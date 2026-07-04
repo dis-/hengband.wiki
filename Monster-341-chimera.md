@@ -2,16 +2,20 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-72.svg" width="32" height="46" alt="H" title="H · Yellow"> · ID 341 · [モンスター索引 / Index](Monsters) · [Lv20-29 一覧](Monsters-Lv20-29)
 
-| 項目 / Field | 値 / Value |
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 13d8 | 15 | +0（110） | 10 | 12（120ft） | 20 | 1 | 100 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 20 |
-| 希少度 / Rarity | 1 |
-| 速度 / Speed | 110 (+0) |
-| 体力 / HP | 13d8 |
-| AC / AC | 15 |
-| 経験値 / Exp | 100 |
-| 感知範囲 / Vision | 12 |
-| 警戒度 / Alertness | 10 |
+| 行動 / Behavior | 飛行/Can Fly ・ 扉を打ち破る/Bash Door ・ 騎乗可能/Rideable |
+| 出現 / Spawning | 山/Mountains |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
@@ -19,19 +23,23 @@
 - 噛む/Bite · 火炎/Fire — 1d3
 - 噛む/Bite · 火炎/Fire — 1d3
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/10）
 
-飛行/Can Fly, DROP_CORPSE, 扉を打ち破る/Bash Door, WILD_MOUNTAIN, 火炎免疫/Immune Fire, 騎乗可能/Rideable
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 火炎のブレス/Breathe Fire |
 
-## 発動能力 / Abilities （使用確率 1/10）
+## 耐性・無効 / Resistances
 
-火炎のブレス/Breathe Fire
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 火炎/fire |
 
 ## 進化 / Evolution
 
 800 exp → [ゴーゴンキメラ / Gorgimera](Monster-433-gorgimera)
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > ライオンとドラゴンと山羊が混じったような奇妙な生物だ。非常に変わった外見をしていて、近寄りがたい雰囲気がある。
 
@@ -41,4 +49,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

@@ -2,16 +2,22 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-72.svg" width="32" height="46" alt="H" title="H · Dark Gray"> · ID 707 · [モンスター索引 / Index](Monsters) · [Lv40-49 一覧](Monsters-Lv40-49)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 100d30（固定 3000） | 100 | +10（120） | 20 | 20（200ft） | 46 | 2 | 16000 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 46 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 100d30 |
-| AC / AC | 100 |
-| 経験値 / Exp | 16000 |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 20 |
+| 行動 / Behavior | 狂気を誘う/Sanity-blasting ・ 壁抜け/Pass Wall ・ 透明/Invisible ・ 飛行/Can Fly ・ 扉を開ける/Open Door ・ 扉を打ち破る/Bash Door ・ 弱い敵を押しのける/Pushes past weaker foes ・ 強力/Powerful ・ 賢い/Smart |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+
+## ドロップ / Drops
+
+- アイテム2d2個/2d2 items ・ アイテム4d2個/4d2 items ・ 上質以上を落とす/Drops good ・ アイテムのみ落とす/Drops only items
 
 ## 打撃 / Blows
 
@@ -19,15 +25,23 @@
 - ひっかく/Claw · 賢さ減少/Lose WIS — 5d10
 - 噛む/Bite · 混乱/Confuse — 5d10
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/4）
 
-狂気を誘う/Sanity-blasting, 壁抜け/Pass Wall, ユニーク/Unique, 最大体力固定/Force Max HP, 透明/Invisible, DROP_2D2, DROP_4D2, 飛行/Can Fly, DROP_GOOD, ONLY_ITEM, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, MOVE_BODY, 強力/Powerful, 邪悪/Evil, 賢い/Smart, 火炎免疫/Immune Fire, 冷気免疫/Immune Cold, 電撃免疫/Immune Elec, 酸免疫/Immune Acid, 毒免疫/Immune Poison, RES_WALL, RES_GRAV, RES_INER
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | フォースのブレス/force breath ・ 重力のブレス/gravity breath ・ 遅鈍のブレス/inertia breath |
+| 攻撃魔法 / Attack spells | 脳攻撃/Brain Smash ・ 致命傷の呪い/Cause critical wounds ・ 致命傷の呪い/Cause Mortal Wounds |
+| 召喚魔法 / Summoning | デーモン召喚/Summon Demon ・ アンデッド召喚/Summon Undead |
+| その他魔法 / Other spells | テレポートアウェイ/Teleport Away ・ テレポート・レベル/Teleport Level ・ 加速/Haste Self ・ 盲目/Blind ・ ショートテレポート/Blink |
 
-## 発動能力 / Abilities （使用確率 1/4）
+## 耐性・無効 / Resistances
 
-BR_FORC, テレポートアウェイ/Teleport Away, BR_GRAV, テレポート・レベル/Teleport Level, デーモン召喚/Summon Demon, アンデッド召喚/Summon Undead, 脳攻撃/Brain Smash, 加速/Haste Self, 盲目/Blind, ショートテレポート/Blink, BR_INER, CAUSE_3, 致命傷の呪い/Cause Mortal Wounds
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 火炎/fire ・ 冷気/frost ・ 電撃/lightning ・ 酸/acid ・ 毒/poison |
+| 耐性 / Resistance | 岩石/rock ・ 重力/gravity ・ 遅鈍/inertia |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > ロイガーとして知られる怪物の長。ガタノソアはあまりに恐ろし過ぎて説明する事もできない姿形とされている。その姿を見た者は生きながらミイラ化していまう。「いくらこんなことを記そうが、暗澹たる混沌と無限の夜から生まれた禁断の存在がはらんでいる、忌わしさきわまる不浄かつ非人間的な外宇宙の恐怖、悪意、いいようのない邪悪さは、ほのめかすことさえできはしない」(ヘイゼル・ヒールド、大瀧啓裕訳「永劫より」『クトゥルー７』、青心社文庫、p.147)
 
@@ -37,4 +51,4 @@ BR_FORC, テレポートアウェイ/Teleport Away, BR_GRAV, テレポート・�
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

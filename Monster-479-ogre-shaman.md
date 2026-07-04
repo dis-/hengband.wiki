@@ -2,16 +2,22 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-79.svg" width="32" height="46" alt="O" title="O · Blue"> · ID 479 · [モンスター索引 / Index](Monsters) · [Lv30-39 一覧](Monsters-Lv30-39)
 
-| 項目 / Field | 値 / Value |
+**［巨人/Giant］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 14d10 | 55 | +0（110） | 30 | 20（200ft） | 32 | 2 | 250 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 32 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 110 (+0) |
-| 体力 / HP | 14d10 |
-| AC / AC | 55 |
-| 経験値 / Exp | 250 |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 30 |
+| 行動 / Behavior | 扉を開ける/Open Door ・ 扉を打ち破る/Bash Door |
+| 光源 / Light | 光源(弱)/Carries light (weak) |
+
+## ドロップ / Drops
+
+- アイテムのみ落とす/Drops only items ・ 90%で1個/1 item (90%) ・ 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
@@ -19,15 +25,15 @@
 - 殴る/Hit — 3d6
 - 殴る/Hit — 3d6
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/5）
 
-ONLY_ITEM, DROP_90, DROP_CORPSE, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, 邪悪/Evil, 巨人/Giant, HAS_LITE_1
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 攻撃魔法 / Attack spells | 重傷の呪い/Cause serious wounds ・ ファイアボルト/Fire Bolt |
+| 召喚魔法 / Summoning | モンスター召喚/Summon a monster |
+| その他魔法 / Other spells | テレポート/Teleport ・ 麻痺/Paralyze ・ 恐怖/Scare ・ トラップ生成/Create traps |
 
-## 発動能力 / Abilities （使用確率 1/5）
-
-テレポート/Teleport, 麻痺/Paralyze, 恐怖/Scare, CAUSE_2, TRAPS, ファイアボルト/Fire Bolt, S_MONSTER
-
-## 解説 / Flavor
+## 解説 / Lore
 
 > それは毛皮を着たオーガで、体にはグロテスクな彩色を施している。
 
@@ -37,4 +43,4 @@ ONLY_ITEM, DROP_90, DROP_CORPSE, 扉を開ける/Open Door, 扉を打ち破る/B
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

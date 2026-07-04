@@ -2,26 +2,31 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-122.svg" width="32" height="46" alt="z" title="z · Green"> · ID 112 · [モンスター索引 / Index](Monsters) · [Lv05-09 一覧](Monsters-Lv05-09)
 
-| 項目 / Field | 値 / Value |
+**［アンデッド/Undead］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 7d8 | 15 | +20（130） | 20 | 30（300ft） | 6 | 2 | 20 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 6 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 130 (+20) |
-| 体力 / HP | 7d8 |
-| AC / AC | 15 |
-| 経験値 / Exp | 20 |
-| 感知範囲 / Vision | 30 |
-| 警戒度 / Alertness | 20 |
+| 行動 / Behavior | テレパシー感知不可/Not sensed by telepathy ・ 冷血/Cold Blood ・ 扉を開ける/Open Door ・ 扉を打ち破る/Bash Door ・ 飛行/Can Fly |
 
 ## 打撃 / Blows
 
 - 押し潰す/Crush — 1d10
 
-## フラグ / Flags
+## 耐性・無効 / Resistances
 
-EMPTY_MIND, 冷血/Cold Blood, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, 邪悪/Evil, アンデッド/Undead, 毒免疫/Immune Poison, 飛行/Can Fly, RES_NETH, 混乱しない/No Confuse, 眠らない/No Sleep, 恐怖しない/No Fear
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 毒/poison |
+| 耐性 / Resistance | 地獄/nether |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep ・ 恐怖/fear |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 今日でさえ、それがどこに潜んでいるのか誰も知らない。
 
@@ -31,4 +36,4 @@ EMPTY_MIND, 冷血/Cold Blood, 扉を開ける/Open Door, 扉を打ち破る/Bas
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

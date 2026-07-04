@@ -2,27 +2,41 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-111.svg" width="32" height="46" alt="o" title="o · Light Blue"> · ID 954 · [モンスター索引 / Index](Monsters) · [Lv10-19 一覧](Monsters-Lv10-19)
 
-| 項目 / Field | 値 / Value |
+**［オーク/Orc］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10d10 | 20 | +0（110） | 60 | 40（400ft） | 14 | 3 | 40 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 14 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 110 (+0) |
-| 体力 / HP | 10d10 |
-| AC / AC | 20 |
-| 経験値 / Exp | 40 |
-| 感知範囲 / Vision | 40 |
-| 警戒度 / Alertness | 60 |
+| 行動 / Behavior | 賢い/Smart |
+
+## ドロップ / Drops
+
+- アイテム1d2個/1d2 items ・ 死体を残す/Leaves corpse ・ 骨を残す/Leaves skeleton
 
 ## 打撃 / Blows
 
 - 殴る/Hit — 1d5
 - 殴る/Hit — 1d5
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/2）
 
-DROP_1D2, 賢い/Smart, DROP_CORPSE, DROP_SKELETON, オーク/Orc, HURT_LITE, 邪悪/Evil, RES_DARK
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 発射 / Missiles | 射撃/Shoot 3d6 |
 
-## 解説 / Flavor
+## 耐性・無効 / Resistances
+
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 耐性 / Resistance | 暗黒/darkness |
+| 弱点 / Weak to | 閃光/light |
+
+## 解説 / Lore
 
 > めったに見せない発明の才によって、オークは信じられないほど破壊的な兵器を発明した。このオーク弩弓隊の兵士の大半は、その有効性に疑問を投げかけた者たちが務めている。
 
@@ -32,4 +46,4 @@ DROP_1D2, 賢い/Smart, DROP_CORPSE, DROP_SKELETON, オーク/Orc, HURT_LITE, �
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

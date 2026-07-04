@@ -2,32 +2,44 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-67.svg" width="32" height="46" alt="C" title="C · Light Red"> · ID 1320 · [モンスター索引 / Index](Monsters) · [Lv00-04 一覧](Monsters-Lv00-04)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［自然界の動物/Animal］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 4d5（固定 20） | 5 | +5（115） | 10 | 20（200ft） | 0 | 3 | 20 |
+
+性別 / Sex: 女性/Female
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 0 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 115 (+5) |
-| 体力 / HP | 4d5 |
-| AC / AC | 5 |
-| 経験値 / Exp | 20 |
-| 性別 / Sex | 女性/Female |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 10 |
+| 行動 / Behavior | 飛行/Can Fly |
+| 出現 / Spawning | 最大体力固定/Force Max HP ・ 街/Town |
+| その他 / Other | 話す/Speaks ・ FRIENDLY |
+
+## ドロップ / Drops
+
+- 金のみ落とす/Drops only gold ・ アイテム4d2個/4d2 items ・ 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
 - 噛む/Bite — 1d4
 - 噛む/Bite — 1d4
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/6）
 
-ユニーク/Unique, 最大体力固定/Force Max HP, 自然界の動物/Animal, WILD_TOWN, SPEAK_ALL, 飛行/Can Fly, FRIENDLY, RES_GRAV, ONLY_GOLD, DROP_4D2, DROP_CORPSE
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| その他魔法 / Other spells | ショートテレポート/Blink ・ テレポート/Teleport |
 
-## 発動能力 / Abilities （使用確率 1/6）
+## 耐性・無効 / Resistances
 
-ショートテレポート/Blink, テレポート/Teleport
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 耐性 / Resistance | 重力/gravity |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 彼女は決して資本の犬ではない。
 
@@ -37,4 +49,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

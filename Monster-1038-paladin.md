@@ -2,36 +2,41 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-112.svg" width="32" height="46" alt="p" title="p · White"> · ID 1038 · [モンスター索引 / Index](Monsters) · [Lv20-29 一覧](Monsters-Lv20-29)
 
-| 項目 / Field | 値 / Value |
+**［人間/Human］** **［善良/Good］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 15d11 | 40 | +0（110） | 40 | 20（200ft） | 20 | 1 | 55 |
+
+性別 / Sex: 男性/Male
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 20 |
-| 希少度 / Rarity | 1 |
-| 速度 / Speed | 110 (+0) |
-| 体力 / HP | 15d11 |
-| AC / AC | 40 |
-| 経験値 / Exp | 55 |
-| 性別 / Sex | 男性/Male |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 40 |
+| 行動 / Behavior | アイテムを拾う/Take Item ・ 扉を開ける/Open Door ・ 扉を打ち破る/Bash Door |
+
+## ドロップ / Drops
+
+- アイテム1d2個/1d2 items
 
 ## 打撃 / Blows
 
 - 殴る/Hit — 4d5
 - 殴る/Hit — 4d5
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/4）
 
-善良/Good, 人間/Human, DROP_1D2, アイテムを拾う/Take Item, 扉を開ける/Open Door, 扉を打ち破る/Bash Door
-
-## 発動能力 / Abilities （使用確率 1/4）
-
-治癒/Heal Self, 軽傷の呪い/Cause Light Wounds, CAUSE_2, 減速/Slow, 恐怖/Scare, 盲目/Blind
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 攻撃魔法 / Attack spells | 軽傷の呪い/Cause Light Wounds ・ 重傷の呪い/Cause serious wounds |
+| その他魔法 / Other spells | 治癒/Heal Self ・ 減速/Slow ・ 恐怖/Scare ・ 盲目/Blind |
 
 ## 進化 / Evolution
 
 800 exp → [白騎士 / White knight](Monster-938-white-knight)
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 己が信じる神のために戦う戦士で、異宗教、異宗派の者とは敵対している。
 
@@ -41,4 +46,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

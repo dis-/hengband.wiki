@@ -2,16 +2,24 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-103.svg" width="32" height="46" alt="g" title="g · Yellow"> · ID 1293 · [モンスター索引 / Index](Monsters) · [Lv40-49 一覧](Monsters-Lv40-49)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［デーモン/Demon］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 258d10（固定 2580） | 100 | +10（120） | 50 | 20（200ft） | 45 | 3 | 15000 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 45 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 258d10 |
-| AC / AC | 100 |
-| 経験値 / Exp | 15000 |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 50 |
+| 行動 / Behavior | 移動しない/Never Move ・ 強力/Powerful ・ テレパシー感知不可/Not sensed by telepathy |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| 光源 / Light | 発光(強)/Glows (strong) |
+| その他 / Other | 色が変化する/Multi-hued ・ 色不定/Any color |
+
+## ドロップ / Drops
+
+- アイテム2d2個/2d2 items ・ 上質以上を落とす/Drops good ・ アイテムのみ落とす/Drops only items
 
 ## 打撃 / Blows
 
@@ -20,15 +28,23 @@
 - にらむ/Gaze · 混乱/Confuse — 6d6
 - にらむ/Gaze · 魔力吸収/Drain Mana — 6d6
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/5）
 
-移動しない/Never Move, ユニーク/Unique, 最大体力固定/Force Max HP, DROP_2D2, DROP_GOOD, ONLY_ITEM, ATTR_MULTI, ATTR_ANY, 強力/Powerful, 邪悪/Evil, デーモン/Demon, EMPTY_MIND, SELF_LITE_2, 冷気免疫/Immune Cold, 毒免疫/Immune Poison, RES_NEXU, RES_CHAO, 混乱しない/No Confuse, 眠らない/No Sleep, 恐怖しない/No Fear, 朦朧しない/No Stun
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 因果混乱のブレス/nexus breath |
+| 攻撃魔法 / Attack spells | 脳攻撃/Brain Smash ・ 精神攻撃/Mind Blast ・ 純ログルス/Invoke Logrus |
+| その他魔法 / Other spells | 魔力消去/Dispel magic ・ 混乱/Confuse ・ 麻痺/Paralyze |
 
-## 発動能力 / Abilities （使用確率 1/5）
+## 耐性・無効 / Resistances
 
-脳攻撃/Brain Smash, 精神攻撃/Mind Blast, 純ログルス/Invoke Logrus, BR_NEXU, DISPEL, 混乱/Confuse, 麻痺/Paralyze
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 冷気/frost ・ 毒/poison |
+| 耐性 / Resistance | 因果混乱/nexus ・ カオス/chaos |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep ・ 恐怖/fear ・ 朦朧/stun |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > ギーグが地球侵略のために送り込んだ幻影マシーンだ。人間のような姿をした黄金の像で、異様なオーラと光を放っている。（任天堂『マザー２』）
 
@@ -38,4 +54,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

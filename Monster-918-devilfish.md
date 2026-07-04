@@ -2,26 +2,35 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-108.svg" width="32" height="46" alt="l" title="l · Violet"> · ID 918 · [モンスター索引 / Index](Monsters) · [Lv10-19 一覧](Monsters-Lv10-19)
 
-| 項目 / Field | 値 / Value |
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11d5 | 16 | -5（105） | 5 | 10（100ft） | 12 | 4 | 60 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 12 |
-| 希少度 / Rarity | 4 |
-| 速度 / Speed | 105 (-5) |
-| 体力 / HP | 11d5 |
-| AC / AC | 16 |
-| 経験値 / Exp | 60 |
-| 感知範囲 / Vision | 10 |
-| 警戒度 / Alertness | 5 |
+| 行動 / Behavior | 水棲/Aquatic |
+| その他 / Other | 色が変化する/Multi-hued |
 
-## フラグ / Flags
+## ドロップ / Drops
 
-ATTR_MULTI, 水棲/Aquatic, 混乱しない/No Confuse, DROP_CORPSE, RES_WATE, RES_CHAO, RES_DARK, RES_LITE, RES_SOUN, RES_TIME
+- 死体を残す/Leaves corpse
 
-## 発動能力 / Abilities （使用確率 1/9）
+## 特技 / Abilities （使用率 / Rate: 1/9）
 
-カオスのブレス/Breathe Chaos, 暗黒のブレス/Breathe Dark, 閃光のブレス/Breathe Light, BR_SOUN, BR_DISE, BR_TIME
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | カオスのブレス/Breathe Chaos ・ 暗黒のブレス/Breathe Dark ・ 閃光のブレス/Breathe Light ・ 轟音のブレス/sound breath ・ 劣化のブレス/disenchant breath ・ 時間逆転のブレス/time breath |
 
-## 解説 / Flavor
+## 耐性・無効 / Resistances
+
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 耐性 / Resistance | 水/water ・ カオス/chaos ・ 暗黒/darkness ・ 閃光/light ・ 轟音/sound ・ 時間逆転/time |
+| 無効 / Nullifies | 混乱/confusion |
+
+## 解説 / Lore
 
 > 大きく開かれた口と頭部から生えた小さな提灯を持っているいまいましい魚。
 
@@ -31,4 +40,4 @@ ATTR_MULTI, 水棲/Aquatic, 混乱しない/No Confuse, DROP_CORPSE, RES_WATE, R
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

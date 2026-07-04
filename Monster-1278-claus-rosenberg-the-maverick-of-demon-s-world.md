@@ -2,17 +2,25 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-85.svg" width="32" height="46" alt="U" title="U · Light Gray"> · ID 1278 · [モンスター索引 / Index](Monsters) · [Lv40-49 一覧](Monsters-Lv40-49)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［デーモン/Demon］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 45d40（固定 1800） | 100 | +10（120） | 10 | 50（500ft） | 40 | 2 | 4949 |
+
+性別 / Sex: 男性/Male
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 40 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 45d40 |
-| AC / AC | 100 |
-| 経験値 / Exp | 4949 |
-| 性別 / Sex | 男性/Male |
-| 感知範囲 / Vision | 50 |
-| 警戒度 / Alertness | 10 |
+| 行動 / Behavior | 扉を開ける/Open Door |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| その他 / Other | FRIENDLY |
+
+## ドロップ / Drops
+
+- 上質以上を落とす/Drops good ・ 90%で1個/1 item (90%)
 
 ## 打撃 / Blows
 
@@ -21,15 +29,21 @@
 - 噛む/Bite · 生命力吸収/Drain Life — 9d3
 - 噛む/Bite · 生命力吸収/Drain Life — 11d3
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/4）
 
-ユニーク/Unique, 最大体力固定/Force Max HP, デーモン/Demon, 邪悪/Evil, FRIENDLY, RES_DARK, RES_CHAO, RES_TIME, 扉を開ける/Open Door, 混乱しない/No Confuse, 恐怖しない/No Fear, 眠らない/No Sleep, DROP_GOOD, DROP_90
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 攻撃魔法 / Attack spells | 暗黒のボール/darkness ball ・ 致命傷の呪い/Cause critical wounds |
+| その他魔法 / Other spells | 恐怖/Scare ・ 記憶消去/Forget |
 
-## 発動能力 / Abilities （使用確率 1/4）
+## 耐性・無効 / Resistances
 
-BA_DARK, CAUSE_3, 恐怖/Scare, FORGET
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 耐性 / Resistance | 暗黒/darkness ・ カオス/chaos ・ 時間逆転/time |
+| 無効 / Nullifies | 混乱/confusion ・ 恐怖/fear ・ 睡眠/sleep |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 彼は"第三の大扉"の内側に住み、銀髪をまとった少年の姿をしている。彼の右手からはほんのりと林檎の甘酸っぱい香りがする。それは死んだ部下からの贈り物らしい。
 
@@ -39,4 +53,4 @@ BA_DARK, CAUSE_3, 恐怖/Scare, FORGET
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

@@ -2,32 +2,38 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-114.svg" width="32" height="46" alt="r" title="r · White"> · ID 1138 · [モンスター索引 / Index](Monsters) · [Lv10-19 一覧](Monsters-Lv10-19)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［自然界の動物/Animal］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 20d16（固定 320） | 35 | +5（115） | 10 | 25（250ft） | 16 | 2 | 220 |
+
+性別 / Sex: 男性/Male
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 16 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 115 (+5) |
-| 体力 / HP | 20d16 |
-| AC / AC | 35 |
-| 経験値 / Exp | 220 |
-| 性別 / Sex | 男性/Male |
-| 感知範囲 / Vision | 25 |
-| 警戒度 / Alertness | 10 |
+| 出現 / Spawning | 護衛を伴う/Has Escort ・ 護衛多数/Has many escorts ・ 最大体力固定/Force Max HP |
+
+## ドロップ / Drops
+
+- 上質以上を落とす/Drops good ・ 60%で1個/1 item (60%) ・ 90%で1個/1 item (90%) ・ アイテムのみ落とす/Drops only items ・ 死体を残す/Leaves corpse ・ 骨を残す/Leaves skeleton
 
 ## 打撃 / Blows
 
 - 噛む/Bite — 7d3
 - 押し潰す/Crush — 7d3
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/8）
 
-自然界の動物/Animal, 邪悪/Evil, 護衛を伴う/Has Escort, ESCORTS, ユニーク/Unique, 最大体力固定/Force Max HP, DROP_GOOD, DROP_60, DROP_90, ONLY_ITEM, DROP_CORPSE, DROP_SKELETON
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 攻撃魔法 / Attack spells | 重傷の呪い/Cause serious wounds ・ マジックミサイル/Magic Missile |
+| 召喚魔法 / Summoning | 同族召喚/Summon Kin |
+| その他魔法 / Other spells | 恐怖/Scare |
 
-## 発動能力 / Abilities （使用確率 1/8）
-
-CAUSE_2, マジックミサイル/Magic Missile, 恐怖/Scare, 同族召喚/Summon Kin
-
-## 解説 / Flavor
+## 解説 / Lore
 
 > 悪知恵の働くイタチどもの頭領だ。イタチだけでなく、その恐怖を引き起こす威圧感でネズミ達をも従わせている。あなたの冒険は間もなく打ち切られるだろう。
 
@@ -37,4 +43,4 @@ CAUSE_2, マジックミサイル/Magic Missile, 恐怖/Scare, 同族召喚/Summ
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

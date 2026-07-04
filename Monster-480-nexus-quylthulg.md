@@ -2,26 +2,30 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-81.svg" width="32" height="46" alt="Q" title="Q · Violet"> · ID 480 · [モンスター索引 / Index](Monsters) · [Lv30-39 一覧](Monsters-Lv30-39)
 
-| 項目 / Field | 値 / Value |
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10d12 | 1 | +0（110） | 0 | 10（100ft） | 32 | 1 | 300 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 32 |
-| 希少度 / Rarity | 1 |
-| 速度 / Speed | 110 (+0) |
-| 体力 / HP | 10d12 |
-| AC / AC | 1 |
-| 経験値 / Exp | 300 |
-| 感知範囲 / Vision | 10 |
-| 警戒度 / Alertness | 0 |
+| 行動 / Behavior | 移動しない/Never Move ・ 愚か/Stupid ・ 透明/Invisible ・ テレパシー感知不可/Not sensed by telepathy |
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/1）
 
-移動しない/Never Move, 愚か/Stupid, 透明/Invisible, EMPTY_MIND, RES_NEXU, 混乱しない/No Confuse, 眠らない/No Sleep, 恐怖しない/No Fear, RES_TELE
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| その他魔法 / Other spells | ショートテレポート/Blink ・ テレポートアウェイ/Teleport Away |
 
-## 発動能力 / Abilities （使用確率 1/1）
+## 耐性・無効 / Resistances
 
-ショートテレポート/Blink, テレポートアウェイ/Teleport Away
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 耐性 / Resistance | 因果混乱/nexus |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep ・ 恐怖/fear ・ テレポート/teleport |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > それは非常に不安定で奇妙な脈打つ肉の塊だ。
 
@@ -31,4 +35,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

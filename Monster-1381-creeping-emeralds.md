@@ -2,27 +2,35 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-36.svg" width="32" height="46" alt="$" title="$ · Green"> · ID 1381 · [モンスター索引 / Index](Monsters) · [Lv20-29 一覧](Monsters-Lv20-29)
 
-| 項目 / Field | 値 / Value |
+**［自然界の動物/Animal］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 34d8 | 80 | +5（115） | 10 | 10（100ft） | 24 | 6 | 150 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 24 |
-| 希少度 / Rarity | 6 |
-| 速度 / Speed | 115 (+5) |
-| 体力 / HP | 34d8 |
-| AC / AC | 80 |
-| 経験値 / Exp | 150 |
-| 感知範囲 / Vision | 10 |
-| 警戒度 / Alertness | 10 |
+| 行動 / Behavior | 冷血/Cold Blood ・ 扉を打ち破る/Bash Door |
+
+## ドロップ / Drops
+
+- 金のみ落とす/Drops only gold ・ アイテム3d2個/3d2 items ・ エメラルドを落とす/Drops emerald
 
 ## 打撃 / Blows
 
 - 殴る/Hit — 2d9
 - 殴る/Hit — 2d9
 
-## フラグ / Flags
+## 耐性・無効 / Resistances
 
-ONLY_GOLD, DROP_3D2, DROP_EMERALD, 冷血/Cold Blood, 扉を打ち破る/Bash Door, 自然界の動物/Animal, 毒免疫/Immune Poison, 混乱しない/No Confuse, 眠らない/No Sleep
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 毒/poison |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > それは緑の宝石の塊で、何千もの小さな足で前によろめき歩く。
 
@@ -32,4 +40,4 @@ ONLY_GOLD, DROP_3D2, DROP_EMERALD, 冷血/Cold Blood, 扉を打ち破る/Bash Do
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

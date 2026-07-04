@@ -2,27 +2,32 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-black-106.svg" width="32" height="46" alt="j" title="j · Black"> · ID 402 · [モンスター索引 / Index](Monsters) · [Lv20-29 一覧](Monsters-Lv20-29)
 
-| 項目 / Field | 値 / Value |
+**［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 14d14 | 65 | +1（111） | 30 | 12（120ft） | 25 | 3 | 50 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 25 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 111 (+1) |
-| 体力 / HP | 14d14 |
-| AC / AC | 65 |
-| 経験値 / Exp | 50 |
-| 感知範囲 / Vision | 12 |
-| 警戒度 / Alertness | 30 |
+| 行動 / Behavior | 不規則移動(25%)/Erratic (25%) ・ テレパシー感知不可/Not sensed by telepathy ・ 冷血/Cold Blood |
+| 出現 / Spawning | 群れで出現/Appears in Groups |
 
 ## 打撃 / Blows
 
 - 飲み込む/Engulf · 生命力吸収/Drain Life — 2d6
 - 飲み込む/Engulf · 生命力吸収/Drain Life — 2d6
 
-## フラグ / Flags
+## 耐性・無効 / Resistances
 
-RAND_25, 冷気免疫/Immune Cold, 毒免疫/Immune Poison, 酸免疫/Immune Acid, RES_NETH, 邪悪/Evil, EMPTY_MIND, 冷血/Cold Blood, 群れで出現/Appears in Groups
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 冷気/frost ・ 毒/poison ・ 酸/acid |
+| 耐性 / Resistance | 地獄/nether |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > おどろおどろしい『イブ=ツトゥル』の血はただ「黒」という名で知られている。それは不定型の物体で、あなたの生命を吸いとって『イブ=ツトゥル』に届けるだろう。
 
@@ -32,4 +37,4 @@ RAND_25, 冷気免疫/Immune Cold, 毒免疫/Immune Poison, 酸免疫/Immune Aci
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

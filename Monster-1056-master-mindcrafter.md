@@ -2,17 +2,24 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-112.svg" width="32" height="46" alt="p" title="p · Yellow"> · ID 1056 · [モンスター索引 / Index](Monsters) · [Lv40-49 一覧](Monsters-Lv40-49)
 
-| 項目 / Field | 値 / Value |
+**［人間/Human］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 80d10（固定 800） | 60 | +10（120） | 10 | 20（200ft） | 40 | 2 | 2000 |
+
+性別 / Sex: 男性/Male
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 40 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 80d10 |
-| AC / AC | 60 |
-| 経験値 / Exp | 2000 |
-| 性別 / Sex | 男性/Male |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 10 |
+| 行動 / Behavior | 賢い/Smart ・ 扉を打ち破る/Bash Door ・ アイテムを拾う/Take Item ・ 弱い敵を押しのける/Pushes past weaker foes |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+
+## ドロップ / Drops
+
+- アイテムのみ落とす/Drops only items ・ アイテム4d2個/4d2 items
 
 ## 打撃 / Blows
 
@@ -20,15 +27,22 @@
 - 殴る/Hit — 5d5
 - 殴る/Hit — 5d5
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/2）
 
-ONLY_ITEM, 最大体力固定/Force Max HP, DROP_4D2, 賢い/Smart, 扉を打ち破る/Bash Door, アイテムを拾う/Take Item, MOVE_BODY, 人間/Human, 邪悪/Evil, 火炎免疫/Immune Fire, 電撃免疫/Immune Elec, 毒免疫/Immune Poison, 混乱しない/No Confuse, 眠らない/No Sleep, 朦朧しない/No Stun, 恐怖しない/No Fear
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 攻撃魔法 / Attack spells | アイスボール/Cold Ball ・ ファイアボール/Fire Ball ・ 精神攻撃/Mind Blast ・ 脳攻撃/Brain Smash ・ 地獄のボルト/nether bolt |
+| 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters |
+| その他魔法 / Other spells | 治癒/Heal Self ・ 盲目/Blind ・ 麻痺/Paralyze ・ 混乱/Confuse ・ 恐怖/Scare ・ テレポート/Teleport ・ テレポートアウェイ/Teleport Away ・ ショートテレポート/Blink |
 
-## 発動能力 / Abilities （使用確率 1/2）
+## 耐性・無効 / Resistances
 
-治癒/Heal Self, 盲目/Blind, 麻痺/Paralyze, 混乱/Confuse, 恐怖/Scare, テレポート/Teleport, アイスボール/Cold Ball, ファイアボール/Fire Ball, 精神攻撃/Mind Blast, 脳攻撃/Brain Smash, モンスター複数召喚/Summon Monsters, テレポートアウェイ/Teleport Away, ショートテレポート/Blink, BO_NETH
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 火炎/fire ・ 電撃/lightning ・ 毒/poison |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep ・ 朦朧/stun ・ 恐怖/fear |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 非常に熟達した超能力者だ。強力にして邪悪、そして危険な敵だ。自身ばかりか他人の精神をも操って隷属させ、戦闘の最中に呼び寄せる。
 
@@ -38,4 +52,4 @@ ONLY_ITEM, 最大体力固定/Force Max HP, DROP_4D2, 賢い/Smart, 扉を打ち
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

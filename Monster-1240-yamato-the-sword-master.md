@@ -2,32 +2,43 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-112.svg" width="32" height="46" alt="p" title="p · Gray"> · ID 1240 · [モンスター索引 / Index](Monsters) · [Lv10-19 一覧](Monsters-Lv10-19)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［人間/Human］** **［善良/Good］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 25d12（固定 300） | 40 | +10（120） | 20 | 15（150ft） | 18 | 3 | 350 |
+
+性別 / Sex: 男性/Male
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 18 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 25d12 |
-| AC / AC | 40 |
-| 経験値 / Exp | 350 |
-| 性別 / Sex | 男性/Male |
-| 感知範囲 / Vision | 15 |
-| 警戒度 / Alertness | 20 |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| その他 / Other | 話す/Speaks |
+
+## ドロップ / Drops
+
+- アイテムのみ落とす/Drops only items ・ アイテム4d2個/4d2 items
 
 ## 打撃 / Blows
 
 - 押し潰す/Crush — 1d13
 - 斬る/Slash · 火炎/Fire — 4d11
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/7）
 
-ユニーク/Unique, 最大体力固定/Force Max HP, 人間/Human, 善良/Good, 恐怖しない/No Fear, SPEAK_ALL, ONLY_ITEM, DROP_4D2
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| その他魔法 / Other spells | 加速/Haste Self |
 
-## 発動能力 / Abilities （使用確率 1/7）
+## 耐性・無効 / Resistances
 
-加速/Haste Self
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 無効 / Nullifies | 恐怖/fear |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 彼女ができました…（「月刊チェヨンス」アオリ文、号不明）
 
@@ -37,4 +48,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

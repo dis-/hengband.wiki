@@ -2,16 +2,23 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-85.svg" width="32" height="46" alt="U" title="U · Gray"> · ID 767 · [モンスター索引 / Index](Monsters) · [Lv50-69 一覧](Monsters-Lv50-69)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 72d100（固定 7200） | 125 | +10（120） | 70 | 20（200ft） | 58 | 3 | 27500 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 58 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 72d100 |
-| AC / AC | 125 |
-| 経験値 / Exp | 27500 |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 70 |
+| 行動 / Behavior | 飛行/Can Fly ・ 狂気を誘う/Sanity-blasting ・ 移動しない/Never Move ・ 壁抜け/Pass Wall |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| その他 / Other | 話す/Speaks |
+
+## ドロップ / Drops
+
+- アイテムのみ落とす/Drops only items ・ アイテム3d2個/3d2 items ・ アイテム4d2個/4d2 items ・ 上質以上を落とす/Drops good
 
 ## 打撃 / Blows
 
@@ -20,15 +27,23 @@
 - 触る/Touch · 混乱/Confuse — 5d12
 - 触る/Touch · 混乱/Confuse — 5d12
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/3）
 
-ユニーク/Unique, SPEAK_ALL, 最大体力固定/Force Max HP, 飛行/Can Fly, ONLY_ITEM, DROP_3D2, DROP_4D2, DROP_GOOD, 酸免疫/Immune Acid, 火炎免疫/Immune Fire, 毒免疫/Immune Poison, 冷気免疫/Immune Cold, 狂気を誘う/Sanity-blasting, 移動しない/Never Move, RES_NEXU, 反射/Reflecting, 壁抜け/Pass Wall, 混乱しない/No Confuse, 眠らない/No Sleep, 邪悪/Evil
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 因果混乱のブレス/nexus breath |
+| 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters |
+| その他魔法 / Other spells | テレポートアウェイ/Teleport Away ・ テレポート・レベル/Teleport Level ・ テレポート/Teleport ・ ショートテレポート/Blink |
 
-## 発動能力 / Abilities （使用確率 1/3）
+## 耐性・無効 / Resistances
 
-テレポートアウェイ/Teleport Away, モンスター複数召喚/Summon Monsters, テレポート・レベル/Teleport Level, BR_NEXU, テレポート/Teleport, ショートテレポート/Blink
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 酸/acid ・ 火炎/fire ・ 毒/poison ・ 冷気/frost ・ 反射/reflection |
+| 耐性 / Resistance | 因果混乱/nexus |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 「形がないというのではないが、その形はあまりに入り組んでいるため、目で確認することは不可能でした。いくつもの半球形のものと輝く金属とが、長いプラスチックの棒で連結されています。棒がぼやけた灰色をしているので、遠近がわかりにくくなっていて、半球形のものも金属も棒も、ただ平板なかたまりのように見えました。その固まりから、適当な方向に筒が何本も突き出しています。何かの拍子に、彼は棒の間から輝く目がこちらを見ているような、異様な気配を感じました。しかし、よく見つめてみると、棒の間にあるのはただ空間だけでした」Ｊ・ラムジー・キャンベル、「ヴェールを与えるもの」『クトゥルフ・コンパニオン』サプリメント編、ホビージャパン、p.13
 
@@ -38,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

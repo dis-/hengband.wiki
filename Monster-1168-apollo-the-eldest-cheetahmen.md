@@ -2,28 +2,43 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-104.svg" width="32" height="46" alt="h" title="h · Yellow"> · ID 1168 · [モンスター索引 / Index](Monsters) · [Lv10-19 一覧](Monsters-Lv10-19)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［自然界の動物/Animal］** **［善良/Good］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 16d18（固定 288） | 40 | +10（120） | 30 | 25（250ft） | 15 | 1 | 320 |
+
+性別 / Sex: 男性/Male
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 15 |
-| 希少度 / Rarity | 1 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 16d18 |
-| AC / AC | 40 |
-| 経験値 / Exp | 320 |
-| 性別 / Sex | 男性/Male |
-| 感知範囲 / Vision | 25 |
-| 警戒度 / Alertness | 30 |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+
+## ドロップ / Drops
+
+- 90%で1個/1 item (90%) ・ アイテム1d2個/1d2 items ・ 上質以上を落とす/Drops good
 
 ## 打撃 / Blows
 
 - 刺す/Sting — 5d6
 - 刺す/Sting — 5d6
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/6）
 
-ユニーク/Unique, 最大体力固定/Force Max HP, 善良/Good, 自然界の動物/Animal, DROP_90, DROP_1D2, DROP_GOOD, RES_SOUN, 朦朧しない/No Stun
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 発射 / Missiles | 射撃/Shoot 8d7 |
 
-## 解説 / Flavor
+## 耐性・無効 / Resistances
+
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 耐性 / Resistance | 轟音/sound |
+| 無効 / Nullifies | 朦朧/stun |
+
+## 解説 / Lore
 
 > 三兄弟の長男で、クロスボウからの一撃に要注意だ！
 
@@ -33,4 +48,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

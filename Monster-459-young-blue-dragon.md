@@ -2,16 +2,23 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-100.svg" width="32" height="46" alt="d" title="d · Blue"> · ID 459 · [モンスター索引 / Index](Monsters) · [Lv20-29 一覧](Monsters-Lv20-29)
 
-| 項目 / Field | 値 / Value |
+**［ドラゴン/Dragon］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 30d10（固定 300） | 50 | +0（110） | 70 | 20（200ft） | 25 | 1 | 325 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 25 |
-| 希少度 / Rarity | 1 |
-| 速度 / Speed | 110 (+0) |
-| 体力 / HP | 30d10 |
-| AC / AC | 50 |
-| 経験値 / Exp | 325 |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 70 |
+| 行動 / Behavior | 扉を開ける/Open Door ・ 扉を打ち破る/Bash Door ・ 飛行/Can Fly ・ 騎乗可能/Rideable |
+| 出現 / Spawning | 最大体力固定/Force Max HP ・ 山/Mountains ・ 森/Woods |
+| 光源 / Light | 発光(弱)/Glows (weak) |
+
+## ドロップ / Drops
+
+- 60%で1個/1 item (60%) ・ 90%で1個/1 item (90%) ・ アイテム1d2個/1d2 items ・ 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
@@ -19,19 +26,24 @@
 - ひっかく/Claw — 2d4
 - 噛む/Bite — 2d6
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/8）
 
-最大体力固定/Force Max HP, WILD_MOUNTAIN, WILD_WOOD, DROP_60, DROP_90, DROP_1D2, DROP_CORPSE, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, 飛行/Can Fly, 邪悪/Evil, ドラゴン/Dragon, 電撃免疫/Immune Elec, 騎乗可能/Rideable, SELF_LITE_1
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 電撃のブレス/Breathe Elec |
+| その他魔法 / Other spells | 恐怖/Scare |
 
-## 発動能力 / Abilities （使用確率 1/8）
+## 耐性・無効 / Resistances
 
-恐怖/Scare, 電撃のブレス/Breathe Elec
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 電撃/lightning |
 
 ## 進化 / Evolution
 
 4000 exp → [ブルー・ドラゴン / Mature blue dragon](Monster-560-mature-blue-dragon)
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > それはまさにこれから伝説を作らんとするかのような活力に満ちた姿をしている。まだ柔らかいその鱗は深い青色をしていて、全身から火花を発している。
 
@@ -41,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

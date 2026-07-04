@@ -2,16 +2,23 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-65.svg" width="32" height="46" alt="A" title="A · Yellow"> · ID 943 · [モンスター索引 / Index](Monsters) · [Lv50-69 一覧](Monsters-Lv50-69)
 
-| 項目 / Field | 値 / Value |
+**［天使/Angel］** **［善良/Good］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 100d30（固定 3000） | 160 | +20（130） | 255 | 30（300ft） | 64 | 6 | 22000 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 64 |
-| 希少度 / Rarity | 6 |
-| 速度 / Speed | 130 (+20) |
-| 体力 / HP | 100d30 |
-| AC / AC | 160 |
-| 経験値 / Exp | 22000 |
-| 感知範囲 / Vision | 30 |
-| 警戒度 / Alertness | 255 |
+| 行動 / Behavior | 賢い/Smart ・ アイテムを拾う/Take Item ・ 扉を開ける/Open Door ・ 扉を打ち破る/Bash Door ・ 強力/Powerful ・ 弱い敵を押しのける/Pushes past weaker foes ・ 飛行/Can Fly |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+| 光源 / Light | 発光(強)/Glows (strong) |
+
+## ドロップ / Drops
+
+- アイテムのみ落とす/Drops only items ・ アイテム3d2個/3d2 items ・ アイテム4d2個/4d2 items ・ 上質以上を落とす/Drops good
 
 ## 打撃 / Blows
 
@@ -20,15 +27,23 @@
 - 殴る/Hit — 12d8
 - 殴る/Hit — 12d8
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/3）
 
-最大体力固定/Force Max HP, 善良/Good, SELF_LITE_2, ONLY_ITEM, DROP_3D2, DROP_4D2, DROP_GOOD, 賢い/Smart, アイテムを拾う/Take Item, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, 強力/Powerful, MOVE_BODY, 酸免疫/Immune Acid, 火炎免疫/Immune Fire, 冷気免疫/Immune Cold, 電撃免疫/Immune Elec, 毒免疫/Immune Poison, RES_LITE, 混乱しない/No Confuse, 眠らない/No Sleep, 恐怖しない/No Fear, 飛行/Can Fly, 天使/Angel
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds ・ 魔力のボルト/mana bolt ・ 光の剣/Psycho-spear ・ 閃光のボール/light ball ・ 閃光のボルト/light bolt |
+| 召喚魔法 / Summoning | 天使召喚/Summon an angel ・ ドラゴン召喚/Summon Dragon |
+| その他魔法 / Other spells | 引き寄せ/Teleport To ・ 盲目/Blind ・ 恐怖/Scare ・ 無敵化/Invulnerability ・ 治癒/Heal Self ・ 魔力消去/Dispel magic |
 
-## 発動能力 / Abilities （使用確率 1/3）
+## 耐性・無効 / Resistances
 
-引き寄せ/Teleport To, 盲目/Blind, 恐怖/Scare, 致命傷の呪い/Cause Mortal Wounds, BO_MANA, PSY_SPEAR, 無敵化/Invulnerability, S_ANGEL, ドラゴン召喚/Summon Dragon, BA_LITE, 治癒/Heal Self, DISPEL, BO_LITE
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 酸/acid ・ 火炎/fire ・ 冷気/frost ・ 電撃/lightning ・ 毒/poison |
+| 耐性 / Resistance | 閃光/light |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep ・ 恐怖/fear |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > このような神々しい存在は見たことがない。その存在自体が神聖であり、深く敬意を払いたくなる。ソーラーに匹敵するような力を持った生物はほとんどいない。またソーラーに攻撃をしかけた者で命を永らえた者もほとんどいない。
 
@@ -38,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

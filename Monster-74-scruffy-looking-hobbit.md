@@ -2,32 +2,35 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-104.svg" width="32" height="46" alt="h" title="h · Gray"> · ID 74 · [モンスター索引 / Index](Monsters) · [Lv00-04 一覧](Monsters-Lv00-04)
 
-| 項目 / Field | 値 / Value |
+**［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 3d5 | 8 | +0（110） | 10 | 16（160ft） | 3 | 1 | 5 |
+
+性別 / Sex: 男性/Male
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 3 |
-| 希少度 / Rarity | 1 |
-| 速度 / Speed | 110 (+0) |
-| 体力 / HP | 3d5 |
-| AC / AC | 8 |
-| 経験値 / Exp | 5 |
-| 性別 / Sex | 男性/Male |
-| 感知範囲 / Vision | 16 |
-| 警戒度 / Alertness | 10 |
+| 行動 / Behavior | アイテムを拾う/Take Item ・ 扉を開ける/Open Door ・ 扉を打ち破る/Bash Door |
+| 光源 / Light | 光源(弱)/Carries light (weak) |
+
+## ドロップ / Drops
+
+- 60%で1個/1 item (60%) ・ 骨を残す/Leaves skeleton ・ 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
 - 殴る/Hit — 1d7
 - 触る/Touch · 金を盗む/Eat Gold
 
-## フラグ / Flags
-
-HAS_LITE_1, DROP_60, アイテムを拾う/Take Item, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, DROP_SKELETON, DROP_CORPSE, 邪悪/Evil
-
 ## 進化 / Evolution
 
 5000 exp → [スリング・ハーフリング / Halfling slinger](Monster-539-halfling-slinger)
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 汚い服に身を包んだ背の低いホビットだ。きっと安い居酒屋を探し回っているのだろう。
 
@@ -37,4 +40,4 @@ HAS_LITE_1, DROP_60, アイテムを拾う/Take Item, 扉を開ける/Open Door,
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

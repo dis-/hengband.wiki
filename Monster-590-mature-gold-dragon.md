@@ -2,16 +2,22 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-100.svg" width="32" height="46" alt="d" title="d · Yellow"> · ID 590 · [モンスター索引 / Index](Monsters) · [Lv30-39 一覧](Monsters-Lv30-39)
 
-| 項目 / Field | 値 / Value |
+**［ドラゴン/Dragon］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 56d10（固定 560） | 80 | +0（110） | 150 | 20（200ft） | 37 | 2 | 1500 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 37 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 110 (+0) |
-| 体力 / HP | 56d10 |
-| AC / AC | 80 |
-| 経験値 / Exp | 1500 |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 150 |
+| 行動 / Behavior | 飛行/Can Fly ・ 騎乗可能/Rideable ・ 扉を打ち破る/Bash Door |
+| 出現 / Spawning | 最大体力固定/Force Max HP ・ 山/Mountains |
+
+## ドロップ / Drops
+
+- アイテム1d2個/1d2 items ・ アイテム4d2個/4d2 items ・ 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
@@ -19,19 +25,25 @@
 - ひっかく/Claw — 1d10
 - 噛む/Bite — 2d12
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/9）
 
-最大体力固定/Force Max HP, WILD_MOUNTAIN, DROP_1D2, DROP_4D2, 飛行/Can Fly, DROP_CORPSE, 騎乗可能/Rideable, 扉を打ち破る/Bash Door, ドラゴン/Dragon, RES_SOUN, 混乱しない/No Confuse, 眠らない/No Sleep
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 轟音のブレス/sound breath |
+| その他魔法 / Other spells | 混乱/Confuse ・ 恐怖/Scare |
 
-## 発動能力 / Abilities （使用確率 1/9）
+## 耐性・無効 / Resistances
 
-混乱/Confuse, 恐怖/Scare, BR_SOUN
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 耐性 / Resistance | 轟音/sound |
+| 無効 / Nullifies | 混乱/confusion ・ 睡眠/sleep |
 
 ## 進化 / Evolution
 
 12000 exp → [古代ゴールド・ドラゴン / Ancient gold dragon](Monster-645-ancient-gold-dragon)
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 大きなドラゴンで、微かに金色に輝く鱗を持っている。
 
@@ -41,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

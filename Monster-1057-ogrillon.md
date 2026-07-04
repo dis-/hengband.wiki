@@ -2,27 +2,35 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-79.svg" width="32" height="46" alt="O" title="O · Light Gray"> · ID 1057 · [モンスター索引 / Index](Monsters) · [Lv10-19 一覧](Monsters-Lv10-19)
 
-| 項目 / Field | 値 / Value |
+**［オーク/Orc］** **［巨人/Giant］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 22d9 | 33 | +0（110） | 30 | 20（200ft） | 16 | 2 | 75 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 16 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 110 (+0) |
-| 体力 / HP | 22d9 |
-| AC / AC | 33 |
-| 経験値 / Exp | 75 |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 30 |
+| 行動 / Behavior | 扉を開ける/Open Door ・ 扉を打ち破る/Bash Door |
+| 出現 / Spawning | 群れで出現/Appears in Groups |
+
+## ドロップ / Drops
+
+- 60%で1個/1 item (60%) ・ 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
 - 殴る/Hit — 2d10
 - 殴る/Hit — 2d10
 
-## フラグ / Flags
+## 耐性・無効 / Resistances
 
-群れで出現/Appears in Groups, DROP_60, DROP_CORPSE, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, 邪悪/Evil, 巨人/Giant, オーク/Orc, RES_DARK
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 耐性 / Resistance | 暗黒/darkness |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > オーガとオークの不浄な混血だ。
 
@@ -32,4 +40,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

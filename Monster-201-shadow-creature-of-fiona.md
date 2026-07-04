@@ -2,28 +2,36 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-104.svg" width="32" height="46" alt="h" title="h · Gray"> · ID 201 · [モンスター索引 / Index](Monsters) · [Lv10-19 一覧](Monsters-Lv10-19)
 
-| 項目 / Field | 値 / Value |
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 9d8 | 12 | +0（110） | 16 | 12（120ft） | 10 | 2 | 35 |
+
+性別 / Sex: 男性/Male
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 10 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 110 (+0) |
-| 体力 / HP | 9d8 |
-| AC / AC | 12 |
-| 経験値 / Exp | 35 |
-| 性別 / Sex | 男性/Male |
-| 感知範囲 / Vision | 12 |
-| 警戒度 / Alertness | 16 |
+| 行動 / Behavior | 扉を打ち破る/Bash Door ・ 扉を開ける/Open Door |
+| 出現 / Spawning | 群れで出現/Appears in Groups |
+
+## ドロップ / Drops
+
+- 60%で1個/1 item (60%) ・ 骨を残す/Leaves skeleton
 
 ## 打撃 / Blows
 
 - 殴る/Hit — 1d7
 - 殴る/Hit — 1d7
 
-## フラグ / Flags
+## 耐性・無効 / Resistances
 
-扉を打ち破る/Bash Door, 扉を開ける/Open Door, 群れで出現/Appears in Groups, DROP_60, 毒免疫/Immune Poison, 眠らない/No Sleep, 混乱しない/No Confuse, DROP_SKELETON
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 毒/poison |
+| 無効 / Nullifies | 睡眠/sleep ・ 混乱/confusion |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > アンバーの王女フィオナが他の世界（影）から呼び寄せた怪物。「かれらの姿には何となく異常なところがあった。一つには、六人とも全部、一様に血走った目をしていた。ひどく真赤な目だったが、かれらにとっては、それが正常な状態であるらしかった。また、全員のすべての指に関節が一つずつ余計にあり、手の甲に鋭く前にカーブした蹴爪のようなものがあった。みな顎がひどく張っていた。一人の口をこじ開けて見ると、歯が四十四本あり、大部分が人間の歯より長く、何本かは人間のものよりずっと鋭く見えた。皮膚は灰色がかっていて硬く、光沢があった。他にもいくつか相違点があるのは疑いなかったが、これだけでも、ある点を証明するには十分だった。」（ロジャー・ゼラズニイ、岡部宏之訳「アンバーの九王子」早川書房）
 
@@ -33,4 +41,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

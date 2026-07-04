@@ -2,30 +2,34 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-108.svg" width="32" height="46" alt="l" title="l · Light Blue"> · ID 70 · [モンスター索引 / Index](Monsters) · [Lv00-04 一覧](Monsters-Lv00-04)
 
-| 項目 / Field | 値 / Value |
+**［自然界の動物/Animal］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2d6 | 8 | +10（120） | 5 | 20（200ft） | 3 | 1 | 9 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 3 |
-| 希少度 / Rarity | 1 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 2d6 |
-| AC / AC | 8 |
-| 経験値 / Exp | 9 |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 5 |
+| 行動 / Behavior | 水棲/Aquatic |
+| 出現 / Spawning | 群れで出現/Appears in Groups ・ 荒野全域/All wilderness |
 
 ## 打撃 / Blows
 
 - 噛む/Bite — 13d1
 
-## フラグ / Flags
+## 耐性・無効 / Resistances
 
-群れで出現/Appears in Groups, 水棲/Aquatic, 自然界の動物/Animal, WILD_ALL, RES_WATE
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 耐性 / Resistance | 水/water |
 
 ## 進化 / Evolution
 
 40 exp → [ジャイアント・ピラニア / Giant piranha](Monster-187-giant-piranha)
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > この血に飢えた魚はあなたの血の匂いを遠くから嗅ぎ分ける。
 
@@ -35,4 +39,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

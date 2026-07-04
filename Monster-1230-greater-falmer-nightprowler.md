@@ -2,16 +2,22 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-104.svg" width="32" height="46" alt="h" title="h · Light Gray"> · ID 1230 · [モンスター索引 / Index](Monsters) · [Lv50-69 一覧](Monsters-Lv50-69)
 
-| 項目 / Field | 値 / Value |
+**［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 55d40（固定 2200） | 120 | +10（120） | 50 | 15（150ft） | 51 | 3 | 10000 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 51 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 55d40 |
-| AC / AC | 120 |
-| 経験値 / Exp | 10000 |
-| 感知範囲 / Vision | 15 |
-| 警戒度 / Alertness | 50 |
+| 行動 / Behavior | 扉を打ち破る/Bash Door ・ 強力/Powerful |
+| 出現 / Spawning | 最大体力固定/Force Max HP ・ 護衛を伴う/Has Escort |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse ・ 骨を残す/Leaves skeleton ・ 60%で1個/1 item (60%) ・ 90%で1個/1 item (90%) ・ アイテム3d2個/3d2 items ・ アイテムのみ落とす/Drops only items
 
 ## 打撃 / Blows
 
@@ -19,17 +25,23 @@
 - 斬る/Slash · 毒/Poison — 15d11
 - 斬る/Slash · 毒/Poison — 13d11
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/5）
 
-最大体力固定/Force Max HP, 邪悪/Evil, DROP_CORPSE, DROP_SKELETON, 扉を打ち破る/Bash Door, 強力/Powerful, DROP_60, DROP_90, DROP_3D2, ONLY_ITEM, 護衛を伴う/Has Escort, 毒免疫/Immune Poison, RES_LITE, RES_DARK
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 発射 / Missiles | 射撃/Shoot 15d12 |
+| ブレス / Breaths | 毒のブレス/Breathe Poison |
+| 攻撃魔法 / Attack spells | 電撃のボール/lightning ball ・ 毒のボール/poison ball |
+| その他魔法 / Other spells | 混乱/Confuse ・ 麻痺/Paralyze ・ 盲目/Blind |
 
-## 発動能力 / Abilities （使用確率 1/5）
+## 耐性・無効 / Resistances
 
-BA_ELEC, BA_POIS, 毒のブレス/Breathe Poison, 混乱/Confuse, 麻痺/Paralyze, 盲目/Blind
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 毒/poison |
+| 耐性 / Resistance | 閃光/light ・ 暗黒/darkness |
 
-射撃ダメージ / Shoot: 15d12
-
-## 解説 / Flavor
+## 解説 / Lore
 
 > いよいよ危険なファルメルだ。毒の刃で切り刻まれないように気をつけろ！
 
@@ -39,4 +51,4 @@ BA_ELEC, BA_POIS, 毒のブレス/Breathe Poison, 混乱/Confuse, 麻痺/Paralyz
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

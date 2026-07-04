@@ -2,16 +2,23 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-61.svg" width="32" height="46" alt="=" title="= · Yellow"> · ID 864 · [モンスター索引 / Index](Monsters) · [Lv100up 一覧](Monsters-Lv100up)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［デーモン/Demon］** **［生きていない/Nonliving］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 160d100（固定 16000） | 200 | +30（140） | 10 | 100（1000ft） | 110 | 3 | 5000000 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 110 |
-| 希少度 / Rarity | 3 |
-| 速度 / Speed | 140 (+30) |
-| 体力 / HP | 160d100 |
-| AC / AC | 200 |
-| 経験値 / Exp | 5000000 |
-| 感知範囲 / Vision | 100 |
-| 警戒度 / Alertness | 10 |
+| オーラ / Aura | 火炎/Fire |
+| 行動 / Behavior | 移動しない/Never Move ・ 透明/Invisible ・ 冷血/Cold Blood ・ 賢い/Smart ・ テレパシー感知不可/Not sensed by telepathy ・ 急速回復/Regenerate ・ 強力/Powerful |
+| 出現 / Spawning | 最大体力固定/Force Max HP |
+
+## ドロップ / Drops
+
+- アイテムのみ落とす/Drops only items ・ 90%で1個/1 item (90%) ・ 特別品を落とす/Drops great
 
 ## 打撃 / Blows
 
@@ -20,15 +27,24 @@
 - 触る/Touch · 全能力減少/Lose All Stats — 10d10
 - 触る/Touch · 経験値吸収(特大)/Drain Exp 80 — 10d10
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/2）
 
-ユニーク/Unique, 移動しない/Never Move, ONLY_ITEM, DROP_90, 最大体力固定/Force Max HP, DROP_GREAT, 反射/Reflecting, 透明/Invisible, 冷血/Cold Blood, 賢い/Smart, EMPTY_MIND, 急速回復/Regenerate, 強力/Powerful, AURA_FIRE, 邪悪/Evil, デーモン/Demon, 生きていない/Nonliving, 酸免疫/Immune Acid, 電撃免疫/Immune Elec, 火炎免疫/Immune Fire, 冷気免疫/Immune Cold, 毒免疫/Immune Poison, RES_LITE, RES_DARK, RES_NETH, RES_WATE, RES_PLAS, RES_SHAR, RES_SOUN, RES_CHAO, RES_NEXU, RES_DISE, RES_WALL, RES_INER, RES_TIME, RES_GRAV, RES_TELE, 恐怖しない/No Fear, 混乱しない/No Confuse, 朦朧しない/No Stun, 眠らない/No Sleep
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| ブレス / Breaths | 地獄のブレス/Breathe Nether ・ 時間逆転のブレス/time breath |
+| 攻撃魔法 / Attack spells | 魔力の嵐/Mana Storm ・ 魔力のボルト/mana bolt ・ 破滅の手/Hand of Doom |
+| 召喚魔法 / Summoning | デーモン召喚/Summon Demon ・ 強力なアンデッド召喚/Summon Greater Undead ・ 古代ドラゴン召喚/Summon Ancient Dragons |
+| その他魔法 / Other spells | 治癒/Heal Self ・ 魔力消去/Dispel magic |
 
-## 発動能力 / Abilities （使用確率 1/2）
+## 耐性・無効 / Resistances
 
-地獄のブレス/Breathe Nether, BR_TIME, 魔力の嵐/Mana Storm, BO_MANA, 破滅の手/Hand of Doom, 治癒/Heal Self, デーモン召喚/Summon Demon, 強力なアンデッド召喚/Summon Greater Undead, 古代ドラゴン召喚/Summon Ancient Dragons, DISPEL
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 反射/reflection ・ 酸/acid ・ 電撃/lightning ・ 火炎/fire ・ 冷気/frost ・ 毒/poison |
+| 耐性 / Resistance | 閃光/light ・ 暗黒/darkness ・ 地獄/nether ・ 水/water ・ プラズマ/plasma ・ 破片/shards ・ 轟音/sound ・ カオス/chaos ・ 因果混乱/nexus ・ 劣化/disenchant ・ 岩石/rock ・ 遅鈍/inertia ・ 時間逆転/time ・ 重力/gravity |
+| 無効 / Nullifies | テレポート/teleport ・ 恐怖/fear ・ 混乱/confusion ・ 朦朧/stun ・ 睡眠/sleep |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 強大な力を持つ指輪だ。あなたはついに『一つの指輪』を見つけたなんて簡単には信じられないだろう！
 
@@ -38,4 +54,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

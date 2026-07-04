@@ -2,17 +2,26 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-112.svg" width="32" height="46" alt="p" title="p · Light Red"> · ID 1074 · [モンスター索引 / Index](Monsters) · [Lv10-19 一覧](Monsters-Lv10-19)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［人間/Human］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 24d11（固定 264） | 45 | +5（115） | 20 | 20（200ft） | 14 | 2 | 150 |
+
+性別 / Sex: 女性/Female
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 14 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 115 (+5) |
-| 体力 / HP | 24d11 |
-| AC / AC | 45 |
-| 経験値 / Exp | 150 |
-| 性別 / Sex | 女性/Female |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 20 |
+| 行動 / Behavior | 扉を開ける/Open Door ・ 扉を打ち破る/Bash Door |
+| 出現 / Spawning | 最大体力固定/Force Max HP ・ 荒野全域/All wilderness |
+| 光源 / Light | 光源(強)/Carries light (strong) |
+| その他 / Other | 話す/Speaks |
+
+## ドロップ / Drops
+
+- 骨を残す/Leaves skeleton ・ 死体を残す/Leaves corpse ・ アイテムのみ落とす/Drops only items ・ アイテム1d2個/1d2 items ・ 上質以上を落とす/Drops good
 
 ## 打撃 / Blows
 
@@ -20,15 +29,19 @@
 - 殴る/Hit — 1d12
 - 殴る/Hit · 火炎/Fire — 1d15
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/9）
 
-ユニーク/Unique, 邪悪/Evil, HAS_LITE_2, 人間/Human, 火炎免疫/Immune Fire, 最大体力固定/Force Max HP, SPEAK_ALL, WILD_ALL, DROP_SKELETON, DROP_CORPSE, ONLY_ITEM, DROP_1D2, DROP_GOOD, 扉を開ける/Open Door, 扉を打ち破る/Bash Door
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| その他魔法 / Other spells | 叫び(仲間を呼ぶ)/Shriek |
 
-## 発動能力 / Abilities （使用確率 1/9）
+## 耐性・無効 / Resistances
 
-叫び(仲間を呼ぶ)/Shriek
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 火炎/fire |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > 南蛮王孟獲の妻だ。彼女は火の神の化身と言われている。その武勇を侮るな。
 
@@ -38,4 +51,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

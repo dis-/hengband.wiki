@@ -2,17 +2,23 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-87.svg" width="32" height="46" alt="W" title="W · Dark Gray"> · ID 768 · [モンスター索引 / Index](Monsters) · [Lv50-69 一覧](Monsters-Lv50-69)
 
-| 項目 / Field | 値 / Value |
+**［アンデッド/Undead］** **［邪悪/Evil］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 50d65 | 175 | +20（130） | 10 | 20（200ft） | 59 | 4 | 15000 |
+
+闘技場オッズ補正 / Arena odds: 133
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 59 |
-| 希少度 / Rarity | 4 |
-| 速度 / Speed | 130 (+20) |
-| 体力 / HP | 50d65 |
-| AC / AC | 175 |
-| 経験値 / Exp | 15000 |
-| 感知範囲 / Vision | 20 |
-| 警戒度 / Alertness | 10 |
-| 闘技場オッズ補正 / Arena odds | 133 |
+| 行動 / Behavior | 泳ぐ/Can Swim ・ 賢い/Smart ・ 冷血/Cold Blood ・ 扉を開ける/Open Door ・ 扉を打ち破る/Bash Door |
+
+## ドロップ / Drops
+
+- アイテムのみ落とす/Drops only items ・ アイテム4d2個/4d2 items ・ 上質以上を落とす/Drops good
 
 ## 打撃 / Blows
 
@@ -21,15 +27,24 @@
 - 殴る/Hit · 劣化(装備)/Disenchant — 7d7
 - 殴る/Hit · 劣化(装備)/Disenchant — 7d7
 
-## フラグ / Flags
+## 特技 / Abilities （使用率 / Rate: 1/4）
 
-ONLY_ITEM, DROP_4D2, DROP_GOOD, 泳ぐ/Can Swim, 賢い/Smart, 冷血/Cold Blood, 扉を開ける/Open Door, 扉を打ち破る/Bash Door, RES_TELE, 邪悪/Evil, アンデッド/Undead, 火炎免疫/Immune Fire, 冷気免疫/Immune Cold, 電撃免疫/Immune Elec, 毒免疫/Immune Poison, RES_NETH, RES_DARK, HURT_LITE, 混乱しない/No Confuse, 眠らない/No Sleep
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 攻撃魔法 / Attack spells | 脳攻撃/Brain Smash ・ 魔力のボルト/mana bolt ・ 地獄のボルト/nether bolt ・ 地獄のボール/nether ball |
+| 召喚魔法 / Summoning | アンデッド召喚/Summon Undead |
+| その他魔法 / Other spells | 盲目/Blind ・ 恐怖/Scare |
 
-## 発動能力 / Abilities （使用確率 1/4）
+## 耐性・無効 / Resistances
 
-盲目/Blind, 恐怖/Scare, 脳攻撃/Brain Smash, BO_MANA, BO_NETH, BA_NETH, アンデッド召喚/Summon Undead
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 免疫 / Immunity | 火炎/fire ・ 冷気/frost ・ 電撃/lightning ・ 毒/poison |
+| 耐性 / Resistance | 地獄/nether ・ 暗黒/darkness |
+| 無効 / Nullifies | テレポート/teleport ・ 混乱/confusion ・ 睡眠/sleep |
+| 弱点 / Weak to | 閃光/light |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > タイタンよりも強力でドラゴンよりも硬い巨大な暗黒の存在だ。背後から近寄ってはその恐るべき力で冒険者の鎧を打ち砕き、防御力を奪おうとする。このぞっとするような存在は、冒険者の恐怖を嗅ぎとっては威嚇的に歩み寄ってくる。代わりに冒険者は死の悪臭を嗅ぎとることになるだろう。
 
@@ -39,4 +54,4 @@ ONLY_ITEM, DROP_4D2, DROP_GOOD, 泳ぐ/Can Swim, 賢い/Smart, 冷血/Cold Blood
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

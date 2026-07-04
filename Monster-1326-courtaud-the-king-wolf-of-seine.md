@@ -2,16 +2,22 @@
 
 <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-67.svg" width="32" height="46" alt="C" title="C · Orange"> · ID 1326 · [モンスター索引 / Index](Monsters) · [Lv10-19 一覧](Monsters-Lv10-19)
 
-| 項目 / Field | 値 / Value |
+**［ユニーク/Unique］** **［自然界の動物/Animal］**
+
+| 体力 / HP | AC | 速度 / Spd | 警戒度 / Alert | 感知 / Vision | 出現階 / Lv | 希少度 / Rar | 経験値 / Exp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 22d10（固定 220） | 30 | +10（120） | 20 | 30（300ft） | 13 | 2 | 150 |
+
+## 特性 / Traits
+
+| 分類 / Category | 内容 / Details |
 | --- | --- |
-| 階層 / Level | 13 |
-| 希少度 / Rarity | 2 |
-| 速度 / Speed | 120 (+10) |
-| 体力 / HP | 22d10 |
-| AC / AC | 30 |
-| 経験値 / Exp | 150 |
-| 感知範囲 / Vision | 30 |
-| 警戒度 / Alertness | 20 |
+| 行動 / Behavior | 扉を打ち破る/Bash Door |
+| 出現 / Spawning | 最大体力固定/Force Max HP ・ 護衛を伴う/Has Escort ・ 森/Woods ・ 荒地/Wasteland |
+
+## ドロップ / Drops
+
+- 死体を残す/Leaves corpse
 
 ## 打撃 / Blows
 
@@ -19,11 +25,13 @@
 - 噛む/Bite — 1d12
 - 噛む/Bite — 1d5
 
-## フラグ / Flags
+## 耐性・無効 / Resistances
 
-ユニーク/Unique, 最大体力固定/Force Max HP, 護衛を伴う/Has Escort, 扉を打ち破る/Bash Door, 自然界の動物/Animal, 恐怖しない/No Fear, 眠らない/No Sleep, WILD_WOOD, WILD_WASTE, DROP_CORPSE
+| 分類 / Category | 内容 / Details |
+| --- | --- |
+| 無効 / Nullifies | 恐怖/fear ・ 睡眠/sleep |
 
-## 解説 / Flavor
+## 解説 / Lore
 
 > パリの街を恐怖のどん底に陥れた、人喰い狼の群れのボスだ。赤みがかった体毛、大きな体、切り株のような短い尻尾を持つ。
 
@@ -33,4 +41,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-03 23:34 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 00:01 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
