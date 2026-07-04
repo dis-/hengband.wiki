@@ -18,7 +18,7 @@
 
 ## 戦闘・装備上の特徴
 
-騎兵は射撃回数計算で、矢を使う射撃武器にレベル依存の追加が入る。
+騎兵は射撃回数計算で、矢を使う射撃武器にレベル依存の追加が入る（射撃全般の仕組みは [射撃攻撃](Analysis-Shooting) を参照）。
 
 ```
 矢の射撃回数倍率への追加: レベル * 3
@@ -116,4 +116,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 19:04 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 19:24 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

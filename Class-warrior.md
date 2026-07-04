@@ -23,7 +23,7 @@
 打撃回数への追加: レベル / 40
 ```
 
-射撃、魔法、鍛冶、乗馬、狙撃のような職業固有サブシステムは持たない。戦闘技能の数値そのものは自動生成欄および[技能](Analysis-Skills)を参照。
+射撃、魔法、鍛冶、乗馬、狙撃のような職業固有サブシステムは持たない（射撃自体は可能で、射撃技能も高い）。射撃のダメージ・命中・射程・矢弾破損の一般的な仕組みは [射撃攻撃](Analysis-Shooting) を、戦闘技能の数値そのものは自動生成欄および [技能](Analysis-Skills) を参照。
 
 ## 基礎スペック
 
@@ -202,4 +202,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 18:31 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 19:24 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

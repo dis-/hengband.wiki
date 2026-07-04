@@ -37,7 +37,7 @@
 
 ### スリングへのボーナス
 
-射撃の矢弾が弾（スリング用、`SHOT`）のとき、射撃回数の内部倍率に **+レベル×4** の盗賊専用加算が入る（`player-status.cpp`）。盗賊はスリングを撃つと手数が大きく伸びる。
+射撃の矢弾が弾（スリング用、`SHOT`）のとき、射撃回数の内部倍率に **+レベル×4** の盗賊専用加算が入る（`player-status.cpp`）。盗賊はスリングを撃つと手数が大きく伸びる。射撃回数やダメージの一般的な仕組みは [射撃攻撃](Analysis-Shooting) を参照。
 
 技能や装備による一般的な判定は職業ページの自動生成項目と [技能](Analysis-Skills) を参照する。
 
@@ -220,4 +220,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 18:49 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 19:24 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

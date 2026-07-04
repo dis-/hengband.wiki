@@ -8,7 +8,7 @@
 
 ## 固有システム・特殊能力
 
-スペルマスターの呪文の詳細は [クラス別魔法: スペルマスター](Class-Magic-sorcerer) を参照する。
+**スペルマスターは魔法領域を選択しない。** 出生時の第一領域・第二領域の選択がなく（`realm1_choices` に含まれない）、代わりに**全10領域すべての呪文を、魔法書さえ持っていれば学習の手間なく最初から使いこなせる**（すべての呪文が常に習得済み扱い）。その反面、戦士としては最弱で武器をまともに扱えない。呪文の詳細は [クラス別魔法: スペルマスター](Class-Magic-sorcerer) を参照する。
 
 レベル25からレイシャル特殊能力として「魔力食い」を使える。消費は1、判定能力値はINT、失敗率は25%。魔法道具から魔力を吸収してMPを回復する能力で、効果量のPOWERは `Lv * 2` で計算される。
 
@@ -201,4 +201,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 18:49 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 19:24 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

@@ -91,6 +91,27 @@ const ABILITY_CANON = (() => {
   return map;
 })();
 
+// Blue-magic / mane table with numbers (monster-power-table.cpp `monster_powers`):
+// each entry { level, smana(=MP cost), %fail, manedam, %manefail, use_stat, name }.
+// Used for the 青魔道師 blue-magic list (learn level / MP / fail). Power is the monster-spell
+// damage in Analysis-MonsterSpells. Excludes XXX placeholders.
+const MONSTER_POWERS = (() => {
+  const out = [];
+  let src = "";
+  try {
+    src = readSource("src/mspell/monster-power-table.cpp");
+  } catch {
+    return out;
+  }
+  for (const line of src.split(/\r?\n/)) {
+    const m = line.match(/MonsterAbilityType::(\w+),\s*\{\s*(\d+),\s*(\d+),\s*(\d+),.*?_\("([^"]*)",\s*"([^"]*)"\)/);
+    if (m && !m[1].startsWith("XXX") && m[1] !== "SPECIAL") {
+      out.push({ token: m[1], level: Number(m[2]), mana: Number(m[3]), fail: Number(m[4]), ja: m[5], en: m[6] });
+    }
+  }
+  return out;
+})();
+
 // ---------- generic helpers ----------
 
 const esc = (s) =>
@@ -1709,8 +1730,31 @@ function buildFlatSingle(cat, file, titleJa, titleEn) {
   ];
 }
 
+// Per-spell level/cost/fail for the 3 technic realms (src/spell/technic-info-table.cpp
+// `technic_info[NUM_TECHNIC][32]`, each entry {level, mana, fail, exp}). Order = Music,
+// Hissatsu, Hex (RealmType MUSIC/HISSATSU/HEX). These are NOT class-dependent, unlike the
+// magic realms whose per-spell cost lives in the class-magic tables.
+function parseTechnicInfo() {
+  const src = readSource("src/spell/technic-info-table.cpp");
+  const at = src.indexOf("technic_info");
+  const body = extractBalanced(src, src.indexOf("{", src.indexOf("=", at)));
+  const realmNames = ["MUSIC", "HISSATSU", "HEX"];
+  const out = new Map();
+  splitTopLevel(body).forEach((block, i) => {
+    if (!realmNames[i]) return;
+    const entries = [...block.matchAll(/\{\s*(-?\d+)\s*,\s*(-?\d+)\s*,\s*(-?\d+)\s*,\s*(-?\d+)\s*\}/g)].map((m) => ({
+      level: Number(m[1]),
+      mana: Number(m[2]),
+      fail: Number(m[3]),
+    }));
+    out.set(realmNames[i], entries);
+  });
+  return out;
+}
+
 function buildSpell() {
   const L = legends("Spell");
+  const technicInfo = parseTechnicInfo();
   const realmLg = (realm) => (L.realmName && L.realmName.get(realm.name)) || { ja: realm.name, en: realm.name };
   const realmTarget = (realm) => `Spell-${realmLg(realm).en.replace(/[^A-Za-z0-9]+/g, "-").replace(/^-|-$/g, "")}`;
   const files = [];
@@ -1720,19 +1764,23 @@ function buildSpell() {
     let rbody = "";
     let count = 0;
     let hasEffect = false;
+    const tech = technicInfo.get(realm.name);
     for (const book of realm.books || []) {
       rbody += `\n## ${esc(book.name && book.name.ja)} / ${esc(book.name && book.name.en)}\n\n`;
-      const headers = ["No.", "呪文名 / Spell", "効果 / Effect", "詳細効果（ソース準拠）"];
+      const headers = tech
+        ? ["No.", "呪文名 / Spell", "習得Lv", "消費MP", "失率%", "効果 / Effect", "詳細効果（ソース準拠）"]
+        : ["No.", "呪文名 / Spell", "効果 / Effect", "詳細効果（ソース準拠）"];
       const rows = (book.spells || []).map((s) => {
         count++;
         const eff = SPELL_EFFECTS[`${realm.name}|${s.spell_tag}`] || "";
         if (eff) hasEffect = true;
-        return [
-          esc(s.spell_id),
-          biCell(s.name && s.name.ja, s.name && s.name.en),
-          biCell(s.description && s.description.ja, s.description && s.description.en),
-          esc(eff),
-        ];
+        const row = [esc(s.spell_id), biCell(s.name && s.name.ja, s.name && s.name.en)];
+        if (tech) {
+          const t = tech[Number(s.spell_id)] || {};
+          row.push(esc(t.level ?? "-"), esc(t.mana ?? "-"), esc(t.fail ?? "-"));
+        }
+        row.push(biCell(s.description && s.description.ja, s.description && s.description.en), esc(eff));
+        return row;
       });
       rbody += mdTable(headers, rows) + "\n";
     }
@@ -2080,6 +2128,23 @@ function buildClassPages() {
     const out = [`# ${esc(lbl.ja)} / ${esc(lbl.en)}`, "", nav, "", "## 概要", "", esc(classExps[i]?.ja || "")];
     const prose = readClassProse(token);
     if (prose) out.push("", prose);
+
+    // 青魔道師: full blue-magic list with learn level / MP / fail (monster_powers).
+    if (token === "BLUE_MAGE" && MONSTER_POWERS.length) {
+      const bmRows = [...MONSTER_POWERS]
+        .sort((a, b) => a.level - b.level || a.mana - b.mana || a.ja.localeCompare(b.ja))
+        .map((p) => [esc(p.ja), esc(p.level), esc(p.mana), esc(p.fail)]);
+      out.push(
+        "",
+        "## 青魔法一覧",
+        "",
+        "青魔道師が習得しうる青魔法（＝モンスターの特殊能力）の一覧。習得Lv・消費MP・失率は `src/mspell/monster-power-table.cpp` の `monster_powers` に基づく（失率はこの基本値からレベル差・能力値・装備などで増減する）。各呪文の威力（ダメージ式）は [モンスターの攻撃魔法](Analysis-MonsterSpells) を参照。",
+        "",
+        `<details>\n<summary>全 ${bmRows.length} 種の青魔法を表示（習得Lv順）</summary>\n\n` +
+          mdTable(["青魔法 / Spell", "習得Lv", "消費MP", "失率%"], bmRows) +
+          `\n\n</details>`
+      );
+    }
 
     out.push(
       "",

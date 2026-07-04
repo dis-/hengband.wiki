@@ -8,7 +8,7 @@
 
 ## 固有システム・特殊能力
 
-吟遊詩人は歌を扱う職業である。歌の一覧と個別効果は [歌 / Music](Spell-Music) を参照。
+吟遊詩人は歌（Music 領域）を扱う職業である。**各歌の習得レベル・消費MP・失敗率・効果の一覧は [歌 / Music](Spell-Music) にまとめてある**（歌の習得難度は `technic_info` に定義され、職業や領域選択に依存しない固定値）。多くの歌は詠唱している間だけ効果が継続し、同時に2つは歌えない。
 
 `U`コマンドのレイシャル特殊能力として、歌の詠唱を中断する能力を持つ。
 
@@ -106,4 +106,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 18:31 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 19:24 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

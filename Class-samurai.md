@@ -15,7 +15,7 @@
 | 気合いため | 1 | 0 | WIS | 0% | 気合を溜めてMPを増やす。上限値をある程度超えられる。 |
 | 型 | 25 | 0 | DEX | 0% | 型に構えて特殊な能力を得る。 |
 
-剣術は `mind-samurai.cpp`、型は `stances-table.cpp` に定義される。剣術の技一覧への導線は [剣術 / Kendo](Spell-Kendo-Hissatsu) を参照。
+剣術は `mind-samurai.cpp`、型は `stances-table.cpp` に定義される。**各剣術（必殺技）の習得レベル・消費MP・効果の一覧は [剣術 / Kendo](Spell-Kendo-Hissatsu) にまとめてある**（習得難度は `technic_info` の固定値。剣術は失率0で、MPが足りれば必ず発動する）。
 
 ## 戦闘・装備上の特徴
 
@@ -204,4 +204,4 @@ MP計算や装備重量による魔法使用上の扱いは [装備重量によ�
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 18:31 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 19:24 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

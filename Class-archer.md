@@ -33,7 +33,7 @@
 クロスボウの矢または弾の射撃回数倍率への追加: レベル * 4
 ```
 
-射撃後の矢弾破損判定では、アーチャーであることが専用条件として渡される。射撃技能の数値そのものは自動生成欄および[技能](Analysis-Skills)を参照。
+射撃後の矢弾破損判定では、アーチャーであることが専用条件として渡され、破損率が軽減される。射撃回数・ダメージ・命中・射程・矢弾破損の詳細（アーチャーの破損率軽減式を含む）は [射撃攻撃](Analysis-Shooting) を、射撃技能の数値そのものは自動生成欄および [技能](Analysis-Skills) を参照。
 
 ## 基礎スペック
 
@@ -212,4 +212,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 18:31 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 19:24 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
