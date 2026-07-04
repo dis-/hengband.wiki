@@ -69,6 +69,29 @@
 
 減少は `BadStatusSetter::mod_stun(-adjust)` 経由で行われるため、0 未満にはならず、ランクが下がると再計算・再描画が発生します。値が 0 になった時は「やっと朦朧状態から回復した。」のメッセージが表示されます。
 
+### 行動による解除
+
+薬を飲む、杖・ロッドを使う、一部の呪文を唱えるなどの行動でもプレイヤーの朦朧値は回復します。下表の効果は自然回復のように少しずつ減らすのではなく、`BadStatusSetter::set_stun(0)`、`cure_critical_wounds()`、`true_healing()`、`life_stream()` などを経由して朦朧値を 0 に戻します。宿屋の休息だけは `effects()->stun().reset()` で直接 0 にします。
+
+| 分類 | 行動・効果 | 内部処理 | 備考 |
+| --- | --- | --- | --- |
+| 薬 | 癒し、致命傷の治癒、体力回復、\*体力回復\*、生命 | `true_healing()` / `cure_critical_wounds()` / `life_stream()` | 軽傷の治癒、重傷の治癒は朦朧を治さない |
+| ロッド | 癒し、体力回復 | `true_healing()` / `cure_critical_wounds()` | 復活のロッドは能力値・経験値回復で、朦朧は対象外 |
+| 杖 | 癒し、体力回復、聖浄 | `true_healing()` / `cure_critical_wounds()` / `cleansing_nova()` | 賢者の杖は朦朧を治さない |
+| 施設 | 建物の治療サービス、宿屋の休息 | `cure_critical_wounds(200)` / `stun().reset()` | 宿屋は HP/SP も全快する |
+| 生命領域 | 致命傷の治癒、体力回復、\*体力回復\* | `cure_critical_wounds()` | 生命領域の復活は能力値・経験値回復で、朦朧は対象外 |
+| 自然領域 | 薬草治療 | `cure_critical_wounds(500)` | 傷と毒治療は朦朧を治さない |
+| 匠領域 | 癒し | `true_healing(0)` | HP 回復なしで状態異常だけを治す |
+| 破邪領域 | 身体浄化、聖なる御言葉 | `set_stun(0)` | 聖なる御言葉は HP 100 回復、恐怖・毒・切り傷も治す |
+| 呪術 | 致命傷の治癒 | `cure_critical_wounds(4d10)` | 継続中の毎ターン処理でも朦朧を治す |
+| 歌 | ヤヴァンナの助け | `set_stun(0)` | 継続中の毎ターン処理で HP 15d10 回復、切り傷も治す |
+| 超能力者 | アドレナリン・ドーピング | `set_stun(0)` | 恐怖も解除し、英雄気分・加速などを得る |
+| 青魔法・ものまね | モンスター能力「体力回復」 | `set_stun(0)` | 青魔法は HP を `Lv*4`、ものまねは `Lv*6` 回復し、切り傷も治す |
+| 発動 | 一部のアーティファクト発動（天国の歌、体力回復700、体力回復1000、癒し） | `cure_critical_wounds()` / `true_healing()` | 発動タイプは `CHOIR_SINGS`、`CURE_700`、`CURE_1000`、`CURING` |
+| 地形 | パターン終端 | `cure_critical_wounds(1000)` | 体力回復、能力値・経験値回復などと同時に朦朧を治す |
+
+なお、朦朧が重い時はアイテム使用側の事前判定で行動自体に失敗することがあります。その場合は効果処理まで進まないため、上記の薬・杖・ロッドでも朦朧は回復しません。
+
 ## モンスターの朦朧 / Monster stun
 
 ### 状態値と設定
@@ -113,4 +136,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/timed-effect/player-stun.cpp`, `src/status/bad-status-setter.cpp`, `src/core/magic-effects-timeout-reducer.cpp`, `src/monster/monster-status.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 07:52 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 08:09 UTC · `tools/generate-wiki.mjs`
