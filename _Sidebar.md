@@ -15,6 +15,7 @@
 ### 📘 解説 / Guides
 
 - [🎮 ゲームモード / Game Modes](GameModes)
+- [⚙️ ゲームオプション / Game Options](GameOptions)
 - [🧮 スコアの算出方法 / Scoring](Score)
 - [🛡️ 鉄人オプション / Ironman](Ironman)
   - [店を使用しない / Shops](Ironman-Shops)
