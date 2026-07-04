@@ -3388,7 +3388,7 @@ function buildAnalysis() {
     { file: "Analysis-ArmorManaPenalty", ja: "最大MPへの装備重量ペナルティ", cat: "chara", desc: "装備重量・籠手による最大MP減少", src: "`src/player/player-status.cpp`（calc_mana）" },
     { file: "Analysis-Riding", ja: "騎乗時処理", cat: "chara", desc: "騎乗の速度・落馬判定・戦闘への影響", src: "`src/pet/pet-fall-off.cpp`, `src/mind/mind-cavalry.cpp`" },
     { file: "Analysis-ItemLevel", ja: "アイテムレベルが決まるルール", cat: "item", desc: "アイテムの抽選深度と強化度を決める生成レベル", src: "`src/floor/floor-object.cpp`, `src/object-enchant/item-magic-applier.cpp`" },
-    { file: "Analysis-DeviceUse", ja: "魔法道具使用成功率", cat: "item", desc: "杖・魔法棒・ロッドの使用成否（使用魔法道具技能とアイテムレベルの判定式・成功率）", src: "`src/object-use/zapwand-execution.cpp`, `src/object-use/use-execution.cpp`, `src/object-use/zaprod-execution.cpp`, `src/player/player-status.cpp`（calc_device_ability）, `src/system/gamevalue.h`" },
+    { file: "Analysis-DeviceUse", ja: "魔法道具使用成功率", cat: "item", desc: "杖・魔法棒・ロッドの使用成否（使用魔法道具技能とアイテムレベルの判定式・成功率）とキャラ画面表示との対応", src: "`src/object-use/zapwand-execution.cpp`, `src/object-use/use-execution.cpp`, `src/object-use/zaprod-execution.cpp`, `src/player/player-status.cpp`（calc_device_ability）, `src/view/status-first-page.cpp`（likert）, `src/system/gamevalue.h`" },
     { file: "Analysis-WeaponRepair", ja: "折れた武器修復", cat: "item", desc: "折れた武器・アーティファクトの修復サービス", src: "`src/market/building-craft-fix.cpp`" },
     { file: "Analysis-Store", ja: "店舗", cat: "system", desc: "店の在庫更新と売買価格の計算", src: "`src/store/`" },
     { file: "Analysis-Rumor", ja: "噂", cat: "system", desc: "噂の階級・種類・取得方法（宿屋/店主/巻物）と副次効果（街解禁・帰還・知識）", src: "`src/rumor/`, `src/store/rumor.cpp`, `src/store/say-comments.cpp`, `src/cmd-building/cmd-inn.cpp`" },

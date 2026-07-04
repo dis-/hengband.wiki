@@ -51,7 +51,7 @@
 | 項目 | 内容 |
 | --- | --- |
 | [アイテムレベルが決まるルール](Analysis-ItemLevel) | アイテムの抽選深度と強化度を決める生成レベル |
-| [魔法道具使用成功率](Analysis-DeviceUse) | 杖・魔法棒・ロッドの使用成否（使用魔法道具技能とアイテムレベルの判定式・成功率） |
+| [魔法道具使用成功率](Analysis-DeviceUse) | 杖・魔法棒・ロッドの使用成否（使用魔法道具技能とアイテムレベルの判定式・成功率）とキャラ画面表示との対応 |
 | [折れた武器修復](Analysis-WeaponRepair) | 折れた武器・アーティファクトの修復サービス |
 
 ## ⚙️ システム・その他 / System
@@ -78,4 +78,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `mars.kmc.gr.jp/~dis/heng_wiki` 解析/* を現行ソースで再検証）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 23:14 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 23:50 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

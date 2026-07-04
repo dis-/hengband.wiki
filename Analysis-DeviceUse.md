@@ -41,6 +41,29 @@ skill_dev = 種族r_dev + 職業c_dev + 性格a_dev
 | 18/60〜79 | 6 | 18/160〜219 | 15〜19 |
 |  |  | 18/220+ | 20 |
 
+## ゲーム画面の「魔法道具」表示との対応
+
+キャラクター情報画面（`C` コマンド）右下の技能欄に表示される **「魔法道具」の数値が、そのまま `skill_dev`** である。例えば `魔法道具 : 63-超越` なら `skill_dev = 63`。したがって画面の値を読めば、判定式へそのまま代入できる。
+
+- 数値部分（`63-` の `63`）は、オプション **「技能値等に実値を並記する」（`show_actual_value`、既定ON）** が有効なときだけ `%3d-` 形式で並記される。OFF のときは段位ラベルのみ表示。
+- 段位ラベル（悪い〜伝説的）は `likert(skill_dev, 6)`（`src/view/status-first-page.cpp`）が `skill_dev ÷ 6`（整数除算）で決める。魔法道具欄の除数は **6**。
+- 表示値は装備の魔法道具支配・知力・狂戦士化状態（is_shero）を反映済み。ただし **混乱の 1/2 補正は使用時の判定にのみ掛かり、この画面表示には反映されない**。値が負なら「最低」と表示される。
+
+| `skill_dev` の範囲 | 段位ラベル |
+|---|---|
+| 0未満 | 最低 |
+| 0〜11 | 悪い |
+| 12〜17 | 劣る |
+| 18〜29 | 普通 |
+| 30〜35 | 良い |
+| 36〜41 | 大変良い |
+| 42〜53 | 卓越 |
+| 54〜83 | 超越 |
+| 84〜107 | 英雄的 |
+| 108以上 | 伝説的[N]（N = ((skill_dev ÷ 6 − 17) × 5) ÷ 2） |
+
+例の `skill_dev = 63` は `63 ÷ 6 = 10` で「超越」。この値でレベル30の魔法棒（`item_level = 30`）を使うなら、`chance = 63 − 30 = 33`、成功率 ≈ `1 − 2/33 ≈ 93.9%` となる。
+
 ## 魔法棒・杖（Wand / Staff）
 
 魔法棒（`zapwand-execution.cpp`）と杖（`use-execution.cpp`）は同一の判定式を使う。
@@ -109,5 +132,5 @@ if (chance < 3)  chance = 3
 
 ---
 
-> 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/object-use/zapwand-execution.cpp`, `src/object-use/use-execution.cpp`, `src/object-use/zaprod-execution.cpp`, `src/player/player-status.cpp`（calc_device_ability）, `src/system/gamevalue.h`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 23:14 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/object-use/zapwand-execution.cpp`, `src/object-use/use-execution.cpp`, `src/object-use/zaprod-execution.cpp`, `src/player/player-status.cpp`（calc_device_ability）, `src/view/status-first-page.cpp`（likert）, `src/system/gamevalue.h`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
+> 生成 / Generated: 2026-07-04 23:50 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
