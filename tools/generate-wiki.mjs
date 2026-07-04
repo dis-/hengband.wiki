@@ -104,9 +104,10 @@ const MONSTER_POWERS = (() => {
     return out;
   }
   for (const line of src.split(/\r?\n/)) {
-    const m = line.match(/MonsterAbilityType::(\w+),\s*\{\s*(\d+),\s*(\d+),\s*(\d+),.*?_\("([^"]*)",\s*"([^"]*)"\)/);
+    // fields: level, smana(MP), %fail(=難度), manedam(威力基準), %manefail, use_stat, name
+    const m = line.match(/MonsterAbilityType::(\w+),\s*\{\s*(\d+),\s*(\d+),\s*(\d+),\s*(\d+),.*?_\("([^"]*)",\s*"([^"]*)"\)/);
     if (m && !m[1].startsWith("XXX") && m[1] !== "SPECIAL") {
-      out.push({ token: m[1], level: Number(m[2]), mana: Number(m[3]), fail: Number(m[4]), ja: m[5], en: m[6] });
+      out.push({ token: m[1], level: Number(m[2]), mana: Number(m[3]), fail: Number(m[4]), manedam: Number(m[5]), ja: m[6], en: m[7] });
     }
   }
   return out;
@@ -2199,15 +2200,19 @@ function buildClassPages() {
     if (token === "BLUE_MAGE" && MONSTER_POWERS.length) {
       const bmRows = [...MONSTER_POWERS]
         .sort((a, b) => a.level - b.level || a.mana - b.mana || a.ja.localeCompare(b.ja))
-        .map((p) => [esc(p.ja), esc(p.level), esc(p.mana), esc(p.fail)]);
+        .map((p) => [esc(p.ja), esc(p.level), esc(p.mana), esc(p.fail), esc(p.manedam > 0 ? p.manedam : "-")]);
       out.push(
         "",
         "## 青魔法一覧",
         "",
-        "青魔道師が習得しうる青魔法（＝モンスターの特殊能力）の一覧。習得Lv・消費MP・失率は `src/mspell/monster-power-table.cpp` の `monster_powers` に基づく（失率はこの基本値からレベル差・能力値・装備などで増減する）。各呪文の威力（ダメージ式）は [モンスターの攻撃魔法](Analysis-MonsterSpells) を参照。",
+        "青魔道師が習得しうる青魔法（＝モンスターの特殊能力）の一覧（`src/mspell/monster-power-table.cpp` の `monster_powers`）。**難度**はその呪文の基本失敗率で、ここからレベル差・能力値(知能)・装備などで増減した値が実際の失敗率になる。",
+        "",
+        "**独自のレベル計算**: 青魔道師の呪文ダメージは、術者レベルではなく **有効レベル = プレイヤーレベル × 2** で計算される（`monspell_bluemage_damage` が `plev * 2` を渡す）。ブレス系のみ現在HPに依存する。したがって同レベルの他職より各呪文の威力が高い。実際のダメージ式は [モンスターの攻撃魔法](Analysis-MonsterSpells) に、この有効レベル（Lv×2）を代入して求める。",
+        "",
+        "**威力(基準)** 列は `monster_powers` の基準ダメージ値（ものまね時の威力にも使われる内部基準）で、呪文間の強さの比較に使える。実ダメージは上記の有効レベルで変動する（0 は非ダメージ呪文）。",
         "",
         `<details>\n<summary>全 ${bmRows.length} 種の青魔法を表示（習得Lv順）</summary>\n\n` +
-          mdTable(["青魔法 / Spell", "習得Lv", "消費MP", "失率%"], bmRows) +
+          mdTable(["青魔法 / Spell", "習得Lv", "消費MP", "難度", "威力(基準)"], bmRows) +
           `\n\n</details>`
       );
     }
