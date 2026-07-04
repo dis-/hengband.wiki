@@ -2446,41 +2446,46 @@ function buildSidebar() {
     `  - [悪夢モード / Nightmare](Nightmare)\n` +
     `  - [帰還・上り階段なし / Downward](Ironman-Downward)\n` +
     `- [🔬 解析 / Analysis](Analysis)\n` +
-    `  - [近接武器攻撃](Analysis-MeleeWeapon)\n` +
-    `  - [近接素手攻撃](Analysis-MartialArts)\n` +
-    `  - [射撃攻撃](Analysis-Shooting)\n` +
-    `  - [会心の一撃](Analysis-Critical)\n` +
-    `  - [攻撃回数](Analysis-Blows)\n` +
-    `  - [モンスターの近接攻撃](Analysis-MonsterMelee)\n` +
-    `  - [モンスターの攻撃魔法](Analysis-MonsterSpells)\n` +
-    `  - [モンスターフラグ](Analysis-MonsterFlags)\n` +
-    `  - [モンスター死亡処理](Analysis-MonsterDeath)\n` +
-    `  - [経験値](Analysis-Experience)\n` +
-    `  - [能力の最大値](Analysis-StatMax)\n` +
-    `  - [能力の上昇量](Analysis-StatGain)\n` +
-    `  - [技能](Analysis-Skills)\n` +
-    `  - [自然回復](Analysis-Regen)\n` +
-    `  - [加速内部値](Analysis-Speed)\n` +
-    `  - [一時的効果](Analysis-TimedEffects)\n` +
-    `  - [魔法防御](Analysis-SavingThrow)\n` +
-    `  - [突然変異](Analysis-Mutation)\n` +
-    `  - [呪い](Analysis-Curse)\n` +
-    `  - [魔術属性攻撃](Analysis-MagicAttribute)\n` +
-    `  - [カオス的効果](Analysis-ChaosEffect)\n` +
-    `  - [敵打撃の充填魔力吸収](Analysis-DrainCharge)\n` +
-    `  - [アンドロイドのレベル](Analysis-Android)\n` +
-    `  - [オートローラー](Analysis-Autoroller)\n` +
-    `  - [カオスパトロンからの報酬](Analysis-ChaosPatron)\n` +
-    `  - [暗黒領域の失敗ペナルティ](Analysis-DarkRealmPenalty)\n` +
-    `  - [最大MPへの装備重量ペナルティ](Analysis-ArmorManaPenalty)\n` +
-    `  - [騎乗時処理](Analysis-Riding)\n` +
-    `  - [アイテムレベル](Analysis-ItemLevel)\n` +
-    `  - [折れた武器修復](Analysis-WeaponRepair)\n` +
-    `  - [店舗](Analysis-Store)\n` +
-    `  - [自動拾い](Analysis-Autopick)\n` +
-    `  - [ガラス地形](Analysis-Glass)\n` +
-    `  - [太古の怨念](Analysis-AncientGrudge)\n` +
-    `  - [ウィザードコマンド](Analysis-WizardCommand)\n`;
+    `  - ⚔️ 戦闘 / Combat\n` +
+    `    - [近接武器攻撃](Analysis-MeleeWeapon)\n` +
+    `    - [近接素手攻撃](Analysis-MartialArts)\n` +
+    `    - [射撃攻撃](Analysis-Shooting)\n` +
+    `    - [会心の一撃](Analysis-Critical)\n` +
+    `    - [攻撃回数](Analysis-Blows)\n` +
+    `    - [魔術属性攻撃](Analysis-MagicAttribute)\n` +
+    `    - [カオス的効果](Analysis-ChaosEffect)\n` +
+    `  - 👹 モンスター / Monsters\n` +
+    `    - [モンスターの近接攻撃](Analysis-MonsterMelee)\n` +
+    `    - [モンスターの攻撃魔法](Analysis-MonsterSpells)\n` +
+    `    - [モンスターフラグ](Analysis-MonsterFlags)\n` +
+    `    - [モンスター死亡処理](Analysis-MonsterDeath)\n` +
+    `    - [敵打撃の充填魔力吸収処理](Analysis-DrainCharge)\n` +
+    `  - 🧙 キャラクター / Character\n` +
+    `    - [経験値](Analysis-Experience)\n` +
+    `    - [能力の最大値](Analysis-StatMax)\n` +
+    `    - [能力が上昇時にどれだけ増えるか](Analysis-StatGain)\n` +
+    `    - [技能](Analysis-Skills)\n` +
+    `    - [自然回復](Analysis-Regen)\n` +
+    `    - [加速内部値](Analysis-Speed)\n` +
+    `    - [一時的効果](Analysis-TimedEffects)\n` +
+    `    - [魔法防御](Analysis-SavingThrow)\n` +
+    `    - [突然変異](Analysis-Mutation)\n` +
+    `    - [呪い](Analysis-Curse)\n` +
+    `    - [アンドロイドのレベル](Analysis-Android)\n` +
+    `    - [オートローラー](Analysis-Autoroller)\n` +
+    `    - [カオスパトロンからの報酬](Analysis-ChaosPatron)\n` +
+    `    - [暗黒領域の失敗ペナルティ](Analysis-DarkRealmPenalty)\n` +
+    `    - [最大MPへの装備重量ペナルティ](Analysis-ArmorManaPenalty)\n` +
+    `    - [騎乗時処理](Analysis-Riding)\n` +
+    `  - 🎒 アイテム / Items\n` +
+    `    - [アイテムレベルが決まるルール](Analysis-ItemLevel)\n` +
+    `    - [折れた武器修復](Analysis-WeaponRepair)\n` +
+    `  - ⚙️ システム・その他 / System\n` +
+    `    - [店舗](Analysis-Store)\n` +
+    `    - [自動拾い](Analysis-Autopick)\n` +
+    `    - [ガラス地形](Analysis-Glass)\n` +
+    `    - [太古の怨念](Analysis-AncientGrudge)\n` +
+    `    - [ウィザードコマンド](Analysis-WizardCommand)\n`;
   return [{ file: "_Sidebar.md", content }];
 }
 
