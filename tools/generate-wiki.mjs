@@ -3517,8 +3517,12 @@ function buildResistance() {
   return [{ file: "Resistances.md", content: index }, ...pages];
 }
 
-// ---- 突然変異一覧 / Mutations catalog: all 96 PlayerMutationType classified by kind
-// (発動型/ランダム発動型/常時型, 32 each). Body tables in tools/mutations/*.md (source-derived). ----
+// ---- 突然変異一覧 / Mutations catalog: all 96 PlayerMutationType classified by kind.
+// The enum groups them 32/32/32 (activatable 0-31, "random" 32-63, constant 64-95), but 6
+// entries in the middle block (SCOR_TAIL/HORNS/BEAK/TRUNK/TENTACLES natural attacks +
+// CHAOS_GIFT) have NO time-based trigger in process_world_aux_mutation(), so they're
+// reclassified by behaviour into 常時型 → counts are 32/26/38. Counts below are derived
+// from the actual tables. Body tables in tools/mutations/*.md (source-derived). ----
 function buildMutations() {
   const MUT = [
     { file: "Mutations-Activatable", ja: "発動型突然変異", desc: '"し"コマンドで任意に発動する能力（最低Lv・消費MP・失率あり）' },
@@ -3540,7 +3544,10 @@ function buildMutations() {
       "",
       "| 分類 | 内容 | 数 |",
       "| --- | --- | --- |",
-      ...MUT.map((e) => `| [${e.ja}](${e.file}) | ${e.desc} | 32 |`),
+      ...MUT.map((e) => {
+        const n = (readBody(e.file).match(/^\| *[A-Z_0-9]+\//gm) || []).length;
+        return `| [${e.ja}](${e.file}) | ${e.desc} | ${n} |`;
+      }),
       "",
     ].join("\n") + guideFooter("`src/mutation/mutation-flag-types.h`");
   return [{ file: "Mutations.md", content: index }, ...pages];
