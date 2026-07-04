@@ -8,6 +8,8 @@ Spells the 赤魔道師 / Red-Mage class can learn, grouped by realm (learn leve
 
 ## 生命/Life
 
+[📖 各呪文の効果・詳細効果 / Spell effects → 生命領域](Spell-Life)
+
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
 | 軽傷の治癒<br>Cure Light Wounds | 2 | 2 | 30 | 4 |
@@ -44,6 +46,8 @@ Spells the 赤魔道師 / Red-Mage class can learn, grouped by realm (learn leve
 | 究極の耐性<br>Ultimate Resistance | 99 | 0 | 0 | 0 |
 
 ## 仙術/Sorcery
+
+[📖 各呪文の効果・詳細効果 / Spell effects → 仙術領域](Spell-Sorcery)
 
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
@@ -82,6 +86,8 @@ Spells the 赤魔道師 / Red-Mage class can learn, grouped by realm (learn leve
 
 ## 自然/Nature
 
+[📖 各呪文の効果・詳細効果 / Spell effects → 自然領域](Spell-Nature)
+
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
 | モンスター感知<br>Detect Creatures | 3 | 1 | 35 | 2 |
@@ -118,6 +124,8 @@ Spells the 赤魔道師 / Red-Mage class can learn, grouped by realm (learn leve
 | 自然の脅威<br>Nature's Wrath | 99 | 0 | 0 | 0 |
 
 ## カオス/Chaos
+
+[📖 各呪文の効果・詳細効果 / Spell effects → カオス領域](Spell-Chaos)
 
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
@@ -156,6 +164,8 @@ Spells the 赤魔道師 / Red-Mage class can learn, grouped by realm (learn leve
 
 ## 暗黒/Death
 
+[📖 各呪文の効果・詳細効果 / Spell effects → 暗黒領域](Spell-Death)
+
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
 | 無生命感知<br>Detect Unlife | 2 | 2 | 25 | 4 |
@@ -192,6 +202,8 @@ Spells the 赤魔道師 / Red-Mage class can learn, grouped by realm (learn leve
 | 幽体化<br>Wraithform | 99 | 0 | 0 | 0 |
 
 ## トランプ/Trump
+
+[📖 各呪文の効果・詳細効果 / Spell effects → トランプ領域](Spell-Trump)
 
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
@@ -230,6 +242,8 @@ Spells the 赤魔道師 / Red-Mage class can learn, grouped by realm (learn leve
 
 ## 秘術/Arcane
 
+[📖 各呪文の効果・詳細効果 / Spell effects → 秘術領域](Spell-Arcane)
+
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
 | 電撃<br>Zap | 1 | 1 | 20 | 4 |
@@ -266,6 +280,8 @@ Spells the 赤魔道師 / Red-Mage class can learn, grouped by realm (learn leve
 | 千里眼<br>Clairvoyance | 50 | 125 | 80 | 200 |
 
 ## 匠/Craft
+
+[📖 各呪文の効果・詳細効果 / Spell effects → 匠領域](Spell-Craft)
 
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
@@ -304,6 +320,8 @@ Spells the 赤魔道師 / Red-Mage class can learn, grouped by realm (learn leve
 
 ## 悪魔/Daemon
 
+[📖 各呪文の効果・詳細効果 / Spell effects → 悪魔領域](Spell-Daemon)
+
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
 | マジック・ミサイル<br>Magic Missile | 3 | 2 | 20 | 1 |
@@ -340,6 +358,8 @@ Spells the 赤魔道師 / Red-Mage class can learn, grouped by realm (learn leve
 | 魔王変化<br>Polymorph Demonlord | 99 | 0 | 0 | 0 |
 
 ## 破邪/Crusade
+
+[📖 各呪文の効果・詳細効果 / Spell effects → 破邪領域](Spell-Crusade)
 
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
@@ -479,4 +499,4 @@ Spells the 赤魔道師 / Red-Mage class can learn, grouped by realm (learn leve
 
 > 🤖 このページは `lib/edit/ClassMagicDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ClassMagicDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 21:39 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

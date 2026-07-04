@@ -8,6 +8,8 @@ Spells the 混沌の戦士 / Chaos-Warrior class can learn, grouped by realm (le
 
 ## カオス/Chaos
 
+[📖 各呪文の効果・詳細効果 / Spell effects → カオス領域](Spell-Chaos)
+
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
 | マジック・ミサイル<br>Magic Missile | 2 | 1 | 20 | 4 |
@@ -44,6 +46,8 @@ Spells the 混沌の戦士 / Chaos-Warrior class can learn, grouped by realm (le
 | 虚無召来<br>Call the Void | 49 | 100 | 85 | 250 |
 
 ## 悪魔/Daemon
+
+[📖 各呪文の効果・詳細効果 / Spell effects → 悪魔領域](Spell-Daemon)
 
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
@@ -183,4 +187,4 @@ Spells the 混沌の戦士 / Chaos-Warrior class can learn, grouped by realm (le
 
 > 🤖 このページは `lib/edit/ClassMagicDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ClassMagicDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 21:39 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

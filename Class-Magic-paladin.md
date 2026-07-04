@@ -8,6 +8,8 @@ Spells the パラディン / Paladin class can learn, grouped by realm (learn le
 
 ## 暗黒/Death
 
+[📖 各呪文の効果・詳細効果 / Spell effects → 暗黒領域](Spell-Death)
+
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
 | 無生命感知<br>Detect Unlife | 1 | 1 | 25 | 4 |
@@ -44,6 +46,8 @@ Spells the パラディン / Paladin class can learn, grouped by realm (learn le
 | 幽体化<br>Wraithform | 50 | 111 | 95 | 250 |
 
 ## 破邪/Crusade
+
+[📖 各呪文の効果・詳細効果 / Spell effects → 破邪領域](Spell-Crusade)
 
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
@@ -183,4 +187,4 @@ Spells the パラディン / Paladin class can learn, grouped by realm (learn le
 
 > 🤖 このページは `lib/edit/ClassMagicDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ClassMagicDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 21:39 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

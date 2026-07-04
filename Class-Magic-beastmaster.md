@@ -8,6 +8,8 @@ Spells the 魔獣使い / BeastMaster class can learn, grouped by realm (learn l
 
 ## トランプ/Trump
 
+[📖 各呪文の効果・詳細効果 / Spell effects → トランプ領域](Spell-Trump)
+
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
 | ショート・テレポート<br>Phase Door | 5 | 3 | 25 | 3 |
@@ -146,4 +148,4 @@ Spells the 魔獣使い / BeastMaster class can learn, grouped by realm (learn l
 
 > 🤖 このページは `lib/edit/ClassMagicDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ClassMagicDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 21:39 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

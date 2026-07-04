@@ -8,6 +8,8 @@ Spells the 修行僧 / Monk class can learn, grouped by realm (learn level, mana
 
 ## 生命/Life
 
+[📖 各呪文の効果・詳細効果 / Spell effects → 生命領域](Spell-Life)
+
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
 | 軽傷の治癒<br>Cure Light Wounds | 1 | 1 | 30 | 4 |
@@ -44,6 +46,8 @@ Spells the 修行僧 / Monk class can learn, grouped by realm (learn level, mana
 | 究極の耐性<br>Ultimate Resistance | 50 | 100 | 80 | 250 |
 
 ## 自然/Nature
+
+[📖 各呪文の効果・詳細効果 / Spell effects → 自然領域](Spell-Nature)
 
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
@@ -82,6 +86,8 @@ Spells the 修行僧 / Monk class can learn, grouped by realm (learn level, mana
 
 ## 暗黒/Death
 
+[📖 各呪文の効果・詳細効果 / Spell effects → 暗黒領域](Spell-Death)
+
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
 | 無生命感知<br>Detect Unlife | 1 | 1 | 25 | 4 |
@@ -118,6 +124,8 @@ Spells the 修行僧 / Monk class can learn, grouped by realm (learn level, mana
 | 幽体化<br>Wraithform | 50 | 115 | 95 | 250 |
 
 ## 匠/Craft
+
+[📖 各呪文の効果・詳細効果 / Spell effects → 匠領域](Spell-Craft)
 
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
@@ -257,4 +265,4 @@ Spells the 修行僧 / Monk class can learn, grouped by realm (learn level, mana
 
 > 🤖 このページは `lib/edit/ClassMagicDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ClassMagicDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 21:39 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

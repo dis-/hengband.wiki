@@ -1905,7 +1905,10 @@ function buildClassMagic() {
     if (!isCaster(c)) continue;
     let cbody = "";
     for (const r of c.realms) {
+      const rl = (L.realmLabel && L.realmLabel.get(r.name)) || { ja: r.name, en: String(r.name) };
+      const spellSlug = String(rl.en).replace(/[^A-Za-z0-9]+/g, "-").replace(/^-|-$/g, "");
       cbody += `\n## ${bothOf(L, "realmLabel", r.name)}\n\n`;
+      cbody += `[📖 各呪文の効果・詳細効果 / Spell effects → ${esc(rl.ja)}領域](Spell-${spellSlug})\n\n`;
       const headers = ["呪文 / Spell", "習得Lv / Learn", "消費MP / Mana", "難易度 / Diff", "初回EXP率 / 1st-EXP"];
       const rows = (r.spells_info || []).map((sp) => {
         const nm = spellName(r.name, sp.spell_tag);
