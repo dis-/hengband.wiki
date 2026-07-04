@@ -1984,7 +1984,7 @@ const CLASS_TRAITS = {
     "闇系統 → 暗黒耐性 → Lv30 地獄耐性",
     "カオス系統 → 混乱耐性 → Lv30 カオス耐性",
     "地系統 → 破片耐性 → Lv30 反射",
-    "死系統 → 毒耐性 → Lv30 劣化耐性",
+    "瘴気系統 → 毒耐性 → Lv30 劣化耐性",
   ],
 };
 // Proficiency-rank labels (src/player/player-skill.cpp: skill_rank_str + *_EXP_* thresholds).
