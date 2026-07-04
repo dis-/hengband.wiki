@@ -129,21 +129,21 @@ const TILE_W = 32;
 const TILE_H = 46;
 const GLYPH_FS = 36;
 
-// Glyph colours that are nearly invisible on black (contrast < ~3:1). For these the
-// tile background uses the in-game torch-lit floor colour instead of black:
-// floor's standard colour is White and lighting_colours[TERM_WHITE][0] = TERM_YELLOW
-// (src/grid/lighting-colors-table.cpp), so a lit floor is yellow.
-const DARK_GLYPH = new Set(["Black", "Dark Gray", "Brown"]);
-const LIT_FLOOR_BG = "#FFFF00";
+// Dark glyph colours are nearly invisible on a black background. Rather than change the
+// background (the game keeps it black), render these in their in-game torch-LIT colour
+// — lighting_colours[color][0] in src/grid/lighting-colors-table.cpp — so tiles read as
+// "within a light radius", matching the game. Dark Gray→Slate, Brown→Light Umber are the
+// exact lit colours; Black's literal lit colour (L_Dark #404040) is still too dark, so it
+// is stepped once more to Slate for legibility.
+const LIT_GLYPH = { Black: "#808080", "Dark Gray": "#808080", Brown: "#C08040" };
 
 function svgFor(color, ch) {
-  const hex = COLOR_HEX[color] || "#FFFFFF";
-  const bg = DARK_GLYPH.has(color) ? LIT_FLOOR_BG : "#000000";
+  const hex = LIT_GLYPH[color] || COLOR_HEX[color] || "#FFFFFF";
   const glyph = ch === " " ? "" : xmlText(ch);
   const y = Math.round(TILE_H * 0.72);
   return (
     `<svg xmlns="http://www.w3.org/2000/svg" width="${TILE_W}" height="${TILE_H}" viewBox="0 0 ${TILE_W} ${TILE_H}">` +
-    `<rect width="${TILE_W}" height="${TILE_H}" fill="${bg}"/>` +
+    `<rect width="${TILE_W}" height="${TILE_H}" fill="#000000"/>` +
     (glyph
       ? `<text x="${TILE_W / 2}" y="${y}" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="${GLYPH_FS}" fill="${hex}" text-anchor="middle">${glyph}</text>`
       : "") +
