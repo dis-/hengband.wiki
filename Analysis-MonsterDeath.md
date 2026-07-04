@@ -100,7 +100,7 @@
 | ドロップフラグ | 品質モード |
 | --- | --- |
 | DROP_GOOD | `AM_GOOD` |
-| DROP_GREAT | `AM_GOOD | AM_GREAT` |
+| DROP_GREAT | `AM_GOOD \| AM_GREAT` |
 
 ### 13. 特殊死亡処理・死亡時召喚（switch_special_death）
 
@@ -203,4 +203,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/monster-floor/monster-death.cpp` ほか）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 03:19 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:21 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

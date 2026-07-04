@@ -96,7 +96,7 @@
 | ドロップフラグ | 品質モード |
 | --- | --- |
 | DROP_GOOD | `AM_GOOD` |
-| DROP_GREAT | `AM_GOOD | AM_GREAT` |
+| DROP_GREAT | `AM_GOOD \| AM_GREAT` |
 
 ### 13. 特殊死亡処理・死亡時召喚（switch_special_death）
 
