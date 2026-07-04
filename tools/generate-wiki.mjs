@@ -2933,6 +2933,85 @@ function buildAnalysis() {
   return [{ file: "Analysis.md", content: analysisIndex }, ...analysisPages, ...attributeTypePages];
 }
 
+// ---- プレイヤー耐性一覧 / Player Resistances (逆引き of AttributeType). Body prose in
+// tools/resistance/Resistance-<Slug>.md (source-derived: damage rate / status-prevention). ----
+function buildResistance() {
+  const RESISTANCE = [
+    { file: "Resistance-Acid", ja: "酸耐性", cat: "elem", en: "TR_RES_ACID" },
+    { file: "Resistance-Elec", ja: "電撃耐性", cat: "elem", en: "TR_RES_ELEC" },
+    { file: "Resistance-Fire", ja: "火炎耐性", cat: "elem", en: "TR_RES_FIRE" },
+    { file: "Resistance-Cold", ja: "冷気耐性", cat: "elem", en: "TR_RES_COLD" },
+    { file: "Resistance-Pois", ja: "毒耐性", cat: "elem", en: "TR_RES_POIS" },
+    { file: "Resistance-Lite", ja: "閃光耐性", cat: "high", en: "TR_RES_LITE" },
+    { file: "Resistance-Dark", ja: "暗黒耐性", cat: "high", en: "TR_RES_DARK" },
+    { file: "Resistance-Nether", ja: "地獄耐性", cat: "high", en: "TR_RES_NETHER" },
+    { file: "Resistance-Nexus", ja: "因果混乱耐性", cat: "high", en: "TR_RES_NEXUS" },
+    { file: "Resistance-Chaos", ja: "カオス耐性", cat: "high", en: "TR_RES_CHAOS" },
+    { file: "Resistance-Disen", ja: "劣化耐性", cat: "high", en: "TR_RES_DISEN" },
+    { file: "Resistance-Sound", ja: "轟音耐性", cat: "high", en: "TR_RES_SOUND" },
+    { file: "Resistance-Shards", ja: "破片耐性", cat: "high", en: "TR_RES_SHARDS" },
+    { file: "Resistance-Time", ja: "時間逆転耐性", cat: "high", en: "TR_RES_TIME" },
+    { file: "Resistance-Water", ja: "水耐性", cat: "high", en: "TR_RES_WATER" },
+    { file: "Resistance-Conf", ja: "混乱耐性", cat: "high", en: "TR_RES_CONF" },
+    { file: "Resistance-Fear", ja: "恐怖耐性", cat: "high", en: "TR_RES_FEAR" },
+    { file: "Resistance-Blind", ja: "盲目耐性", cat: "high", en: "TR_RES_BLIND" },
+    { file: "Resistance-Curse", ja: "呪力耐性", cat: "high", en: "TR_RES_CURSE" },
+    { file: "Resistance-ImmuneAcid", ja: "酸免疫", cat: "im", en: "TR_IM_ACID" },
+    { file: "Resistance-ImmuneElec", ja: "電撃免疫", cat: "im", en: "TR_IM_ELEC" },
+    { file: "Resistance-ImmuneFire", ja: "火炎免疫", cat: "im", en: "TR_IM_FIRE" },
+    { file: "Resistance-ImmuneCold", ja: "冷気免疫", cat: "im", en: "TR_IM_COLD" },
+    { file: "Resistance-ImmuneDark", ja: "暗黒免疫", cat: "im", en: "TR_IM_DARK" },
+    { file: "Resistance-ImmuneLite", ja: "閃光免疫", cat: "im", en: "TR_IM_LITE" },
+    { file: "Resistance-VulAcid", ja: "酸弱点", cat: "vul", en: "TR_VUL_ACID" },
+    { file: "Resistance-VulElec", ja: "電撃弱点", cat: "vul", en: "TR_VUL_ELEC" },
+    { file: "Resistance-VulFire", ja: "火炎弱点", cat: "vul", en: "TR_VUL_FIRE" },
+    { file: "Resistance-VulCold", ja: "冷気弱点", cat: "vul", en: "TR_VUL_COLD" },
+    { file: "Resistance-VulLite", ja: "閃光弱点", cat: "vul", en: "TR_VUL_LITE" },
+    { file: "Resistance-VulCurse", ja: "呪力弱点", cat: "vul", en: "TR_VUL_CURSE" },
+    { file: "Resistance-SustainStr", ja: "腕力維持", cat: "sust", en: "TR_SUST_STR" },
+    { file: "Resistance-SustainInt", ja: "知能維持", cat: "sust", en: "TR_SUST_INT" },
+    { file: "Resistance-SustainWis", ja: "賢さ維持", cat: "sust", en: "TR_SUST_WIS" },
+    { file: "Resistance-SustainDex", ja: "器用さ維持", cat: "sust", en: "TR_SUST_DEX" },
+    { file: "Resistance-SustainCon", ja: "耐久力維持", cat: "sust", en: "TR_SUST_CON" },
+    { file: "Resistance-SustainChr", ja: "魅力維持", cat: "sust", en: "TR_SUST_CHR" },
+    { file: "Resistance-FreeAction", ja: "麻痺知らず", cat: "ability", en: "TR_FREE_ACT" },
+    { file: "Resistance-HoldExp", ja: "経験値維持", cat: "ability", en: "TR_HOLD_EXP" },
+    { file: "Resistance-SeeInvis", ja: "可視透明", cat: "ability", en: "TR_SEE_INVIS" },
+    { file: "Resistance-Reflect", ja: "反射", cat: "ability", en: "TR_REFLECT" },
+    { file: "Resistance-Levitation", ja: "浮遊", cat: "ability", en: "TR_LEVITATION" },
+  ];
+  const nav = "[← プレイヤー耐性一覧 / Resistances](Resistances)";
+  const readBody = (file) => readFileSync(join(__dirname, "resistance", `${file}.md`), "utf8").replace(/\r?\n/g, "\n").trim();
+  const pages = RESISTANCE.map((e) => ({
+    file: `${e.file}.md`,
+    content: `# ${e.ja}（\`${e.en}\`）\n\n${nav}\n\n${readBody(e.file)}` +
+      guideFooter("`src/player/player-damage.cpp`, `src/player/player-status-resist.cpp`, `src/player/player-status-flags.cpp` ほか"),
+  }));
+  const CATS = [
+    ["elem", "🔥 元素耐性 / Elemental"],
+    ["high", "🌀 上位・状態異常耐性 / High"],
+    ["im", "🛡️ 免疫 / Immunity"],
+    ["vul", "⚠️ 弱点 / Vulnerability"],
+    ["sust", "💪 能力値維持 / Sustain"],
+    ["ability", "✨ 防御能力 / Abilities"],
+  ];
+  const idx = [
+    "# プレイヤー耐性一覧 / Player Resistances",
+    "",
+    "プレイヤーが持ちうる各耐性・免疫・弱点・能力値維持・防御能力の **具体的な効果**（ダメージ倍率式・状態異常の防止条件）をソースから解説します。属性側から見た処理は [AttributeType 一覧](Analysis-AttributeTypes) を参照してください（逆引きの関係）。",
+    "",
+  ];
+  for (const [c, label] of CATS) {
+    const rows = RESISTANCE.filter((e) => e.cat === c);
+    if (!rows.length) continue;
+    idx.push(`## ${label}`, "", "| 耐性 | フラグ |", "| --- | --- |");
+    for (const e of rows) idx.push(`| [${e.ja}](${e.file}) | \`${e.en}\` |`);
+    idx.push("");
+  }
+  const index = idx.join("\n") + guideFooter("`src/object-enchant/tr-types.h`, `src/player/player-damage.cpp`, `src/player/player-status-flags.cpp`");
+  return [{ file: "Resistances.md", content: index }, ...pages];
+}
+
 function buildHome() {
   const n = (cat, f = (e) => e.id !== 0) => D[cat].filter(f).length;
   const content =
@@ -2958,6 +3037,7 @@ function buildHome() {
     `- 🛡️ **[鉄人オプション / Ironman Options](Ironman)** — 高難度オプション各種\n` +
     `  - [店を使用しない](Ironman-Shops) ・ [最小フロア](Ironman-SmallestFloor) ・ [アリーナフロア強制](Ironman-ForceArenaFloor) ・ [常に特殊な部屋](Ironman-Rooms) ・ [悪夢モード](Nightmare) ・ [帰還・上り階段なし](Ironman-Downward)\n` +
     `- 🔬 **[解析 / Analysis](Analysis)** — ソースコードから再導出したゲーム内部仕様の解説（戦闘・モンスター・キャラクター）\n` +
+    `- 🛡️ **[プレイヤー耐性一覧 / Resistances](Resistances)** — 各耐性・免疫・弱点・能力値維持・防御能力の具体的効果\n` +
     `\n---\n\n` +
     `> 🤖 全ページ自動生成。手動編集しないでください（\`tools/generate-wiki.mjs\` で再生成）。\n` +
     `> All pages auto-generated — do not edit by hand (regenerate via \`tools/generate-wiki.mjs\`).\n` +
@@ -3034,7 +3114,12 @@ function buildSidebar() {
     `  - [ガラス地形](Analysis-Glass)\n` +
     `  - [太古の怨念](Analysis-AncientGrudge)\n` +
     `  - [ウィザードコマンド](Analysis-WizardCommand)\n` +
-    `  - [AttributeType 一覧](Analysis-AttributeTypes)\n`;
+    `  - [AttributeType 一覧](Analysis-AttributeTypes)\n` +
+    `\n### [🛡️ プレイヤー耐性 / Resistances](Resistances)\n\n` +
+    `- [🔥 元素耐性](Resistances)\n` +
+    `- [🌀 上位・状態異常耐性](Resistances)\n` +
+    `- [🛡️ 免疫](Resistances) ・ [⚠️ 弱点](Resistances)\n` +
+    `- [💪 能力値維持](Resistances) ・ [✨ 防御能力](Resistances)\n`;
   return [{ file: "_Sidebar.md", content }];
 }
 
@@ -3055,6 +3140,7 @@ const outputs = [
   ...buildCharacterSetupPages(),
   ...buildGuides(),
   ...buildAnalysis(),
+  ...buildResistance(),
   ...buildHome(),
   ...buildSidebar(),
 ];

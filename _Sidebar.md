@@ -69,3 +69,10 @@
   - [太古の怨念](Analysis-AncientGrudge)
   - [ウィザードコマンド](Analysis-WizardCommand)
   - [AttributeType 一覧](Analysis-AttributeTypes)
+
+### [🛡️ プレイヤー耐性 / Resistances](Resistances)
+
+- [🔥 元素耐性](Resistances)
+- [🌀 上位・状態異常耐性](Resistances)
+- [🛡️ 免疫](Resistances) ・ [⚠️ 弱点](Resistances)
+- [💪 能力値維持](Resistances) ・ [✨ 防御能力](Resistances)
