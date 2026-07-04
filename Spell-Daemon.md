@@ -40,7 +40,7 @@ Spellbooks and spells of the Daemon realm.
 | 17 | 悪魔のクローク<br>Devil Cloak | 恐怖を取り除き、一定時間、炎と冷気の耐性、炎のオーラを得る。耐性は装備による耐性に累積する。<br>Removes fear. Gives resistance to fire and cold, and aura of fire. These resistances can be added to those from equipment for more powerful resistances. | 一定時間、火炎＆冷気耐性・火炎オーラを得て恐怖を治す。期間 20+1d20 ターン。 |
 | 18 | 溶岩流<br>Lava Flow | 自分を中心とした炎の球を作り出し、床を溶岩に変える。<br>Generates a ball of fire centered on you which transforms floors to magma. | 自分中心に火炎のボールと溶岩流。ダメージ (55+Lv)×2、半径3。 |
 | 19 | プラズマ球<br>Plasma Ball | プラズマの球を放つ。<br>Fires a ball of plasma. | プラズマのボール。ダメージ Lv×3/2+80、半径 2+Lv/40。 |
-| 20 | 悪魔変化<br>Polymorph Demon | 一定時間、悪魔に変化する。変化している間は本来の種族の能力を失い、代わりに悪魔としての能力を得る。<br>Causes you to mimic a demon for a while. You lose the abilities of your original race and get the abilities of a demon for that time. | 一定時間、悪魔（MimicKindType::DEMON）に変身する。期間 (10+Lv/2) + 1d(10+Lv/2) ターン。変身中は 腕力+5・知能+3・賢さ+2・器用+3・耐久+4・魅力-6、AC+10、火炎・地獄・カオス耐性、透明視認、経験値維持、加速を得る。生命形態は悪魔、食料は死体になる。 |
+| 20 | 悪魔変化<br>Polymorph Demon | 一定時間、悪魔に変化する。変化している間は本来の種族の能力を失い、代わりに悪魔としての能力を得る。<br>Causes you to mimic a demon for a while. You lose the abilities of your original race and get the abilities of a demon for that time. | 一定時間、悪魔（MimicKindType::DEMON）に変身する。期間 (10+Lv/2) + 1d(10+Lv/2) ターン。変身中は 腕力+5・知能+3・賢さ+2・器用+3・耐久+4・魅力-6、AC+10、火炎・地獄・カオス耐性、透明視認、経験値維持、加速+3を得る。生命形態は悪魔、食料は死体になる。 |
 | 21 | 火炎破<br>Fireblast | 大きな炎の球を放つ。<br>Fires a huge ball of fire. | 火炎のボール。ダメージ 200+Lv×2、半径4。 |
 | 22 | サキュバスの接吻<br>Succubus's Kiss | 因果混乱の球を放つ。<br>Fires a ball of nexus. | 因果混乱（ネクサス）のボール。ダメージ 100+Lv×2、半径4。 |
 | 23 | 破滅の手<br>Doom Hand | 破滅の手を放つ。食らったモンスターはそのときのHPの半分前後のダメージを受ける。<br>Attempts to cut a monster's HP roughly in half. | 対象1体に破滅の手（現在HPの割合ダメージ）。威力 Lv×2。 |
@@ -56,10 +56,10 @@ Spellbooks and spells of the Daemon realm.
 | 28 | 炎の嵐<br>Fire Storm | 超巨大な炎の球を放つ。<br>Generates a huge ball of fire. | 火炎のボール。ダメージ Lv×15、半径 Lv/5。 |
 | 29 | 地獄嵐<br>Nether Storm | 超巨大な地獄の球を放つ。<br>Generates a huge ball of nether. | 地獄のボール。ダメージ Lv×15、半径 Lv/5。 |
 | 30 | 深淵招来<br>Call the Abyss | 非常に強力な極小の深淵の球を放つ。<br>Fires an extremely powerful tiny ball of abyss. | 深淵のボール（半径0＝単体）。ダメージ 300+Lv×4。 |
-| 31 | 魔王変化<br>Polymorph Demonlord | 悪魔の王に変化する。変化している間は本来の種族の能力を失い、代わりに悪魔の王としての能力を得、壁を破壊しながら歩く。<br>Causes you to mimic a demon lord for a while. You lose the abilities of your original race and get the great abilities of a demon lord for that time. Even hard walls can't stop your walking. | 一定時間、魔王（MimicKindType::DEMON_LORD）に変身する。期間 15+1d15 ターン。変身中は 全能力値+20、AC+20、火炎免疫、冷気・電撃・酸・毒・混乱・地獄・因果混乱・カオス・劣化・恐怖耐性、火炎オーラ、透明視認、テレパシー、浮遊、経験値維持、加速を得る。生命形態は悪魔、食料は死体になる。 |
+| 31 | 魔王変化<br>Polymorph Demonlord | 悪魔の王に変化する。変化している間は本来の種族の能力を失い、代わりに悪魔の王としての能力を得、壁を破壊しながら歩く。<br>Causes you to mimic a demon lord for a while. You lose the abilities of your original race and get the great abilities of a demon lord for that time. Even hard walls can't stop your walking. | 一定時間、魔王（MimicKindType::DEMON_LORD）に変身する。期間 15+1d15 ターン。変身中は 全能力値+20、AC+20、火炎免疫、冷気・電撃・酸・毒・混乱・地獄・因果混乱・カオス・劣化・恐怖耐性、火炎オーラ、透明視認、テレパシー、浮遊、経験値維持、加速+5を得る。生命形態は悪魔、食料は死体になる。 |
 
 ---
 
 > 🤖 このページは `lib/edit/SpellDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/SpellDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 09:34 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 14:19 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
