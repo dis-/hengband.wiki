@@ -150,12 +150,16 @@ const bspec = specs.find((s) => s.category === "Baseitem");
 const itemTypeEn = new Map();
 for (const lg of bspec ? bspec.enumLegends : []) if (lg.name === "itemType") for (const v of lg.values) itemTypeEn.set(v.token, v.en);
 const itemPage = (tv) => `Items-${tv}-${slugify(itemTypeEn.get(String(tv)) || "tval-" + tv)}.html`;
+const aspec = specs.find((s) => s.category === "Artifact");
+const artTypeEn = new Map();
+for (const lg of aspec ? aspec.enumLegends : []) if (lg.name === "itemType") for (const v of lg.values) artTypeEn.set(v.token, v.en);
+const artPage = (tv) => `Artifacts-${tv}-${slugify(artTypeEn.get(String(tv)) || "tval-" + tv)}.html`;
 const index = [];
 for (const m of load("MonraceDefinitions.jsonc").monsters) {
   if (m.id === 0) continue;
   index.push({ ja: m.name.ja, en: m.name.en, url: `Monster-${m.id}-${slugify(m.name.en)}.html`, t: "モンスター" });
 }
-for (const a of load("ArtifactDefinitions.jsonc").artifacts) { if (a.id !== 0) index.push({ ja: a.name.ja, en: a.name.en, url: "Artifacts.html", t: "アーティファクト" }); }
+for (const a of load("ArtifactDefinitions.jsonc").artifacts) { if (a.id !== 0) index.push({ ja: a.name.ja, en: a.name.en, url: artPage(a.base_item && a.base_item.type_value), t: "アーティファクト" }); }
 for (const b of load("BaseitemDefinitions.jsonc").baseitems) { if (b.id !== 0) index.push({ ja: b.name.ja, en: (b.name.en || "").replace(/[&~]/g, "").trim(), url: itemPage(b.itemkind && b.itemkind.type_value), t: "アイテム" }); }
 for (const [h, t] of NAV) index.push({ ja: t.replace(/^\S+\s/, ""), en: h.replace(".html", ""), url: h, t: "ページ" });
 

@@ -15,8 +15,8 @@ so re-running after a data change refreshes every page.
 
 ## 生成されるページ / Generated pages
 
-`Home.md`, `_Sidebar.md`, `Artifacts.md`, `Dungeons.md`, `Terrain.md`, `Spells.md`, `Class-Magic.md`。
-アイテムは種別(tval)ごとに分割：`Items.md`（索引）＋ `Items-<tval>-<slug>.md`（種別別）/ Base items are split by type: `Items.md` (index) + `Items-<tval>-<slug>.md` per type.
+`Home.md`, `_Sidebar.md`, `Dungeons.md`, `Terrain.md`, `Spells.md`, `Class-Magic.md`。
+アイテム・アーティファクトは種別(tval)ごとに分割：`Items.md`/`Artifacts.md`（索引）＋ `Items-<tval>-<slug>.md`/`Artifacts-<tval>-<slug>.md`（種別別）/ Base items and artifacts are split by type: an index page + one page per tval.
 
 モンスターは情報量が多いため2層構成です：
 Monsters use a two-tier structure because of their data volume:

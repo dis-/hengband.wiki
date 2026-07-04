@@ -986,6 +986,52 @@ function buildBaseitem() {
   return files;
 }
 
+function buildArtifact() {
+  const cat = "Artifact";
+  const L = legends(cat);
+  const cols = colsFor(cat);
+  const items = D.Artifact.filter((a) => a.id !== 0);
+  const groups = new Map();
+  for (const a of items) {
+    const tv = getPath(a, "base_item.type_value");
+    if (!groups.has(tv)) groups.set(tv, []);
+    groups.get(tv).push(a);
+  }
+  const tvals = [...groups.keys()].sort((a, b) => a - b);
+  const typeLabel = (tv) => (L.itemType && L.itemType.get(String(tv))) || { ja: `tval ${tv}`, en: `tval ${tv}` };
+  const typeTarget = (tv) => `Artifacts-${tv}-${slugify(typeLabel(tv).en)}`;
+  const files = [];
+  const idxRows = [];
+  for (const tv of tvals) {
+    const list = groups.get(tv).sort((a, b) => a.id - b.id);
+    const lg = typeLabel(tv);
+    files.push({
+      file: `${typeTarget(tv)}.md`,
+      content:
+        pageHead(
+          `${lg.ja}のアーティファクト（tval ${tv}）`,
+          `${lg.en} Artifacts (tval ${tv})`,
+          `ベースが「${lg.ja} / ${lg.en}」(tval ${tv}) の固定アーティファクト（${list.length} 種）。`,
+          `Fixed artifacts whose base item is ${lg.ja} / ${lg.en} (tval ${tv}) — ${list.length} entries.`
+        ) +
+        `\n[← アーティファクト種別一覧 / All artifact types](Artifacts) · [🏠 ホーム / Home](Home)\n\n` +
+        renderTable(cat, cols, list, L) +
+        legendBlocks(cat) +
+        footer(cat),
+    });
+    idxRows.push(`| [${bothOf(L, "itemType", String(tv))}](${typeTarget(tv)}) | ${tv} | [${list.length}](${typeTarget(tv)}) |`);
+  }
+  files.push({
+    file: "Artifacts.md",
+    content:
+      pageHead("アーティファクト一覧", "Artifact List", SPEC.Artifact.pageIntroJa, SPEC.Artifact.pageIntroEn) +
+      `\n全 ${items.length} 種をベースアイテムの種別(tval)ごとのページに分割しています。種別名をクリックで各ページへ。 / ${items.length} fixed artifacts, split into one page per base-item type (tval).\n\n` +
+      `| 種別 / Type | tval | 種数 / Count |\n| --- | --- | --- |\n${idxRows.join("\n")}\n` +
+      footer("Artifact"),
+  });
+  return files;
+}
+
 function buildFlatSingle(cat, file, titleJa, titleEn) {
   const L = legends(cat);
   const cols = colsFor(cat);
@@ -1146,7 +1192,7 @@ const outputs = [
   ...buildMonsterBySymbol(),
   ...buildMonsterByName(),
   ...buildBaseitem(),
-  ...buildFlatSingle("Artifact", "Artifacts.md", "アーティファクト一覧", "Artifact List"),
+  ...buildArtifact(),
   ...buildFlatSingle("Dungeon", "Dungeons.md", "ダンジョン一覧", "Dungeon List"),
   ...buildFlatSingle("Terrain", "Terrain.md", "地形一覧", "Terrain List"),
   ...buildSpell(),
