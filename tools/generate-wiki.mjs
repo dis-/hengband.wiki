@@ -1992,165 +1992,58 @@ function buildGuides() {
 
 function buildAnalysis() {
   const analysisNav = "[← 解析 / Analysis](Analysis)";
+  // Body markdown lives in tools/analysis/<file>.md (kept out of this script so the
+  // long, code-fence-heavy prose isn't JS-escaped). Each was re-derived from current
+  // C++ source. Metadata (title / one-line desc / source note / category) is here.
   const ANALYSIS = [
-    {
-      file: "Analysis-Critical",
-      ja: "会心の一撃",
-      src: "`src/combat/attack-criticality.cpp`, `src/combat/shoot.cpp`",
-      body: [
-        "会心の一撃（クリティカル）は、通常より高いダメージを与える確率的な強打です。近接と射撃で判定式・倍率が異なります。",
-        "",
-        "## 近接攻撃の会心",
-        "",
-        "### 発生判定",
-        "",
-        "打撃力 `i` を次で求めます。",
-        "",
-        "```",
-        "i ＝ 武器重量 ＋ 命中修正×3 ＋ 武器の命中ボーナス(plus)×5 ＋ 打撃技能(skill_thn)",
-        "```",
-        "",
-        "`randint1(pow) ≤ i` なら会心が発生します。`pow` は通常 **5000**、忍者は **4444**。ブランドの「衝撃」(impact) が乗った打撃では `pow` が半分になり会心しやすくなります。必殺技「魔人斬り」「無双三段」は必ず会心します。",
-        "",
-        "### 威力",
-        "",
-        "会心が出ると強度 `k ＝ 武器重量 ＋ 1d650`（`CRITICAL_DIE_SIDES = 650`）を求めます。衝撃・魔人斬り・無双三段ではもう一度 1d650 を加算します。`k` に応じて、ダイス＋ボーナス後の打撃ダメージ `base` が次のように増幅されます。",
-        "",
-        "| 強度 k | ダメージ | メッセージ |",
-        "| --- | --- | --- |",
-        "| k < 400 | 2×base ＋5 | 手ごたえがあった！ |",
-        "| k < 700 | 2×base ＋10 | かなりの手ごたえがあった！ |",
-        "| k < 900 | 3×base ＋15 | 会心の一撃だ！ |",
-        "| k < 1300 | 3×base ＋20 | 最高の会心の一撃だ！ |",
-        "| k ≥ 1300 | 3.5×base ＋25 | 比類なき最高の会心の一撃だ！ |",
-        "",
-        "武器が重いほど、発生率・威力ともに上がります。",
-        "",
-        "## 射撃攻撃の会心",
-        "",
-        "### 発生判定",
-        "",
-        "命中力 `power` を、射撃技能 `skill_thb`・武器経験値・弓/弩の倍率・命中ボーナス（弓の `to_h_b` ＋ 矢弾の命中）から求めます。",
-        "",
-        "```",
-        "power ＝ skill_thb ＋ (経験値補正 ＋ ボーナス) × BTH_PLUS_ADJ",
-        "```",
-        "",
-        "- スナイパーの集中度で `power` が (1＋集中/5) 倍。スナイパーが弩(ボルト)を使うとさらに 2 倍。",
-        "- 弓自体の命中ボーナスが大きいほど上がる（＋ 弓の命中 ×8×(集中＋5)）。",
-        "- `randint1(10000) ≤ power` で会心。",
-        "",
-        "### 威力",
-        "",
-        "`k ＝ 矢弾重量 × 1d500`。",
-        "",
-        "| 強度 k | 倍率 | メッセージ |",
-        "| --- | --- | --- |",
-        "| k < 900 | ×1.5 | 手ごたえがあった！ |",
-        "| k < 1350 | ×2 | かなりの手ごたえがあった！ |",
-        "| k ≥ 1350 | ×3 | 会心の一撃だ！ |",
-        "",
-        "## 即死・急所",
-        "",
-        "- **毒針**（Poison Needle）や必殺技「急所突き」は、一定確率でユニーク以外を即死させます（外れるとダメージ 1）。",
-        "- **忍者**は、明かりの無い状態か 1/7 の確率で「急所を突く」判定を行い、条件次第で 5 倍ダメージや一撃死を狙えます。",
-      ],
-    },
-    {
-      file: "Analysis-Experience",
-      ja: "経験値",
-      src: "`src/monster/monster-damage.cpp`, `src/player/player-status-table.cpp`",
-      body: [
-        "## レベルアップに必要な経験値",
-        "",
-        "プレイヤーは累計経験値 `max_exp` が閾値に達するとレベルアップします。レベル `L` から `L+1` への閾値は次式です。",
-        "",
-        "```",
-        "必要累計経験値 ＝ player_exp[L−1] × expfact ÷ 100",
-        "```",
-        "",
-        "- `player_exp[]` … レベル別の基準経験値テーブル（`src/player/player-status-table.cpp`）。",
-        "- `expfact` … 経験値補正(%)。**種族の `r_exp` ＋ 職業の `c_exp`** で決まり、性格「しっかり者」は −15 されます。値が大きいほど必要経験値が増え、成長が遅くなります。",
-        "- 最大レベルは `PY_MAX_LEVEL`（50）。アンドロイドは経験値ではなく装備でレベルが決まる別系統で、専用テーブル `player_exp_a[]` を使います。",
-        "",
-        "## モンスター撃破で得る経験値",
-        "",
-        "モンスターへ与えたダメージに比例して経験値を得ます。1 回分の獲得量は概ね次式です。",
-        "",
-        "```",
-        "獲得exp ＝ 相手レベル × 相手の実効速度 × 与ダメージ",
-        "         ÷ ( (最大到達レベル＋2) × 種族の基本速度 × 平均最大HP×2 )",
-        "         × 種族経験値(mexp)",
-        "```",
-        "",
-        "相手が高レベル・高速・高HPなほど多く、自分の到達レベルが高いほど 1 体あたりの取り分は減ります。ダメージ比例なので、大ダメージで一気に倒すほど取りこぼしが減ります。",
-        "",
-        "### 各種ペナルティ",
-        "",
-        "| 条件 | 補正 |",
-        "| --- | --- |",
-        "| 地上（荒野）でダンジョン産モンスターを倒す | 分母 ×5（取得 1/5） |",
-        "| 増殖モンスター等 | 累計討伐数に応じ 1/4 を最大 8 回（`r_akills÷400`、上限 8） |",
-        "| 与ダメージが最大HPを大きく超える（休憩連射稼ぎ対策） | 超過 1 につき ×9/10 を最大 32 回 |",
-        "| [悪夢モード](Nightmare) | 分母 ×2（取得半減） |",
-        "",
-        "いずれもダメージを与えた瞬間に加算されるため、1 体を複数回に分けて倒しても合計はほぼ一定です。",
-      ],
-    },
-    {
-      file: "Analysis-Blows",
-      ja: "攻撃回数",
-      src: "`src/player/player-status.cpp`（calc_num_blow）, `src/combat/attack-power-table.cpp`",
-      body: [
-        "1 ターンあたりの近接攻撃回数 `num_blow` は、腕力・器用さ・武器重量・職業から決まります。二刀流や利き手/逆手は左右別々に計算されます。",
-        "",
-        "## 武器を装備している場合",
-        "",
-        "1. 職業ごとの基本値 `num`（回数上限）・`wgt`（基準重量）・`mul`（腕力係数）を取得します。",
-        "2. 実効除数 `div ＝ max(武器重量, wgt)`。",
-        "3. 腕力インデックス `str_index ＝ adj_str_blow[腕力] × mul ÷ div`（上限 11）。",
-        "   - 両手持ち補正: 戦士・狂戦士は `＋(lev÷23＋1)`、その他は ＋1。",
-        "   - 忍者は −1。",
-        "4. 器用さインデックス `dex_index ＝ adj_dex_blow[器用さ]`（上限 11）。",
-        "5. `num_blow ＝ blows_table[str_index][dex_index]` を求め、職業上限 `num` で頭打ちにします。",
-        "6. さらに次を加減算します。",
-        "   - 追加打撃（装備等の `extra_blows`）を加算。",
-        "   - 戦士 ＋`lev÷40`、狂戦士 ＋`lev÷23`、盗賊は軽い武器(50未満)かつ器用さ内部値30以上で ＋1。",
-        "   - 侍の「風塵」の型は −1。",
-        "   - 毒針は常に 1 回。",
-        "   - 忍者以外が忍者装備でない…等、適さない武器では回数半減。",
-        "   - 最低 1 回。",
-        "",
-        "## 素手（武術）の場合",
-        "",
-        "モンク・練気術師などの素手攻撃は別計算で、`blow_base ＝ レベル ＋ adj_dex_blow[器用さ]` を基準に、職業ごとの閾値表で段階的に回数が増えます（例: 練気術師は blow_base が 18 / 31 / 44 / 58 を超えるごとに ＋1）。",
-        "",
-        "## ポイント",
-        "",
-        "重い武器を無理に持つと回数が激減します。攻撃回数を伸ばすには、腕力・器用さと武器重量のバランスが重要です。",
-      ],
-    },
+    { file: "Analysis-MeleeWeapon", ja: "近接武器攻撃", cat: "combat", desc: "近接武器のダメージ計算（ダイス・スレイ・会心・各種ボーナス）", src: "`src/player-attack/player-attack.cpp`, `src/combat/slaying.cpp` ほか" },
+    { file: "Analysis-MartialArts", ja: "近接素手攻撃", cat: "combat", desc: "モンク等の武術打撃テーブルとダメージ", src: "`src/mind/monk-attack.cpp`, `src/combat/martial-arts-table.cpp`" },
+    { file: "Analysis-Shooting", ja: "射撃攻撃", cat: "combat", desc: "弓・弩の射撃ダメージ・命中・射程・矢弾破損", src: "`src/combat/shoot.cpp`, `src/system/baseitem/baseitem-key.cpp`" },
+    { file: "Analysis-Critical", ja: "会心の一撃", cat: "combat", desc: "近接・射撃のクリティカル判定式と威力倍率", src: "`src/combat/attack-criticality.cpp`, `src/combat/shoot.cpp`" },
+    { file: "Analysis-Blows", ja: "攻撃回数", cat: "combat", desc: "近接の攻撃回数（num_blow）の決定ルール", src: "`src/player/player-status.cpp`, `src/combat/attack-power-table.cpp`" },
+    { file: "Analysis-MonsterMelee", ja: "モンスターの近接攻撃", cat: "monster", desc: "モンスター打撃の命中・効果・状態異常", src: "`src/monster-attack/`" },
+    { file: "Analysis-MonsterSpells", ja: "モンスターの攻撃魔法", cat: "monster", desc: "ブレス/ボルト/ボール等のダメージ式", src: "`src/mspell/mspell-damage-calculator.cpp`" },
+    { file: "Analysis-MonsterFlags", ja: "モンスターフラグ", cat: "monster", desc: "種族フラグの分類と意味", src: "`src/monster-race/`" },
+    { file: "Analysis-MonsterDeath", ja: "モンスター死亡処理", cat: "monster", desc: "死亡時のドロップ・召喚・クエスト処理", src: "`src/monster-floor/monster-death.cpp` ほか" },
+    { file: "Analysis-Experience", ja: "経験値", cat: "chara", desc: "レベルアップ閾値とモンスター撃破経験値の計算", src: "`src/monster/monster-damage.cpp`, `src/player/player-status-table.cpp`" },
+    { file: "Analysis-StatMax", ja: "能力の最大値", cat: "chara", desc: "能力値の内部表現と上限（18/xx の仕組み）", src: "`src/birth/birth-stat.cpp`, `src/player/player-status.cpp`" },
+    { file: "Analysis-StatGain", ja: "能力が上昇時にどれだけ増えるか", cat: "chara", desc: "能力上昇時の増加量の計算", src: "`src/status/base-status.cpp`（inc_stat）" },
+    { file: "Analysis-Skills", ja: "技能", cat: "chara", desc: "武器・魔法などの熟練度とランク", src: "`src/player/player-skill.cpp`" },
+    { file: "Analysis-Regen", ja: "自然回復", cat: "chara", desc: "HP/MP の自然回復量の計算", src: "`src/hpmp/hp-mp-processor.cpp`, `src/hpmp/hp-mp-regenerator.cpp`" },
+    { file: "Analysis-Speed", ja: "加速内部値", cat: "chara", desc: "速度の内部値と行動頻度の関係", src: "`src/core/speed-table.cpp`, `src/system/gamevalue.h`" },
+    { file: "Analysis-TimedEffects", ja: "一時的効果", cat: "chara", desc: "加速・ヒーロー等の一時ステータス一覧", src: "`src/status/buff-setter.cpp` ほか" },
+    { file: "Analysis-SavingThrow", ja: "魔法防御", cat: "chara", desc: "セービングスローの算出式と抵抗判定", src: "`src/player/player-status.cpp`, `src/spell/spells-diceroll.cpp`" },
+    { file: "Analysis-Mutation", ja: "突然変異", cat: "chara", desc: "突然変異の分類・獲得契機・効果", src: "`src/mutation/`" },
+    { file: "Analysis-Curse", ja: "呪い", cat: "chara", desc: "装備の呪いの種類と効果", src: "`src/inventory/inventory-curse.cpp`, `src/object-enchant/object-curse.cpp`" },
   ];
+
+  const readBody = (file) => readFileSync(join(__dirname, "analysis", `${file}.md`), "utf8").replace(/\r?\n/g, "\n").trim();
 
   const analysisPages = ANALYSIS.map((e) => ({
     file: `${e.file}.md`,
-    content: [`# ${e.ja}`, "", analysisNav, "", ...e.body].join("\n") + guideFooter(e.src),
+    content: `# ${e.ja}\n\n${analysisNav}\n\n${readBody(e.file)}` + guideFooter(e.src),
   }));
 
-  const analysisIndex =
-    [
-      "# 解析 / Analysis",
-      "",
-      "変愚蛮怒のソースコードを読んで分かる内部仕様を、項目ごとに解説します。旧 Wiki（`mars.kmc.gr.jp/~dis/heng_wiki` の「解析」）の内容を **現行ソースから再検証** して移植したものです。",
-      "",
-      "| 項目 | 内容 |",
-      "| --- | --- |",
-      "| [会心の一撃](Analysis-Critical) | 近接・射撃のクリティカル判定式と威力倍率 |",
-      "| [経験値](Analysis-Experience) | レベルアップ閾値とモンスター撃破経験値の計算 |",
-      "| [攻撃回数](Analysis-Blows) | 近接の攻撃回数（num_blow）の決定ルール |",
-      "",
-      "※ 順次追加中です。関連: [スコアの算出方法](Score) ・ [鉄人オプション](Ironman)。",
-    ].join("\n") + guideFooter("`mars.kmc.gr.jp/~dis/heng_wiki` 解析/* を現行ソースで再検証");
+  const CATS = [
+    ["combat", "⚔️ 戦闘 / Combat"],
+    ["monster", "👹 モンスター / Monsters"],
+    ["chara", "🧙 キャラクター / Character"],
+  ];
+  const idx = [
+    "# 解析 / Analysis",
+    "",
+    "変愚蛮怒のソースコードを読んで分かる内部仕様を、項目ごとに解説します。旧 Wiki（`mars.kmc.gr.jp/~dis/heng_wiki` の「解析」）の内容を **現行ソースから再検証・再導出** して移植したものです。",
+    "",
+  ];
+  for (const [c, label] of CATS) {
+    const rows = ANALYSIS.filter((e) => e.cat === c);
+    if (!rows.length) continue;
+    idx.push(`## ${label}`, "", "| 項目 | 内容 |", "| --- | --- |");
+    for (const e of rows) idx.push(`| [${e.ja}](${e.file}) | ${e.desc} |`);
+    idx.push("");
+  }
+  idx.push("※ 旧 Wiki の全項目を順次移植中です。関連: [スコアの算出方法](Score) ・ [鉄人オプション](Ironman)。");
+  const analysisIndex = idx.join("\n") + guideFooter("`mars.kmc.gr.jp/~dis/heng_wiki` 解析/* を現行ソースで再検証");
 
   return [{ file: "Analysis.md", content: analysisIndex }, ...analysisPages];
 }
@@ -2175,8 +2068,7 @@ function buildHome() {
     `- 🧮 **[スコアの算出方法 / Scoring](Score)** — ハイスコアの計算式\n` +
     `- 🛡️ **[鉄人オプション / Ironman Options](Ironman)** — 高難度オプション各種\n` +
     `  - [店を使用しない](Ironman-Shops) ・ [最小フロア](Ironman-SmallestFloor) ・ [アリーナフロア強制](Ironman-ForceArenaFloor) ・ [常に特殊な部屋](Ironman-Rooms) ・ [悪夢モード](Nightmare) ・ [帰還・上り階段なし](Ironman-Downward)\n` +
-    `- 🔬 **[解析 / Analysis](Analysis)** — ソース解析による内部仕様\n` +
-    `  - [会心の一撃](Analysis-Critical) ・ [経験値](Analysis-Experience) ・ [攻撃回数](Analysis-Blows)\n` +
+    `- 🔬 **[解析 / Analysis](Analysis)** — ソースコードから再導出したゲーム内部仕様の解説（戦闘・モンスター・キャラクター）\n` +
     `\n---\n\n` +
     `> 🤖 全ページ自動生成。手動編集しないでください（\`tools/generate-wiki.mjs\` で再生成）。\n` +
     `> All pages auto-generated — do not edit by hand (regenerate via \`tools/generate-wiki.mjs\`).\n` +
@@ -2209,9 +2101,25 @@ function buildSidebar() {
     `  - [悪夢モード / Nightmare](Nightmare)\n` +
     `  - [帰還・上り階段なし / Downward](Ironman-Downward)\n` +
     `- [🔬 解析 / Analysis](Analysis)\n` +
-    `  - [会心の一撃 / Critical](Analysis-Critical)\n` +
-    `  - [経験値 / Experience](Analysis-Experience)\n` +
-    `  - [攻撃回数 / Blows](Analysis-Blows)\n`;
+    `  - [近接武器攻撃](Analysis-MeleeWeapon)\n` +
+    `  - [近接素手攻撃](Analysis-MartialArts)\n` +
+    `  - [射撃攻撃](Analysis-Shooting)\n` +
+    `  - [会心の一撃](Analysis-Critical)\n` +
+    `  - [攻撃回数](Analysis-Blows)\n` +
+    `  - [モンスターの近接攻撃](Analysis-MonsterMelee)\n` +
+    `  - [モンスターの攻撃魔法](Analysis-MonsterSpells)\n` +
+    `  - [モンスターフラグ](Analysis-MonsterFlags)\n` +
+    `  - [モンスター死亡処理](Analysis-MonsterDeath)\n` +
+    `  - [経験値](Analysis-Experience)\n` +
+    `  - [能力の最大値](Analysis-StatMax)\n` +
+    `  - [能力の上昇量](Analysis-StatGain)\n` +
+    `  - [技能](Analysis-Skills)\n` +
+    `  - [自然回復](Analysis-Regen)\n` +
+    `  - [加速内部値](Analysis-Speed)\n` +
+    `  - [一時的効果](Analysis-TimedEffects)\n` +
+    `  - [魔法防御](Analysis-SavingThrow)\n` +
+    `  - [突然変異](Analysis-Mutation)\n` +
+    `  - [呪い](Analysis-Curse)\n`;
   return [{ file: "_Sidebar.md", content }];
 }
 

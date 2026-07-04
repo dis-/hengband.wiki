@@ -31,5 +31,5 @@
 
 ---
 
-> 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player/player-status.cpp`（calc_num_blow）, `src/combat/attack-power-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
+> 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player/player-status.cpp`, `src/combat/attack-power-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
 > 生成 / Generated: 2026-07-04 03:09 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
