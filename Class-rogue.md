@@ -18,7 +18,26 @@
 
 ## 戦闘・装備上の特徴
 
-盗賊の固有能力は、近接攻撃そのものの威力を増やすのではなく、攻撃後の位置取りを変える。「ヒット＆アウェイ」は攻撃と離脱を同じ能力で扱うため、隣接状態を維持したくない相手への戦闘手段になる。
+盗賊は「ヒット＆アウェイ」で攻撃後に離脱できるほか、次のような盗賊固有の戦闘補正を持つ。
+
+### 軽量武器への攻撃回数ボーナス
+
+装備武器の重量が 50（5.0 ポンド）未満で、かつ器用さの内部値が 30 以上のとき、その手の打撃回数が **+1** される（`player-status.cpp` の `num_blow` 計算）。軽い武器を選ぶほど手数で有利になる。
+
+### 不意打ち
+
+近接武器を装備しているとき、相手の状態に応じてダメージ倍率がかかる（`process_surprise_attack` / `calc_surprise_attack_damage`）。忍者と共通の処理だが、盗賊では次の2種が発生する。
+
+| 相手の状態 | 効果 | ダメージ倍率 |
+|---|---|---|
+| 眠っていて視認できる | 急所攻撃（backstab） | ×(3 + レベル/20)（Lv50 で最大 ×5） |
+| 逃げていて視認できる | 追い打ち（stab_fleeing） | ×1.5 |
+
+（忍者専用の「奇襲」（surprise_attack）は、忍者の隠密状態を要するため盗賊では発生しない。）
+
+### スリングへのボーナス
+
+射撃の矢弾が弾（スリング用、`SHOT`）のとき、射撃回数の内部倍率に **+レベル×4** の盗賊専用加算が入る（`player-status.cpp`）。盗賊はスリングを撃つと手数が大きく伸びる。
 
 技能や装備による一般的な判定は職業ページの自動生成項目と [技能](Analysis-Skills) を参照する。
 
@@ -171,6 +190,7 @@
 
 - 魔法種別 / Magic type: 仙術/Sorcery
 - 詠唱能力値 / Spellcasting stat: 知能/Intelligence
+- 使用できる魔法領域: **1つ**
 - 選択可能領域 / Realm: 仙術/Sorcery, 暗黒/Death, トランプ/Trump, 秘術/Arcane, 匠/Craft（この中から1つを選択）
 - 習得可能な呪文の詳細は **[クラス別魔法: 盗賊](Class-Magic-rogue)** を参照。
 
@@ -200,4 +220,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 18:42 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 18:49 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

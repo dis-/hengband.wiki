@@ -2136,12 +2136,15 @@ function buildClassPages() {
       const r2 = realm2Choices.get(token);
       const fmt = (arr) => arr.map((t) => (t === "HEX" ? "呪術/Hex" : bothOf(L, "realmLabel", t))).join(", ");
       if (r1 && r1.length && r2 && r2.length) {
+        out.push(`- 使用できる魔法領域: **最大2つ**（第一領域は必須、第二領域は任意で追加）`);
         out.push(`- 第一領域 / First realm: ${fmt(r1)}${r1.length === 1 ? "（固定）" : "（この中から1つを生成時に選択）"}`);
         out.push(`- 第二領域 / Second realm: ${fmt(r2)}（この中から任意で1つを追加選択）`);
       } else if (r1 && r1.length) {
+        out.push(`- 使用できる魔法領域: **1つ**`);
         out.push(`- 選択可能領域 / Realm: ${fmt(r1)}${r1.length === 1 ? "（固定）" : "（この中から1つを選択）"}`);
       } else {
-        out.push(`- 選択可能領域 / Realms: ${realms}（制約なし）`);
+        out.push(`- 使用できる魔法領域: 全領域（選択の制約なし）`);
+        out.push(`- 選択可能領域 / Realms: ${realms}`);
       }
       out.push(`- 習得可能な呪文の詳細は **[クラス別魔法: ${esc(lbl.ja)}](Class-Magic-${slug})** を参照。`);
     } else {

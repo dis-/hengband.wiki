@@ -10,14 +10,9 @@
 
 レンジャーは自然界と特別な関係を持つ職業で、呪文の詳細は [クラス別魔法: レンジャー](Class-Magic-ranger) を参照。
 
-```
-Uコマンド: モンスター調査
-最低Lv: 15
-消費: 20
-能力値: 知能
-失敗率: 12%
-効果: モンスターの属性、残り体力、最大体力、スピード、正体を知る。
-```
+| 能力 | 最低Lv | 消費 | 能力値 | 失敗率 | 効果 |
+|---|---:|---:|---|---:|---|
+| モンスター調査 | 15 | 20 | 知能 | 12% | モンスターの属性、残り体力、最大体力、スピード、正体を知る。 |
 
 ## 戦闘・装備上の特徴
 
@@ -176,6 +171,7 @@ Uコマンド: モンスター調査
 
 - 魔法種別 / Magic type: 仙術/Sorcery
 - 詠唱能力値 / Spellcasting stat: 知能/Intelligence
+- 使用できる魔法領域: **最大2つ**（第一領域は必須、第二領域は任意で追加）
 - 第一領域 / First realm: 自然/Nature（固定）
 - 第二領域 / Second realm: 仙術/Sorcery, カオス/Chaos, 暗黒/Death, トランプ/Trump, 秘術/Arcane, 悪魔/Daemon（この中から任意で1つを追加選択）
 - 習得可能な呪文の詳細は **[クラス別魔法: レンジャー](Class-Magic-ranger)** を参照。
@@ -206,4 +202,4 @@ Uコマンド: モンスター調査
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 18:42 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 18:49 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

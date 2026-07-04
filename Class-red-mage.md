@@ -12,14 +12,9 @@
 
 秘術以外の領域では、上位の魔法書を使えない。ソース上は秘術以外かつ魔法書番号が 2 より大きい場合に選択不可になる。
 
-```
-Uコマンド: 連続魔
-最低Lv: 48
-消費: 20
-能力値: 知能
-失敗率: 0%
-効果: 1回の行動で2つの呪文を詠唱する。
-```
+| 能力 | 最低Lv | 消費 | 能力値 | 失敗率 | 効果 |
+|---|---:|---:|---|---:|---|
+| 連続魔 | 48 | 20 | 知能 | 0% | 1回の行動で2つの呪文を詠唱する。 |
 
 呪文の詳細は [クラス別魔法: 赤魔道師](Class-Magic-red-mage) を参照。
 
@@ -178,7 +173,8 @@ Uコマンド: 連続魔
 
 - 魔法種別 / Magic type: 仙術/Sorcery
 - 詠唱能力値 / Spellcasting stat: 知能/Intelligence
-- 選択可能領域 / Realms: 生命/Life, 仙術/Sorcery, 自然/Nature, カオス/Chaos, 暗黒/Death, トランプ/Trump, 秘術/Arcane, 匠/Craft, 悪魔/Daemon, 破邪/Crusade（制約なし）
+- 使用できる魔法領域: 全領域（選択の制約なし）
+- 選択可能領域 / Realms: 生命/Life, 仙術/Sorcery, 自然/Nature, カオス/Chaos, 暗黒/Death, トランプ/Trump, 秘術/Arcane, 匠/Craft, 悪魔/Daemon, 破邪/Crusade
 - 習得可能な呪文の詳細は **[クラス別魔法: 赤魔道師](Class-Magic-red-mage)** を参照。
 
 ## 称号 / Titles
@@ -207,4 +203,4 @@ Uコマンド: 連続魔
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 18:42 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 18:49 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
