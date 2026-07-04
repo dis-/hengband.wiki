@@ -388,11 +388,14 @@ function loadPlayerRaces() {
       const cls = (p[2] || "").replace("PlayerClassType::", "").trim();
       const clsLg = classLegend.get(cls);
       const notClass = String(p[3] || "").trim() === "true";
+      const condJa = clsLg ? `${notClass ? "非" : ""}${clsLg.ja}` : "";
       const cond = clsLg ? `${notClass ? "非" : ""}${clsLg.ja}/${clsLg.en}` : "";
       return {
         token: tok,
+        labelJa: esc(lg.ja),
         label: biCell(lg.ja, lg.en),
         level,
+        condJa,
         cond,
         text: [biCell(lg.ja, lg.en), level, cond].filter(Boolean).join(" "),
       };
@@ -1326,6 +1329,7 @@ function buildDungeon() {
 function buildRace() {
   const races = loadPlayerRaces();
   const anchor = (r) => `race-${r.id}`;
+  const japanesePart = (value) => String(value || "").split(/\s*\/\s*/)[0];
   const sustainTokens = ["TR_SUST_STR", "TR_SUST_INT", "TR_SUST_WIS", "TR_SUST_DEX", "TR_SUST_CON", "TR_SUST_CHR"];
   const resistanceOrder = [
     "ACID", "ELEC", "FIRE", "COLD", "POIS", "LITE", "DARK", "SHARDS", "BLIND",
@@ -1365,49 +1369,60 @@ function buildRace() {
     const prefix = match[1] === "IM" ? biCell("無効", "Imm") : biCell("弱点", "Vuln");
     return `${prefix}: ${base}`;
   };
+  const intrinsicLabelJa = (entry) => {
+    const match = entry.token.match(/^TR_(IM|VUL)_(.+)$/);
+    if (!match) {
+      if (entry.token === "TR_LITE_1") return "永久光源";
+      return entry.labelJa;
+    }
+    const base = match[2] === "DARK" ? "暗黒" : entry.labelJa;
+    return `${match[1] === "IM" ? "無効" : "弱点"}:${base}`;
+  };
   const intrinsicColumns = [];
   const seenIntrinsics = new Set();
   for (const r of races) {
     for (const e of r.extraEntries) {
       if (e.token.startsWith("TR_SUST_") || seenIntrinsics.has(e.token)) continue;
       seenIntrinsics.add(e.token);
-      intrinsicColumns.push({ token: e.token, label: intrinsicLabel(e) });
+      intrinsicColumns.push({ token: e.token, label: intrinsicLabel(e), labelJa: intrinsicLabelJa(e) });
     }
   }
   intrinsicColumns.sort(compareRank);
-  const intrinsicCell = (r, token) => {
+  const resistanceColumns = intrinsicColumns.filter((c) => /^TR_(RES|IM|VUL)_/.test(c.token));
+  const otherColumns = intrinsicColumns.filter((c) => !/^TR_(RES|IM|VUL)_/.test(c.token));
+  const intrinsicCell = (r, token, japaneseOnly = false) => {
     const hits = r.extraEntries.filter((e) => e.token === token);
     if (!hits.length) return "";
-    return hits.map((e) => [e.level, e.cond].filter(Boolean).join(" ") || "○").join("<br>");
+    return hits.map((e) => [e.level, japaneseOnly ? e.condJa : e.cond].filter(Boolean).join(" ") || "○").join("<br>");
   };
   const statCell = (r, index) => {
     const value = sgn(r.stats[index]);
     const hits = r.extraEntries.filter((e) => e.token === sustainTokens[index]);
     if (!hits.length) return value;
     const sustain = hits.map((e) => {
-      const condition = [e.level, e.cond].filter(Boolean).join(" ");
-      return `${biCell("維持", "Sust")}${condition ? ` (${condition})` : ""}`;
+      const condition = [e.level, e.condJa].filter(Boolean).join(" ");
+      return `維持${condition ? ` (${condition})` : ""}`;
     }).join("<br>");
     return `${value}<br>${sustain}`;
   };
   const statRows = races.map((r) => [
-    `[${biCell(r.title.ja, r.title.en)}](#${anchor(r)})`,
+    `[${esc(r.title.ja)}](#${anchor(r)})`,
     esc(r.symbol),
     ...r.stats.map((_, index) => statCell(r, index)),
     String(r.hp),
     `${r.exp}%`,
     `${r.infra * 10}ft`,
-    LIFE_LABEL[r.life] || r.life,
-    FOOD_LABEL[r.food] || r.food,
+    japanesePart(LIFE_LABEL[r.life] || r.life),
+    japanesePart(FOOD_LABEL[r.food] || r.food),
   ]);
   const skillRows = races.map((r) => [
-    `[${biCell(r.title.ja, r.title.en)}](#${anchor(r)})`,
+    `[${esc(r.title.ja)}](#${anchor(r)})`,
     ...r.skills.map(sgn),
   ]);
-  const skillHead = ["種族 / Race", "解除 / Dis", "魔道具 / Dev", "魔防 / Save", "隠密 / Stl", "探索 / Srh", "知覚 / Fos", "打撃 / Melee", "射撃 / Shoot"];
-  const intrinsicRows = races.map((r) => [
-    `[${biCell(r.title.ja, r.title.en)}](#${anchor(r)})`,
-    ...intrinsicColumns.map((c) => intrinsicCell(r, c.token)),
+  const skillHead = ["種族", "解除", "魔道具", "魔防", "隠密", "探索", "知覚", "打撃", "射撃"];
+  const intrinsicRows = (columns) => races.map((r) => [
+    `[${esc(r.title.ja)}](#${anchor(r)})`,
+    ...columns.map((c) => intrinsicCell(r, c.token, true)),
   ]);
   let body =
     pageHead(
@@ -1418,12 +1433,14 @@ function buildRace() {
     ) +
     `\n旧 spoiler wiki の「種族」ページ構成を参考にしつつ、値は本体ソースから抽出しています。 / Layout is inspired by the legacy spoiler wiki, but values are extracted from source code.\n\n` +
     `## 能力・基本値 / Stats\n\n` +
-    mdTable(["種族 / Race", "記号 / Sym", ...RACE_STAT, "HD", "経験 / EXP", "赤外線 / Infra", "生命 / Life", "食料 / Food"], statRows) +
+    mdTable(["種族", "記号", ...RACE_STAT.map(japanesePart), "HD", "経験", "赤外線", "生命", "食料"], statRows) +
     `\n\n## 技能修正 / Skill Modifiers\n\n` +
     mdTable(skillHead, skillRows) +
-    `\n\n## 耐性・能力 / Resistances and Intrinsics\n\n` +
+    `\n\n## 耐性 / Resistances\n\n` +
     `セルの \`○\` は最初から有効、\`LvN+\` はそのレベル以上で有効、職業名つきのものは該当条件でのみ有効です。値は \`src/player/race-info-table.cpp\` の \`extra_flags\` から生成しています。\n\n` +
-    mdTable(["種族 / Race", ...intrinsicColumns.map((c) => c.label)], intrinsicRows) +
+    mdTable(["種族", ...resistanceColumns.map((c) => c.labelJa)], intrinsicRows(resistanceColumns)) +
+    `\n\n## その他能力 / Other Intrinsics\n\n` +
+    mdTable(["種族", ...otherColumns.map((c) => c.labelJa)], intrinsicRows(otherColumns)) +
     `\n\n## 種族別詳細 / Details\n`;
 
   for (const r of races) {
@@ -1432,13 +1449,13 @@ function buildRace() {
     const female = `身長 ${r.female[0]}±${r.female[1]}%, 体重 ${r.female[2]}±${r.female[3]}%`;
     const classes = r.classes.length === D.ClassMagic.length ? "全職業 / All classes" : esc(r.classes.join(", "));
     const powerRows = r.powers.map((p) => [
-      biCell(p.name.ja, p.name.en),
+      esc(p.name.ja),
       esc(p.min || ""),
       esc(p.cost || ""),
-      esc(p.stat || ""),
+      esc(japanesePart(p.stat)),
       esc(p.fail || ""),
       esc(p.info || ""),
-      biCell(p.text.ja, p.text.en),
+      esc(p.text.ja),
     ]);
     body +=
       `\n<a name="${anchor(r)}"></a>\n\n` +
@@ -1452,7 +1469,7 @@ function buildRace() {
     if (powerRows.length) {
       body +=
         `\n` +
-        mdTable(["レイシャルパワー / Power", "Lv", "Cost", "能力 / Stat", "失敗 / Fail", "情報 / Info", "効果 / Effect"], powerRows) +
+        mdTable(["レイシャルパワー", "レベル", "消費", "能力", "失敗率", "情報", "効果"], powerRows) +
         `\n`;
     }
   }
