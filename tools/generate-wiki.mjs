@@ -3572,6 +3572,7 @@ function buildSidebar() {
     `### 📖 データ仕様 / Data Reference\n\n` +
     `- [🧬 種族 / Races](Races)\n` +
     `- [🧑‍🚀 職業 / Classes](Classes)\n` +
+    `  - [🎓 クラス別魔法 / Class Magic](Class-Magic)\n` +
     `- [🙂 性格 / Personalities](Personalities)\n` +
     `- [👹 モンスター / Monsters](Monsters)\n` +
     `  - [🔤 記号から / By symbol](Monsters-by-Symbol)\n` +
@@ -3581,7 +3582,6 @@ function buildSidebar() {
     `- [🏰 ダンジョン / Dungeons](Dungeons)\n` +
     `- [🌲 地形 / Terrain](Terrain)\n` +
     `- [✨ 呪文 / Spells](Spells)\n` +
-    `- [🎓 クラス別魔法 / Class Magic](Class-Magic)\n` +
     `- [🏟️ アリーナ（テルモラ闘技場） / Telmora Arena](Arena)\n` +
     `- [🎮 ゲームモード / Game Modes](GameModes)\n` +
     `- [⚙️ ゲームオプション / Game Options](GameOptions)\n` +
