@@ -18,7 +18,7 @@ const md = new MarkdownIt({ html: true, linkify: false, breaks: false });
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
 const NAV = [
-  ["index.html", "🏠 ホーム"], ["Monsters.html", "👹 モンスター"], ["Items.html", "🗡️ アイテム"],
+  ["index.html", "🏠 ホーム"], ["Races.html", "🧬 種族"], ["Monsters.html", "👹 モンスター"], ["Items.html", "🗡️ アイテム"],
   ["Artifacts.html", "💎 アーティファクト"], ["Dungeons.html", "🏰 ダンジョン"], ["Terrain.html", "🌲 地形"],
   ["Spells.html", "✨ 呪文"], ["Class-Magic.html", "🎓 クラス別魔法"],
   ["Score.html", "🧮 スコア"], ["Ironman.html", "🛡️ 鉄人"], ["Analysis.html", "🔬 解析"],
@@ -167,6 +167,12 @@ for (const m of load("MonraceDefinitions.jsonc").monsters) {
 }
 for (const a of load("ArtifactDefinitions.jsonc").artifacts) { if (a.id !== 0) index.push({ ja: a.name.ja, en: a.name.en, url: artPage(a.base_item && a.base_item.type_value), t: "アーティファクト" }); }
 for (const b of load("BaseitemDefinitions.jsonc").baseitems) { if (b.id !== 0) index.push({ ja: b.name.ja, en: (b.name.en || "").replace(/[&~]/g, "").trim(), url: itemPage(b.itemkind && b.itemkind.type_value), t: "アイテム" }); }
+try {
+  const racesMd = readFileSync(join(WIKI, "Races.md"), "utf8");
+  for (const m of racesMd.matchAll(/<a name="(race-\d+)"><\/a>\s+###\s+(.+?)\s+\/\s+(.+?)\n/g)) {
+    index.push({ ja: m[2], en: m[3], url: `Races.html#${m[1]}`, t: "種族" });
+  }
+} catch {}
 for (const [h, t] of NAV) index.push({ ja: t.replace(/^\S+\s/, ""), en: h.replace(".html", ""), url: h, t: "ページ" });
 
 mkdirSync(OUT, { recursive: true });

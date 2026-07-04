@@ -1,6 +1,7 @@
 ### 📖 データ仕様 / Data Reference
 
 - [🏠 ホーム / Home](Home)
+- [🧬 種族 / Races](Races)
 - [👹 モンスター / Monsters](Monsters)
   - [🔤 記号から / By symbol](Monsters-by-Symbol)
   - [🔎 名前で検索 / By name](Monsters-by-Name)

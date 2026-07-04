@@ -6,6 +6,7 @@ Bilingual (Japanese / English) reference tables auto-generated from Hengband's g
 
 ## ページ / Pages
 
+- 🧬 **[種族 / Races](Races)** — 38 種族 / races
 - 👹 **[モンスター / Monsters](Monsters)** — 1407 種 / entries
 - 🗡️ **[ベースアイテム / Base Items](Items)** — 642
 - 💎 **[アーティファクト / Artifacts](Artifacts)** — 270
@@ -26,4 +27,4 @@ Bilingual (Japanese / English) reference tables auto-generated from Hengband's g
 
 > 🤖 全ページ自動生成。手動編集しないでください（`tools/generate-wiki.mjs` で再生成）。
 > All pages auto-generated — do not edit by hand (regenerate via `tools/generate-wiki.mjs`).
-> 生成 / Generated: 2026-07-04 01:46 UTC · hengband `5ebae9734`
+> 生成 / Generated: 2026-07-04 02:38 UTC · hengband `5ebae9734`

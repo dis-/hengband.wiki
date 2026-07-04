@@ -32,6 +32,15 @@ try {
   /* no readings file: gojūon index falls back to raw JA names */
 }
 
+// Source-derived detailed spell effects (JP), keyed "REALM|spell_tag". Hand-curated
+// from src/realm/realm-*.cpp (each spell's CAST/INFO logic). Optional; blank if absent.
+let SPELL_EFFECTS = {};
+try {
+  SPELL_EFFECTS = JSON.parse(readFileSync(join(__dirname, "spell-effects.json"), "utf8"));
+} catch {
+  /* no effects file yet */
+}
+
 let COMMIT = "";
 try {
   COMMIT = execSync(`git -C "${REPO}" rev-parse --short HEAD`, { encoding: "utf8" }).trim();
@@ -60,6 +69,7 @@ const D = {
   Spell: load("SpellDefinitions.jsonc").realms,
   ClassMagic: load("ClassMagicDefinitions.jsonc").classes,
 };
+const readSource = (rel) => readFileSync(join(REPO, rel), "utf8");
 
 // ---------- generic helpers ----------
 
@@ -163,6 +173,256 @@ function symbolCell(e) {
 }
 
 const stripEn = (s) => (s || "").replace(/[&~]/g, "").replace(/\s+/g, " ").trim();
+
+// ---------- source-backed player race helpers ----------
+
+function extractBalanced(source, openAt) {
+  let depth = 0;
+  let quote = "";
+  let escNext = false;
+  for (let i = openAt; i < source.length; i++) {
+    const ch = source[i];
+    if (quote) {
+      if (escNext) escNext = false;
+      else if (ch === "\\") escNext = true;
+      else if (ch === quote) quote = "";
+      continue;
+    }
+    if (ch === '"' || ch === "'") {
+      quote = ch;
+      continue;
+    }
+    if (ch === "{") depth++;
+    else if (ch === "}") {
+      depth--;
+      if (depth === 0) return source.slice(openAt + 1, i);
+    }
+  }
+  throw new Error("unbalanced initializer");
+}
+
+function splitTopLevel(source) {
+  const out = [];
+  let depth = 0;
+  let quote = "";
+  let escNext = false;
+  let start = 0;
+  for (let i = 0; i < source.length; i++) {
+    const ch = source[i];
+    if (quote) {
+      if (escNext) escNext = false;
+      else if (ch === "\\") escNext = true;
+      else if (ch === quote) quote = "";
+      continue;
+    }
+    if (ch === '"' || ch === "'") {
+      quote = ch;
+      continue;
+    }
+    if (ch === "{" || ch === "(" || ch === "[") depth++;
+    else if (ch === "}" || ch === ")" || ch === "]") depth--;
+    else if (ch === "," && depth === 0) {
+      const part = source.slice(start, i).trim();
+      if (part) out.push(part);
+      start = i + 1;
+    }
+  }
+  const tail = source.slice(start).trim();
+  if (tail) out.push(tail);
+  return out;
+}
+
+function innerBraces(source) {
+  const i = source.indexOf("{");
+  return i < 0 ? "" : extractBalanced(source, i);
+}
+
+function cppStringPair(source) {
+  const m = source.match(/_\(\s*"((?:\\.|[^"\\])*)"\s*,\s*"((?:\\.|[^"\\])*)"\s*\)/s) || source.match(/\{\s*"((?:\\.|[^"\\])*)"\s*,\s*"((?:\\.|[^"\\])*)"\s*\}/s);
+  return m ? { ja: m[1].replace(/\\"/g, '"'), en: m[2].replace(/\\"/g, '"') } : { ja: "", en: "" };
+}
+
+function cppNumber(source) {
+  const s = source.trim();
+  if (/^0x/i.test(s)) return parseInt(s, 16);
+  return parseInt(s, 10);
+}
+
+function enumValues(rel, enumName) {
+  const src = readSource(rel);
+  const at = src.indexOf(enumName);
+  const body = extractBalanced(src, src.indexOf("{", at));
+  const values = [];
+  for (const raw of splitTopLevel(body)) {
+    const token = raw.replace(/\/\/.*$/gm, "").replace(/\/\*[\s\S]*?\*\//g, "").trim().split(/\s*=\s*/)[0].trim();
+    if (token && token !== "MAX") values.push(token);
+  }
+  return values;
+}
+
+function buildFlagLabels() {
+  const src = readSource("src/wizard/spoiler-table.cpp");
+  const labels = new Map();
+  for (const m of src.matchAll(/\{\s*(TR_[A-Z0-9_]+)\s*,\s*_\("((?:\\.|[^"\\])*)"\s*,\s*"((?:\\.|[^"\\])*)"\)\s*\}/g)) {
+    labels.set(m[1], { ja: m[2], en: m[3] });
+  }
+  return labels;
+}
+
+const RACE_STAT = ["腕力 / STR", "知能 / INT", "賢さ / WIS", "器用 / DEX", "耐久 / CON", "魅力 / CHR"];
+const STAT_TOKEN = { A_STR: "腕力/STR", A_INT: "知能/INT", A_WIS: "賢さ/WIS", A_DEX: "器用/DEX", A_CON: "耐久/CON", A_CHR: "魅力/CHR" };
+const LIFE_LABEL = {
+  LIVING: "生物 / Living",
+  UNDEAD: "不死 / Undead",
+  DEMON: "悪魔 / Demon",
+  NONLIVING: "非生物 / Non-living",
+};
+const FOOD_LABEL = {
+  RATION: "食料 / Ration",
+  WATER: "水 / Water",
+  OIL: "油 / Oil",
+  BLOOD: "血 / Blood",
+  MANA: "魔力 / Mana",
+  CORPSE: "死体 / Corpse",
+};
+
+function sourceExpr(source) {
+  const src = (source || "").trim();
+  const fm = src.match(/^format\("([^"]+)"\s*,\s*([\s\S]+)\)$/);
+  if (fm) {
+    const args = splitTopLevel(fm[2]);
+    const label = { KWD_DAM: "ダメージ", KWD_DURATION: "期間", KWD_SPHERE: "範囲", KWD_POWER: "パワー" }[args[0]?.trim()] || args[0]?.trim() || "";
+    const a = args.slice(1).map((x) => sourceExpr(x));
+    if (fm[1] === "%s%d") return `${label} ${a[0] || ""}`.trim();
+    if (fm[1] === "%s%dd%d") return `${label} ${a[0] || ""}d${a[1] || ""}`.trim();
+    if (fm[1] === "%s%d+d%d") return `${label} ${a[0] || ""}+d${a[1] || ""}`.trim();
+  }
+  return src
+    .replace(/rc_ptr->lvl|player_ptr->lev/g, "Lv")
+    .replace(/rc_ptr->is_warrior \? 5 : 10/g, "戦士なら5、それ以外10")
+    .replace(/rc_ptr->is_warrior \? 6 : 12/g, "戦士なら6、それ以外12")
+    .replace(/KWD_DAM/g, "ダメージ")
+    .replace(/KWD_DURATION/g, "期間")
+    .replace(/KWD_SPHERE/g, "範囲")
+    .replace(/KWD_POWER/g, "パワー")
+    .replace(/format\((.*)\)/s, "$1")
+    .replace(/"/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function parseRacePowers(raceEnums) {
+  const src = readSource("src/racial/race-racial-command-setter.cpp");
+  const labels = new Map(raceEnums.map((r) => [r, []]));
+  const body = src.slice(src.indexOf("void set_race_racial_command"));
+  let cases = [];
+  let chunk = "";
+  const flush = () => {
+    if (!cases.length || !chunk.includes("rc_ptr->add_power")) return;
+    const parts = chunk.split(/(?=rpi\s*=\s*rpi_type\()/g).filter((p) => p.match(/rpi\s*=\s*rpi_type\(/));
+    const common = chunk.slice(chunk.lastIndexOf("rc_ptr->add_power") < 0 ? 0 : 0);
+    for (const part of parts) {
+      const name = cppStringPair(part);
+      if (!name.ja && !name.en) continue;
+      const text = cppStringPair((part.match(/rpi\.text\s*=\s*_\([\s\S]*?\);/s) || [""])[0]);
+      const get = (re) => (part.match(re) || chunk.match(re) || [])[1] || "";
+      const power = {
+        name,
+        text,
+        info: sourceExpr(get(/rpi\.info\s*=\s*([^;]+);/s)),
+        min: get(/rpi\.min_level\s*=\s*([^;]+);/s),
+        cost: sourceExpr(get(/rpi\.cost\s*=\s*([^;]+);/s)),
+        stat: STAT_TOKEN[get(/rpi\.stat\s*=\s*([^;]+);/s).trim()] || get(/rpi\.stat\s*=\s*([^;]+);/s).trim(),
+        fail: sourceExpr(get(/rpi\.fail\s*=\s*([^;]+);/s)),
+      };
+      for (const c of cases) labels.get(c)?.push(power);
+    }
+  };
+  for (const line of body.split(/\r?\n/)) {
+    const cm = line.match(/case PlayerRaceType::([A-Z_]+):/);
+    if (cm) {
+      cases.push(cm[1]);
+      chunk += line + "\n";
+      continue;
+    }
+    if (/^\s*default:/.test(line)) {
+      flush();
+      cases = [];
+      chunk = "";
+      continue;
+    }
+    chunk += line + "\n";
+    if (/^\s*break;/.test(line)) {
+      flush();
+      cases = [];
+      chunk = "";
+    }
+  }
+  return labels;
+}
+
+function parseRaceExplanations() {
+  const src = readSource("src/birth/birth-explanations-table.cpp");
+  const at = src.indexOf("const std::vector<std::string_view> race_explanations");
+  const body = extractBalanced(src, src.indexOf("{", at));
+  return splitTopLevel(body).map(cppStringPair);
+}
+
+function loadPlayerRaces() {
+  const raceEnums = enumValues("src/player-info/race-types.h", "enum class PlayerRaceType");
+  const classEnums = enumValues("src/player-info/class-types.h", "enum class PlayerClassType");
+  const classLegend = legends("ClassMagic").classLabel || new Map();
+  const flagLabels = buildFlagLabels();
+  const powers = parseRacePowers(raceEnums);
+  const explanations = parseRaceExplanations();
+  const src = readSource("src/player/race-info-table.cpp");
+  const at = src.indexOf("const player_race_info race_info");
+  const body = extractBalanced(src, src.indexOf("{", at));
+  return splitTopLevel(body).map((raw, id) => {
+    const f = splitTopLevel(innerBraces(raw));
+    const extraEntries = splitTopLevel(innerBraces(f[27] || "")).map((x) => {
+      const p = splitTopLevel(innerBraces(x));
+      const tok = (p[0] || "").trim();
+      const lg = flagLabels.get(tok) || { ja: tok, en: tok };
+      const level = p[1] && cppNumber(p[1]) > 1 ? `Lv${cppNumber(p[1])}+` : "";
+      const cls = (p[2] || "").replace("PlayerClassType::", "").trim();
+      const clsLg = classLegend.get(cls);
+      const notClass = String(p[3] || "").trim() === "true";
+      const cond = clsLg ? `${notClass ? "非" : ""}${clsLg.ja}/${clsLg.en}` : "";
+      return {
+        token: tok,
+        label: biCell(lg.ja, lg.en),
+        level,
+        cond,
+        text: [biCell(lg.ja, lg.en), level, cond].filter(Boolean).join(" "),
+      };
+    });
+    const choice = cppNumber(f[24] || "0");
+    const classes = classEnums.filter((_, i) => (choice & (1 << i)) !== 0).map((c) => classLegend.get(c)?.ja || c);
+    return {
+      id,
+      token: raceEnums[id],
+      title: cppStringPair(f[0]),
+      symbol: (f[1] || "").replace(/"/g, "").trim(),
+      stats: splitTopLevel(innerBraces(f[2])).map(cppNumber),
+      skills: f.slice(3, 11).map(cppNumber),
+      hp: cppNumber(f[11]),
+      exp: cppNumber(f[12]),
+      age: [cppNumber(f[13]), cppNumber(f[14])],
+      male: f.slice(15, 19).map(cppNumber),
+      female: f.slice(19, 23).map(cppNumber),
+      infra: cppNumber(f[23]),
+      choice,
+      classes,
+      life: (f[25] || "").replace("PlayerRaceLifeType::", "").trim(),
+      food: (f[26] || "").replace("PlayerRaceFoodType::", "").trim(),
+      extra: extraEntries.map((e) => e.text),
+      extraEntries,
+      powers: powers.get(raceEnums[id]) || [],
+      explanation: explanations[id] || { ja: "", en: "" },
+    };
+  });
+}
 
 // ---------- custom per-category cell renderers ----------
 
@@ -1063,6 +1323,151 @@ function buildDungeon() {
   return [{ file: "Dungeons.md", content: body + legendBlocks(cat) + footer(cat) }];
 }
 
+function buildRace() {
+  const races = loadPlayerRaces();
+  const anchor = (r) => `race-${r.id}`;
+  const sustainTokens = ["TR_SUST_STR", "TR_SUST_INT", "TR_SUST_WIS", "TR_SUST_DEX", "TR_SUST_CON", "TR_SUST_CHR"];
+  const resistanceOrder = [
+    "ACID", "ELEC", "FIRE", "COLD", "POIS", "LITE", "DARK", "SHARDS", "BLIND",
+    "CONF", "CHAOS", "NETHER", "SOUND", "NEXUS", "DISEN", "FEAR", "WATER",
+  ];
+  const otherOrder = [
+    "TR_FREE_ACT", "TR_SEE_INVIS", "TR_HOLD_EXP", "TR_TELEPATHY", "TR_REGEN",
+    "TR_SLOW_DIGEST", "TR_SPEED", "TR_LEVITATION", "TR_LITE_1",
+  ];
+  const intrinsicRank = (token) => {
+    const match = token.match(/^TR_(RES|IM|VUL)_(.+)$/);
+    if (match) {
+      const element = resistanceOrder.indexOf(match[2]);
+      const kind = { RES: 0, IM: 1, VUL: 2 }[match[1]];
+      return [0, element < 0 ? resistanceOrder.length : element, kind, token];
+    }
+    const other = otherOrder.indexOf(token);
+    return [1, other < 0 ? otherOrder.length : other, 0, token];
+  };
+  const compareRank = (a, b) => {
+    const ar = intrinsicRank(a.token);
+    const br = intrinsicRank(b.token);
+    for (let i = 0; i < ar.length; i++) {
+      const cmp = typeof ar[i] === "number" ? ar[i] - br[i] : ar[i].localeCompare(br[i]);
+      if (cmp) return cmp;
+    }
+    return 0;
+  };
+  const intrinsicLabel = (entry) => {
+    const match = entry.token.match(/^TR_(IM|VUL)_(.+)$/);
+    if (!match) {
+      if (entry.token === "TR_LITE_1") return biCell("永久光源", "Permanent Light");
+      return entry.label;
+    }
+    const fallback = { DARK: ["暗黒", "Dark"] }[match[2]];
+    const base = fallback ? biCell(...fallback) : entry.label;
+    const prefix = match[1] === "IM" ? biCell("無効", "Imm") : biCell("弱点", "Vuln");
+    return `${prefix}: ${base}`;
+  };
+  const intrinsicColumns = [];
+  const seenIntrinsics = new Set();
+  for (const r of races) {
+    for (const e of r.extraEntries) {
+      if (e.token.startsWith("TR_SUST_") || seenIntrinsics.has(e.token)) continue;
+      seenIntrinsics.add(e.token);
+      intrinsicColumns.push({ token: e.token, label: intrinsicLabel(e) });
+    }
+  }
+  intrinsicColumns.sort(compareRank);
+  const intrinsicCell = (r, token) => {
+    const hits = r.extraEntries.filter((e) => e.token === token);
+    if (!hits.length) return "";
+    return hits.map((e) => [e.level, e.cond].filter(Boolean).join(" ") || "○").join("<br>");
+  };
+  const statCell = (r, index) => {
+    const value = sgn(r.stats[index]);
+    const hits = r.extraEntries.filter((e) => e.token === sustainTokens[index]);
+    if (!hits.length) return value;
+    const sustain = hits.map((e) => {
+      const condition = [e.level, e.cond].filter(Boolean).join(" ");
+      return `${biCell("維持", "Sust")}${condition ? ` (${condition})` : ""}`;
+    }).join("<br>");
+    return `${value}<br>${sustain}`;
+  };
+  const statRows = races.map((r) => [
+    `[${biCell(r.title.ja, r.title.en)}](#${anchor(r)})`,
+    esc(r.symbol),
+    ...r.stats.map((_, index) => statCell(r, index)),
+    String(r.hp),
+    `${r.exp}%`,
+    `${r.infra * 10}ft`,
+    LIFE_LABEL[r.life] || r.life,
+    FOOD_LABEL[r.food] || r.food,
+  ]);
+  const skillRows = races.map((r) => [
+    `[${biCell(r.title.ja, r.title.en)}](#${anchor(r)})`,
+    ...r.skills.map(sgn),
+  ]);
+  const skillHead = ["種族 / Race", "解除 / Dis", "魔道具 / Dev", "魔防 / Save", "隠密 / Stl", "探索 / Srh", "知覚 / Fos", "打撃 / Melee", "射撃 / Shoot"];
+  const intrinsicRows = races.map((r) => [
+    `[${biCell(r.title.ja, r.title.en)}](#${anchor(r)})`,
+    ...intrinsicColumns.map((c) => intrinsicCell(r, c.token)),
+  ]);
+  let body =
+    pageHead(
+      "種族一覧",
+      "Player Races",
+      "プレイヤー種族の能力修正・技能修正・先天的特性・レイシャルパワーの一覧です。数値は `src/player/race-info-table.cpp`、説明は `src/birth/birth-explanations-table.cpp`、レイシャルパワーは `src/racial/race-racial-command-setter.cpp` から生成しています。",
+      "Source-backed player race reference generated from the Hengband C++ tables."
+    ) +
+    `\n旧 spoiler wiki の「種族」ページ構成を参考にしつつ、値は本体ソースから抽出しています。 / Layout is inspired by the legacy spoiler wiki, but values are extracted from source code.\n\n` +
+    `## 能力・基本値 / Stats\n\n` +
+    mdTable(["種族 / Race", "記号 / Sym", ...RACE_STAT, "HD", "経験 / EXP", "赤外線 / Infra", "生命 / Life", "食料 / Food"], statRows) +
+    `\n\n## 技能修正 / Skill Modifiers\n\n` +
+    mdTable(skillHead, skillRows) +
+    `\n\n## 耐性・能力 / Resistances and Intrinsics\n\n` +
+    `セルの \`○\` は最初から有効、\`LvN+\` はそのレベル以上で有効、職業名つきのものは該当条件でのみ有効です。値は \`src/player/race-info-table.cpp\` の \`extra_flags\` から生成しています。\n\n` +
+    mdTable(["種族 / Race", ...intrinsicColumns.map((c) => c.label)], intrinsicRows) +
+    `\n\n## 種族別詳細 / Details\n`;
+
+  for (const r of races) {
+    const age = `${r.age[0]}+1d${r.age[1]}`;
+    const male = `身長 ${r.male[0]}±${r.male[1]}%, 体重 ${r.male[2]}±${r.male[3]}%`;
+    const female = `身長 ${r.female[0]}±${r.female[1]}%, 体重 ${r.female[2]}±${r.female[3]}%`;
+    const classes = r.classes.length === D.ClassMagic.length ? "全職業 / All classes" : esc(r.classes.join(", "));
+    const powerRows = r.powers.map((p) => [
+      biCell(p.name.ja, p.name.en),
+      esc(p.min || ""),
+      esc(p.cost || ""),
+      esc(p.stat || ""),
+      esc(p.fail || ""),
+      esc(p.info || ""),
+      biCell(p.text.ja, p.text.en),
+    ]);
+    body +=
+      `\n<a name="${anchor(r)}"></a>\n\n` +
+      `### ${esc(r.title.ja)} / ${esc(r.title.en)}\n\n` +
+      (r.explanation.ja || r.explanation.en ? `> ${esc(r.explanation.ja)}<br>${esc(r.explanation.en)}\n\n` : "") +
+      `- **内部ID / Token**: \`${r.token}\` (${r.id})\n` +
+      `- **年齢 / Age**: ${age}\n` +
+      `- **体格 / Body**: 男性 ${esc(male)} / 女性 ${esc(female)}\n` +
+      `- **選択可能職業 / Legal classes**: ${classes}\n` +
+      `- **先天的特性 / Intrinsics**: ${r.extra.length ? r.extra.join(", ") : "—"}\n`;
+    if (powerRows.length) {
+      body +=
+        `\n` +
+        mdTable(["レイシャルパワー / Power", "Lv", "Cost", "能力 / Stat", "失敗 / Fail", "情報 / Info", "効果 / Effect"], powerRows) +
+        `\n`;
+    }
+  }
+  body +=
+    `\n## ソース / Sources\n\n` +
+    `- \`src/player/race-info-table.cpp\`: 能力・技能・HD・経験・年齢・体格・赤外線・職業可否・生命/食料タイプ・先天的特性\n` +
+    `- \`src/birth/birth-explanations-table.cpp\`: 種族説明文\n` +
+    `- \`src/racial/race-racial-command-setter.cpp\`: レイシャルパワー\n` +
+    `- \`src/wizard/spoiler-table.cpp\`: \`TR_*\` 特性の表示名\n` +
+    `\n---\n\n` +
+    `> 🤖 このページは Hengband 本体の C++ ソースから自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。\n` +
+    `> Generated: ${STAMP}${COMMIT ? ` · hengband \`${COMMIT}\`` : ""} · \`tools/generate-wiki.mjs\`\n`;
+  return [{ file: "Races.md", content: body }];
+}
+
 function buildFlatSingle(cat, file, titleJa, titleEn) {
   const L = legends(cat);
   const cols = colsFor(cat);
@@ -1083,32 +1488,59 @@ function buildFlatSingle(cat, file, titleJa, titleEn) {
 
 function buildSpell() {
   const L = legends("Spell");
-  let body = "";
+  const realmLg = (realm) => (L.realmName && L.realmName.get(realm.name)) || { ja: realm.name, en: realm.name };
+  const realmTarget = (realm) => `Spell-${realmLg(realm).en.replace(/[^A-Za-z0-9]+/g, "-").replace(/^-|-$/g, "")}`;
+  const files = [];
+  const idxRows = [];
   for (const realm of D.Spell) {
-    body += `\n## ${bothOf(L, "realmName", realm.name)}\n`;
+    const rlg = realmLg(realm);
+    let rbody = "";
+    let count = 0;
+    let hasEffect = false;
     for (const book of realm.books || []) {
-      body += `\n### ${esc(book.name && book.name.ja)} / ${esc(book.name && book.name.en)}\n\n`;
-      const headers = ["番号 / ID", "呪文名 / Spell (JA)", "Spell (EN)", "効果 / Effect (JA)", "Effect (EN)"];
-      const rows = (book.spells || []).map((s) => [
-        esc(s.spell_id),
-        esc(s.name && s.name.ja),
-        esc(s.name && s.name.en),
-        esc(s.description && s.description.ja),
-        esc(s.description && s.description.en),
-      ]);
-      body += mdTable(headers, rows) + "\n";
+      rbody += `\n## ${esc(book.name && book.name.ja)} / ${esc(book.name && book.name.en)}\n\n`;
+      const headers = ["No.", "呪文名 / Spell", "効果 / Effect", "詳細効果（ソース準拠）"];
+      const rows = (book.spells || []).map((s) => {
+        count++;
+        const eff = SPELL_EFFECTS[`${realm.name}|${s.spell_tag}`] || "";
+        if (eff) hasEffect = true;
+        return [
+          esc(s.spell_id),
+          biCell(s.name && s.name.ja, s.name && s.name.en),
+          biCell(s.description && s.description.ja, s.description && s.description.en),
+          esc(eff),
+        ];
+      });
+      rbody += mdTable(headers, rows) + "\n";
     }
-  }
-  return [
-    {
-      file: "Spells.md",
+    const effNote = hasEffect
+      ? "「詳細効果」はゲームのソースコードから導出したレベル依存の効果値です（Lv=プレイヤーレベル）。"
+      : "（このページの「詳細効果」は順次追記予定です。）";
+    files.push({
+      file: `${realmTarget(realm)}.md`,
       content:
-        pageHead("呪文一覧", "Spell List", SPEC.Spell.pageIntroJa, SPEC.Spell.pageIntroEn) +
-        body +
-        legendBlocks("Spell") +
+        pageHead(
+          `${rlg.ja}領域の呪文`,
+          `${rlg.en} Realm Spells`,
+          `${rlg.ja}領域（${rlg.en}）の呪文書と呪文一覧。${effNote}`,
+          `Spellbooks and spells of the ${rlg.en} realm.`
+        ) +
+        `\n[← 呪文領域 一覧 / All realms](Spells) · [🏠 ホーム / Home](Home)\n` +
+        rbody +
         footer("Spell"),
-    },
-  ];
+    });
+    idxRows.push(`| [${bothOf(L, "realmName", realm.name)}](${realmTarget(realm)}) | ${count} |`);
+  }
+  files.push({
+    file: "Spells.md",
+    content:
+      pageHead("呪文一覧", "Spell List", SPEC.Spell.pageIntroJa, SPEC.Spell.pageIntroEn) +
+      `\n領域名をクリックすると、その領域の呪文書・呪文一覧ページへ移動します。各呪文にはソースコードから導出した「詳細効果」を順次追記しています。 / Click a realm for its spellbooks; each spell gets a source-derived "詳細効果" (detailed effect).\n\n` +
+      `| 領域 / Realm | 呪文数 / Spells |\n| --- | --- |\n${idxRows.join("\n")}\n` +
+      legendBlocks("Spell") +
+      footer("Spell"),
+  });
+  return files;
 }
 
 // Cross-reference: spell_tag -> localized spell name, from SpellDefinitions.
@@ -1641,6 +2073,7 @@ function buildHome() {
     `変愚蛮怒 (Hengband) のゲームデータ (\`lib/edit/*.jsonc\`) から自動生成した、日英併記のリファレンスです。\n\n` +
     `Bilingual (Japanese / English) reference tables auto-generated from Hengband's game data (\`lib/edit/*.jsonc\`).\n\n` +
     `## ページ / Pages\n\n` +
+    `- 🧬 **[種族 / Races](Races)** — ${loadPlayerRaces().length} 種族 / races\n` +
     `- 👹 **[モンスター / Monsters](Monsters)** — ${n("Monster")} 種 / entries\n` +
     `- 🗡️ **[ベースアイテム / Base Items](Items)** — ${n("Baseitem")}\n` +
     `- 💎 **[アーティファクト / Artifacts](Artifacts)** — ${n("Artifact")}\n` +
@@ -1665,6 +2098,7 @@ function buildSidebar() {
   const content =
     `### 📖 データ仕様 / Data Reference\n\n` +
     `- [🏠 ホーム / Home](Home)\n` +
+    `- [🧬 種族 / Races](Races)\n` +
     `- [👹 モンスター / Monsters](Monsters)\n` +
     `  - [🔤 記号から / By symbol](Monsters-by-Symbol)\n` +
     `  - [🔎 名前で検索 / By name](Monsters-by-Name)\n` +
@@ -1697,6 +2131,7 @@ const outputs = [
   ...buildMonsterDetails(),
   ...buildMonsterBySymbol(),
   ...buildMonsterByName(),
+  ...buildRace(),
   ...buildBaseitem(),
   ...buildArtifact(),
   ...buildDungeon(),
