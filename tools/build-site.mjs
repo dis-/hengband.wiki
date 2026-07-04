@@ -170,7 +170,7 @@ const page = (title, body) => `<!doctype html>
 <body>
 <header class="site-header">
 <a class="brand" href="index.html">変愚蛮怒 データ仕様</a>
-<div class="search-wrap"><input id="search" type="search" placeholder="モンスター名で検索 / search…" autocomplete="off" spellcheck="false"><div id="results" class="results"></div></div>
+<div class="search-wrap"><input id="search" type="search" placeholder="ページ・モンスター名で検索 / search pages…" autocomplete="off" spellcheck="false"><div id="results" class="results"></div></div>
 <nav class="topnav">${topnav}</nav>
 </header>
 <div class="layout"><aside class="sidebar">${sidebarHtml}</aside><main class="content">${body}</main></div>
@@ -205,14 +205,29 @@ try {
 } catch {}
 for (const [h, t] of NAV) index.push({ ja: t.replace(/^\S+\s/, ""), en: h.replace(".html", ""), url: h, t: "ページ" });
 
+// Every generated page is searchable by its title. Skip URLs already indexed by
+// entity name (monsters/artifacts/items/races/NAV) so the ~1400 per-monster pages
+// and type pages aren't duplicated — those stay reachable via their entity entries.
+const seenUrl = new Set(index.map((e) => e.url));
+
 mkdirSync(OUT, { recursive: true });
 mkdirSync(join(OUT, "images"), { recursive: true });
 let n = 0;
 for (const f of readdirSync(WIKI).filter((x) => x.endsWith(".md") && x !== "_Sidebar.md")) {
   const src = readFileSync(join(WIKI, f), "utf8");
   const out = f === "Home.md" ? "index.html" : basename(f, ".md") + ".html";
-  writeFileSync(join(OUT, out), page(titleOf(src), rewrite(md.render(src))), "utf8");
+  const title = titleOf(src);
+  writeFileSync(join(OUT, out), page(title, rewrite(md.render(src))), "utf8");
   n++;
+  if (!seenUrl.has(out)) {
+    // Titles are "日本語 / English"; split so both scripts match. Fall back to the
+    // filename slug for English when a page has no bilingual title.
+    const slash = title.indexOf(" / ");
+    const ja = (slash >= 0 ? title.slice(0, slash) : title).trim();
+    const en = (slash >= 0 ? title.slice(slash + 3) : basename(out, ".html")).trim();
+    index.push({ ja, en, url: out, t: "ページ" });
+    seenUrl.add(out);
+  }
 }
 for (const img of readdirSync(join(WIKI, "images"))) copyFileSync(join(WIKI, "images", img), join(OUT, "images", img));
 writeFileSync(join(OUT, "search-index.json"), JSON.stringify(index), "utf8");
