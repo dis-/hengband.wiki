@@ -64,6 +64,7 @@
 - ⚙️ システム・その他 / System
   - [スコアの算出方法 / Scoring](Score)
   - [店舗](Analysis-Store)
+  - [噂](Analysis-Rumor)
   - [自動拾い](Analysis-Autopick)
   - [ガラス地形](Analysis-Glass)
   - [太古の怨念](Analysis-AncientGrudge)

@@ -1905,6 +1905,45 @@ function parseClassInfo() {
   return out;
 }
 
+const CLASS_SLUG = (name) => name.toLowerCase().replace(/_/g, "-");
+// Proficiency-rank labels (src/player/player-skill.cpp: skill_rank_str + *_EXP_* thresholds).
+const SKILL_RANKS = ["[初心者]", "[入門者]", "[熟練者]", "[エキスパート]", "[達人]"]; // W: lines use this 0-4 index directly
+const weaponExpRank = (exp) => (exp >= 8000 ? SKILL_RANKS[4] : exp >= 7000 ? SKILL_RANKS[3] : exp >= 6000 ? SKILL_RANKS[2] : exp >= 4000 ? SKILL_RANKS[1] : SKILL_RANKS[0]);
+const ridingExpRank = (exp) => (exp >= 8000 ? SKILL_RANKS[4] : exp >= 5000 ? SKILL_RANKS[3] : exp >= 2000 ? SKILL_RANKS[2] : exp >= 500 ? SKILL_RANKS[1] : SKILL_RANKS[0]);
+
+// Level-band titles per class (src/player-info/class-info.cpp player_titles; index = (lev-1)/5).
+function parseClassTitles() {
+  const src = readSource("src/player-info/class-info.cpp");
+  const at = src.indexOf("player_titles =");
+  const body = extractBalanced(src, src.indexOf("{", at));
+  const out = new Map();
+  for (const entry of splitTopLevel(body)) {
+    const token = (entry.match(/PlayerClassType::(\w+)/) || [])[1];
+    if (!token) continue;
+    const titles = [...entry.matchAll(/_\(\s*"((?:\\.|[^"\\])*)"\s*,\s*"((?:\\.|[^"\\])*)"\s*\)/g)].map((m) => ({ ja: cppUnescape(m[1]), en: cppUnescape(m[2]) }));
+    out.set(token, titles);
+  }
+  return out;
+}
+
+// Per-class proficiency caps (lib/edit/ClassSkillDefinitions.txt). S:0=素手 1=二刀流 2=乗馬 3=盾 (exp scale);
+// W: lines are per-weapon rank 0-4 — we surface the highest weapon rank the class can reach.
+function parseClassSkillCaps() {
+  const src = readSource("lib/edit/ClassSkillDefinitions.txt");
+  const out = new Map();
+  const blocks = src.split(/^###\s*(\w+)\s*###\s*$/m);
+  for (let i = 1; i < blocks.length; i += 2) {
+    const name = blocks[i];
+    const block = blocks[i + 1] || "";
+    const s = {};
+    for (const m of block.matchAll(/^S:(\d+):(\d+):(\d+)/gm)) s[Number(m[1])] = Number(m[3]);
+    let maxWeaponRank = 0;
+    for (const m of block.matchAll(/^W:\d+:\d+:(\d+):(\d+)/gm)) maxWeaponRank = Math.max(maxWeaponRank, Number(m[2]));
+    out.set(name, { sude: s[0] ?? 0, nitouryu: s[1] ?? 0, riding: s[2] ?? 0, shield: s[3] ?? 0, maxWeaponRank });
+  }
+  return out;
+}
+
 function parsePersonalities() {
   const src = readSource("src/player/player-personality.cpp");
   const at = src.indexOf("personality_info");
@@ -1959,6 +1998,108 @@ function parseArenaEntries() {
   });
 }
 
+// Individual per-class pages (Class-<slug>.md). Deterministic sections (stats, skills,
+// proficiency caps, titles, magic summary) are generated from source; the class-specific
+// mechanics prose is grafted from tools/class/Class-<slug>.md (source-derived, JP-only).
+function buildClassPages() {
+  const L = legends("ClassMagic");
+  const classInfo = parseClassInfo();
+  const titles = parseClassTitles();
+  const skillCaps = parseClassSkillCaps();
+  const classExps = localizedVector("src/birth/birth-explanations-table.cpp", "class_explanations");
+  const nav = "[← 職業一覧 / Classes](Classes) ・ [🏠 ホーム / Home](Home)";
+  const readClassProse = (token) => {
+    try {
+      return readFileSync(join(__dirname, "class", `Class-${CLASS_SLUG(token)}.md`), "utf8").replace(/\r?\n/g, "\n").trim();
+    } catch {
+      return "";
+    }
+  };
+
+  return D.ClassMagic.map((c, i) => {
+    const token = c.name;
+    const info = classInfo.get(token) || {};
+    const lbl = L.classLabel.get(token) || { ja: token, en: token };
+    const caps = skillCaps.get(token) || {};
+    const slug = CLASS_SLUG(token);
+    const isCaster = !!(c.realms && c.realms.length);
+    const magicType = bothOf(L, "spellType", c.spell_type);
+    const magicStat = bothOf(L, "magicStatus", c.magic_status);
+    const realms = c.realms?.length ? c.realms.map((r) => bothOf(L, "realmLabel", r.name)).join(", ") : "-";
+
+    const out = [`# ${esc(lbl.ja)} / ${esc(lbl.en)}`, "", nav, "", "## 概要", "", esc(classExps[i]?.ja || "")];
+    const prose = readClassProse(token);
+    if (prose) out.push("", prose);
+
+    out.push(
+      "",
+      "## 基礎スペック",
+      "",
+      mdTable(
+        ["項目 / Item", "値 / Value"],
+        [
+          ...STAT_HEADERS.map((h, k) => [h, sgn((info.stat || [])[k] ?? 0)]),
+          ["HPダイス / Hit die", String(info.hitDie ?? "")],
+          ["経験値倍率 / Exp factor", `${info.exp ?? ""}%`],
+          ["ペット維持除数 / Pet upkeep divisor", String(info.petUpkeepDiv ?? "")],
+        ]
+      ),
+      "",
+      "## 技能補正",
+      "",
+      "`基礎` は初期補正、`成長` はレベル成長係数（打撃・射撃は `成長 × レベル / 10` で加算）。",
+      "",
+      mdTable(
+        ["技能 / Skill", "基礎 / Base", "成長 / Growth"],
+        SKILL_HEADERS.map((h, k) => [h, sgn((info.skill || [])[k] ?? 0), sgn((info.skillPerLevel || [])[k] ?? 0)])
+      ),
+      "",
+      "## 習熟度の上限",
+      "",
+      "各技能で到達できる熟練度の最高ランク（`lib/edit/ClassSkillDefinitions.txt`）。武器全般は全武器種のうち最も高く到達できるランク。",
+      "",
+      mdTable(
+        ["技能 / Skill", "上限ランク / Cap"],
+        [
+          ["武器全般 / Weapons", SKILL_RANKS[caps.maxWeaponRank ?? 0]],
+          ["素手（マーシャルアーツ） / Martial arts", weaponExpRank(caps.sude ?? 0)],
+          ["二刀流 / Dual wielding", weaponExpRank(caps.nitouryu ?? 0)],
+          ["乗馬 / Riding", ridingExpRank(caps.riding ?? 0)],
+          ["盾 / Shield", weaponExpRank(caps.shield ?? 0)],
+        ]
+      ),
+      "",
+      "## 魔法・特殊能力",
+      "",
+      `- 魔法種別 / Magic type: ${magicType}`,
+      `- 詠唱能力値 / Spellcasting stat: ${magicStat}`
+    );
+    if (isCaster) {
+      out.push(`- 選択可能領域 / Realms: ${realms}`, `- 習得可能な呪文の詳細は **[クラス別魔法: ${esc(lbl.ja)}](Class-Magic-${slug})** を参照。`);
+    } else {
+      out.push("- 魔法領域は選択しません（固有の技術体系または魔法なし。詳細は上記「概要」を参照）。");
+    }
+
+    const t = titles.get(token) || [];
+    if (t.length) {
+      out.push(
+        "",
+        "## 称号 / Titles",
+        "",
+        "レベルに応じた称号（`(レベル−1)/5` で参照、約5レベルごとに変化）。",
+        "",
+        mdTable(["レベル帯 / Level", "称号 / Title"], t.map((x, k) => [`Lv ${k * 5 + 1}–${k * 5 + 5}`, `${esc(x.ja)} / ${esc(x.en)}`]))
+      );
+    }
+
+    out.push("", "## 関連ページ", "", "- [職業一覧 / Classes](Classes)", "- [技能 / Skills](Analysis-Skills)", "- [最大MPへの装備重量ペナルティ](Analysis-ArmorManaPenalty)");
+    return {
+      file: `Class-${slug}.md`,
+      content: out.join("\n") + guideFooter("`src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`"),
+    };
+  });
+}
+
 function buildCharacterSetupPages() {
   const L = legends("ClassMagic");
   const classInfo = parseClassInfo();
@@ -1970,7 +2111,7 @@ function buildCharacterSetupPages() {
     const magic = bothOf(L, "spellType", c.spell_type);
     const stat = bothOf(L, "magicStatus", c.magic_status);
     return [
-      `${esc(lbl.ja)}<br>${esc(lbl.en)}`,
+      `[${esc(lbl.ja)}](Class-${CLASS_SLUG(c.name)})<br>${esc(lbl.en)}`,
       ...(info.stat || []).map(sgn),
       info.hitDie ?? "",
       info.exp ?? "",
@@ -3172,6 +3313,7 @@ function buildSidebar() {
     `- ⚙️ システム・その他 / System\n` +
     `  - [スコアの算出方法 / Scoring](Score)\n` +
     `  - [店舗](Analysis-Store)\n` +
+    `  - [噂](Analysis-Rumor)\n` +
     `  - [自動拾い](Analysis-Autopick)\n` +
     `  - [ガラス地形](Analysis-Glass)\n` +
     `  - [太古の怨念](Analysis-AncientGrudge)\n` +
@@ -3199,6 +3341,7 @@ const outputs = [
   ...buildSpell(),
   ...buildClassMagic(),
   ...buildCharacterSetupPages(),
+  ...buildClassPages(),
   ...buildGuides(),
   ...buildAnalysis(),
   ...buildResistance(),
