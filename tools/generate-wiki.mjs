@@ -2213,23 +2213,39 @@ function buildClassPages() {
       );
     }
 
-    // 青魔道師: full blue-magic list with learn level / MP / fail (monster_powers).
+    // 青魔道師: full blue-magic list with learn level / MP / difficulty / power range (monster_powers).
     if (token === "BLUE_MAGE" && MONSTER_POWERS.length) {
+      // HP-based (breath) tokens: divisor + cap (from monsterAbilityDamage). 威力=HP÷N（上限C）.
+      const BREATH_HP = {
+        ROCKET: [4, 800], BR_ACID: [3, 1600], BR_ELEC: [3, 1600], BR_FIRE: [3, 1600], BR_COLD: [3, 1600],
+        BR_POIS: [3, 800], BR_NUKE: [3, 800], BR_NETH: [6, 550], BR_LITE: [6, 400], BR_DARK: [6, 400],
+        BR_CONF: [6, 450], BR_SOUN: [6, 450], BR_CHAO: [6, 600], BR_DISE: [6, 500], BR_SHAR: [6, 500],
+        BR_NEXU: [3, 250], BR_TIME: [3, 150], BR_INER: [6, 200], BR_GRAV: [6, 200], BR_PLAS: [6, 150],
+        BR_DISI: [6, 150], BR_FORC: [6, 200], BR_MANA: [3, 250],
+      };
+      // Reference effective level: Lv50 blue-mage → rlev = plev*2 = 100 (blue mage passes powerful=false).
+      const bluePower = (tk) => {
+        if (BREATH_HP[tk]) return `HP÷${BREATH_HP[tk][0]}（上限${BREATH_HP[tk][1]}）`;
+        if (tk === "BR_VOID" || tk === "BR_ABYSS") return "HP÷3>250なら250, 他はHP÷6";
+        const d = monsterAbilityDamage({ level: 100, hit_point: "1d1" }, tk);
+        if (!d || d.hpBased) return "-";
+        return d.min === d.max ? String(d.max) : `${d.min}–${d.max}`;
+      };
       const bmRows = [...MONSTER_POWERS]
         .sort((a, b) => a.level - b.level || a.mana - b.mana || a.ja.localeCompare(b.ja))
-        .map((p) => [esc(p.ja), esc(p.level), esc(p.mana), esc(p.fail), esc(p.manedam > 0 ? p.manedam : "-")]);
+        .map((p) => [esc(p.ja), esc(p.level), esc(p.mana), esc(p.fail), esc(bluePower(p.token))]);
       out.push(
         "",
         "## 青魔法一覧",
         "",
         "青魔道師が習得しうる青魔法（＝モンスターの特殊能力）の一覧（`src/mspell/monster-power-table.cpp` の `monster_powers`）。**難度**はその呪文の基本失敗率で、ここからレベル差・能力値(知能)・装備などで増減した値が実際の失敗率になる。",
         "",
-        "**独自のレベル計算**: 青魔道師の呪文ダメージは、術者レベルではなく **有効レベル = プレイヤーレベル × 2** で計算される（`monspell_bluemage_damage` が `plev * 2` を渡す）。ブレス系のみ現在HPに依存する。したがって同レベルの他職より各呪文の威力が高い。実際のダメージ式は [モンスターの攻撃魔法](Analysis-MonsterSpells) に、この有効レベル（Lv×2）を代入して求める。",
+        "**独自のレベル計算**: 青魔道師の呪文ダメージは、術者レベルではなく **有効レベル = プレイヤーレベル × 2** で計算される（`monspell_bluemage_damage` が `plev * 2` を渡す）。したがって同レベルの他職より各呪文の威力が高い。ダメージ式は [モンスターの攻撃魔法](Analysis-MonsterSpells) に、この有効レベルを代入して求める。",
         "",
-        "**威力(基準)** 列は `monster_powers` の基準ダメージ値（ものまね時の威力にも使われる内部基準）で、呪文間の強さの比較に使える。実ダメージは上記の有効レベルで変動する（0 は非ダメージ呪文）。",
+        "**威力** 列はダメージの **最小値–最大値**（両手武器なし・プレイヤー**Lv50**＝有効レベル100・非powerful での計算値）。ダイスの振れ幅が範囲になる。**ブレス系は術者の現在HP依存**のため、`HP÷N（上限C）` の式で併記する（例: 火炎のブレス=`HP÷3`、上限1600）。`-` は非ダメージ呪文。",
         "",
         `<details>\n<summary>全 ${bmRows.length} 種の青魔法を表示（習得Lv順）</summary>\n\n` +
-          mdTable(["青魔法 / Spell", "習得Lv", "消費MP", "難度", "威力(基準)"], bmRows) +
+          mdTable(["青魔法 / Spell", "習得Lv", "消費MP", "難度", "威力(最小–最大)"], bmRows) +
           `\n\n</details>`
       );
     }
