@@ -997,6 +997,19 @@ const nullifyItem = (t) => {
 };
 const weakItem = (t) => elemPair(t.replace(/^HURT_/, "")) || t;
 
+function dropCountRange(flags) {
+  let min = 0;
+  let max = 0;
+  if (flags.includes("DROP_60")) max += 1;
+  if (flags.includes("DROP_90")) max += 1;
+  for (const [flag, dice] of [["DROP_1D2", 1], ["DROP_2D2", 2], ["DROP_3D2", 3], ["DROP_4D2", 4]]) {
+    if (!flags.includes(flag)) continue;
+    min += dice;
+    max += dice * 2;
+  }
+  return max > 0 ? { min, max } : null;
+}
+
 // Two-column category table; rows with no items are dropped.
 function catTable(rows) {
   const rs = rows.filter(([, items]) => items && items.length);
@@ -1055,6 +1068,8 @@ function monDetail(m, L) {
   if (dropBits.length || (m.artifacts || []).length) {
     body += `\n## ドロップ / Drops\n\n`;
     if (dropBits.length) body += `- ${esc(dropBits.join(" ・ "))}\n`;
+    const dropRange = dropCountRange(cat.drop);
+    if (dropRange) body += `- 通常ドロップ数 / Drop count: ${dropRange.min}-${dropRange.max}\n`;
     for (const ad of m.artifacts || []) {
       const art = ART_BY_ID.get(ad.drop_artifact_id);
       const an = art ? `${esc(art.name && art.name.ja)} / ${esc(art.name && art.name.en)}` : `#${ad.drop_artifact_id}`;

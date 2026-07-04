@@ -22,6 +22,7 @@
 ## ドロップ / Drops
 
 - 死体を残す/Leaves corpse ・ アイテムのみ落とす/Drops only items ・ アイテム4d2個/4d2 items ・ アイテム3d2個/3d2 items ・ 特別品を落とす/Drops great
+- 通常ドロップ数 / Drop count: 7-14
 
 ## 打撃 / Blows
 
@@ -57,4 +58,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 04:26 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
