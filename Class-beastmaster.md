@@ -21,6 +21,8 @@
 
 魔獣使いの固有性は、戦闘中または探索中にモンスターを支配してペット化できる点にある。「生物支配」はLv1から使える単体能力で、「真・生物支配」はLv30から使える視界内向けの能力である。
 
+魔獣使いは全職業中で最もうまくモンスターを乗りこなし、支配・召喚したモンスターに騎乗して戦う。乗馬の速度・落馬判定・戦闘への影響は [騎乗時処理](Analysis-Riding) を参照。
+
 技能面の一般的な比較は [技能](Analysis-Skills) を参照。
 
 ## 基礎スペック
@@ -202,4 +204,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 18:49 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 19:04 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

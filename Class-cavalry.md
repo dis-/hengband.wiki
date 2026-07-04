@@ -30,7 +30,7 @@
 乗馬中かつ乗馬武器: 打撃上限 = 5, 基準重量 = 70, 腕力倍率 = 4
 ```
 
-乗馬技能の数値そのものは自動生成欄および[技能](Analysis-Skills)を参照。
+騎兵は馬上からの攻撃と機動力を主軸とする職業で、乗馬の速度補正・落馬（振り落とし）判定・戦闘への影響などの詳細は [騎乗時処理](Analysis-Riding) を参照。乗馬技能の数値そのものは自動生成欄および [技能](Analysis-Skills) を参照。
 
 ## 基礎スペック
 
@@ -116,4 +116,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 18:31 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 19:04 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
