@@ -19,8 +19,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 火炎のブレス/Breathe Fire ・ 冷気のブレス/Breathe Cold ・ 毒のブレス/Breathe Poison ・ 地獄のブレス/Breathe Nether |
-| 攻撃魔法 / Attack spells | 酸のボルト/acid bolt ・ 魔力のボルト/mana bolt ・ 水のボルト/water bolt ・ 毒のボール/poison ball |
+| ブレス / Breaths | 火炎のブレス/Breathe Fire（最大166、耐性時最大56） ・ 冷気のブレス/Breathe Cold（最大166、耐性時最大56） ・ 毒のブレス/Breathe Poison（最大166、耐性時最大56） ・ 地獄のブレス/Breathe Nether（最大83、耐性時最大62） |
+| 攻撃魔法 / Attack spells | 酸のボルト/acid bolt（ダメージ19-68、耐性時最大23） ・ 魔力のボルト/mana bolt（ダメージ51-176） ・ 水のボルト/water bolt（ダメージ46-136、耐性時最大68） ・ 毒のボール/poison ball（ダメージ12-24、耐性時最大8） |
 
 ## 耐性・無効 / Resistances
 
@@ -41,4 +41,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

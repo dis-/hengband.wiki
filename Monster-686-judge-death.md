@@ -33,7 +33,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds ・ ファイアボール/Fire Ball ・ 地獄のボール/nether ball ・ 魔力吸収/Drain Mana |
+| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ ファイアボール/Fire Ball（ダメージ11-164、耐性時最大55） ・ 地獄のボール/nether ball（ダメージ104-194、耐性時最大145） ・ 魔力吸収/Drain Mana（ダメージ45-88） |
 | 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters ・ アンデッド召喚/Summon Undead ・ 強力なアンデッド召喚/Summon Greater Undead |
 | その他魔法 / Other spells | 盲目/Blind ・ 麻痺/Paralyze ・ 恐怖/Scare ・ 死者復活/Animate dead |
 
@@ -56,4 +56,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

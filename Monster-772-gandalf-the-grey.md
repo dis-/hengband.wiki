@@ -35,7 +35,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds ・ 脳攻撃/Brain Smash ・ ファイアボール/Fire Ball ・ ファイアボルト/Fire Bolt ・ プラズマのボルト/plasma bolt ・ 魔力のボルト/mana bolt ・ 光の剣/Psycho-spear |
+| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ ファイアボール/Fire Ball（ダメージ11-220、耐性時最大74） ・ ファイアボルト/Fire Bolt（ダメージ29-92、耐性時最大31） ・ プラズマのボルト/plasma bolt（ダメージ78-126） ・ 魔力のボルト/mana bolt（ダメージ51-260） ・ 光の剣/Psycho-spear（ダメージ101-190） |
 | 召喚魔法 / Summoning | モンスター召喚/Summon a monster ・ 天使召喚/Summon an angel ・ ドラゴン召喚/Summon Dragon ・ 同族召喚/Summon Kin |
 | その他魔法 / Other spells | 治癒/Heal Self ・ 加速/Haste Self ・ テレポート/Teleport ・ テレポートアウェイ/Teleport Away ・ 盲目/Blind ・ 混乱/Confuse ・ 恐怖/Scare ・ 記憶消去/Forget ・ トラップ生成/Create traps |
 
@@ -56,4 +56,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

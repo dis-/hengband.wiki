@@ -33,8 +33,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 毒のブレス/Breathe Poison ・ 暗黒のブレス/Breathe Dark |
-| 攻撃魔法 / Attack spells | 暗黒のボール/darkness ball |
+| ブレス / Breaths | 毒のブレス/Breathe Poison（最大800、耐性時最大272） ・ 暗黒のブレス/Breathe Dark（最大400、耐性時最大200） |
+| 攻撃魔法 / Attack spells | 暗黒のボール/darkness ball（ダメージ360-450、耐性時最大225） |
 | 召喚魔法 / Summoning | 蜘蛛召喚/Summon spiders ・ デーモン召喚/Summon Demon |
 | その他魔法 / Other spells | 恐怖/Scare ・ 盲目/Blind ・ 混乱/Confuse ・ 麻痺/Paralyze ・ 暗闇/Create darkness |
 
@@ -57,4 +57,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

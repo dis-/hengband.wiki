@@ -35,7 +35,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds ・ 毒のボール/poison ball ・ 光の剣/Psycho-spear |
+| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 毒のボール/poison ball（ダメージ12-24、耐性時最大8） ・ 光の剣/Psycho-spear（ダメージ101-202） |
 | 召喚魔法 / Summoning | デーモン召喚/Summon Demon ・ モンスター複数召喚/Summon Monsters |
 | その他魔法 / Other spells | 恐怖/Scare ・ 盲目/Blind ・ 混乱/Confuse ・ テレポート/Teleport ・ ショートテレポート/Blink ・ テレポートアウェイ/Teleport Away ・ 引き寄せ/Teleport To ・ トラップ生成/Create traps |
 
@@ -61,4 +61,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

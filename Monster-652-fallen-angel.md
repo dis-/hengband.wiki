@@ -30,7 +30,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 重傷の呪い/Cause serious wounds ・ 致命傷の呪い/Cause Mortal Wounds ・ 魔力のボルト/mana bolt ・ 地獄のボルト/nether bolt |
+| 攻撃魔法 / Attack spells | 重傷の呪い/Cause serious wounds（ダメージ8-64） ・ 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 魔力のボルト/mana bolt（ダメージ51-193） ・ 地獄のボルト/nether bolt（ダメージ117-137、耐性時最大102） |
 | 召喚魔法 / Summoning | デーモン召喚/Summon Demon |
 | その他魔法 / Other spells | 引き寄せ/Teleport To ・ 盲目/Blind ・ 恐怖/Scare ・ 無敵化/Invulnerability |
 
@@ -52,4 +52,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

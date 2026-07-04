@@ -35,7 +35,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 純ログルス/Invoke Logrus ・ 閃光のボール/light ball ・ 暗黒のボール/darkness ball ・ 破滅の手/Hand of Doom ・ 脳攻撃/Brain Smash ・ 光の剣/Psycho-spear |
+| 攻撃魔法 / Attack spells | 純ログルス/Invoke Logrus（ダメージ250-340、耐性時最大255） ・ 閃光のボール/light ball（ダメージ380-470、耐性時最大235） ・ 暗黒のボール/darkness ball（ダメージ380-470、耐性時最大235） ・ 破滅の手/Hand of Doom（ダメージ: 対象現在HP依存） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 光の剣/Psycho-spear（ダメージ151-310） |
 | その他魔法 / Other spells | 魔力消去/Dispel magic ・ 減速/Slow ・ 加速/Haste Self ・ 治癒/Heal Self ・ 無敵化/Invulnerability ・ テレポート/Teleport ・ 時を止める/Stop Time |
 
 ## 耐性・無効 / Resistances
@@ -56,4 +56,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

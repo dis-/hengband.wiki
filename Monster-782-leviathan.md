@@ -30,7 +30,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 火炎のブレス/Breathe Fire ・ 酸のブレス/Breathe Acid ・ 暗黒のブレス/Breathe Dark |
+| ブレス / Breaths | 火炎のブレス/Breathe Fire（最大1600、耐性時最大544） ・ 酸のブレス/Breathe Acid（最大1600、耐性時最大544） ・ 暗黒のブレス/Breathe Dark（最大400、耐性時最大200） |
 | 召喚魔法 / Summoning | ドラゴン召喚/Summon Dragon ・ ヒドラ召喚/Summon hydras |
 | その他魔法 / Other spells | 治癒/Heal Self ・ 混乱/Confuse ・ 暗闇/Create darkness |
 
@@ -52,4 +52,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

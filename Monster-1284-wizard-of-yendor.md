@@ -34,7 +34,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 脳攻撃/Brain Smash ・ 光の剣/Psycho-spear ・ 破滅の手/Hand of Doom ・ 致命傷の呪い/Cause Mortal Wounds |
+| 攻撃魔法 / Attack spells | 脳攻撃/Brain Smash（ダメージ12-144） ・ 光の剣/Psycho-spear（ダメージ151-310） ・ 破滅の手/Hand of Doom（ダメージ: 対象現在HP依存） ・ 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） |
 | 召喚魔法 / Summoning | 同族召喚/Summon Kin ・ モンスター複数召喚/Summon Monsters ・ 強力なアンデッド召喚/Summon Greater Undead ・ 古代ドラゴン召喚/Summon Ancient Dragons |
 | その他魔法 / Other spells | 叫び(仲間を呼ぶ)/Shriek ・ ショートテレポート/Blink ・ テレポート/Teleport |
 
@@ -55,4 +55,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

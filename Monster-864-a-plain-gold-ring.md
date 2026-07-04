@@ -31,8 +31,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 地獄のブレス/Breathe Nether ・ 時間逆転のブレス/time breath |
-| 攻撃魔法 / Attack spells | 魔力の嵐/Mana Storm ・ 魔力のボルト/mana bolt ・ 破滅の手/Hand of Doom |
+| ブレス / Breaths | 地獄のブレス/Breathe Nether（最大550、耐性時最大412） ・ 時間逆転のブレス/time breath（最大150、耐性時最大75） |
+| 攻撃魔法 / Attack spells | 魔力の嵐/Mana Storm（ダメージ500-590） ・ 魔力のボルト/mana bolt（ダメージ51-435） ・ 破滅の手/Hand of Doom（ダメージ: 対象現在HP依存） |
 | 召喚魔法 / Summoning | デーモン召喚/Summon Demon ・ 強力なアンデッド召喚/Summon Greater Undead ・ 古代ドラゴン召喚/Summon Ancient Dragons |
 | その他魔法 / Other spells | 治癒/Heal Self ・ 魔力消去/Dispel magic |
 
@@ -54,4 +54,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

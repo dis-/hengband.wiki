@@ -33,7 +33,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause critical wounds ・ 致命傷の呪い/Cause Mortal Wounds ・ 脳攻撃/Brain Smash ・ 魔力の嵐/Mana Storm ・ 魔力のボルト/mana bolt ・ 地獄のボール/nether ball ・ 光の剣/Psycho-spear |
+| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause critical wounds（ダメージ10-150） ・ 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 魔力の嵐/Mana Storm（ダメージ348-438） ・ 魔力のボルト/mana bolt（ダメージ51-302） ・ 地獄のボール/nether ball（ダメージ204-294、耐性時最大220） ・ 光の剣/Psycho-spear（ダメージ151-294） |
 | 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters ・ アンデッド召喚/Summon Undead ・ 同族召喚/Summon Kin |
 | その他魔法 / Other spells | ショートテレポート/Blink ・ 引き寄せ/Teleport To ・ 盲目/Blind ・ 麻痺/Paralyze ・ 混乱/Confuse ・ 恐怖/Scare ・ トラップ生成/Create traps ・ 魔力消去/Dispel magic ・ 死者復活/Animate dead |
 
@@ -55,4 +55,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

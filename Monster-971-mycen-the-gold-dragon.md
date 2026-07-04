@@ -32,8 +32,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 轟音のブレス/sound breath ・ 閃光のブレス/Breathe Light ・ 魔力のブレス/Breathe Mana |
-| 攻撃魔法 / Attack spells | 脳攻撃/Brain Smash |
+| ブレス / Breaths | 轟音のブレス/sound breath（最大450、耐性時最大279） ・ 閃光のブレス/Breathe Light（最大400、耐性時最大200） ・ 魔力のブレス/Breathe Mana（最大250） |
+| 攻撃魔法 / Attack spells | 脳攻撃/Brain Smash（ダメージ12-144） |
 
 ## 耐性・無効 / Resistances
 
@@ -52,4 +52,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

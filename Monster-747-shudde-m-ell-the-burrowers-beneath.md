@@ -30,8 +30,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 暗黒のブレス/Breathe Dark ・ 酸のブレス/Breathe Acid ・ 劣化のブレス/disenchant breath |
-| 攻撃魔法 / Attack spells | 脳攻撃/Brain Smash |
+| ブレス / Breaths | 暗黒のブレス/Breathe Dark（最大400、耐性時最大200） ・ 酸のブレス/Breathe Acid（最大1333、耐性時最大453） ・ 劣化のブレス/disenchant breath（最大500、耐性時最大375） |
+| 攻撃魔法 / Attack spells | 脳攻撃/Brain Smash（ダメージ12-144） |
 | 召喚魔法 / Summoning | デーモン召喚/Summon Demon ・ 同族召喚/Summon Kin |
 | その他魔法 / Other spells | 恐怖/Scare ・ 混乱/Confuse ・ 麻痺/Paralyze ・ 治癒/Heal Self ・ 加速/Haste Self ・ 記憶消去/Forget |
 
@@ -53,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

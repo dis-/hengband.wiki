@@ -33,7 +33,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 地獄のボール/nether ball ・ 水のボール/water ball ・ 暗黒のボール/darkness ball ・ 放射性廃棄物のボール/toxic waste ball ・ 純ログルス/Invoke Logrus |
+| 攻撃魔法 / Attack spells | 地獄のボール/nether ball（ダメージ180-270、耐性時最大202） ・ 水のボール/water ball（ダメージ51-230、耐性時最大115） ・ 暗黒のボール/darkness ball（ダメージ300-390、耐性時最大195） ・ 放射性廃棄物のボール/toxic waste ball（ダメージ130-180、耐性時最大61） ・ 純ログルス/Invoke Logrus（ダメージ190-280、耐性時最大210） |
 | 召喚魔法 / Summoning | 強力なアンデッド召喚/Summon Greater Undead ・ デーモン召喚/Summon Demon |
 | その他魔法 / Other spells | 魔力消去/Dispel magic |
 
@@ -54,4 +54,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

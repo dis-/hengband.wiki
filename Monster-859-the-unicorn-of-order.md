@@ -34,8 +34,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 轟音のブレス/sound breath ・ 閃光のブレス/Breathe Light ・ 遅鈍のブレス/inertia breath ・ 時間逆転のブレス/time breath ・ 破片のブレス/shards breath ・ プラズマのブレス/plasma breath ・ 魔力のブレス/Breathe Mana ・ 分解のブレス/Breathe Disintegration |
-| 攻撃魔法 / Attack spells | 魔力吸収/Drain Mana |
+| ブレス / Breaths | 轟音のブレス/sound breath（最大450、耐性時最大279） ・ 閃光のブレス/Breathe Light（最大400、耐性時最大200） ・ 遅鈍のブレス/inertia breath（最大200） ・ 時間逆転のブレス/time breath（最大150、耐性時最大75） ・ 破片のブレス/shards breath（最大500、耐性時最大375） ・ プラズマのブレス/plasma breath（最大150） ・ 魔力のブレス/Breathe Mana（最大250） ・ 分解のブレス/Breathe Disintegration（最大150） |
+| 攻撃魔法 / Attack spells | 魔力吸収/Drain Mana（ダメージ100-198） |
 | 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters ・ 古代ドラゴン召喚/Summon Ancient Dragons ・ ユニーク召喚/Summon Unique ・ 天使召喚/Summon an angel |
 | その他魔法 / Other spells | 叫び(仲間を呼ぶ)/Shriek ・ 治癒/Heal Self ・ 加速/Haste Self ・ テレポートアウェイ/Teleport Away ・ ショートテレポート/Blink ・ テレポート/Teleport ・ 記憶消去/Forget ・ 魔力消去/Dispel magic |
 
@@ -57,4 +57,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

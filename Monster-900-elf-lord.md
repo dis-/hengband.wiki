@@ -31,8 +31,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 発射 / Missiles | 射撃/Shoot 7d6 |
-| 攻撃魔法 / Attack spells | ファイアボール/Fire Ball ・ アイスボール/Cold Ball |
+| 発射 / Missiles | 射撃/Shoot 7d6（ダメージ7-42） |
+| 攻撃魔法 / Attack spells | ファイアボール/Fire Ball（ダメージ11-97、耐性時最大32） ・ アイスボール/Cold Ball（ダメージ11-47、耐性時最大15） |
 | その他魔法 / Other spells | 治癒/Heal Self ・ ショートテレポート/Blink ・ テレポート/Teleport |
 
 ## 耐性・無効 / Resistances
@@ -51,4 +51,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

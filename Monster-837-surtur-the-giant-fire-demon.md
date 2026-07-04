@@ -37,8 +37,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 火炎のブレス/Breathe Fire ・ プラズマのブレス/plasma breath |
-| 攻撃魔法 / Attack spells | 破滅の手/Hand of Doom |
+| ブレス / Breaths | 火炎のブレス/Breathe Fire（最大1600、耐性時最大544） ・ プラズマのブレス/plasma breath（最大150） |
+| 攻撃魔法 / Attack spells | 破滅の手/Hand of Doom（ダメージ: 対象現在HP依存） |
 | 召喚魔法 / Summoning | 同族召喚/Summon Kin ・ 強力なアンデッド召喚/Summon Greater Undead ・ サイバーデーモン召喚/Summon Cyberdemon ・ デーモン召喚/Summon Demon |
 | その他魔法 / Other spells | 盲目/Blind ・ 引き寄せ/Teleport To ・ テレポートアウェイ/Teleport Away |
 
@@ -61,4 +61,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

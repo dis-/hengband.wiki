@@ -34,7 +34,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 暗黒のボール/darkness ball |
+| 攻撃魔法 / Attack spells | 暗黒のボール/darkness ball（ダメージ228-318、耐性時最大159） |
 | その他魔法 / Other spells | 盲目/Blind ・ 治癒/Heal Self ・ 加速/Haste Self ・ 混乱/Confuse |
 
 ## 耐性・無効 / Resistances
@@ -53,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

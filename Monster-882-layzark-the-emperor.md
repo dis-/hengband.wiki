@@ -33,7 +33,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt ・ 脳攻撃/Brain Smash ・ 光の剣/Psycho-spear ・ 地獄のボール/nether ball ・ 暗黒のボール/darkness ball ・ 純ログルス/Invoke Logrus |
+| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt（ダメージ51-277） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 光の剣/Psycho-spear（ダメージ151-280） ・ 地獄のボール/nether ball（ダメージ190-280、耐性時最大210） ・ 暗黒のボール/darkness ball（ダメージ320-410、耐性時最大205） ・ 純ログルス/Invoke Logrus（ダメージ205-295、耐性時最大221） |
 | 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters ・ デーモン召喚/Summon Demon ・ 同族召喚/Summon Kin |
 | その他魔法 / Other spells | テレポート/Teleport ・ 盲目/Blind ・ ショートテレポート/Blink ・ 治癒/Heal Self ・ 加速/Haste Self ・ 混乱/Confuse |
 
@@ -55,4 +55,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

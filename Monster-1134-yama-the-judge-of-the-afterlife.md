@@ -30,8 +30,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 地獄のブレス/Breathe Nether |
-| 攻撃魔法 / Attack spells | 地獄のボルト/nether bolt ・ 地獄のボール/nether ball ・ 致命傷の呪い/Cause Mortal Wounds |
+| ブレス / Breaths | 地獄のブレス/Breathe Nether（最大550、耐性時最大412） |
+| 攻撃魔法 / Attack spells | 地獄のボルト/nether bolt（ダメージ111-131、耐性時最大98） ・ 地獄のボール/nether ball（ダメージ117-207、耐性時最大155） ・ 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） |
 | 召喚魔法 / Summoning | 同族召喚/Summon Kin |
 | その他魔法 / Other spells | 盲目/Blind ・ 混乱/Confuse ・ 麻痺/Paralyze ・ 恐怖/Scare ・ 盲目/Blind |
 
@@ -53,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

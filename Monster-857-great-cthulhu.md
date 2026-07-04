@@ -33,8 +33,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 毒のブレス/Breathe Poison ・ 酸のブレス/Breathe Acid ・ 火炎のブレス/Breathe Fire ・ 放射性廃棄物のブレス/toxic waste breath ・ 地獄のブレス/Breathe Nether ・ カオスのブレス/Breathe Chaos ・ 劣化のブレス/disenchant breath ・ 暗黒のブレス/Breathe Dark ・ プラズマのブレス/plasma breath ・ 混乱のブレス/Breathe Confusion ・ 因果混乱のブレス/nexus breath ・ 分解のブレス/Breathe Disintegration |
-| 攻撃魔法 / Attack spells | 精神攻撃/Mind Blast ・ 脳攻撃/Brain Smash ・ 魔力吸収/Drain Mana ・ 破滅の手/Hand of Doom |
+| ブレス / Breaths | 毒のブレス/Breathe Poison（最大800、耐性時最大272） ・ 酸のブレス/Breathe Acid（最大1600、耐性時最大544） ・ 火炎のブレス/Breathe Fire（最大1600、耐性時最大544） ・ 放射性廃棄物のブレス/toxic waste breath（最大800、耐性時最大272） ・ 地獄のブレス/Breathe Nether（最大550、耐性時最大412） ・ カオスのブレス/Breathe Chaos（最大600、耐性時最大450） ・ 劣化のブレス/disenchant breath（最大500、耐性時最大375） ・ 暗黒のブレス/Breathe Dark（最大400、耐性時最大200） ・ プラズマのブレス/plasma breath（最大150） ・ 混乱のブレス/Breathe Confusion（最大450、耐性時最大279） ・ 因果混乱のブレス/nexus breath（最大250、耐性時最大187） ・ 分解のブレス/Breathe Disintegration（最大150） |
+| 攻撃魔法 / Attack spells | 精神攻撃/Mind Blast（ダメージ7-49） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 魔力吸収/Drain Mana（ダメージ97-192） ・ 破滅の手/Hand of Doom（ダメージ: 対象現在HP依存） |
 | 召喚魔法 / Summoning | 強力なアンデッド召喚/Summon Greater Undead ・ デーモン召喚/Summon Demon ・ サイバーデーモン召喚/Summon Cyberdemon ・ 同族召喚/Summon Kin |
 | その他魔法 / Other spells | テレポート/Teleport ・ 恐怖/Scare ・ 盲目/Blind ・ 混乱/Confuse ・ 暗闇/Create darkness ・ 記憶消去/Forget ・ 死者復活/Animate dead |
 
@@ -56,4 +56,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

@@ -30,7 +30,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 精神攻撃/Mind Blast ・ 致命傷の呪い/Cause critical wounds ・ 水のボルト/water bolt |
+| 攻撃魔法 / Attack spells | 精神攻撃/Mind Blast（ダメージ7-49） ・ 致命傷の呪い/Cause critical wounds（ダメージ10-150） ・ 水のボルト/water bolt（ダメージ43-133、耐性時最大66） |
 | 召喚魔法 / Summoning | アンデッド召喚/Summon Undead ・ 同族召喚/Summon Kin |
 | その他魔法 / Other spells | 恐怖/Scare |
 
@@ -50,4 +50,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

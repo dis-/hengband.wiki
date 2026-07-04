@@ -33,7 +33,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 閃光のボール/light ball ・ 致命傷の呪い/Cause critical wounds |
+| 攻撃魔法 / Attack spells | 閃光のボール/light ball（ダメージ180-270、耐性時最大135） ・ 致命傷の呪い/Cause critical wounds（ダメージ10-150） |
 | その他魔法 / Other spells | 死者復活/Animate dead ・ 混乱/Confuse ・ 麻痺/Paralyze ・ 盲目/Blind ・ 叫び(仲間を呼ぶ)/Shriek ・ ショートテレポート/Blink |
 
 ## 耐性・無効 / Resistances
@@ -54,4 +54,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

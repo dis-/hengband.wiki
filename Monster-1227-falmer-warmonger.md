@@ -28,9 +28,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 発射 / Missiles | 射撃/Shoot 21d10 |
-| ブレス / Breaths | 毒のブレス/Breathe Poison |
-| 攻撃魔法 / Attack spells | 電撃のボール/lightning ball ・ 毒のボール/poison ball |
+| 発射 / Missiles | 射撃/Shoot 21d10（ダメージ21-210） |
+| ブレス / Breaths | 毒のブレス/Breathe Poison（最大800、耐性時最大272） |
+| 攻撃魔法 / Attack spells | 電撃のボール/lightning ball（ダメージ300-390、耐性時最大132） ・ 毒のボール/poison ball（ダメージ24-48、耐性時最大16） |
 | その他魔法 / Other spells | 混乱/Confuse ・ 麻痺/Paralyze ・ 盲目/Blind |
 
 ## 耐性・無効 / Resistances
@@ -54,4 +54,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

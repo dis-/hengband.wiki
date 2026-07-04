@@ -32,7 +32,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause critical wounds ・ 暗黒のボール/darkness ball ・ 魔力吸収/Drain Mana |
+| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause critical wounds（ダメージ10-150） ・ 暗黒のボール/darkness ball（ダメージ264-354、耐性時最大177） ・ 魔力吸収/Drain Mana（ダメージ52-102） |
 | 召喚魔法 / Summoning | モンスター召喚/Summon a monster ・ アンデッド召喚/Summon Undead ・ デーモン召喚/Summon Demon ・ 同族召喚/Summon Kin |
 | その他魔法 / Other spells | 治癒/Heal Self ・ ショートテレポート/Blink ・ 盲目/Blind ・ 混乱/Confuse ・ 暗闇/Create darkness ・ 死者復活/Animate dead ・ 叫び(仲間を呼ぶ)/Shriek ・ テレポートアウェイ/Teleport Away |
 
@@ -54,4 +54,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

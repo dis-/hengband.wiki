@@ -31,8 +31,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 地獄のブレス/Breathe Nether ・ 深淵のブレス/abyss breath ・ 虚無のブレス/void breath |
-| 攻撃魔法 / Attack spells | 脳攻撃/Brain Smash ・ 魔力吸収/Drain Mana ・ 深淵のボルト/abyss bolt ・ 虚無のボルト/void bolt ・ 虚無のボール/void ball ・ 深淵のボール/abyss ball |
+| ブレス / Breaths | 地獄のブレス/Breathe Nether（最大550、耐性時最大412） ・ 深淵のブレス/abyss breath（最大250、耐性時最大125） ・ 虚無のブレス/void breath（最大250） |
+| 攻撃魔法 / Attack spells | 脳攻撃/Brain Smash（ダメージ12-144） ・ 魔力吸収/Drain Mana（ダメージ73-144） ・ 深淵のボルト/abyss bolt（ダメージ95-264、耐性時最大132） ・ 虚無のボルト/void bolt（ダメージ95-264） ・ 虚無のボール/void ball（ダメージ154-244） ・ 深淵のボール/abyss ball（ダメージ154-244、耐性時最大122） |
 | 召喚魔法 / Summoning | アンデッド召喚/Summon Undead ・ 強力なアンデッド召喚/Summon Greater Undead |
 | その他魔法 / Other spells | 恐怖/Scare ・ 治癒/Heal Self ・ 死者復活/Animate dead |
 
@@ -54,4 +54,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

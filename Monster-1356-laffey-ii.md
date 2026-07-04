@@ -32,8 +32,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 発射 / Missiles | 射撃/Shoot 12d12 ・ ロケット/Rocket |
-| 攻撃魔法 / Attack spells | 光の剣/Psycho-spear ・ 閃光のボルト/light bolt |
+| 発射 / Missiles | 射撃/Shoot 12d12（ダメージ12-144） ・ ロケット/Rocket（最大500、耐性時最大250） |
+| 攻撃魔法 / Attack spells | 光の剣/Psycho-spear（ダメージ101-194） ・ 閃光のボルト/light bolt（ダメージ41-166、耐性時最大83） |
 | 召喚魔法 / Summoning | 同族召喚/Summon Kin |
 
 ## 耐性・無効 / Resistances
@@ -58,4 +58,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

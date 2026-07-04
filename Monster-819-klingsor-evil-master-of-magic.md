@@ -35,7 +35,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause critical wounds ・ ファイアボール/Fire Ball ・ 魔力吸収/Drain Mana ・ 水のボール/water ball ・ プラズマのボルト/plasma bolt ・ 地獄のボール/nether ball ・ 光の剣/Psycho-spear ・ 魔力の嵐/Mana Storm ・ 暗黒のボール/darkness ball ・ 純ログルス/Invoke Logrus ・ 破滅の手/Hand of Doom |
+| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause critical wounds（ダメージ10-150） ・ ファイアボール/Fire Ball（ダメージ372-462、耐性時最大157） ・ 魔力吸収/Drain Mana（ダメージ79-156） ・ 水のボール/water ball（ダメージ51-284、耐性時最大142） ・ プラズマのボルト/plasma bolt（ダメージ135-183） ・ 地獄のボール/nether ball（ダメージ216-306、耐性時最大229） ・ 光の剣/Psycho-spear（ダメージ151-306） ・ 魔力の嵐/Mana Storm（ダメージ372-462） ・ 暗黒のボール/darkness ball（ダメージ372-462、耐性時最大231） ・ 純ログルス/Invoke Logrus（ダメージ244-334、耐性時最大250） ・ 破滅の手/Hand of Doom（ダメージ: 対象現在HP依存） |
 | 召喚魔法 / Summoning | 強力なアンデッド召喚/Summon Greater Undead |
 | その他魔法 / Other spells | 引き寄せ/Teleport To ・ 麻痺/Paralyze ・ トラップ生成/Create traps ・ 魔力消去/Dispel magic ・ 死者復活/Animate dead |
 
@@ -56,4 +56,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

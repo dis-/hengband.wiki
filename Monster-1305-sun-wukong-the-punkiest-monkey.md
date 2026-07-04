@@ -33,7 +33,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 酸のボール/acid ball ・ 電撃のボール/lightning ball ・ ファイアボール/Fire Ball ・ アイスボール/Cold Ball ・ 毒のボール/poison ball ・ 水のボール/water ball ・ 閃光のボール/light ball ・ 酸のボルト/acid bolt ・ 電撃のボルト/lightning bolt ・ ファイアボルト/Fire Bolt ・ 冷気のボルト/frost bolt ・ 水のボルト/water bolt ・ 魔力のボルト/mana bolt ・ プラズマのボルト/plasma bolt ・ 極寒のボルト/ice bolt ・ マジックミサイル/Magic Missile ・ 魔力吸収/Drain Mana ・ 精神攻撃/Mind Blast |
+| 攻撃魔法 / Attack spells | 酸のボール/acid ball（ダメージ16-129、耐性時最大43） ・ 電撃のボール/lightning ball（ダメージ9-65、耐性時最大22） ・ ファイアボール/Fire Ball（ダメージ11-143、耐性時最大48） ・ アイスボール/Cold Ball（ダメージ11-67、耐性時最大22） ・ 毒のボール/poison ball（ダメージ12-24、耐性時最大8） ・ 水のボール/water ball（ダメージ51-126、耐性時最大63） ・ 閃光のボール/light ball（ダメージ212-302、耐性時最大151） ・ 酸のボルト/acid bolt（ダメージ19-68、耐性時最大23） ・ 電撃のボルト/lightning bolt（ダメージ16-44、耐性時最大14） ・ ファイアボルト/Fire Bolt（ダメージ21-84、耐性時最大28） ・ 冷気のボルト/frost bolt（ダメージ18-60、耐性時最大20） ・ 水のボルト/water bolt（ダメージ48-138、耐性時最大69） ・ 魔力のボルト/mana bolt（ダメージ51-183） ・ プラズマのボルト/plasma bolt（ダメージ56-104） ・ 極寒のボルト/ice bolt（ダメージ44-74、耐性時最大25） ・ マジックミサイル/Magic Missile（ダメージ14-24） ・ 魔力吸収/Drain Mana（ダメージ39-76） ・ 精神攻撃/Mind Blast（ダメージ7-49） |
 | 召喚魔法 / Summoning | 同族召喚/Summon Kin |
 | その他魔法 / Other spells | ショートテレポート/Blink ・ 引き寄せ/Teleport To ・ テレポートアウェイ/Teleport Away ・ トラップ生成/Create traps ・ 記憶消去/Forget ・ 魔力消去/Dispel magic ・ 恐怖/Scare ・ 盲目/Blind ・ 混乱/Confuse ・ 減速/Slow ・ 麻痺/Paralyze ・ 加速/Haste Self ・ 治癒/Heal Self ・ ショートテレポート/Blink ・ テレポート/Teleport |
 
@@ -53,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

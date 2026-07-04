@@ -33,7 +33,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause critical wounds ・ 光の剣/Psycho-spear ・ プラズマのボルト/plasma bolt ・ 暗黒のボール/darkness ball ・ 魔力の嵐/Mana Storm ・ ファイアボール/Fire Ball ・ 水のボール/water ball ・ 地獄のボール/nether ball |
+| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause critical wounds（ダメージ10-150） ・ 光の剣/Psycho-spear（ダメージ151-306） ・ プラズマのボルト/plasma bolt（ダメージ135-183） ・ 暗黒のボール/darkness ball（ダメージ372-462、耐性時最大231） ・ 魔力の嵐/Mana Storm（ダメージ372-462） ・ ファイアボール/Fire Ball（ダメージ372-462、耐性時最大157） ・ 水のボール/water ball（ダメージ51-284、耐性時最大142） ・ 地獄のボール/nether ball（ダメージ216-306、耐性時最大229） |
 | その他魔法 / Other spells | 引き寄せ/Teleport To ・ 麻痺/Paralyze ・ トラップ生成/Create traps ・ 死者復活/Animate dead ・ 魔力消去/Dispel magic |
 
 ## 耐性・無効 / Resistances
@@ -53,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

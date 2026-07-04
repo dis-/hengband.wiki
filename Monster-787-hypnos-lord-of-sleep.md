@@ -33,8 +33,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 因果混乱のブレス/nexus breath ・ カオスのブレス/Breathe Chaos ・ 遅鈍のブレス/inertia breath |
-| 攻撃魔法 / Attack spells | 放射性廃棄物のボール/toxic waste ball ・ 精神攻撃/Mind Blast ・ 脳攻撃/Brain Smash ・ 魔力吸収/Drain Mana |
+| ブレス / Breaths | 因果混乱のブレス/nexus breath（最大250、耐性時最大187） ・ カオスのブレス/Breathe Chaos（最大600、耐性時最大450） ・ 遅鈍のブレス/inertia breath（最大200） |
+| 攻撃魔法 / Attack spells | 放射性廃棄物のボール/toxic waste ball（ダメージ77-127、耐性時最大43） ・ 精神攻撃/Mind Blast（ダメージ7-49） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 魔力吸収/Drain Mana（ダメージ68-134） |
 | 召喚魔法 / Summoning | アンデッド召喚/Summon Undead ・ デーモン召喚/Summon Demon |
 | その他魔法 / Other spells | 麻痺/Paralyze ・ 減速/Slow ・ 混乱/Confuse ・ 盲目/Blind ・ 引き寄せ/Teleport To ・ 治癒/Heal Self ・ テレポートアウェイ/Teleport Away ・ テレポート・レベル/Teleport Level ・ テレポート/Teleport |
 
@@ -56,4 +56,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

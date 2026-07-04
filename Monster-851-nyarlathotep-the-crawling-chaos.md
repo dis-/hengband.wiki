@@ -34,8 +34,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 因果混乱のブレス/nexus breath |
-| 攻撃魔法 / Attack spells | 純ログルス/Invoke Logrus ・ 魔力の嵐/Mana Storm ・ ファイアボール/Fire Ball ・ 脳攻撃/Brain Smash ・ 精神攻撃/Mind Blast ・ 致命傷の呪い/Cause Mortal Wounds ・ 光の剣/Psycho-spear ・ 破滅の手/Hand of Doom |
+| ブレス / Breaths | 因果混乱のブレス/nexus breath（最大250、耐性時最大187） |
+| 攻撃魔法 / Attack spells | 純ログルス/Invoke Logrus（ダメージ289-379、耐性時最大284） ・ 魔力の嵐/Mana Storm（ダメージ432-522） ・ ファイアボール/Fire Ball（ダメージ432-522、耐性時最大177） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 精神攻撃/Mind Blast（ダメージ7-49） ・ 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 光の剣/Psycho-spear（ダメージ151-336） ・ 破滅の手/Hand of Doom（ダメージ: 対象現在HP依存） |
 | 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters ・ 強力なアンデッド召喚/Summon Greater Undead ・ 古代ドラゴン召喚/Summon Ancient Dragons ・ 天使召喚/Summon an angel ・ デーモン召喚/Summon Demon ・ 蜘蛛召喚/Summon spiders ・ ハウンド召喚/Summon hounds ・ サイバーデーモン召喚/Summon Cyberdemon |
 | その他魔法 / Other spells | テレポートアウェイ/Teleport Away ・ 引き寄せ/Teleport To ・ テレポート・レベル/Teleport Level ・ テレポート/Teleport ・ 加速/Haste Self ・ 死者復活/Animate dead ・ 治癒/Heal Self |
 
@@ -57,4 +57,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

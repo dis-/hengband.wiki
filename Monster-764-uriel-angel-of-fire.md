@@ -35,8 +35,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 火炎のブレス/Breathe Fire ・ 魔力のブレス/Breathe Mana ・ プラズマのブレス/plasma breath |
-| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt ・ ファイアボール/Fire Ball ・ プラズマのボルト/plasma bolt ・ 光の剣/Psycho-spear ・ 閃光のボール/light ball ・ 閃光のボルト/light bolt |
+| ブレス / Breaths | 火炎のブレス/Breathe Fire（最大1600、耐性時最大544） ・ 魔力のブレス/Breathe Mana（最大250） ・ プラズマのブレス/plasma breath（最大150） |
+| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt（ダメージ51-305） ・ ファイアボール/Fire Ball（ダメージ352-442、耐性時最大150） ・ プラズマのボルト/plasma bolt（ダメージ127-175） ・ 光の剣/Psycho-spear（ダメージ151-296） ・ 閃光のボール/light ball（ダメージ352-442、耐性時最大221） ・ 閃光のボルト/light bolt（ダメージ61-352、耐性時最大176） |
 | 召喚魔法 / Summoning | 天使召喚/Summon an angel |
 | その他魔法 / Other spells | 引き寄せ/Teleport To ・ 盲目/Blind ・ 無敵化/Invulnerability ・ 治癒/Heal Self |
 
@@ -58,4 +58,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

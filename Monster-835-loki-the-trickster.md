@@ -34,7 +34,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 魔力吸収/Drain Mana ・ 破滅の手/Hand of Doom ・ 暗黒のボール/darkness ball ・ 魔力の嵐/Mana Storm ・ 光の剣/Psycho-spear |
+| 攻撃魔法 / Attack spells | 魔力吸収/Drain Mana（ダメージ86-170） ・ 破滅の手/Hand of Doom（ダメージ: 対象現在HP依存） ・ 暗黒のボール/darkness ball（ダメージ400-490、耐性時最大245） ・ 魔力の嵐/Mana Storm（ダメージ400-490） ・ 光の剣/Psycho-spear（ダメージ151-320） |
 | 召喚魔法 / Summoning | サイバーデーモン召喚/Summon Cyberdemon ・ デーモン召喚/Summon Demon ・ 強力なアンデッド召喚/Summon Greater Undead ・ ユニーク召喚/Summon Unique ・ 古代ドラゴン召喚/Summon Ancient Dragons ・ アンバーの王族召喚/Summon Amberites |
 | その他魔法 / Other spells | 叫び(仲間を呼ぶ)/Shriek ・ 加速/Haste Self ・ 治癒/Heal Self ・ テレポート/Teleport ・ 引き寄せ/Teleport To ・ テレポートアウェイ/Teleport Away ・ テレポート・レベル/Teleport Level ・ 記憶消去/Forget ・ 死者復活/Animate dead ・ 無敵化/Invulnerability ・ 魔力消去/Dispel magic |
 
@@ -57,4 +57,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

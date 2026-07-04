@@ -35,7 +35,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 水のボルト/water bolt ・ 地獄のボルト/nether bolt ・ 酸のボルト/acid bolt ・ 精神攻撃/Mind Blast ・ 致命傷の呪い/Cause Mortal Wounds |
+| 攻撃魔法 / Attack spells | 水のボルト/water bolt（ダメージ81-171、耐性時最大85） ・ 地獄のボルト/nether bolt（ダメージ129-149、耐性時最大111） ・ 酸のボルト/acid bolt（ダメージ30-79、耐性時最大26） ・ 精神攻撃/Mind Blast（ダメージ7-49） ・ 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） |
 | 召喚魔法 / Summoning | ドラゴン召喚/Summon Dragon ・ アンデッド召喚/Summon Undead ・ デーモン召喚/Summon Demon |
 | その他魔法 / Other spells | テレポート/Teleport ・ 引き寄せ/Teleport To ・ 恐怖/Scare ・ 暗闇/Create darkness ・ トラップ生成/Create traps ・ 混乱/Confuse ・ 記憶消去/Forget |
 
@@ -56,4 +56,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

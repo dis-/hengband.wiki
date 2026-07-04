@@ -33,7 +33,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 火炎のブレス/Breathe Fire ・ 冷気のブレス/Breathe Cold ・ 劣化のブレス/disenchant breath |
+| ブレス / Breaths | 火炎のブレス/Breathe Fire（最大1600、耐性時最大544） ・ 冷気のブレス/Breathe Cold（最大1600、耐性時最大544） ・ 劣化のブレス/disenchant breath（最大500、耐性時最大375） |
 
 ## 耐性・無効 / Resistances
 
@@ -52,4 +52,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

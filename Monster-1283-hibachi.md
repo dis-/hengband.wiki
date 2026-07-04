@@ -30,9 +30,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 発射 / Missiles | ロケット/Rocket |
-| ブレス / Breaths | 電撃のブレス/Breathe Elec ・ 火炎のブレス/Breathe Fire ・ 閃光のブレス/Breathe Light ・ 破片のブレス/shards breath ・ プラズマのブレス/plasma breath |
-| 攻撃魔法 / Attack spells | ファイアボルト/Fire Bolt ・ 電撃のボルト/lightning bolt ・ 水のボルト/water bolt ・ 電撃のボール/lightning ball ・ 水のボール/water ball ・ 魔力のボルト/mana bolt ・ プラズマのボルト/plasma bolt ・ 光の剣/Psycho-spear ・ ファイアボール/Fire Ball ・ 閃光のボール/light ball |
+| 発射 / Missiles | ロケット/Rocket（最大800、耐性時最大400） |
+| ブレス / Breaths | 電撃のブレス/Breathe Elec（最大1600、耐性時最大544） ・ 火炎のブレス/Breathe Fire（最大1600、耐性時最大544） ・ 閃光のブレス/Breathe Light（最大400、耐性時最大200） ・ 破片のブレス/shards breath（最大500、耐性時最大375） ・ プラズマのブレス/plasma breath（最大150） |
+| 攻撃魔法 / Attack spells | ファイアボルト/Fire Bolt（ダメージ67-130、耐性時最大44） ・ 電撃のボルト/lightning bolt（ダメージ62-90、耐性時最大30） ・ 水のボルト/water bolt（ダメージ142-232、耐性時最大116） ・ 電撃のボール/lightning ball（ダメージ412-502、耐性時最大170） ・ 水のボール/water ball（ダメージ51-314、耐性時最大157） ・ 魔力のボルト/mana bolt（ダメージ51-358） ・ プラズマのボルト/plasma bolt（ダメージ150-198） ・ 光の剣/Psycho-spear（ダメージ151-326） ・ ファイアボール/Fire Ball（ダメージ412-502、耐性時最大170） ・ 閃光のボール/light ball（ダメージ412-502、耐性時最大251） |
 | その他魔法 / Other spells | 無敵化/Invulnerability |
 
 ## 耐性・無効 / Resistances
@@ -53,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

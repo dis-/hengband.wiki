@@ -33,9 +33,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 発射 / Missiles | 射撃/Shoot 24d5 ・ ロケット/Rocket |
-| ブレス / Breaths | 火炎のブレス/Breathe Fire ・ 冷気のブレス/Breathe Cold |
-| 攻撃魔法 / Attack spells | メテオのボルト/meteor bolt |
+| 発射 / Missiles | 射撃/Shoot 24d5（ダメージ24-120） ・ ロケット/Rocket（最大250、耐性時最大125） |
+| ブレス / Breaths | 火炎のブレス/Breathe Fire（最大333、耐性時最大113） ・ 冷気のブレス/Breathe Cold（最大333、耐性時最大113） |
+| 攻撃魔法 / Attack spells | メテオのボルト/meteor bolt（ダメージ159-222） |
 | 召喚魔法 / Summoning | モンスター召喚/Summon a monster |
 | その他魔法 / Other spells | ショートテレポート/Blink ・ 引き寄せ/Teleport To ・ テレポートアウェイ/Teleport Away ・ テレポート/Teleport ・ テレポート・レベル/Teleport Level ・ 加速/Haste Self ・ 治癒/Heal Self ・ 死者復活/Animate dead |
 
@@ -57,4 +57,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

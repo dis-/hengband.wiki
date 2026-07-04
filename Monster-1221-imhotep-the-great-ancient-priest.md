@@ -31,7 +31,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 精神攻撃/Mind Blast ・ 毒のボール/poison ball ・ 暗黒のボール/darkness ball ・ 地獄のボール/nether ball |
+| 攻撃魔法 / Attack spells | 精神攻撃/Mind Blast（ダメージ7-49） ・ 毒のボール/poison ball（ダメージ12-24、耐性時最大8） ・ 暗黒のボール/darkness ball（ダメージ232-322、耐性時最大161） ・ 地獄のボール/nether ball（ダメージ103-193、耐性時最大144） |
 | 召喚魔法 / Summoning | 同族召喚/Summon Kin ・ アンデッド召喚/Summon Undead |
 | その他魔法 / Other spells | 麻痺/Paralyze ・ 混乱/Confuse |
 
@@ -54,4 +54,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

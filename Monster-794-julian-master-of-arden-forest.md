@@ -34,8 +34,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 発射 / Missiles | 射撃/Shoot 10d15 |
-| 攻撃魔法 / Attack spells | 水のボルト/water bolt ・ 電撃のボルト/lightning bolt |
+| 発射 / Missiles | 射撃/Shoot 10d15（ダメージ10-150） |
+| 攻撃魔法 / Attack spells | 水のボルト/water bolt（ダメージ79-169、耐性時最大84） ・ 電撃のボルト/lightning bolt（ダメージ27-55、耐性時最大18） |
 | 召喚魔法 / Summoning | 蟻召喚/Summon ants ・ 蜘蛛召喚/Summon spiders ・ ハウンド召喚/Summon hounds ・ ヒドラ召喚/Summon hydras |
 | その他魔法 / Other spells | テレポート/Teleport ・ 引き寄せ/Teleport To ・ 叫び(仲間を呼ぶ)/Shriek ・ 恐怖/Scare ・ 暗闇/Create darkness ・ トラップ生成/Create traps |
 
@@ -61,4 +61,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

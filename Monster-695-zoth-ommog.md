@@ -27,7 +27,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds ・ 地獄のボール/nether ball ・ 毒のボール/poison ball ・ 酸のボール/acid ball ・ 致命傷の呪い/Cause critical wounds ・ 精神攻撃/Mind Blast |
+| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 地獄のボール/nether ball（ダメージ150-240、耐性時最大180） ・ 毒のボール/poison ball（ダメージ24-48、耐性時最大16） ・ 酸のボール/acid ball（ダメージ240-330、耐性時最大112） ・ 致命傷の呪い/Cause critical wounds（ダメージ10-150） ・ 精神攻撃/Mind Blast（ダメージ7-49） |
 | 召喚魔法 / Summoning | モンスター召喚/Summon a monster ・ ヒドラ召喚/Summon hydras ・ 蜘蛛召喚/Summon spiders |
 | その他魔法 / Other spells | 恐怖/Scare ・ 麻痺/Paralyze |
 
@@ -48,4 +48,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

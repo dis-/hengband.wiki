@@ -34,7 +34,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause critical wounds ・ ファイアボール/Fire Ball ・ プラズマのボルト/plasma bolt ・ 地獄のボルト/nether bolt ・ 暗黒のボール/darkness ball |
+| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause critical wounds（ダメージ10-150） ・ ファイアボール/Fire Ball（ダメージ11-202、耐性時最大68） ・ プラズマのボルト/plasma bolt（ダメージ73-121） ・ 地獄のボルト/nether bolt（ダメージ108-128、耐性時最大96） ・ 暗黒のボール/darkness ball（ダメージ280-370、耐性時最大185） |
 | 召喚魔法 / Summoning | ハウンド召喚/Summon hounds |
 | その他魔法 / Other spells | 麻痺/Paralyze ・ 盲目/Blind ・ 混乱/Confuse ・ 恐怖/Scare ・ トラップ生成/Create traps |
 
@@ -55,4 +55,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

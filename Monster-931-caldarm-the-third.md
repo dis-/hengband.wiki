@@ -33,7 +33,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt ・ 脳攻撃/Brain Smash ・ 光の剣/Psycho-spear ・ 純ログルス/Invoke Logrus |
+| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt（ダメージ51-326） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 光の剣/Psycho-spear（ダメージ151-308） ・ 純ログルス/Invoke Logrus（ダメージ247-337、耐性時最大252） |
 | 召喚魔法 / Summoning | 同族召喚/Summon Kin |
 | その他魔法 / Other spells | テレポート/Teleport ・ ショートテレポート/Blink ・ 治癒/Heal Self ・ 加速/Haste Self |
 
@@ -54,4 +54,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

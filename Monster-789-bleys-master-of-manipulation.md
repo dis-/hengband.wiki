@@ -33,7 +33,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | アイスボール/Cold Ball ・ ファイアボール/Fire Ball ・ 精神攻撃/Mind Blast |
+| 攻撃魔法 / Attack spells | アイスボール/Cold Ball（ダメージ11-110、耐性時最大37） ・ ファイアボール/Fire Ball（ダメージ11-244、耐性時最大82） ・ 精神攻撃/Mind Blast（ダメージ7-49） |
 | 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters |
 | その他魔法 / Other spells | 恐怖/Scare ・ 盲目/Blind ・ 混乱/Confuse ・ テレポート/Teleport ・ ショートテレポート/Blink ・ テレポートアウェイ/Teleport Away ・ 引き寄せ/Teleport To ・ テレポート・レベル/Teleport Level ・ トラップ生成/Create traps |
 
@@ -54,4 +54,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

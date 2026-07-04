@@ -30,7 +30,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 時間逆転のブレス/time breath ・ 因果混乱のブレス/nexus breath ・ 重力のブレス/gravity breath ・ 遅鈍のブレス/inertia breath |
+| ブレス / Breaths | 時間逆転のブレス/time breath（最大150、耐性時最大75） ・ 因果混乱のブレス/nexus breath（最大250、耐性時最大187） ・ 重力のブレス/gravity breath（最大200） ・ 遅鈍のブレス/inertia breath（最大200） |
 | 召喚魔法 / Summoning | ドラゴン召喚/Summon Dragon |
 | その他魔法 / Other spells | テレポート/Teleport ・ ショートテレポート/Blink ・ テレポートアウェイ/Teleport Away ・ テレポート・レベル/Teleport Level ・ 加速/Haste Self ・ 減速/Slow ・ 麻痺/Paralyze |
 
@@ -51,4 +51,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

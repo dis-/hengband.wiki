@@ -37,7 +37,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt ・ ファイアボール/Fire Ball ・ 脳攻撃/Brain Smash ・ 地獄のボール/nether ball ・ 極寒のボルト/ice bolt ・ 致命傷の呪い/Cause Mortal Wounds ・ 水のボール/water ball ・ プラズマのボルト/plasma bolt ・ 魔力の嵐/Mana Storm ・ 純ログルス/Invoke Logrus ・ 破滅の手/Hand of Doom ・ 光の剣/Psycho-spear |
+| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt（ダメージ51-396） ・ ファイアボール/Fire Ball（ダメージ456-546、耐性時最大185） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 地獄のボール/nether ball（ダメージ258-348、耐性時最大261） ・ 極寒のボルト/ice bolt（ダメージ154-184、耐性時最大62） ・ 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 水のボール/water ball（ダメージ51-347、耐性時最大173） ・ プラズマのボルト/plasma bolt（ダメージ166-214） ・ 魔力の嵐/Mana Storm（ダメージ456-546） ・ 純ログルス/Invoke Logrus（ダメージ307-397、耐性時最大297） ・ 破滅の手/Hand of Doom（ダメージ: 対象現在HP依存） ・ 光の剣/Psycho-spear（ダメージ151-348） |
 | 召喚魔法 / Summoning | デーモン召喚/Summon Demon ・ モンスター複数召喚/Summon Monsters ・ 古代ドラゴン召喚/Summon Ancient Dragons ・ 強力なアンデッド召喚/Summon Greater Undead ・ アンバーの王族召喚/Summon Amberites ・ サイバーデーモン召喚/Summon Cyberdemon |
 | その他魔法 / Other spells | テレポート/Teleport ・ 恐怖/Scare ・ 盲目/Blind ・ 引き寄せ/Teleport To ・ 混乱/Confuse ・ テレポート・レベル/Teleport Level ・ テレポートアウェイ/Teleport Away ・ 記憶消去/Forget ・ 暗闇/Create darkness ・ 魔力消去/Dispel magic |
 
@@ -59,4 +59,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

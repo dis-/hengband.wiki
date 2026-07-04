@@ -35,8 +35,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 魔力のブレス/Breathe Mana ・ 閃光のブレス/Breathe Light ・ 電撃のブレス/Breathe Elec ・ 劣化のブレス/disenchant breath |
-| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt ・ 光の剣/Psycho-spear ・ 魔力の嵐/Mana Storm ・ 破滅の手/Hand of Doom ・ 脳攻撃/Brain Smash ・ 閃光のボール/light ball ・ 閃光のボルト/light bolt |
+| ブレス / Breaths | 魔力のブレス/Breathe Mana（最大250） ・ 閃光のブレス/Breathe Light（最大400、耐性時最大200） ・ 電撃のブレス/Breathe Elec（最大1600、耐性時最大544） ・ 劣化のブレス/disenchant breath（最大500、耐性時最大375） |
+| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt（ダメージ51-361） ・ 光の剣/Psycho-spear（ダメージ151-328） ・ 魔力の嵐/Mana Storm（ダメージ416-506） ・ 破滅の手/Hand of Doom（ダメージ: 対象現在HP依存） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 閃光のボール/light ball（ダメージ416-506、耐性時最大253） ・ 閃光のボルト/light bolt（ダメージ61-416、耐性時最大208） |
 | 召喚魔法 / Summoning | 天使召喚/Summon an angel ・ 同族召喚/Summon Kin ・ 古代ドラゴン召喚/Summon Ancient Dragons ・ モンスター複数召喚/Summon Monsters |
 | その他魔法 / Other spells | 引き寄せ/Teleport To ・ 盲目/Blind ・ 無敵化/Invulnerability ・ 魔力消去/Dispel magic ・ 治癒/Heal Self |
 
@@ -58,4 +58,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

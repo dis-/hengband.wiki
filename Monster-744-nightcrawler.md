@@ -31,8 +31,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 地獄のブレス/Breathe Nether |
-| 攻撃魔法 / Attack spells | 脳攻撃/Brain Smash ・ 魔力のボルト/mana bolt ・ 地獄のボルト/nether bolt ・ 地獄のボール/nether ball |
+| ブレス / Breaths | 地獄のブレス/Breathe Nether（最大550、耐性時最大412） |
+| 攻撃魔法 / Attack spells | 脳攻撃/Brain Smash（ダメージ12-144） ・ 魔力のボルト/mana bolt（ダメージ51-239） ・ 地獄のボルト/nether bolt（ダメージ107-127、耐性時最大95） ・ 地獄のボール/nether ball（ダメージ114-204、耐性時最大153） |
 | 召喚魔法 / Summoning | アンデッド召喚/Summon Undead |
 | その他魔法 / Other spells | 盲目/Blind ・ 恐怖/Scare |
 
@@ -55,4 +55,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

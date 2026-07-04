@@ -30,9 +30,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 発射 / Missiles | 射撃/Shoot 12d13 |
-| ブレス / Breaths | 冷気のブレス/Breathe Cold ・ 轟音のブレス/sound breath |
-| 攻撃魔法 / Attack spells | 毒のボール/poison ball ・ アイスボール/Cold Ball |
+| 発射 / Missiles | 射撃/Shoot 12d13（ダメージ12-156） |
+| ブレス / Breaths | 冷気のブレス/Breathe Cold（最大866、耐性時最大294） ・ 轟音のブレス/sound breath（最大433、耐性時最大268） |
+| 攻撃魔法 / Attack spells | 毒のボール/poison ball（ダメージ12-24、耐性時最大8） ・ アイスボール/Cold Ball（ダメージ11-86、耐性時最大29） |
 | 召喚魔法 / Summoning | アンデッド召喚/Summon Undead ・ 同族召喚/Summon Kin |
 | その他魔法 / Other spells | 恐怖/Scare ・ 麻痺/Paralyze |
 
@@ -54,4 +54,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

@@ -30,7 +30,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 毒のボール/poison ball ・ 地獄のボール/nether ball ・ アイスボール/Cold Ball ・ 魔力吸収/Drain Mana ・ 精神攻撃/Mind Blast ・ 致命傷の呪い/Cause critical wounds |
+| 攻撃魔法 / Attack spells | 毒のボール/poison ball（ダメージ12-24、耐性時最大8） ・ 地獄のボール/nether ball（ダメージ94-184、耐性時最大138） ・ アイスボール/Cold Ball（ダメージ11-61、耐性時最大20） ・ 魔力吸収/Drain Mana（ダメージ35-68） ・ 精神攻撃/Mind Blast（ダメージ7-49） ・ 致命傷の呪い/Cause critical wounds（ダメージ10-150） |
 | 召喚魔法 / Summoning | アンデッド召喚/Summon Undead |
 | その他魔法 / Other spells | 治癒/Heal Self ・ 加速/Haste Self ・ 盲目/Blind ・ 恐怖/Scare ・ 死者復活/Animate dead ・ 暗闇/Create darkness ・ 記憶消去/Forget |
 
@@ -52,4 +52,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

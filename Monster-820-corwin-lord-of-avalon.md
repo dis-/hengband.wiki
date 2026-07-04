@@ -35,7 +35,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 魔力吸収/Drain Mana ・ 致命傷の呪い/Cause critical wounds ・ 酸のボルト/acid bolt ・ 魔力のボルト/mana bolt ・ ファイアボール/Fire Ball ・ アイスボール/Cold Ball ・ 脳攻撃/Brain Smash ・ 水のボール/water ball ・ 地獄のボール/nether ball ・ 水のボルト/water bolt ・ 地獄のボルト/nether bolt ・ 致命傷の呪い/Cause Mortal Wounds ・ プラズマのボルト/plasma bolt ・ 光の剣/Psycho-spear |
+| 攻撃魔法 / Attack spells | 魔力吸収/Drain Mana（ダメージ79-156） ・ 致命傷の呪い/Cause critical wounds（ダメージ10-150） ・ 酸のボルト/acid bolt（ダメージ59-108、耐性時最大36） ・ 魔力のボルト/mana bolt（ダメージ51-323） ・ ファイアボール/Fire Ball（ダメージ372-462、耐性時最大157） ・ アイスボール/Cold Ball（ダメージ372-462、耐性時最大157） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 水のボール/water ball（ダメージ51-284、耐性時最大142） ・ 地獄のボール/nether ball（ダメージ216-306、耐性時最大229） ・ 水のボルト/water bolt（ダメージ127-217、耐性時最大108） ・ 地獄のボルト/nether bolt（ダメージ191-211、耐性時最大158） ・ 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ プラズマのボルト/plasma bolt（ダメージ135-183） ・ 光の剣/Psycho-spear（ダメージ151-306） |
 | 召喚魔法 / Summoning | モンスター召喚/Summon a monster ・ モンスター複数召喚/Summon Monsters ・ 天使召喚/Summon an angel |
 | その他魔法 / Other spells | 恐怖/Scare ・ 混乱/Confuse ・ テレポート/Teleport ・ 引き寄せ/Teleport To ・ 麻痺/Paralyze ・ トラップ生成/Create traps ・ テレポートアウェイ/Teleport Away ・ 治癒/Heal Self ・ 記憶消去/Forget ・ 暗闇/Create darkness |
 
@@ -60,4 +60,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

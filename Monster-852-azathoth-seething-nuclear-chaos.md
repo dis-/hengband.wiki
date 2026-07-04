@@ -32,8 +32,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | カオスのブレス/Breathe Chaos ・ 劣化のブレス/disenchant breath ・ 魔力のブレス/Breathe Mana ・ 分解のブレス/Breathe Disintegration |
-| 攻撃魔法 / Attack spells | 水のボール/water ball |
+| ブレス / Breaths | カオスのブレス/Breathe Chaos（最大600、耐性時最大450） ・ 劣化のブレス/disenchant breath（最大500、耐性時最大375） ・ 魔力のブレス/Breathe Mana（最大250） ・ 分解のブレス/Breathe Disintegration（最大150） |
+| 攻撃魔法 / Attack spells | 水のボール/water ball（ダメージ51-329、耐性時最大164） |
 | 召喚魔法 / Summoning | デーモン召喚/Summon Demon |
 
 ## 耐性・無効 / Resistances
@@ -54,4 +54,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

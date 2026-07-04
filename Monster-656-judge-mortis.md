@@ -33,8 +33,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 毒のブレス/Breathe Poison ・ 地獄のブレス/Breathe Nether |
-| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause critical wounds ・ 酸のボルト/acid bolt ・ 地獄のボルト/nether bolt |
+| ブレス / Breaths | 毒のブレス/Breathe Poison（最大600、耐性時最大204） ・ 地獄のブレス/Breathe Nether（最大300、耐性時最大225） |
+| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause critical wounds（ダメージ10-150） ・ 酸のボルト/acid bolt（ダメージ20-69、耐性時最大23） ・ 地獄のボルト/nether bolt（ダメージ89-109、耐性時最大81） |
 | 召喚魔法 / Summoning | アンデッド召喚/Summon Undead |
 | その他魔法 / Other spells | 盲目/Blind ・ 恐怖/Scare ・ ショートテレポート/Blink ・ テレポート/Teleport ・ 死者復活/Animate dead |
 
@@ -57,4 +57,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

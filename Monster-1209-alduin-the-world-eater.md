@@ -31,7 +31,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 電撃のブレス/Breathe Elec ・ 火炎のブレス/Breathe Fire ・ 冷気のブレス/Breathe Cold ・ 轟音のブレス/sound breath ・ フォースのブレス/force breath ・ 魔力のブレス/Breathe Mana |
+| ブレス / Breaths | 電撃のブレス/Breathe Elec（最大1600、耐性時最大544） ・ 火炎のブレス/Breathe Fire（最大1600、耐性時最大544） ・ 冷気のブレス/Breathe Cold（最大1600、耐性時最大544） ・ 轟音のブレス/sound breath（最大450、耐性時最大279） ・ フォースのブレス/force breath（最大200） ・ 魔力のブレス/Breathe Mana（最大250） |
 | 召喚魔法 / Summoning | ドラゴン召喚/Summon Dragon ・ 古代ドラゴン召喚/Summon Ancient Dragons ・ 同族召喚/Summon Kin |
 | その他魔法 / Other spells | 叫び(仲間を呼ぶ)/Shriek ・ 死者復活/Animate dead |
 
@@ -53,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

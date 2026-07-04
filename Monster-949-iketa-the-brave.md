@@ -34,7 +34,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt ・ ファイアボール/Fire Ball ・ アイスボール/Cold Ball ・ 電撃のボール/lightning ball ・ 酸のボール/acid ball ・ 極寒のボルト/ice bolt ・ プラズマのボルト/plasma bolt ・ 水のボルト/water bolt ・ 水のボール/water ball ・ 光の剣/Psycho-spear ・ 致命傷の呪い/Cause critical wounds ・ 致命傷の呪い/Cause Mortal Wounds |
+| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt（ダメージ51-295） ・ ファイアボール/Fire Ball（ダメージ11-255、耐性時最大86） ・ アイスボール/Cold Ball（ダメージ11-115、耐性時最大39） ・ 電撃のボール/lightning ball（ダメージ9-113、耐性時最大38） ・ 酸のボール/acid ball（ダメージ16-225、耐性時最大76） ・ 極寒のボルト/ice bolt（ダメージ76-106、耐性時最大36） ・ プラズマのボルト/plasma bolt（ダメージ88-136） ・ 水のボルト/water bolt（ダメージ80-170、耐性時最大85） ・ 水のボール/water ball（ダメージ51-190、耐性時最大95） ・ 光の剣/Psycho-spear（ダメージ101-205） ・ 致命傷の呪い/Cause critical wounds（ダメージ10-150） ・ 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） |
 | 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters |
 | その他魔法 / Other spells | 混乱/Confuse ・ 盲目/Blind ・ テレポート/Teleport |
 
@@ -54,4 +54,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

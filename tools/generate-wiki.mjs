@@ -851,6 +851,121 @@ function abilityLabel(L, t) {
   return t;
 }
 
+const MONSTER_MAXHP = 30000;
+const div = (n, d) => Math.trunc(n / d);
+const parseDice = (s) => {
+  const m = String(s || "").match(/^(\d+)d(\d+)$/);
+  return m ? { n: Number(m[1]), s: Number(m[2]) } : null;
+};
+const diceRange = (base, dice = null, mult = 1, divisor = 1) => {
+  const min = base + (dice ? div(dice.n * mult, divisor) : 0);
+  const max = base + (dice ? div(dice.n * dice.s * mult, divisor) : 0);
+  return { min: Math.max(1, min), max: Math.max(1, max), hpBased: false };
+};
+const maxHpOf = (m) => {
+  const dice = parseDice(m.hit_point);
+  return dice ? Math.min(MONSTER_MAXHP, dice.n * dice.s) : 0;
+};
+const isPowerful = (m) => Array.isArray(m.flags) && m.flags.includes("POWERFUL");
+const pctMax = (dam, pct) => div(dam * pct, 100);
+const resistedMax = (t, dam) => {
+  const map = {
+    ROCKET: 50,
+    BR_ACID: 34, BR_ELEC: 34, BR_FIRE: 34, BR_COLD: 34, BR_POIS: 34, BR_NUKE: 34,
+    BR_NETH: 75, BR_LITE: 50, BR_DARK: 50, BR_CONF: 62, BR_SOUN: 62, BR_CHAO: 75,
+    BR_DISE: 75, BR_NEXU: 75, BR_SHAR: 75, BR_TIME: 50, BR_ABYSS: 50,
+    BA_ACID: 34, BA_ELEC: 34, BA_FIRE: 34, BA_COLD: 34, BA_POIS: 34, BA_NUKE: 34,
+    BA_NETH: 75, BA_WATE: 50, BA_DARK: 50, BA_LITE: 50, BA_CHAO: 75, BA_ABYSS: 50,
+    BO_ACID: 34, BO_ELEC: 34, BO_FIRE: 34, BO_COLD: 34, BO_NETH: 75, BO_WATE: 50,
+    BO_ICEE: 34, BO_LITE: 50, BO_ABYSS: 50,
+  };
+  return map[t] == null ? null : pctMax(dam, map[t]);
+};
+function monsterAbilityDamage(m, t, shootDice = null) {
+  const hp = maxHpOf(m);
+  const rlev = Math.max(Number(m.level) || 0, 1);
+  const powerful = isPowerful(m);
+  const breath = (base, cap) => ({ min: Math.max(1, Math.min(base, cap)), max: Math.max(1, Math.min(base, cap)), hpBased: true });
+  const byHp = (n) => div(hp, n);
+  switch (t) {
+    case "ROCKET": return breath(byHp(4), 800);
+    case "SHOOT": return shootDice ? diceRange(0, shootDice) : null;
+    case "BR_ACID":
+    case "BR_ELEC":
+    case "BR_FIRE":
+    case "BR_COLD": return breath(byHp(3), 1600);
+    case "BR_POIS":
+    case "BR_NUKE": return breath(byHp(3), 800);
+    case "BR_NETH": return breath(byHp(6), 550);
+    case "BR_LITE":
+    case "BR_DARK": return breath(byHp(6), 400);
+    case "BR_CONF":
+    case "BR_SOUN": return breath(byHp(6), 450);
+    case "BR_CHAO": return breath(byHp(6), 600);
+    case "BR_DISE":
+    case "BR_SHAR": return breath(byHp(6), 500);
+    case "BR_NEXU": return breath(byHp(3), 250);
+    case "BR_TIME": return breath(byHp(3), 150);
+    case "BR_INER":
+    case "BR_GRAV": return breath(byHp(6), 200);
+    case "BR_PLAS":
+    case "BR_DISI": return breath(byHp(6), 150);
+    case "BR_FORC": return breath(byHp(6), 200);
+    case "BR_MANA": return breath(byHp(3), 250);
+    case "BR_VOID":
+    case "BR_ABYSS": return { min: Math.max(1, byHp(3) > 250 ? 250 : byHp(6)), max: Math.max(1, byHp(3) > 250 ? 250 : byHp(6)), hpBased: true };
+    case "BA_NUKE": return diceRange(rlev * (powerful ? 2 : 1), { n: 10, s: 6 });
+    case "BA_CHAO": return diceRange(powerful ? rlev * 3 : rlev * 2, { n: 10, s: 10 });
+    case "BA_ACID": return powerful ? diceRange(rlev * 4 + 50, { n: 10, s: 10 }) : diceRange(15, { n: 1, s: rlev * 3 });
+    case "BA_ELEC": return powerful ? diceRange(rlev * 4 + 50, { n: 10, s: 10 }) : diceRange(8, { n: 1, s: div(rlev * 3, 2) });
+    case "BA_FIRE": return powerful ? diceRange(rlev * 4 + 50, { n: 10, s: 10 }) : diceRange(10, { n: 1, s: div(rlev * 7, 2) });
+    case "BA_COLD": return powerful ? diceRange(rlev * 4 + 50, { n: 10, s: 10 }) : diceRange(10, { n: 1, s: div(rlev * 3, 2) });
+    case "BA_POIS": return diceRange(0, { n: 12, s: 2 }, powerful ? 2 : 1);
+    case "BA_NETH": return diceRange(50 + rlev * (powerful ? 2 : 1), { n: 10, s: 10 });
+    case "BA_WATE": return diceRange(50, { n: 1, s: powerful ? rlev * 3 : rlev * 2 });
+    case "BA_MANA":
+    case "BA_DARK":
+    case "BA_LITE": return diceRange(rlev * 4 + 50, { n: 10, s: 10 });
+    case "BA_VOID":
+    case "BA_ABYSS": return diceRange(powerful ? rlev * 3 : rlev * 2, { n: 10, s: 10 });
+    case "BA_METEOR": return diceRange(50 + div(rlev * 5, 2), { n: 3, s: rlev });
+    case "DRAIN_MANA": return diceRange(rlev, { n: 1, s: rlev });
+    case "MIND_BLAST": return diceRange(0, { n: 7, s: 7 });
+    case "BRAIN_SMASH": return diceRange(0, { n: 12, s: 12 });
+    case "CAUSE_1": return diceRange(0, { n: 3, s: 8 });
+    case "CAUSE_2": return diceRange(0, { n: 8, s: 8 });
+    case "CAUSE_3": return diceRange(0, { n: 10, s: 15 });
+    case "CAUSE_4": return diceRange(0, { n: 15, s: 15 });
+    case "BO_ACID": return diceRange(div(rlev, 3) * (powerful ? 2 : 1), { n: 7, s: 8 });
+    case "BO_ELEC": return diceRange(div(rlev, 3) * (powerful ? 2 : 1), { n: 4, s: 8 });
+    case "BO_FIRE": return diceRange(div(rlev, 3) * (powerful ? 2 : 1), { n: 9, s: 8 });
+    case "BO_COLD": return diceRange(div(rlev, 3) * (powerful ? 2 : 1), { n: 6, s: 8 });
+    case "BO_NETH": return diceRange(30 + div(rlev * 4, powerful ? 2 : 3), { n: 5, s: 5 });
+    case "BO_WATE": return diceRange(div(rlev * 3, powerful ? 2 : 3), { n: 10, s: 10 });
+    case "BO_MANA": return diceRange(50, { n: 1, s: div(rlev * 7, 2) });
+    case "BO_PLAS": return diceRange(10 + div(rlev * 3, powerful ? 2 : 3), { n: 8, s: 7 });
+    case "BO_ICEE": return diceRange(div(rlev * 3, powerful ? 2 : 3), { n: 6, s: 6 });
+    case "BO_VOID":
+    case "BO_ABYSS": return diceRange(10 + div(rlev * 3, powerful ? 2 : 3), { n: 13, s: 14 });
+    case "BO_METEOR": return diceRange(30 + rlev * 2, { n: 1, s: rlev });
+    case "BO_LITE": return diceRange(powerful ? 60 : 40, { n: 1, s: powerful ? rlev * 4 : rlev * 2 });
+    case "MISSILE": return diceRange(div(rlev, 3), { n: 2, s: 6 });
+    case "PSY_SPEAR": return diceRange(powerful ? 150 : 100, { n: 1, s: powerful ? rlev * 2 : div(rlev * 3, 2) });
+    case "HAND_DOOM": return { special: "対象現在HP依存" };
+    default: return null;
+  }
+}
+function abilityWithDamage(m, L, t) {
+  const base = abilityLabel(L, t);
+  const d = monsterAbilityDamage(m, t);
+  if (!d) return base;
+  if (d.special) return `${base}（ダメージ: ${d.special}）`;
+  const parts = d.hpBased ? [`最大${d.max}`] : [`ダメージ${d.min === d.max ? d.max : `${d.min}-${d.max}`}`];
+  const rmax = resistedMax(t, d.max);
+  if (rmax != null) parts.push(`耐性時最大${rmax}`);
+  return `${base}（${parts.join("、")}）`;
+}
+
 function categorizeFlags(flags) {
   const cat = { kind: [], aura: [], behavior: [], spawn: [], light: [], immune: [], resist: [], nullify: [], weak: [], drop: [], other: [] };
   for (const t of flags) {
@@ -962,15 +1077,19 @@ function monDetail(m, L) {
   if (abil.length || sk.shoot) {
     const ac = { shoot: [], breath: [], attack: [], summon: [], other: [] };
     for (const t of abil) {
-      if (t === "ROCKET") ac.shoot.push(abilityLabel(L, t));
-      else if (t.startsWith("BR_")) ac.breath.push(abilityLabel(L, t));
+      if (t === "ROCKET") ac.shoot.push(abilityWithDamage(m, L, t));
+      else if (t.startsWith("BR_")) ac.breath.push(abilityWithDamage(m, L, t));
       else if (t.startsWith("BA_") || t.startsWith("BO_") || t.startsWith("CAUSE_") ||
                ["MISSILE", "MIND_BLAST", "BRAIN_SMASH", "PSY_SPEAR", "HAND_DOOM", "DRAIN_MANA"].includes(t))
-        ac.attack.push(abilityLabel(L, t));
+        ac.attack.push(abilityWithDamage(m, L, t));
       else if (t.startsWith("S_")) ac.summon.push(abilityLabel(L, t));
       else ac.other.push(abilityLabel(L, t));
     }
-    if (sk.shoot) ac.shoot.unshift(`射撃/Shoot ${sk.shoot}`);
+    if (sk.shoot) {
+      const shoot = monsterAbilityDamage(m, "SHOOT", parseDice(sk.shoot));
+      const dmg = shoot ? `（ダメージ${shoot.min === shoot.max ? shoot.max : `${shoot.min}-${shoot.max}`}）` : "";
+      ac.shoot.unshift(`射撃/Shoot ${sk.shoot}${dmg}`);
+    }
     const p = sk.probability ? `（使用率 / Rate: ${String(sk.probability).replace("_IN_", "/")}）` : "";
     body +=
       `\n## 特技 / Abilities ${p}\n\n` +

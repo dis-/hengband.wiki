@@ -34,7 +34,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 放射性廃棄物のブレス/toxic waste breath ・ 酸のブレス/Breathe Acid ・ 電撃のブレス/Breathe Elec ・ 火炎のブレス/Breathe Fire ・ 冷気のブレス/Breathe Cold ・ 毒のブレス/Breathe Poison ・ 地獄のブレス/Breathe Nether ・ 閃光のブレス/Breathe Light ・ 暗黒のブレス/Breathe Dark ・ 混乱のブレス/Breathe Confusion ・ 轟音のブレス/sound breath ・ カオスのブレス/Breathe Chaos ・ 劣化のブレス/disenchant breath ・ 因果混乱のブレス/nexus breath ・ 時間逆転のブレス/time breath ・ 遅鈍のブレス/inertia breath ・ 重力のブレス/gravity breath ・ 破片のブレス/shards breath ・ プラズマのブレス/plasma breath ・ フォースのブレス/force breath ・ 魔力のブレス/Breathe Mana ・ 分解のブレス/Breathe Disintegration ・ 虚無のブレス/void breath ・ 深淵のブレス/abyss breath |
+| ブレス / Breaths | 放射性廃棄物のブレス/toxic waste breath（最大800、耐性時最大272） ・ 酸のブレス/Breathe Acid（最大1600、耐性時最大544） ・ 電撃のブレス/Breathe Elec（最大1600、耐性時最大544） ・ 火炎のブレス/Breathe Fire（最大1600、耐性時最大544） ・ 冷気のブレス/Breathe Cold（最大1600、耐性時最大544） ・ 毒のブレス/Breathe Poison（最大800、耐性時最大272） ・ 地獄のブレス/Breathe Nether（最大550、耐性時最大412） ・ 閃光のブレス/Breathe Light（最大400、耐性時最大200） ・ 暗黒のブレス/Breathe Dark（最大400、耐性時最大200） ・ 混乱のブレス/Breathe Confusion（最大450、耐性時最大279） ・ 轟音のブレス/sound breath（最大450、耐性時最大279） ・ カオスのブレス/Breathe Chaos（最大600、耐性時最大450） ・ 劣化のブレス/disenchant breath（最大500、耐性時最大375） ・ 因果混乱のブレス/nexus breath（最大250、耐性時最大187） ・ 時間逆転のブレス/time breath（最大150、耐性時最大75） ・ 遅鈍のブレス/inertia breath（最大200） ・ 重力のブレス/gravity breath（最大200） ・ 破片のブレス/shards breath（最大500、耐性時最大375） ・ プラズマのブレス/plasma breath（最大150） ・ フォースのブレス/force breath（最大200） ・ 魔力のブレス/Breathe Mana（最大250） ・ 分解のブレス/Breathe Disintegration（最大150） ・ 虚無のブレス/void breath（最大250） ・ 深淵のブレス/abyss breath（最大250、耐性時最大125） |
 | 召喚魔法 / Summoning | 古代ドラゴン召喚/Summon Ancient Dragons ・ ドラゴン召喚/Summon Dragon ・ 同族召喚/Summon Kin |
 
 ## 耐性・無効 / Resistances
@@ -55,4 +55,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

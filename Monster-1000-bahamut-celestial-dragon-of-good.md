@@ -34,7 +34,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 閃光のブレス/Breathe Light ・ 暗黒のブレス/Breathe Dark ・ 轟音のブレス/sound breath ・ 混乱のブレス/Breathe Confusion ・ 破片のブレス/shards breath |
+| ブレス / Breaths | 閃光のブレス/Breathe Light（最大400、耐性時最大200） ・ 暗黒のブレス/Breathe Dark（最大400、耐性時最大200） ・ 轟音のブレス/sound breath（最大450、耐性時最大279） ・ 混乱のブレス/Breathe Confusion（最大450、耐性時最大279） ・ 破片のブレス/shards breath（最大500、耐性時最大375） |
 | 召喚魔法 / Summoning | 古代ドラゴン召喚/Summon Ancient Dragons |
 | その他魔法 / Other spells | 盲目/Blind ・ 混乱/Confuse ・ 恐怖/Scare |
 
@@ -56,4 +56,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

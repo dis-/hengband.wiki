@@ -31,7 +31,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause critical wounds ・ 酸のボルト/acid bolt ・ ファイアボール/Fire Ball ・ アイスボール/Cold Ball ・ マジックミサイル/Magic Missile |
+| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause critical wounds（ダメージ10-150） ・ 酸のボルト/acid bolt（ダメージ20-69、耐性時最大23） ・ ファイアボール/Fire Ball（ダメージ11-153、耐性時最大52） ・ アイスボール/Cold Ball（ダメージ11-71、耐性時最大24） ・ マジックミサイル/Magic Missile（ダメージ15-25） |
 | 召喚魔法 / Summoning | モンスター召喚/Summon a monster ・ アンデッド召喚/Summon Undead ・ デーモン召喚/Summon Demon |
 | その他魔法 / Other spells | 治癒/Heal Self ・ ショートテレポート/Blink ・ 引き寄せ/Teleport To ・ 盲目/Blind ・ 混乱/Confuse ・ 暗闇/Create darkness ・ 死者復活/Animate dead |
 
@@ -57,4 +57,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

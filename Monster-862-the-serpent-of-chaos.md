@@ -35,9 +35,9 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 発射 / Missiles | ロケット/Rocket |
-| ブレス / Breaths | カオスのブレス/Breathe Chaos ・ 地獄のブレス/Breathe Nether ・ 魔力のブレス/Breathe Mana ・ 放射性廃棄物のブレス/toxic waste breath ・ 分解のブレス/Breathe Disintegration |
-| 攻撃魔法 / Attack spells | 純ログルス/Invoke Logrus ・ 破滅の手/Hand of Doom |
+| 発射 / Missiles | ロケット/Rocket（最大800、耐性時最大400） |
+| ブレス / Breaths | カオスのブレス/Breathe Chaos（最大600、耐性時最大450） ・ 地獄のブレス/Breathe Nether（最大550、耐性時最大412） ・ 魔力のブレス/Breathe Mana（最大250） ・ 放射性廃棄物のブレス/toxic waste breath（最大800、耐性時最大272） ・ 分解のブレス/Breathe Disintegration（最大150） |
+| 攻撃魔法 / Attack spells | 純ログルス/Invoke Logrus（ダメージ310-400、耐性時最大300） ・ 破滅の手/Hand of Doom（ダメージ: 対象現在HP依存） |
 | 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters ・ サイバーデーモン召喚/Summon Cyberdemon ・ 同族召喚/Summon Kin ・ 強力なアンデッド召喚/Summon Greater Undead ・ 古代ドラゴン召喚/Summon Ancient Dragons ・ ユニーク召喚/Summon Unique |
 | その他魔法 / Other spells | 魔力消去/Dispel magic |
 
@@ -59,4 +59,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

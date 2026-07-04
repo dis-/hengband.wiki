@@ -33,7 +33,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds ・ 脳攻撃/Brain Smash ・ 魔力の嵐/Mana Storm ・ 魔力のボルト/mana bolt ・ ファイアボール/Fire Ball ・ 光の剣/Psycho-spear ・ 破滅の手/Hand of Doom |
+| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 魔力の嵐/Mana Storm（ダメージ420-510） ・ 魔力のボルト/mana bolt（ダメージ51-365） ・ ファイアボール/Fire Ball（ダメージ420-510、耐性時最大173） ・ 光の剣/Psycho-spear（ダメージ151-330） ・ 破滅の手/Hand of Doom（ダメージ: 対象現在HP依存） |
 | 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters ・ デーモン召喚/Summon Demon ・ 強力なアンデッド召喚/Summon Greater Undead |
 | その他魔法 / Other spells | テレポート/Teleport ・ 盲目/Blind ・ 恐怖/Scare ・ 魔力消去/Dispel magic ・ 死者復活/Animate dead |
 
@@ -55,4 +55,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

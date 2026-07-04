@@ -29,8 +29,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 火炎のブレス/Breathe Fire |
-| 攻撃魔法 / Attack spells | 水のボルト/water bolt ・ 水のボール/water ball ・ 極寒のボルト/ice bolt ・ 電撃のボール/lightning ball ・ アイスボール/Cold Ball ・ 致命傷の呪い/Cause critical wounds ・ 致命傷の呪い/Cause Mortal Wounds ・ 魔力吸収/Drain Mana ・ 脳攻撃/Brain Smash ・ 精神攻撃/Mind Blast |
+| ブレス / Breaths | 火炎のブレス/Breathe Fire（最大633、耐性時最大215） |
+| 攻撃魔法 / Attack spells | 水のボルト/water bolt（ダメージ57-147、耐性時最大73） ・ 水のボール/water ball（ダメージ51-144、耐性時最大72） ・ 極寒のボルト/ice bolt（ダメージ53-83、耐性時最大28） ・ 電撃のボール/lightning ball（ダメージ9-78、耐性時最大26） ・ アイスボール/Cold Ball（ダメージ11-80、耐性時最大27） ・ 致命傷の呪い/Cause critical wounds（ダメージ10-150） ・ 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 魔力吸収/Drain Mana（ダメージ48-94） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 精神攻撃/Mind Blast（ダメージ7-49） |
 | 召喚魔法 / Summoning | アンデッド召喚/Summon Undead |
 | その他魔法 / Other spells | ショートテレポート/Blink |
 
@@ -56,4 +56,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

@@ -29,8 +29,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 発射 / Missiles | ロケット/Rocket |
-| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt ・ プラズマのボルト/plasma bolt ・ 電撃のボルト/lightning bolt ・ 光の剣/Psycho-spear ・ ファイアボール/Fire Ball ・ マジックミサイル/Magic Missile |
+| 発射 / Missiles | ロケット/Rocket（最大800、耐性時最大400） |
+| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt（ダメージ51-295） ・ プラズマのボルト/plasma bolt（ダメージ123-171） ・ 電撃のボルト/lightning bolt（ダメージ50-78、耐性時最大26） ・ 光の剣/Psycho-spear（ダメージ151-290） ・ ファイアボール/Fire Ball（ダメージ340-430、耐性時最大146） ・ マジックミサイル/Magic Missile（ダメージ25-35） |
 
 ## 耐性・無効 / Resistances
 
@@ -49,4 +49,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

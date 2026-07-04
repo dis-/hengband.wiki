@@ -36,7 +36,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds ・ 脳攻撃/Brain Smash ・ 極寒のボルト/ice bolt ・ 魔力のボルト/mana bolt ・ プラズマのボルト/plasma bolt ・ 魔力の嵐/Mana Storm ・ ファイアボール/Fire Ball ・ 水のボール/water ball ・ 地獄のボール/nether ball ・ 暗黒のボール/darkness ball ・ 破滅の手/Hand of Doom ・ 光の剣/Psycho-spear |
+| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 極寒のボルト/ice bolt（ダメージ153-183、耐性時最大62） ・ 魔力のボルト/mana bolt（ダメージ51-393） ・ プラズマのボルト/plasma bolt（ダメージ165-213） ・ 魔力の嵐/Mana Storm（ダメージ452-542） ・ ファイアボール/Fire Ball（ダメージ452-542、耐性時最大184） ・ 水のボール/water ball（ダメージ51-344、耐性時最大172） ・ 地獄のボール/nether ball（ダメージ256-346、耐性時最大259） ・ 暗黒のボール/darkness ball（ダメージ452-542、耐性時最大271） ・ 破滅の手/Hand of Doom（ダメージ: 対象現在HP依存） ・ 光の剣/Psycho-spear（ダメージ151-346） |
 | 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters ・ デーモン召喚/Summon Demon ・ 強力なアンデッド召喚/Summon Greater Undead ・ 古代ドラゴン召喚/Summon Ancient Dragons |
 | その他魔法 / Other spells | テレポート/Teleport ・ テレポート・レベル/Teleport Level ・ 盲目/Blind ・ 混乱/Confuse ・ 恐怖/Scare ・ 記憶消去/Forget ・ 死者復活/Animate dead ・ 魔力消去/Dispel magic |
 
@@ -58,4 +58,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

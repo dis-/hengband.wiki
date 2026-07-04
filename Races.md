@@ -880,4 +880,4 @@ Source-backed player race reference generated from the Hengband C++ tables.
 ---
 
 > 🤖 このページは Hengband 本体の C++ ソースから自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
-> Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

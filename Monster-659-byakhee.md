@@ -28,7 +28,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | ファイアボルト/Fire Bolt |
+| 攻撃魔法 / Attack spells | ファイアボルト/Fire Bolt（ダメージ35-98、耐性時最大33） |
 | 召喚魔法 / Summoning | デーモン召喚/Summon Demon |
 | その他魔法 / Other spells | 混乱/Confuse |
 
@@ -49,4 +49,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

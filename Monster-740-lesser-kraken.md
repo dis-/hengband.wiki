@@ -30,8 +30,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 暗黒のブレス/Breathe Dark |
-| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds ・ 致命傷の呪い/Cause critical wounds ・ 水のボール/water ball |
+| ブレス / Breaths | 暗黒のブレス/Breathe Dark（最大400、耐性時最大200） |
+| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 致命傷の呪い/Cause critical wounds（ダメージ10-150） ・ 水のボール/water ball（ダメージ51-212、耐性時最大106） |
 | その他魔法 / Other spells | 盲目/Blind ・ 混乱/Confuse ・ 恐怖/Scare ・ 暗闇/Create darkness ・ 引き寄せ/Teleport To |
 
 ## 耐性・無効 / Resistances
@@ -56,4 +56,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

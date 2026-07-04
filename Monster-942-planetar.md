@@ -31,7 +31,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt ・ プラズマのボルト/plasma bolt ・ 致命傷の呪い/Cause Mortal Wounds ・ 光の剣/Psycho-spear |
+| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt（ダメージ51-225） ・ プラズマのボルト/plasma bolt（ダメージ93-141） ・ 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 光の剣/Psycho-spear（ダメージ151-250） |
 | 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters ・ 天使召喚/Summon an angel ・ ドラゴン召喚/Summon Dragon |
 | その他魔法 / Other spells | 治癒/Heal Self ・ 加速/Haste Self ・ テレポートアウェイ/Teleport Away ・ 無敵化/Invulnerability ・ 魔力消去/Dispel magic |
 
@@ -57,4 +57,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

@@ -32,7 +32,7 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause critical wounds ・ 致命傷の呪い/Cause Mortal Wounds ・ 酸のボルト/acid bolt ・ ファイアボール/Fire Ball ・ アイスボール/Cold Ball ・ 毒のボール/poison ball |
+| 攻撃魔法 / Attack spells | 致命傷の呪い/Cause critical wounds（ダメージ10-150） ・ 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 酸のボルト/acid bolt（ダメージ30-79、耐性時最大26） ・ ファイアボール/Fire Ball（ダメージ11-251、耐性時最大85） ・ アイスボール/Cold Ball（ダメージ11-113、耐性時最大38） ・ 毒のボール/poison ball（ダメージ12-24、耐性時最大8） |
 | 召喚魔法 / Summoning | モンスター召喚/Summon a monster ・ アンデッド召喚/Summon Undead ・ ドラゴン召喚/Summon Dragon ・ 古代ドラゴン召喚/Summon Ancient Dragons ・ 強力なアンデッド召喚/Summon Greater Undead |
 | その他魔法 / Other spells | ショートテレポート/Blink ・ 引き寄せ/Teleport To ・ 盲目/Blind ・ 混乱/Confuse ・ トラップ生成/Create traps |
 
@@ -52,4 +52,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

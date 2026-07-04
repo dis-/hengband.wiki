@@ -30,8 +30,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 火炎のブレス/Breathe Fire ・ 毒のブレス/Breathe Poison |
-| 攻撃魔法 / Attack spells | ファイアボルト/Fire Bolt ・ プラズマのボルト/plasma bolt ・ ファイアボール/Fire Ball ・ 毒のボール/poison ball |
+| ブレス / Breaths | 火炎のブレス/Breathe Fire（最大1500、耐性時最大510） ・ 毒のブレス/Breathe Poison（最大800、耐性時最大272） |
+| 攻撃魔法 / Attack spells | ファイアボルト/Fire Bolt（ダメージ45-108、耐性時最大36） ・ プラズマのボルト/plasma bolt（ダメージ100-148） ・ ファイアボール/Fire Ball（ダメージ280-370、耐性時最大125） ・ 毒のボール/poison ball（ダメージ24-48、耐性時最大16） |
 | 召喚魔法 / Summoning | ヒドラ召喚/Summon hydras |
 | その他魔法 / Other spells | 恐怖/Scare |
 
@@ -52,4 +52,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

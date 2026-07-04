@@ -34,8 +34,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | カオスのブレス/Breathe Chaos ・ 混乱のブレス/Breathe Confusion ・ 毒のブレス/Breathe Poison ・ 放射性廃棄物のブレス/toxic waste breath |
-| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt ・ 脳攻撃/Brain Smash ・ 暗黒のボール/darkness ball ・ 致命傷の呪い/Cause Mortal Wounds ・ 純ログルス/Invoke Logrus |
+| ブレス / Breaths | カオスのブレス/Breathe Chaos（最大600、耐性時最大450） ・ 混乱のブレス/Breathe Confusion（最大450、耐性時最大279） ・ 毒のブレス/Breathe Poison（最大800、耐性時最大272） ・ 放射性廃棄物のブレス/toxic waste breath（最大800、耐性時最大272） |
+| 攻撃魔法 / Attack spells | 魔力のボルト/mana bolt（ダメージ51-368） ・ 脳攻撃/Brain Smash（ダメージ12-144） ・ 暗黒のボール/darkness ball（ダメージ424-514、耐性時最大257） ・ 致命傷の呪い/Cause Mortal Wounds（ダメージ15-225） ・ 純ログルス/Invoke Logrus（ダメージ192-282、耐性時最大211） |
 | 召喚魔法 / Summoning | モンスター複数召喚/Summon Monsters ・ デーモン召喚/Summon Demon ・ 強力なアンデッド召喚/Summon Greater Undead ・ ユニーク召喚/Summon Unique |
 | その他魔法 / Other spells | 治癒/Heal Self ・ 死者復活/Animate dead |
 
@@ -57,4 +57,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`

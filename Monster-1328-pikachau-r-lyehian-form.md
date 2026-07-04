@@ -32,8 +32,8 @@
 
 | 分類 / Category | 内容 / Details |
 | --- | --- |
-| ブレス / Breaths | 酸のブレス/Breathe Acid ・ 電撃のブレス/Breathe Elec |
-| 攻撃魔法 / Attack spells | 電撃のボール/lightning ball ・ 酸のボール/acid ball |
+| ブレス / Breaths | 酸のブレス/Breathe Acid（最大800、耐性時最大272） ・ 電撃のブレス/Breathe Elec（最大800、耐性時最大272） |
+| 攻撃魔法 / Attack spells | 電撃のボール/lightning ball（ダメージ9-128、耐性時最大43） ・ 酸のボール/acid ball（ダメージ16-255、耐性時最大86） |
 | 召喚魔法 / Summoning | 同族召喚/Summon Kin |
 
 ## 耐性・無効 / Resistances
@@ -53,4 +53,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 03:41 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-04 03:44 UTC · hengband `5ebae9734` · `tools/generate-wiki.mjs`
