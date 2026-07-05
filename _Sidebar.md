@@ -61,6 +61,8 @@
   - [騎乗時処理](Analysis-Riding)
 - 🎒 アイテム / Items
   - [アイテムレベルが決まるルール](Analysis-ItemLevel)
+  - [魔法道具使用成功率](Analysis-DeviceUse)
+  - [魔力喰い](Analysis-EatMagic)
   - [折れた武器修復](Analysis-WeaponRepair)
 - ⚙️ システム・その他 / System
   - [スコアの算出方法 / Scoring](Score)

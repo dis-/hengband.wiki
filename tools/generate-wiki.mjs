@@ -3352,12 +3352,11 @@ function buildAttributeTypeAnalysisPages() {
 // against the CURRENT C++ source. Same array-driven template as the ironman set.
 // Being filled in incrementally; each entry is fully re-derived, not copied.
 
-function buildAnalysis() {
-  const analysisNav = "[← 解析 / Analysis](Analysis)";
-  // Body markdown lives in tools/analysis/<file>.md (kept out of this script so the
-  // long, code-fence-heavy prose isn't JS-escaped). Each was re-derived from current
-  // C++ source. Metadata (title / one-line desc / source note / category) is here.
-  const ANALYSIS = [
+// Analysis metadata at MODULE scope so buildAnalysis() AND buildSidebar() share ONE list:
+// add an entry here and it appears in both the index page and the sidebar automatically.
+// Body markdown lives in tools/analysis/<file>.md (kept out of this script so the long,
+// code-fence-heavy prose isn't JS-escaped). Each was re-derived from current C++ source.
+const ANALYSIS = [
     { file: "Analysis-MeleeWeapon", ja: "近接武器攻撃", cat: "combat", desc: "近接武器のダメージ計算（ダイス・スレイ・会心・各種ボーナス）", src: "`src/player-attack/player-attack.cpp`, `src/combat/slaying.cpp` ほか" },
     { file: "Analysis-MartialArts", ja: "近接素手攻撃", cat: "combat", desc: "モンク等の武術打撃テーブルとダメージ", src: "`src/mind/monk-attack.cpp`, `src/combat/martial-arts-table.cpp`" },
     { file: "Analysis-Shooting", ja: "射撃攻撃", cat: "combat", desc: "弓・弩の射撃ダメージ・命中・射程・矢弾破損", src: "`src/combat/shoot.cpp`, `src/system/baseitem/baseitem-key.cpp`" },
@@ -3403,6 +3402,19 @@ function buildAnalysis() {
     { file: "Resistances", ja: "プレイヤー耐性一覧", cat: "catalog", desc: "耐性・免疫・弱点・能力値維持・防御能力の具体的効果（耐性→軽減の逆引き）", src: "`src/object-enchant/tr-types.h`" },
     { file: "Mutations", ja: "突然変異一覧", cat: "catalog", desc: "発動型・ランダム発動型・常時型の全96種を種類別に分類", src: "`src/mutation/mutation-flag-types.h`" },
   ];
+
+// Sidebar shares ANALYSIS above; these are the per-category groups it renders (combat/
+// monster/chara/item/system), in order, with labels matching the Analysis index's CATS.
+const ANALYSIS_SIDEBAR_CATS = [
+  ["combat", "⚔️ 戦闘 / Combat"],
+  ["monster", "👹 モンスター / Monsters"],
+  ["chara", "🧙 キャラクター / Character"],
+  ["item", "🎒 アイテム / Items"],
+  ["system", "⚙️ システム・その他 / System"],
+];
+
+function buildAnalysis() {
+  const analysisNav = "[← 解析 / Analysis](Analysis)";
   const ALL_ANALYSIS = [...ANALYSIS, ...GENERATED_ANALYSIS];
 
   const readBody = (file) => readFileSync(join(__dirname, "analysis", `${file}.md`), "utf8").replace(/\r?\n/g, "\n").trim();
@@ -3589,6 +3601,16 @@ function buildHome() {
 }
 
 function buildSidebar() {
+  // Analysis category groups, generated from the shared ANALYSIS list so a new page
+  // auto-appears here. System group keeps its two special extras: Score (own page) on top
+  // and the AttributeType catalog at the bottom, matching the on-page layout.
+  const analysisGroups = ANALYSIS_SIDEBAR_CATS.map(([cat, label]) => {
+    const lines = [`- ${label}`];
+    if (cat === "system") lines.push(`  - [スコアの算出方法 / Scoring](Score)`);
+    for (const e of ANALYSIS.filter((x) => x.cat === cat)) lines.push(`  - [${e.ja}](${e.file})`);
+    if (cat === "system") lines.push(`  - [AttributeType 一覧](Analysis-AttributeTypes)`);
+    return lines.join("\n");
+  }).join("\n");
   const content =
     `- [🏠 ホーム / Home](Home)\n\n` +
     `### 📖 データ仕様 / Data Reference\n\n` +
@@ -3615,50 +3637,7 @@ function buildSidebar() {
     `  - [悪夢モード / Nightmare](Nightmare)\n` +
     `  - [帰還・上り階段なし / Downward](Ironman-Downward)\n` +
     `\n### [🔬 解析 / Analysis](Analysis)\n\n` +
-    `- ⚔️ 戦闘 / Combat\n` +
-    `  - [近接武器攻撃](Analysis-MeleeWeapon)\n` +
-    `  - [近接素手攻撃](Analysis-MartialArts)\n` +
-    `  - [射撃攻撃](Analysis-Shooting)\n` +
-    `  - [会心の一撃](Analysis-Critical)\n` +
-    `  - [攻撃回数](Analysis-Blows)\n` +
-    `  - [魔術属性攻撃](Analysis-MagicAttribute)\n` +
-    `  - [カオス的効果](Analysis-ChaosEffect)\n` +
-    `- 👹 モンスター / Monsters\n` +
-    `  - [モンスターの近接攻撃](Analysis-MonsterMelee)\n` +
-    `  - [モンスターの攻撃魔法](Analysis-MonsterSpells)\n` +
-    `  - [モンスターフラグ](Analysis-MonsterFlags)\n` +
-    `  - [モンスター死亡処理](Analysis-MonsterDeath)\n` +
-    `  - [敵打撃の充填魔力吸収処理](Analysis-DrainCharge)\n` +
-    `- 🧙 キャラクター / Character\n` +
-    `  - [経験値](Analysis-Experience)\n` +
-    `  - [能力の最大値](Analysis-StatMax)\n` +
-    `  - [能力が上昇時にどれだけ増えるか](Analysis-StatGain)\n` +
-    `  - [技能](Analysis-Skills)\n` +
-    `  - [自然回復](Analysis-Regen)\n` +
-    `  - [加速内部値](Analysis-Speed)\n` +
-    `  - [一時的効果](Analysis-TimedEffects)\n` +
-    `  - [朦朧処理](Analysis-Stun)\n` +
-    `  - [魔法防御](Analysis-SavingThrow)\n` +
-    `  - [突然変異](Analysis-Mutation)\n` +
-    `  - [呪い](Analysis-Curse)\n` +
-    `  - [アンドロイドのレベル](Analysis-Android)\n` +
-    `  - [オートローラー](Analysis-Autoroller)\n` +
-    `  - [カオスパトロンからの報酬](Analysis-ChaosPatron)\n` +
-    `  - [暗黒領域の失敗ペナルティ](Analysis-DarkRealmPenalty)\n` +
-    `  - [最大MPへの装備重量ペナルティ](Analysis-ArmorManaPenalty)\n` +
-    `  - [騎乗時処理](Analysis-Riding)\n` +
-    `- 🎒 アイテム / Items\n` +
-    `  - [アイテムレベルが決まるルール](Analysis-ItemLevel)\n` +
-    `  - [折れた武器修復](Analysis-WeaponRepair)\n` +
-    `- ⚙️ システム・その他 / System\n` +
-    `  - [スコアの算出方法 / Scoring](Score)\n` +
-    `  - [店舗](Analysis-Store)\n` +
-    `  - [噂](Analysis-Rumor)\n` +
-    `  - [自動拾い](Analysis-Autopick)\n` +
-    `  - [ガラス地形](Analysis-Glass)\n` +
-    `  - [太古の怨念](Analysis-AncientGrudge)\n` +
-    `  - [ウィザードコマンド](Analysis-WizardCommand)\n` +
-    `  - [AttributeType 一覧](Analysis-AttributeTypes)\n` +
+    analysisGroups + `\n` +
     `- 🛡️ [プレイヤー耐性一覧 / Resistances](Resistances)\n` +
     `  - [元素耐性](Resistances) ・ [上位・状態異常](Resistances) ・ [免疫](Resistances) ・ [弱点](Resistances) ・ [能力値維持](Resistances) ・ [防御能力](Resistances)\n` +
     `- 🧬 [突然変異一覧 / Mutations](Mutations)\n` +
