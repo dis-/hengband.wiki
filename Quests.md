@@ -143,7 +143,7 @@ All quests defined in `lib/edit/quests/*.txt`, organised by where/when they are 
 | 8 | [オベロン](Quest-8-oberon)<br>Oberon | 特定ユニーク撃破 | 鉄獄 99階 | [アンバーの王『オベロン』 / Oberon, King of Amber](Monster-860-oberon-king-of-amber) | - |
 | 9 | [混沌のサーペント](Quest-9-serpent-of-chaos)<br>Serpent of Chaos | 特定ユニーク撃破 | 鉄獄 100階 | [『混沌のサーペント』 / The Serpent of Chaos](Monster-862-the-serpent-of-chaos) | - |
 
-テルモラの No.5「塔」は多層構造で、上層 No.6・No.7（TOWERフラグ）が続けて出現する。各層はエリア内の全モンスター撃破が目標。
+テルモラの [No.5「塔」](Quest-5-the-tower) は多層構造で、上層 [塔2F](Quest-6-the-tower-2)・[塔3F](Quest-7-the-tower-3)（TOWERフラグ）が続けて出現する。各層はエリア内の全モンスター撃破が目標。3フロアのマップは各塔ページに横並びで表示。
 
 > 補足（発生条件の分岐）: テルモラの No.16「モンサルヴァト城への侵攻」は **パラディン＋暗黒領域** の場合に No.5 の次へ挿入される特殊クエスト。No.14「ワーグを殱滅せよ」は辺境の町の No.1「盗賊の隠れ家」達成後に提示され、入口はイークの洞穴にある。
 
@@ -159,4 +159,4 @@ All quests defined in `lib/edit/quests/*.txt`, organised by where/when they are 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/towns/*.txt`, `src/market/building-quest.cpp`, `src/system/dungeon/quest-definition.h`, `src/floor/fixed-map-generator.cpp`, `src/dungeon/quest.cpp`, `src/birth/game-play-initializer.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:20 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:51 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

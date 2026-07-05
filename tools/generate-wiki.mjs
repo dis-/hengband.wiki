@@ -3883,6 +3883,10 @@ function buildQuests() {
     }
     return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}">${body}</svg>\n`;
   };
+  // 塔クエスト（type 8=TOWER）は複数フロアが連続する1つの塔。ID昇順で 1F/2F/3F… と扱い、
+  // 各フロアのページに全フロアのマップを横並びで表示する。
+  const towerIds = fixed.filter((x) => defs.get(x).type === 8).sort((a, b) => a - b);
+  const towerLabel = new Map(towerIds.map((tid, i) => [tid, `${i + 1}F`]));
   const detailPages = [];
   for (const id of fixed) {
     const src = fileSrc.get(id);
@@ -3991,8 +3995,13 @@ function buildQuests() {
         ? "## 出現モンスター / Monsters\n\n" + mdTable(["記号", "表示", "モンスター", "体数"], monRows.map((r) => [`\`${r.ch === " " ? "␣" : r.ch}\``, glyphText(r.mon && r.mon.symbol), r.label, String(r.count)])) + "\n\n"
         : "") +
       (mapRows.length
-        ? "## 地形・マップ / Map\n\n初期位置と固定配置。記号の意味は下の凡例を参照。\n\n" + mapImage + "\n\n<details><summary>ASCIIマップ</summary>\n\n```\n" + mapText + "\n```\n\n</details>\n\n" +
-          (terrRows.length ? "**地形の凡例**\n\n" + mdTable(["記号", "表示", "地形 / 内容"], terrRows) + "\n\n" : "")
+        ? (q.type === 8 && towerIds.length > 1
+            ? "## 地形・マップ（塔 全" + towerIds.length + "フロア） / Map\n\n塔は複数フロアが連続する。下は全フロアのマップを下層→上層の順に横並びで表示（このページは **塔 " + towerLabel.get(id) + "**）。各フロアの全モンスターを撃破すると次フロアへ進む。\n\n" +
+              mdTable(towerIds.map((tid) => `塔 ${towerLabel.get(tid)}${tid === id ? "（現在）" : ""}`),
+                [towerIds.map((tid) => `<img src="${RAW_WIKI}images/quest-map-${tid}.svg" alt="tower ${towerLabel.get(tid)}">`)]) + "\n\n"
+            : "## 地形・マップ / Map\n\n初期位置と固定配置。記号の意味は下の凡例を参照。\n\n" + mapImage + "\n\n") +
+          "<details><summary>ASCIIマップ（塔 " + (q.type === 8 ? towerLabel.get(id) + "・" : "") + "現在フロア）</summary>\n\n```\n" + mapText + "\n```\n\n</details>\n\n" +
+          (terrRows.length ? "**地形の凡例（現在フロア）**\n\n" + mdTable(["記号", "表示", "地形 / 内容"], terrRows) + "\n\n" : "")
         : "") +
       guideFooter("`lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`");
     detailPages.push({ file: `${questSlug(id)}.md`, content });
@@ -4028,7 +4037,7 @@ function buildQuests() {
         return [String(id), questCell(id), esc(KIND[q.type] || q.type), `鉄獄 ${q.level}階`, goal(q), flagText(q.flags)];
       })) + "\n\n" +
     (towerFloors.length
-      ? `テルモラの No.5「塔」は多層構造で、上層 ${towerFloors.map((id) => `No.${id}`).join("・")}（TOWERフラグ）が続けて出現する。各層はエリア内の全モンスター撃破が目標。\n\n`
+      ? `テルモラの [No.5「塔」](${questSlug(5)}) は多層構造で、上層 ${towerFloors.map((id) => `[塔${towerLabel.get(id) || "No." + id}](${questSlug(id)})`).join("・")}（TOWERフラグ）が続けて出現する。各層はエリア内の全モンスター撃破が目標。3フロアのマップは各塔ページに横並びで表示。\n\n`
       : "") +
     "> 補足（発生条件の分岐）: テルモラの No.16「モンサルヴァト城への侵攻」は **パラディン＋暗黒領域** の場合に No.5 の次へ挿入される特殊クエスト。No.14「ワーグを殱滅せよ」は辺境の町の No.1「盗賊の隠れ家」達成後に提示され、入口はイークの洞穴にある。\n\n" +
     "## ランダムクエスト / Random quests\n\n" +

@@ -30,13 +30,15 @@ Fixed quest "The Tower 2": objective, reward, terrain, monsters and messages.
 | `d` | d（Green） | [グリーン・ドラゴン / Mature green dragon](Monster-561-mature-green-dragon) | 3 |
 | `#` | #（Yellow） | [有毒ガス / Noxious fume](Monster-884-noxious-fume) | 2 |
 
-## 地形・マップ / Map
+## 地形・マップ（塔 全3フロア） / Map
 
-初期位置と固定配置。記号の意味は下の凡例を参照。
+塔は複数フロアが連続する。下は全フロアのマップを下層→上層の順に横並びで表示（このページは **塔 2F**）。各フロアの全モンスターを撃破すると次フロアへ進む。
 
-<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-6.svg" alt="quest map">
+| 塔 1F | 塔 2F（現在） | 塔 3F |
+| --- | --- | --- |
+| <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-5.svg" alt="tower 1F"> | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-6.svg" alt="tower 2F"> | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-7.svg" alt="tower 3F"> |
 
-<details><summary>ASCIIマップ</summary>
+<details><summary>ASCIIマップ（塔 2F・現在フロア）</summary>
 
 ```
 XXXXXXXXX
@@ -52,7 +54,7 @@ XXXXXXXXX
 
 </details>
 
-**地形の凡例**
+**地形の凡例（現在フロア）**
 
 | 記号 | 表示 | 地形 / 内容 |
 | --- | --- | --- |
@@ -66,4 +68,4 @@ XXXXXXXXX
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:51 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
