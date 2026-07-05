@@ -3638,19 +3638,82 @@ function buildQuests() {
     return id === 0 ? "—（街固定マップ）" : d ? `${esc(d.name && d.name.ja)}` : `#${id}`;
   };
 
+  // --- 受注箇所（町）と受注順（チェーン）: 通常荒野（$WILDERNESS NORMAL）の町マップから抽出 ---
+  // 各町の依頼建物（BUILDING_1、末尾がクエストID）が UNTAKEN のクエストを1件ずつ提示し、達成
+  // （status 3）で次のクエストを提示する。受託するとクエスト入口（QUEST_ENTER、末尾がID）が現れる。
+  const TOWNS = [
+    { file: "lib/edit/towns/01_Outpost_Full.txt", ja: "辺境の町（アウトポスト）" },
+    { file: "lib/edit/towns/02_Telmora.txt", ja: "テルモラ" },
+    { file: "lib/edit/towns/03_Morivant.txt", ja: "モリバント" },
+    { file: "lib/edit/towns/04_Angwil.txt", ja: "アングウィル" },
+    { file: "lib/edit/towns/05_Zul.txt", ja: "ズル" },
+  ];
+  const RE_ENTER = /:QUEST_ENTER:\d+:\d+:\d+:\d+:\d+:[A-Z_]+:(\d+)\s*$/;
+  const RE_GIVER = /:BUILDING_1:\d+:\d+:\d+:\d+:\d+:[A-Z_]+:(\d+)\s*$/;
+  const RE_GUARD = /\[EQU \$QUEST(\d+) 3\]/;
+  const questTown = new Map();
+  const prereq = new Map();
+  const townQuests = new Map();
+  for (const t of TOWNS) {
+    let src;
+    try {
+      src = readSource(t.file);
+    } catch {
+      continue;
+    }
+    const set = new Set();
+    let guard = "";
+    for (const line of src.split(/\r?\n/)) {
+      if (line.startsWith("?:")) { guard = line; continue; }
+      const em = line.match(RE_ENTER);
+      if (em) set.add(Number(em[1]));
+      const gm = line.match(RE_GIVER);
+      if (gm) {
+        const off = Number(gm[1]);
+        set.add(off);
+        const pm = guard.match(RE_GUARD);
+        if (pm && Number(pm[1]) !== off && defs.has(off) && !prereq.has(off)) prereq.set(off, Number(pm[1]));
+      }
+    }
+    const list = [...set].filter((id) => defs.has(id) && defs.get(id).type !== 7);
+    townQuests.set(t.ja, list);
+    for (const id of list) if (!questTown.has(id)) questTown.set(id, t.ja);
+  }
+  // チェーン順（前提が先に来るよう並べる。同順位はID昇順）
+  const chainOrder = (list) => {
+    const remaining = new Set(list);
+    const placed = [];
+    while (remaining.size) {
+      let cand = [...remaining].filter((id) => { const p = prereq.get(id); return p == null || !remaining.has(p); });
+      if (!cand.length) cand = [...remaining];
+      cand.sort((a, b) => a - b);
+      placed.push(cand[0]);
+      remaining.delete(cand[0]);
+    }
+    return placed;
+  };
+
   const fixed = ids.filter((id) => defs.get(id).type !== 7);
-  const fixedRows = fixed.map((id) => {
+  const townRow = (id) => {
     const q = defs.get(id);
+    const p = prereq.get(id);
+    const preTxt = p != null ? `${p}: ${esc(jaName.get(p) || "")}` : "—（最初に提示）";
     return [
       String(id),
       biCell(jaName.get(id), enName.get(id)),
       esc(KIND[q.type] || q.type),
       String(q.level),
       goal(q),
-      dunText(q.dungeon),
+      preTxt,
       flagText(q.flags),
     ];
-  });
+  };
+  const townHeaders = ["No", "クエスト / Quest", "種別", "対象Lv", "目標", "前提クエスト", "フラグ"];
+
+  // 町に属さない固定クエスト: ダンジョン守護者（オベロン/サーペント）と、塔の上層（TOWERフラグ）を分離
+  const orphan = fixed.filter((id) => !questTown.has(id)).sort((a, b) => a - b);
+  const guardians = orphan.filter((id) => !(defs.get(id).flags & 0x08));
+  const towerFloors = orphan.filter((id) => defs.get(id).flags & 0x08);
 
   const randomIds = ids.filter((id) => defs.get(id).type === 7);
   const randomLevels = randomIds.map((id) => defs.get(id).level).sort((a, b) => a - b);
@@ -3658,27 +3721,53 @@ function buildQuests() {
   const kindRows = Object.entries(KIND).map(([v, ja]) => [`\`${v}\``, esc(ja)]);
   const flagRows = FLAG_DEFS.map(([b, n, d]) => [`\`0x${b.toString(16).padStart(2, "0")}\``, `\`${n}\``, esc(d)]);
 
+  let townSections = "";
+  for (const t of TOWNS) {
+    const list = chainOrder(townQuests.get(t.ja) || []);
+    if (!list.length) continue;
+    townSections +=
+      `### ${esc(t.ja)}（${list.length}件）\n\n` +
+      mdTable(townHeaders, list.map(townRow)) + "\n\n";
+  }
+
   const body =
     pageHead(
       "クエスト", "Quests",
-      "変愚蛮怒のクエスト（`lib/edit/quests/*.txt` の定義）を一覧化します。最終目標は **混沌のサーペント（100階）** の討伐で、その手前で **オベロン（99階）** を倒す必要があります。クエストは街のNPCやダンジョンで受ける固定クエストと、鉄獄の特定階で発生するランダムクエストに分かれます。",
-      "All quests defined in `lib/edit/quests/*.txt`, cross-referenced to monster / dungeon / artifact data."
+      "変愚蛮怒のクエスト（`lib/edit/quests/*.txt` の定義）を、**受注箇所（町）・受注順・発生条件** が分かる形で整理します。最終目標は **混沌のサーペント（100階）** の討伐で、その手前で **オベロン（99階）** を倒す必要があります。",
+      "All quests defined in `lib/edit/quests/*.txt`, organised by where/when they are offered; cross-referenced to monster / dungeon / artifact data."
     ) +
     "\n[🏠 ホーム / Home](Home)\n\n" +
+    "## 受注の仕組み / How quests are taken\n\n" +
+    "- **受注箇所**: 街の依頼建物（`BUILDING_1`＝領主の館など）に入ると、その町の未受注クエストを1件だけ提示する（`castle_quest`、`src/market/building-quest.cpp`）。受けると状態が受託（TAKEN）になる。\n" +
+    "- **受注順**: 各町の依頼建物は **前のクエストを達成（報酬受取）すると次のクエストを提示** する連鎖形式。下表の「前提クエスト」がその直前のクエスト。深い町は荒野を旅して到達する必要がある。\n" +
+    "- **クエスト入口**: 受託すると、その町にクエスト入口（`QUEST_ENTER`）が出現し、そこから専用フロアへ入る。ワーグ（No.14）だけは入口が **イークの洞穴** にある。\n" +
+    "- **ダンジョンの守護者**: オベロン（99階）とサーペント（100階）はゲーム開始時に自動受託され、鉄獄の固定階で戦う（`init_dungeon_quests`、`src/birth/game-play-initializer.cpp`）。\n" +
+    "- **町構成**: 以下は通常荒野（`$WILDERNESS NORMAL`）の配置。荒野なし（lite）では全クエストが辺境の町に集約され、鉄獄のみ（vanilla）ではクエストが発生しない。\n\n" +
     "## クエストの種別 / Quest kinds\n\n" +
     "`QuestKindType`（`src/system/dungeon/quest-definition.h`）による目的の分類。\n\n" +
     mdTable(["種別ID", "内容"], kindRows) + "\n\n" +
     "## クエストのフラグ / Quest flags\n\n" +
     mdTable(["ビット", "フラグ", "意味"], flagRows) + "\n\n" +
-    "## 固定クエスト一覧 / Fixed quests\n\n" +
-    `全 ${fixed.length} 件。「対象Lv」はクエストフロアの危険度（相当階）。「目標」の ×N は必要撃破数。\n\n` +
-    mdTable(["No", "クエスト / Quest", "種別", "対象Lv", "目標", "発生ダンジョン", "フラグ"], fixedRows) + "\n\n" +
+    "## 町ごとの固定クエスト / Town quests\n\n" +
+    "「対象Lv」はクエストフロアの危険度（相当階）。「目標」の ×N は必要撃破数。表の並びが受注順。\n\n" +
+    townSections +
+    "## ダンジョンの守護者 / Dungeon guardians\n\n" +
+    "ゲーム開始時に自動受託され、鉄獄（Angband）の固定階で戦う。撃破が最終目標への必須条件。\n\n" +
+    mdTable(["No", "クエスト / Quest", "種別", "対象階", "目標", "フラグ"],
+      guardians.map((id) => {
+        const q = defs.get(id);
+        return [String(id), biCell(jaName.get(id), enName.get(id)), esc(KIND[q.type] || q.type), `鉄獄 ${q.level}階`, goal(q), flagText(q.flags)];
+      })) + "\n\n" +
+    (towerFloors.length
+      ? `テルモラの No.5「塔」は多層構造で、上層 ${towerFloors.map((id) => `No.${id}`).join("・")}（TOWERフラグ）が続けて出現する。各層はエリア内の全モンスター撃破が目標。\n\n`
+      : "") +
+    "> 補足（発生条件の分岐）: テルモラの No.16「モンサルヴァト城への侵攻」は **パラディン＋暗黒領域** の場合に No.5 の次へ挿入される特殊クエスト。No.14「ワーグを殱滅せよ」は辺境の町の No.1「盗賊の隠れ家」達成後に提示され、入口はイークの洞穴にある。\n\n" +
     "## ランダムクエスト / Random quests\n\n" +
     `固定で **${randomIds.length} 個**。鉄獄（Angband）の **${randomLevels.join("・")} 階** で発生し、各階に到達すると1体のユニークモンスターが割り当てられる。\n\n` +
     "- 対象は `determine_random_questor()`（`src/dungeon/quest.cpp`）が選ぶ。実効レベル `対象階 + 5 + 1d(対象階/10)` で抽選し、そのモンスターのレベルが `対象階 + 対象階/20` を超えるユニークが選ばれるまで繰り返す（合体分離モンスターは除外）。\n" +
     "- 必要撃破数は1体（`max_num = 1`）。撃破するとそのフロアで報酬（高級な床落ちアイテム）を得られる。\n" +
-    "- ゲーム開始時に `init_dungeon_quests()`（`src/birth/game-play-initializer.cpp`）で全ランダムクエストとオベロン・サーペントが受託状態になる。\n" +
-    guideFooter("`lib/edit/quests/*.txt`, `src/system/dungeon/quest-definition.h`, `src/floor/fixed-map-generator.cpp`, `src/dungeon/quest.cpp`, `src/birth/game-play-initializer.cpp`");
+    "- ゲーム開始時に `init_dungeon_quests()` で全ランダムクエストとオベロン・サーペントが受託状態になる。\n" +
+    guideFooter("`lib/edit/quests/*.txt`, `lib/edit/towns/*.txt`, `src/market/building-quest.cpp`, `src/system/dungeon/quest-definition.h`, `src/floor/fixed-map-generator.cpp`, `src/dungeon/quest.cpp`, `src/birth/game-play-initializer.cpp`");
   return [{ file: "Quests.md", content: body }];
 }
 
