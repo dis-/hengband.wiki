@@ -18,7 +18,7 @@ if (flags.has(TR_VUL_CURSE) || o_ptr->curse_flags.has(CurseTraitType::VUL_CURSE)
 | `has_vuln_curse(player_ptr)` | `pow -= 10` |
 | `has_heavy_vuln_curse(player_ptr)` | `pow -= 20` |
 | `player_ptr->anti_magic && pow < 90 + player_ptr->lev` | `pow = 90 + player_ptr->lev` |
-| `player_ptr->ult_res || player_ptr->resist_magic || player_ptr->magicdef`、かつ `pow < 95 + player_ptr->lev` | `pow = 95 + player_ptr->lev` |
+| `player_ptr->ult_res \|\| player_ptr->resist_magic \|\| player_ptr->magicdef`、かつ `pow < 95 + player_ptr->lev` | `pow = 95 + player_ptr->lev` |
 | `player_ptr->down_saving` | 最後に `pow /= 2` |
 
 ## 一時耐性・補足
