@@ -78,6 +78,5 @@
   - [ウィザードコマンド](Analysis-WizardCommand)
   - [AttributeType 一覧](Analysis-AttributeTypes)
 - 🛡️ [プレイヤー耐性一覧 / Resistances](Resistances)
-  - [元素耐性](Resistances) ・ [上位・状態異常](Resistances) ・ [免疫](Resistances) ・ [弱点](Resistances) ・ [能力値維持](Resistances) ・ [防御能力](Resistances)
 - 🧬 [突然変異一覧 / Mutations](Mutations)
   - [発動型](Mutations-Activatable) ・ [ランダム発動型](Mutations-Random) ・ [常時型](Mutations-Constant)

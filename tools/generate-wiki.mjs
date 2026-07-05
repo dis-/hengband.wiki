@@ -4170,7 +4170,6 @@ function buildSidebar() {
     `\n### [🔬 解析 / Analysis](Analysis)\n\n` +
     analysisGroups + `\n` +
     `- 🛡️ [プレイヤー耐性一覧 / Resistances](Resistances)\n` +
-    `  - [元素耐性](Resistances) ・ [上位・状態異常](Resistances) ・ [免疫](Resistances) ・ [弱点](Resistances) ・ [能力値維持](Resistances) ・ [防御能力](Resistances)\n` +
     `- 🧬 [突然変異一覧 / Mutations](Mutations)\n` +
     `  - [発動型](Mutations-Activatable) ・ [ランダム発動型](Mutations-Random) ・ [常時型](Mutations-Constant)\n`;
   return [{ file: "_Sidebar.md", content }];
