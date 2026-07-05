@@ -43,6 +43,7 @@
   - [敵打撃の充填魔力吸収処理](Analysis-DrainCharge)
 - 🧙 キャラクター / Character
   - [経験値](Analysis-Experience)
+  - [最大HP（ヒットポイント）](Analysis-HitPoints)
   - [能力の最大値](Analysis-StatMax)
   - [能力が上昇時にどれだけ増えるか](Analysis-StatGain)
   - [技能](Analysis-Skills)

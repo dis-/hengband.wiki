@@ -29,6 +29,7 @@
 | 項目 | 内容 |
 | --- | --- |
 | [経験値](Analysis-Experience) | レベルアップ閾値とモンスター撃破経験値の計算 |
+| [最大HP（ヒットポイント）](Analysis-HitPoints) | 体力ロール配列・ヒットダイス・CON補正・職業補正（狂戦士/スペルマスター）・一時効果による最大HPの計算 |
 | [能力の最大値](Analysis-StatMax) | 能力値の内部表現と上限（18/xx の仕組み） |
 | [能力が上昇時にどれだけ増えるか](Analysis-StatGain) | 能力上昇時の増加量の計算 |
 | [技能](Analysis-Skills) | 武器・魔法などの熟練度とランク |
@@ -79,4 +80,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `mars.kmc.gr.jp/~dis/heng_wiki` 解析/* を現行ソースで再検証）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 00:09 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 01:29 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

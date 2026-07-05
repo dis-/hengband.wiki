@@ -3367,6 +3367,7 @@ const ANALYSIS = [
     { file: "Analysis-MonsterFlags", ja: "モンスターフラグ", cat: "monster", desc: "種族フラグの分類と意味", src: "`src/monster-race/`" },
     { file: "Analysis-MonsterDeath", ja: "モンスター死亡処理", cat: "monster", desc: "死亡時のドロップ・召喚・クエスト処理", src: "`src/monster-floor/monster-death.cpp` ほか" },
     { file: "Analysis-Experience", ja: "経験値", cat: "chara", desc: "レベルアップ閾値とモンスター撃破経験値の計算", src: "`src/monster/monster-damage.cpp`, `src/player/player-status-table.cpp`" },
+    { file: "Analysis-HitPoints", ja: "最大HP（ヒットポイント）", cat: "chara", desc: "体力ロール配列・ヒットダイス・CON補正・職業補正（狂戦士/スペルマスター）・一時効果による最大HPの計算", src: "`src/player/player-status.cpp`（update_max_hitpoints）, `src/spell/spells-status.cpp`（roll_hitdice）, `src/player/player-status-table.cpp`（adj_con_mhp）" },
     { file: "Analysis-StatMax", ja: "能力の最大値", cat: "chara", desc: "能力値の内部表現と上限（18/xx の仕組み）", src: "`src/birth/birth-stat.cpp`, `src/player/player-status.cpp`" },
     { file: "Analysis-StatGain", ja: "能力が上昇時にどれだけ増えるか", cat: "chara", desc: "能力上昇時の増加量の計算", src: "`src/status/base-status.cpp`（inc_stat）" },
     { file: "Analysis-Skills", ja: "技能", cat: "chara", desc: "武器・魔法などの熟練度とランク", src: "`src/player/player-skill.cpp`" },
