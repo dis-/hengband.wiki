@@ -44,17 +44,21 @@ Fixed quest "Spawning Pits": objective, reward, terrain, monsters and messages.
 
 ## 出現モンスター / Monsters
 
-| 記号 | モンスター | 体数 |
-| --- | --- | --- |
-| `a` | [クイルスルグ / Quylthulg](Monster-342-quylthulg) | 10 |
-| `b` | [腐乱クイルスルグ / Rotting quylthulg](Monster-633-rotting-quylthulg) | 8 |
-| `c` | [デーモン・クイルスルグ / Demonic quylthulg](Monster-727-demonic-quylthulg) | 6 |
-| `d` | [ドラゴン・クイルスルグ / Draconic quylthulg](Monster-759-draconic-quylthulg) | 5 |
-| `e` | [マスター・クイルスルグ / Master quylthulg](Monster-800-master-quylthulg) | 1 |
+| 記号 | 表示 | モンスター | 体数 |
+| --- | --- | --- | --- |
+| `a` | Q（Light Gray） | [クイルスルグ / Quylthulg](Monster-342-quylthulg) | 10 |
+| `b` | Q（Light Brown） | [腐乱クイルスルグ / Rotting quylthulg](Monster-633-rotting-quylthulg) | 8 |
+| `c` | Q（Light Red） | [デーモン・クイルスルグ / Demonic quylthulg](Monster-727-demonic-quylthulg) | 6 |
+| `d` | Q（Light Green） | [ドラゴン・クイルスルグ / Draconic quylthulg](Monster-759-draconic-quylthulg) | 5 |
+| `e` | Q（Blue） | [マスター・クイルスルグ / Master quylthulg](Monster-800-master-quylthulg) | 1 |
 
 ## 地形・マップ / Map
 
 初期位置と固定配置。記号の意味は下の凡例を参照。
+
+<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-23.svg" alt="quest map">
+
+<details><summary>ASCIIマップ</summary>
 
 ```
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -90,19 +94,21 @@ XXXXXXXXXXXXXXXXXX...................................XXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
 
+</details>
+
 **地形の凡例**
 
-| 記号 | 地形 / 内容 |
-| --- | --- |
-| `X` | 永久岩の壁 |
-| `.` | 床 |
-| `<` | 上り階段 |
-| `9` | 床（ランダムアイテム） |
-| `@` | 床（ランダムアイテム） |
+| 記号 | 表示 | 地形 / 内容 |
+| --- | --- | --- |
+| `X` | #（Light Brown） | 永久岩の壁 |
+| `.` | .（White） | 床 |
+| `<` | <（White） | 上り階段 |
+| `9` | .（White） | 床（ランダムアイテム） |
+| `@` | .（White） | 床（ランダムアイテム） |
 
 
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:07 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

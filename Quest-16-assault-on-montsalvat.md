@@ -44,16 +44,20 @@ Fixed quest "Assault on Montsalvat": objective, reward, terrain, monsters and me
 
 ## 出現モンスター / Monsters
 
-| 記号 | モンスター | 体数 |
-| --- | --- | --- |
-| `l` | [見習パラディン / Novice paladin](Monster-97-novice-paladin) | 175 |
-| `p` | [見習プリースト / Novice priest](Monster-45-novice-priest) | 38 |
-| `L` | [超エリート・パラディン / Ultra-elite paladin](Monster-699-ultra-elite-paladin) | 27 |
-| `P` | [プリースト / Priest](Monster-225-priest) | 13 |
+| 記号 | 表示 | モンスター | 体数 |
+| --- | --- | --- | --- |
+| `l` | p（White） | [見習パラディン / Novice paladin](Monster-97-novice-paladin) | 175 |
+| `p` | p（Light Blue） | [見習プリースト / Novice priest](Monster-45-novice-priest) | 38 |
+| `L` | p（White） | [超エリート・パラディン / Ultra-elite paladin](Monster-699-ultra-elite-paladin) | 27 |
+| `P` | p（Light Blue） | [プリースト / Priest](Monster-225-priest) | 13 |
 
 ## 地形・マップ / Map
 
 初期位置と固定配置。記号の意味は下の凡例を参照。
+
+<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-16.svg" alt="quest map">
+
+<details><summary>ASCIIマップ</summary>
 
 ```
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -93,25 +97,27 @@ XTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
 
+</details>
+
 **地形の凡例**
 
-| 記号 | 地形 / 内容 |
-| --- | --- |
-| `X` | 永久岩の壁 |
-| `T` | 木 |
-| `;` | 草地 |
-| `<` | 上り階段 |
-| `.` | 床 |
-| `D` | ドア |
-| `1` | 床 ＋ [一般祈祷] |
-| `2` | 床 ＋ [上級祈祷] |
-| `3` | 床 ＋ [一角獣の書] |
-| `4` | 床 ＋ [聖杯の加護] |
-| `W` | 深い水 |
+| 記号 | 表示 | 地形 / 内容 |
+| --- | --- | --- |
+| `X` | #（Light Brown） | 永久岩の壁 |
+| `T` | #（Light Green） | 木 |
+| `;` | .（Green） | 草地 |
+| `<` | <（White） | 上り階段 |
+| `.` | .（White） | 床 |
+| `D` | +（Light Brown） | ドア |
+| `1` | .（White） | 床 ＋ [一般祈祷] |
+| `2` | .（White） | 床 ＋ [上級祈祷] |
+| `3` | .（White） | 床 ＋ [一角獣の書] |
+| `4` | .（White） | 床 ＋ [聖杯の加護] |
+| `W` | ~（Blue） | 深い水 |
 
 
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:14 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

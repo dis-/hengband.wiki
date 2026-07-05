@@ -44,19 +44,23 @@ Fixed quest "Orc Camp": objective, reward, terrain, monsters and messages.
 
 ## 出現モンスター / Monsters
 
-| 記号 | モンスター | 体数 |
-| --- | --- | --- |
-| `b` | [丘オーク / Hill orc](Monster-149-hill-orc) | 32 |
-| `a` | [スナガ / Snaga](Monster-118-snaga) | 18 |
-| `e` | [ブラック・オーク / Black orc](Monster-244-black-orc) | 11 |
-| `g` | [爆裂スナガ / Snaga sapper](Monster-251-snaga-sapper) | 6 |
-| `c` | [オーク・シャーマン / Orc shaman](Monster-162-orc-shaman) | 5 |
-| `f` | [オーク・キャプテン / Orc captain](Monster-285-orc-captain) | 5 |
-| `d` | [丘オークの隊長『ゴルフィンブール』 / Golfimbul, the Hill Orc Chief](Monster-215-golfimbul-the-hill-orc-chief) | 1 |
+| 記号 | 表示 | モンスター | 体数 |
+| --- | --- | --- | --- |
+| `b` | o（Gray） | [丘オーク / Hill orc](Monster-149-hill-orc) | 32 |
+| `a` | o（Light Green） | [スナガ / Snaga](Monster-118-snaga) | 18 |
+| `e` | o（Dark Gray） | [ブラック・オーク / Black orc](Monster-244-black-orc) | 11 |
+| `g` | o（Light Green） | [爆裂スナガ / Snaga sapper](Monster-251-snaga-sapper) | 6 |
+| `c` | o（Blue） | [オーク・シャーマン / Orc shaman](Monster-162-orc-shaman) | 5 |
+| `f` | o（Green） | [オーク・キャプテン / Orc captain](Monster-285-orc-captain) | 5 |
+| `d` | o（Brown） | [丘オークの隊長『ゴルフィンブール』 / Golfimbul, the Hill Orc Chief](Monster-215-golfimbul-the-hill-orc-chief) | 1 |
 
 ## 地形・マップ / Map
 
 初期位置と固定配置。記号の意味は下の凡例を参照。
+
+<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-22.svg" alt="quest map">
+
+<details><summary>ASCIIマップ</summary>
 
 ```
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -84,17 +88,19 @@ XXXXXXXXXXXXXXXXXX...................................XXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
 
+</details>
+
 **地形の凡例**
 
-| 記号 | 地形 / 内容 |
-| --- | --- |
-| `X` | 永久岩の壁 |
-| `.` | 床 |
-| `<` | 上り階段 |
+| 記号 | 表示 | 地形 / 内容 |
+| --- | --- | --- |
+| `X` | #（Light Brown） | 永久岩の壁 |
+| `.` | .（White） | 床 |
+| `<` | <（White） | 上り階段 |
 
 
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:07 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

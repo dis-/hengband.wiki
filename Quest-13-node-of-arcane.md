@@ -44,33 +44,37 @@ Fixed quest "Node of Arcane": objective, reward, terrain, monsters and messages.
 
 ## 出現モンスター / Monsters
 
-| 記号 | モンスター | 体数 |
-| --- | --- | --- |
-| `n` | [ウィル・オー・ウィスプ / Will o' the wisp](Monster-582-will-o-the-wisp) | 24 |
-| `w` | [麦畑の魔物 / Beast in wheat fields](Monster-1310-beast-in-wheat-fields) | 8 |
-| `p` | [シャンブラー / Shambler](Monster-786-shambler) | 5 |
-| `d` | [火のスピリット / Fire spirit](Monster-306-fire-spirit) | 4 |
-| `f` | [水のエレメンタル / Water elemental](Monster-512-water-elemental) | 4 |
-| `m` | [タイム・エレメンタル / Time elemental](Monster-579-time-elemental) | 4 |
-| `q` | [カァウ / Caaws](Monster-866-caaws) | 4 |
-| `a` | [風のスピリット / Air spirit](Monster-227-air-spirit) | 3 |
-| `b` | [水のスピリット / Water spirit](Monster-303-water-spirit) | 3 |
-| `c` | [地のスピリット / Earth spirit](Monster-305-earth-spirit) | 3 |
-| `e` | [火のエレメンタル / Fire elemental](Monster-510-fire-elemental) | 2 |
-| `h` | [地のエレメンタル / Earth elemental](Monster-525-earth-elemental) | 2 |
-| `i` | [風のエレメンタル / Air elemental](Monster-526-air-elemental) | 2 |
-| `j` | [煙のエレメンタル / Smoke elemental](Monster-537-smoke-elemental) | 2 |
-| `k` | [汚物エレメンタル / Ooze elemental](Monster-545-ooze-elemental) | 2 |
-| `l` | [氷のエレメンタル / Ice elemental](Monster-570-ice-elemental) | 2 |
-| `s` | [年経たマグマのエレメンタル / Elder magma elemental](Monster-1142-elder-magma-elemental) | 2 |
-| `r` | [年経た風のエレメンタル / Elder air elemental](Monster-1141-elder-air-elemental) | 1 |
-| `t` | [年経た火のエレメンタル / Elder fire elemental](Monster-1143-elder-fire-elemental) | 1 |
-| `u` | [年経た氷のエレメンタル / Elder ice elemental](Monster-1144-elder-ice-elemental) | 1 |
-| `v` | [年経た汚物エレメンタル / Elder ooze elemental](Monster-1145-elder-ooze-elemental) | 1 |
+| 記号 | 表示 | モンスター | 体数 |
+| --- | --- | --- | --- |
+| `n` | E（Yellow） | [ウィル・オー・ウィスプ / Will o' the wisp](Monster-582-will-o-the-wisp) | 24 |
+| `w` | E（White） | [麦畑の魔物 / Beast in wheat fields](Monster-1310-beast-in-wheat-fields) | 8 |
+| `p` | E（Light Gray） | [シャンブラー / Shambler](Monster-786-shambler) | 5 |
+| `d` | E（Light Red） | [火のスピリット / Fire spirit](Monster-306-fire-spirit) | 4 |
+| `f` | E（Blue） | [水のエレメンタル / Water elemental](Monster-512-water-elemental) | 4 |
+| `m` | E（Light Green） | [タイム・エレメンタル / Time elemental](Monster-579-time-elemental) | 4 |
+| `q` | E（Dark Gray） | [カァウ / Caaws](Monster-866-caaws) | 4 |
+| `a` | E（Light Blue） | [風のスピリット / Air spirit](Monster-227-air-spirit) | 3 |
+| `b` | E（Blue） | [水のスピリット / Water spirit](Monster-303-water-spirit) | 3 |
+| `c` | E（Light Brown） | [地のスピリット / Earth spirit](Monster-305-earth-spirit) | 3 |
+| `e` | E（Red） | [火のエレメンタル / Fire elemental](Monster-510-fire-elemental) | 2 |
+| `h` | E（Brown） | [地のエレメンタル / Earth elemental](Monster-525-earth-elemental) | 2 |
+| `i` | E（Light Blue） | [風のエレメンタル / Air elemental](Monster-526-air-elemental) | 2 |
+| `j` | E（Dark Gray） | [煙のエレメンタル / Smoke elemental](Monster-537-smoke-elemental) | 2 |
+| `k` | E（Light Brown） | [汚物エレメンタル / Ooze elemental](Monster-545-ooze-elemental) | 2 |
+| `l` | E（White） | [氷のエレメンタル / Ice elemental](Monster-570-ice-elemental) | 2 |
+| `s` | E（Orange） | [年経たマグマのエレメンタル / Elder magma elemental](Monster-1142-elder-magma-elemental) | 2 |
+| `r` | E（Light Blue） | [年経た風のエレメンタル / Elder air elemental](Monster-1141-elder-air-elemental) | 1 |
+| `t` | E（Red） | [年経た火のエレメンタル / Elder fire elemental](Monster-1143-elder-fire-elemental) | 1 |
+| `u` | E（White） | [年経た氷のエレメンタル / Elder ice elemental](Monster-1144-elder-ice-elemental) | 1 |
+| `v` | E（Light Brown） | [年経た汚物エレメンタル / Elder ooze elemental](Monster-1145-elder-ooze-elemental) | 1 |
 
 ## 地形・マップ / Map
 
 初期位置と固定配置。記号の意味は下の凡例を参照。
+
+<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-13.svg" alt="quest map">
+
+<details><summary>ASCIIマップ</summary>
 
 ```
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -102,19 +106,21 @@ XzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
 
+</details>
+
 **地形の凡例**
 
-| 記号 | 地形 / 内容 |
-| --- | --- |
-| `X` | 永久岩の壁 |
-| `z` | 木 |
-| `.` | 草地 |
-| `y` | 山脈(壁) |
-| `<` | 上り階段 |
+| 記号 | 表示 | 地形 / 内容 |
+| --- | --- | --- |
+| `X` | #（Light Brown） | 永久岩の壁 |
+| `z` | #（Light Green） | 木 |
+| `.` | .（Green） | 草地 |
+| `y` | ^（Orange） | 山脈(壁) |
+| `<` | <（White） | 上り階段 |
 
 
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:20 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

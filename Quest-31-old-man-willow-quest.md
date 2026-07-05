@@ -44,17 +44,21 @@ Fixed quest "Old Man Willow Quest": objective, reward, terrain, monsters and mes
 
 ## 出現モンスター / Monsters
 
-| 記号 | モンスター | 体数 |
-| --- | --- | --- |
-| `H` | [フオルン / Huorn](Monster-329-huorn) | 8 |
-| `r` | [ヴォーパル・バニー / Vorpal bunny](Monster-205-vorpal-bunny) | 6 |
-| `Y` | [サスカッチ / Sasquatch](Monster-343-sasquatch) | 6 |
-| `f` | [サーベル・タイガー / Sabre-tooth tiger](Monster-339-sabre-tooth-tiger) | 2 |
-| `M` | [『柳じじい』 / Old Man Willow](Monster-206-old-man-willow) | 1 |
+| 記号 | 表示 | モンスター | 体数 |
+| --- | --- | --- | --- |
+| `H` | #（Green） | [フオルン / Huorn](Monster-329-huorn) | 8 |
+| `r` | r（White） | [ヴォーパル・バニー / Vorpal bunny](Monster-205-vorpal-bunny) | 6 |
+| `Y` | Y（Light Gray） | [サスカッチ / Sasquatch](Monster-343-sasquatch) | 6 |
+| `f` | f（Yellow） | [サーベル・タイガー / Sabre-tooth tiger](Monster-339-sabre-tooth-tiger) | 2 |
+| `M` | #（Gray） | [『柳じじい』 / Old Man Willow](Monster-206-old-man-willow) | 1 |
 
 ## 地形・マップ / Map
 
 初期位置と固定配置。記号の意味は下の凡例を参照。
+
+<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-31.svg" alt="quest map">
+
+<details><summary>ASCIIマップ</summary>
 
 ```
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -79,18 +83,20 @@ X<TTTTTTTTTTTTTTTTTTTTTTTTTTTTX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
 
+</details>
+
 **地形の凡例**
 
-| 記号 | 地形 / 内容 |
-| --- | --- |
-| `X` | 永久岩の壁 |
-| `T` | 木 |
-| `␣` | 床 |
-| `<` | 上り階段 |
+| 記号 | 表示 | 地形 / 内容 |
+| --- | --- | --- |
+| `X` | #（Light Brown） | 永久岩の壁 |
+| `T` | #（Light Green） | 木 |
+| `␣` | .（White） | 床 |
+| `<` | <（White） | 上り階段 |
 
 
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:14 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

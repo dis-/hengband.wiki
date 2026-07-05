@@ -44,21 +44,25 @@ Fixed quest "Doom Quest 2": objective, reward, terrain, monsters and messages.
 
 ## 出現モンスター / Monsters
 
-| 記号 | モンスター | 体数 |
-| --- | --- | --- |
-| `a` | [古代の死霊 / Manes](Monster-128-manes) | 37 |
-| `c` | [浮遊髑髏 / Flying skull](Monster-273-flying-skull) | 31 |
-| `b` | [インプ / Imp](Monster-296-imp) | 26 |
-| `d` | [アーチ=ヴァイル / Arch-vile](Monster-357-arch-vile) | 15 |
-| `e` | [レヴナント / Revenant](Monster-555-revenant) | 15 |
-| `f` | [地獄の公爵 / Duke of hell](Monster-1244-duke-of-hell) | 6 |
-| `g` | [アイアン・リッチ / Iron lich](Monster-1181-iron-lich) | 4 |
-| `h` | [マウロタウロス / Maulotaur](Monster-723-maulotaur) | 1 |
-| `i` | [地獄の騎士 / Hell knight](Monster-731-hell-knight) | 1 |
+| 記号 | 表示 | モンスター | 体数 |
+| --- | --- | --- | --- |
+| `a` | u（Light Red） | [古代の死霊 / Manes](Monster-128-manes) | 37 |
+| `c` | s（Gray） | [浮遊髑髏 / Flying skull](Monster-273-flying-skull) | 31 |
+| `b` | u（Red） | [インプ / Imp](Monster-296-imp) | 26 |
+| `d` | u（Light Gray） | [アーチ=ヴァイル / Arch-vile](Monster-357-arch-vile) | 15 |
+| `e` | W（Brown） | [レヴナント / Revenant](Monster-555-revenant) | 15 |
+| `f` | U（Brown） | [地獄の公爵 / Duke of hell](Monster-1244-duke-of-hell) | 6 |
+| `g` | L（Gray） | [アイアン・リッチ / Iron lich](Monster-1181-iron-lich) | 4 |
+| `h` | H（Brown） | [マウロタウロス / Maulotaur](Monster-723-maulotaur) | 1 |
+| `i` | p（Gray） | [地獄の騎士 / Hell knight](Monster-731-hell-knight) | 1 |
 
 ## 地形・マップ / Map
 
 初期位置と固定配置。記号の意味は下の凡例を参照。
+
+<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-21.svg" alt="quest map">
+
+<details><summary>ASCIIマップ</summary>
 
 ```
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -92,20 +96,22 @@ Xd%%................e.....XT....................D....XXTTT..h...TTTXX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
 
+</details>
+
 **地形の凡例**
 
-| 記号 | 地形 / 内容 |
-| --- | --- |
-| `X` | 永久岩の壁 |
-| `T` | 床 |
-| `.` | 床 |
-| `%` | 花崗岩の壁 |
-| `D` | ドア |
-| `<` | 上り階段 |
+| 記号 | 表示 | 地形 / 内容 |
+| --- | --- | --- |
+| `X` | #（Light Brown） | 永久岩の壁 |
+| `T` | .（White） | 床 |
+| `.` | .（White） | 床 |
+| `%` | #（White） | 花崗岩の壁 |
+| `D` | +（Light Brown） | ドア |
+| `<` | <（White） | 上り階段 |
 
 
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:14 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

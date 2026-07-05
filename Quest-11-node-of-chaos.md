@@ -44,17 +44,21 @@ Fixed quest "Node of Chaos": objective, reward, terrain, monsters and messages.
 
 ## 出現モンスター / Monsters
 
-| 記号 | モンスター | 体数 |
-| --- | --- | --- |
-| `a` | [混沌の落とし子 / Chaos spawn](Monster-574-chaos-spawn) | 39 |
-| `c` | [火のエレメンタル / Fire elemental](Monster-510-fire-elemental) | 24 |
-| `b` | [ジュリアンのヘルハウンド / Hell hound of Julian](Monster-829-hell-hound-of-julian) | 16 |
-| `d` | [マグマのエレメンタル / Magma elemental](Monster-584-magma-elemental) | 13 |
-| `e` | [グレート・ヘル・ワイアーム / Great Hell Wyrm](Monster-1193-great-hell-wyrm) | 5 |
+| 記号 | 表示 | モンスター | 体数 |
+| --- | --- | --- | --- |
+| `a` | e（Brown） | [混沌の落とし子 / Chaos spawn](Monster-574-chaos-spawn) | 39 |
+| `c` | E（Red） | [火のエレメンタル / Fire elemental](Monster-510-fire-elemental) | 24 |
+| `b` | C（Red） | [ジュリアンのヘルハウンド / Hell hound of Julian](Monster-829-hell-hound-of-julian) | 16 |
+| `d` | E（Orange） | [マグマのエレメンタル / Magma elemental](Monster-584-magma-elemental) | 13 |
+| `e` | D（Red） | [グレート・ヘル・ワイアーム / Great Hell Wyrm](Monster-1193-great-hell-wyrm) | 5 |
 
 ## 地形・マップ / Map
 
 初期位置と固定配置。記号の意味は下の凡例を参照。
+
+<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-11.svg" alt="quest map">
+
+<details><summary>ASCIIマップ</summary>
 
 ```
 hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh
@@ -84,19 +88,21 @@ h<...........................hh
 hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh
 ```
 
+</details>
+
 **地形の凡例**
 
-| 記号 | 地形 / 内容 |
-| --- | --- |
-| `h` | 山脈(壁) |
-| `l` | 深い溶岩溜り |
-| `i` | 浅い溶岩の流れ |
-| `.` | 床 |
-| `<` | 上り階段 |
+| 記号 | 表示 | 地形 / 内容 |
+| --- | --- | --- |
+| `h` | ^（Orange） | 山脈(壁) |
+| `l` | ~（Red） | 深い溶岩溜り |
+| `i` | ~（Orange） | 浅い溶岩の流れ |
+| `.` | .（White） | 床 |
+| `<` | <（White） | 上り階段 |
 
 
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:20 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

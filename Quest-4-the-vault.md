@@ -70,37 +70,41 @@ Fixed quest "The Vault": objective, reward, terrain, monsters and messages.
 
 ## 出現モンスター / Monsters
 
-| 記号 | モンスター | 体数 |
-| --- | --- | --- |
-| `4` | [ホワイト・ドラゴン / Mature white dragon](Monster-549-mature-white-dragon) | 4 |
-| `6` | [ブルー・ドラゴン / Mature blue dragon](Monster-560-mature-blue-dragon) | 4 |
-| `m` | [ミスリルのクリーピングコイン / Creeping mithril coins](Monster-239-creeping-mithril-coins) | 3 |
-| `w` | [ウォーター・ボルテックス / Water vortex](Monster-355-water-vortex) | 3 |
-| `3` | [レッド・ドラゴン / Mature red dragon](Monster-589-mature-red-dragon) | 3 |
-| `5` | [ブラック・ドラゴン / Mature black dragon](Monster-592-mature-black-dragon) | 3 |
-| `$` | [クリーピング・オブシディアン / Creeping obsidians](Monster-1378-creeping-obsidians) | 3 |
-| `@` | [絶叫おばけキノコ / Shrieker mushroom patch](Monster-40-shrieker-mushroom-patch) | 2 |
-| `M` | [ミミック(巻物) / Scroll mimic](Monster-352-scroll-mimic) | 2 |
-| `f` | [ファイア・ボルテックス / Fire vortex](Monster-354-fire-vortex) | 2 |
-| `c` | [コールド・ボルテックス / Cold vortex](Monster-358-cold-vortex) | 2 |
-| `*` | [宙に浮かぶ宝珠 / Floating orb](Monster-912-floating-orb) | 2 |
-| `o` | [オブシディアン・ゴーレム / Obsidian golem](Monster-1371-obsidian-golem) | 2 |
-| `s` | [サファイア・ゴーレム / Sapphire golem](Monster-1373-sapphire-golem) | 2 |
-| `r` | [ルビー・ゴーレム / Ruby golem](Monster-1374-ruby-golem) | 2 |
-| `g` | [ダイヤモンド・ゴーレム / Diamond golem](Monster-1375-diamond-golem) | 2 |
-| `v` | [シャドウ・ボルテックス / Shadow vortex](Monster-1377-shadow-vortex) | 2 |
-| `d` | [クリーピング・ダイヤモンド / Creeping diamonds](Monster-1384-creeping-diamonds) | 2 |
-| `R` | [ローパー / Roper](Monster-426-roper) | 1 |
-| `!` | [ラアルの破壊集大成 / Raal's Tome of Destruction](Monster-557-raal-s-tome-of-destruction) | 1 |
-| `G` | [クリーピング・ガーネット / Creeping garnets](Monster-1379-creeping-garnets) | 1 |
-| `O` | [クリーピング・オパール / Creeping opals](Monster-1380-creeping-opals) | 1 |
-| `S` | [クリーピング・サファイア / Creeping saphires](Monster-1382-creeping-saphires) | 1 |
-| `1` | [クリーピング・ルビー / Creeping rubies](Monster-1383-creeping-rubies) | 1 |
-| `u` | [クリーピング・ルビー / Creeping rubies](Monster-1383-creeping-rubies) | 1 |
+| 記号 | 表示 | モンスター | 体数 |
+| --- | --- | --- | --- |
+| `4` | d（White） | [ホワイト・ドラゴン / Mature white dragon](Monster-549-mature-white-dragon) | 4 |
+| `6` | d（Blue） | [ブルー・ドラゴン / Mature blue dragon](Monster-560-mature-blue-dragon) | 4 |
+| `m` | $（Light Blue） | [ミスリルのクリーピングコイン / Creeping mithril coins](Monster-239-creeping-mithril-coins) | 3 |
+| `w` | v（Blue） | [ウォーター・ボルテックス / Water vortex](Monster-355-water-vortex) | 3 |
+| `3` | d（Red） | [レッド・ドラゴン / Mature red dragon](Monster-589-mature-red-dragon) | 3 |
+| `5` | d（Dark Gray） | [ブラック・ドラゴン / Mature black dragon](Monster-592-mature-black-dragon) | 3 |
+| `$` | $（Dark Gray） | [クリーピング・オブシディアン / Creeping obsidians](Monster-1378-creeping-obsidians) | 3 |
+| `@` | ,（Light Red） | [絶叫おばけキノコ / Shrieker mushroom patch](Monster-40-shrieker-mushroom-patch) | 2 |
+| `M` | ?（White） | [ミミック(巻物) / Scroll mimic](Monster-352-scroll-mimic) | 2 |
+| `f` | v（Red） | [ファイア・ボルテックス / Fire vortex](Monster-354-fire-vortex) | 2 |
+| `c` | v（Light Gray） | [コールド・ボルテックス / Cold vortex](Monster-358-cold-vortex) | 2 |
+| `*` | \*（Light Blue） | [宙に浮かぶ宝珠 / Floating orb](Monster-912-floating-orb) | 2 |
+| `o` | g（Dark Gray） | [オブシディアン・ゴーレム / Obsidian golem](Monster-1371-obsidian-golem) | 2 |
+| `s` | g（Blue） | [サファイア・ゴーレム / Sapphire golem](Monster-1373-sapphire-golem) | 2 |
+| `r` | g（Light Red） | [ルビー・ゴーレム / Ruby golem](Monster-1374-ruby-golem) | 2 |
+| `g` | g（White） | [ダイヤモンド・ゴーレム / Diamond golem](Monster-1375-diamond-golem) | 2 |
+| `v` | v（Dark Gray） | [シャドウ・ボルテックス / Shadow vortex](Monster-1377-shadow-vortex) | 2 |
+| `d` | $（White） | [クリーピング・ダイヤモンド / Creeping diamonds](Monster-1384-creeping-diamonds) | 2 |
+| `R` | #（Dark Gray） | [ローパー / Roper](Monster-426-roper) | 1 |
+| `!` | ?（Red） | [ラアルの破壊集大成 / Raal's Tome of Destruction](Monster-557-raal-s-tome-of-destruction) | 1 |
+| `G` | $（Red） | [クリーピング・ガーネット / Creeping garnets](Monster-1379-creeping-garnets) | 1 |
+| `O` | $（Light Gray） | [クリーピング・オパール / Creeping opals](Monster-1380-creeping-opals) | 1 |
+| `S` | $（Blue） | [クリーピング・サファイア / Creeping saphires](Monster-1382-creeping-saphires) | 1 |
+| `1` | $（Red） | [クリーピング・ルビー / Creeping rubies](Monster-1383-creeping-rubies) | 1 |
+| `u` | $（Red） | [クリーピング・ルビー / Creeping rubies](Monster-1383-creeping-rubies) | 1 |
 
 ## 地形・マップ / Map
 
 初期位置と固定配置。記号の意味は下の凡例を参照。
+
+<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-4.svg" alt="quest map">
+
+<details><summary>ASCIIマップ</summary>
 
 ```
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -145,26 +149,28 @@ XXXXXXXXXXXXXXXXXXXXX.+b+b+b+..XXXXXXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
 
+</details>
+
 **地形の凡例**
 
-| 記号 | 地形 / 内容 |
-| --- | --- |
-| `X` | 永久岩の壁 |
-| `.` | 床 |
-| `+` | 奇妙なルーン |
-| `b` | 床 |
-| `a` | 床 |
-| `%` | 花崗岩の壁 |
-| `8` | 落とし穴 |
-| `D` | ドア |
-| `9` | トラップ・ドア |
-| `7` | ピラニア・トラップ |
-| `<` | 上り階段 |
-| `^` | 警報装置 |
+| 記号 | 表示 | 地形 / 内容 |
+| --- | --- | --- |
+| `X` | #（Light Brown） | 永久岩の壁 |
+| `.` | .（White） | 床 |
+| `+` | ^（Orange） | 奇妙なルーン |
+| `b` | .（White） | 床 |
+| `a` | .（White） | 床 |
+| `%` | #（White） | 花崗岩の壁 |
+| `8` | ^（Gray） | 落とし穴 |
+| `D` | +（Light Brown） | ドア |
+| `9` | ^（White） | トラップ・ドア |
+| `7` | ^（Blue） | ピラニア・トラップ |
+| `<` | <（White） | 上り階段 |
+| `^` | ^（Light Red） | 警報装置 |
 
 
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:20 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

@@ -44,17 +44,21 @@ Fixed quest "Node of Sorcery": objective, reward, terrain, monsters and messages
 
 ## 出現モンスター / Monsters
 
-| 記号 | モンスター | 体数 |
-| --- | --- | --- |
-| `b` | [幽体戦士 / Phantom warrior](Monster-152-phantom-warrior) | 44 |
-| `a` | [ガーディアン・ナーガ / Guardian naga](Monster-269-guardian-naga) | 14 |
-| `c` | [幽体獣 / Phantom beast](Monster-385-phantom-beast) | 14 |
-| `d` | [風のエレメンタル / Air elemental](Monster-526-air-elemental) | 8 |
-| `e` | [グレート・万色ワイアーム / Great Wyrm of Many Colours](Monster-1199-great-wyrm-of-many-colours) | 5 |
+| 記号 | 表示 | モンスター | 体数 |
+| --- | --- | --- | --- |
+| `b` | G（Light Blue） | [幽体戦士 / Phantom warrior](Monster-152-phantom-warrior) | 44 |
+| `a` | n（Yellow） | [ガーディアン・ナーガ / Guardian naga](Monster-269-guardian-naga) | 14 |
+| `c` | G（Light Blue） | [幽体獣 / Phantom beast](Monster-385-phantom-beast) | 14 |
+| `d` | E（Light Blue） | [風のエレメンタル / Air elemental](Monster-526-air-elemental) | 8 |
+| `e` | D（Violet） | [グレート・万色ワイアーム / Great Wyrm of Many Colours](Monster-1199-great-wyrm-of-many-colours) | 5 |
 
 ## 地形・マップ / Map
 
 初期位置と固定配置。記号の意味は下の凡例を参照。
+
+<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-10.svg" alt="quest map">
+
+<details><summary>ASCIIマップ</summary>
 
 ```
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -84,19 +88,21 @@ X<...........................XX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
 
+</details>
+
 **地形の凡例**
 
-| 記号 | 地形 / 内容 |
-| --- | --- |
-| `X` | 永久岩の壁 |
-| `V` | 浅い水の流れ |
-| `.` | 床 |
-| `#` | 花崗岩の壁 |
-| `<` | 上り階段 |
+| 記号 | 表示 | 地形 / 内容 |
+| --- | --- | --- |
+| `X` | #（Light Brown） | 永久岩の壁 |
+| `V` | ~（Light Blue） | 浅い水の流れ |
+| `.` | .（White） | 床 |
+| `#` | #（White） | 花崗岩の壁 |
+| `<` | <（White） | 上り階段 |
 
 
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:07 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

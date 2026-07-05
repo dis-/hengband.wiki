@@ -44,22 +44,26 @@ Fixed quest "Vapor Quest": objective, reward, terrain, monsters and messages.
 
 ## 出現モンスター / Monsters
 
-| 記号 | モンスター | 体数 |
-| --- | --- | --- |
-| `b` | [透明おばけキノコ / Clear mushroom patch](Monster-184-clear-mushroom-patch) | 26 |
-| `f` | [スタンウォール / Stunwall](Monster-326-stunwall) | 19 |
-| `h` | [吸血霧 / Vampiric mist](Monster-365-vampiric-mist) | 18 |
-| `e` | [クリア・ハウンド / Clear hound](Monster-282-clear-hound) | 16 |
-| `a` | [スペース・モンスター / Space monster](Monster-144-space-monster) | 14 |
-| `i` | [黒 / Black](Monster-402-black) | 11 |
-| `c` | [風のスピリット / Air spirit](Monster-227-air-spirit) | 8 |
-| `d` | [ラーカー / Lurker](Monster-247-lurker) | 5 |
-| `g` | [地雷 / Landmine](Monster-333-landmine) | 4 |
-| `j` | [不可解な煙霧 / Weird fume](Monster-625-weird-fume) | 3 |
+| 記号 | 表示 | モンスター | 体数 |
+| --- | --- | --- | --- |
+| `b` | ,（White） | [透明おばけキノコ / Clear mushroom patch](Monster-184-clear-mushroom-patch) | 26 |
+| `f` | #（Light Gray） | [スタンウォール / Stunwall](Monster-326-stunwall) | 19 |
+| `h` | #（Dark Gray） | [吸血霧 / Vampiric mist](Monster-365-vampiric-mist) | 18 |
+| `e` | Z（Light Blue） | [クリア・ハウンド / Clear hound](Monster-282-clear-hound) | 16 |
+| `a` | .（Black） | [スペース・モンスター / Space monster](Monster-144-space-monster) | 14 |
+| `i` | j（Black） | [黒 / Black](Monster-402-black) | 11 |
+| `c` | E（Light Blue） | [風のスピリット / Air spirit](Monster-227-air-spirit) | 8 |
+| `d` | .（White） | [ラーカー / Lurker](Monster-247-lurker) | 5 |
+| `g` | .（White） | [地雷 / Landmine](Monster-333-landmine) | 4 |
+| `j` | #（Violet） | [不可解な煙霧 / Weird fume](Monster-625-weird-fume) | 3 |
 
 ## 地形・マップ / Map
 
 初期位置と固定配置。記号の意味は下の凡例を参照。
+
+<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-20.svg" alt="quest map">
+
+<details><summary>ASCIIマップ</summary>
 
 ```
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -96,20 +100,22 @@ X%....ab.....%.c..%...<.......%f..........%..cX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
 
+</details>
+
 **地形の凡例**
 
-| 記号 | 地形 / 内容 |
-| --- | --- |
-| `X` | 永久岩の壁 |
-| `.` | 床 |
-| `T` | 床 |
-| `%` | 花崗岩の壁 |
-| `D` | ドア |
-| `<` | 上り階段 |
+| 記号 | 表示 | 地形 / 内容 |
+| --- | --- | --- |
+| `X` | #（Light Brown） | 永久岩の壁 |
+| `.` | .（White） | 床 |
+| `T` | .（White） | 床 |
+| `%` | #（White） | 花崗岩の壁 |
+| `D` | +（Light Brown） | ドア |
+| `<` | <（White） | 上り階段 |
 
 
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:14 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

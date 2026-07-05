@@ -44,18 +44,22 @@ Fixed quest "Node of Nature": objective, reward, terrain, monsters and messages.
 
 ## 出現モンスター / Monsters
 
-| 記号 | モンスター | 体数 |
-| --- | --- | --- |
-| `d` | [地のエレメンタル / Earth elemental](Monster-525-earth-elemental) | 22 |
-| `b` | [バシリスク / Basilisk](Monster-453-basilisk) | 19 |
-| `a` | [闘熊 / War bear](Monster-173-war-bear) | 16 |
-| `c` | [大蜘蛛 / Giant spider](Monster-175-giant-spider) | 15 |
-| `g` | [巨像 / Colossus](Monster-558-colossus) | 9 |
-| `e` | [グレート・ストーム・ワイアーム / Great Storm Wyrm](Monster-1191-great-storm-wyrm) | 7 |
+| 記号 | 表示 | モンスター | 体数 |
+| --- | --- | --- | --- |
+| `d` | E（Brown） | [地のエレメンタル / Earth elemental](Monster-525-earth-elemental) | 22 |
+| `b` | R（Dark Gray） | [バシリスク / Basilisk](Monster-453-basilisk) | 19 |
+| `a` | q（Brown） | [闘熊 / War bear](Monster-173-war-bear) | 16 |
+| `c` | S（Gray） | [大蜘蛛 / Giant spider](Monster-175-giant-spider) | 15 |
+| `g` | g（Yellow） | [巨像 / Colossus](Monster-558-colossus) | 9 |
+| `e` | D（Blue） | [グレート・ストーム・ワイアーム / Great Storm Wyrm](Monster-1191-great-storm-wyrm) | 7 |
 
 ## 地形・マップ / Map
 
 初期位置と固定配置。記号の意味は下の凡例を参照。
+
+<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-12.svg" alt="quest map">
+
+<details><summary>ASCIIマップ</summary>
 
 ```
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -87,18 +91,20 @@ XhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
 
+</details>
+
 **地形の凡例**
 
-| 記号 | 地形 / 内容 |
-| --- | --- |
-| `X` | 永久岩の壁 |
-| `h` | 木 |
-| `.` | 草地 |
-| `<` | 上り階段 |
+| 記号 | 表示 | 地形 / 内容 |
+| --- | --- | --- |
+| `X` | #（Light Brown） | 永久岩の壁 |
+| `h` | #（Light Green） | 木 |
+| `.` | .（Green） | 草地 |
+| `<` | <（White） | 上り階段 |
 
 
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:20 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

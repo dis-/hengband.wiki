@@ -805,6 +805,7 @@ const navBack = "[← モンスター一覧 / Back to index](Monsters)";
 // every monster gets its own detail page with the full information.
 
 const MON_BY_ID = new Map(D.Monster.map((m) => [m.id, m]));
+const TERR_BY_KEY = new Map(D.Terrain.map((f) => [f.key, f]));
 const ART_BY_ID = new Map(D.Artifact.map((a) => [a.id, a]));
 const MON_BANDS = [[0, 4], [5, 9], [10, 19], [20, 29], [30, 39], [40, 49], [50, 69], [70, 99], [100, 9999]];
 
@@ -3849,6 +3850,39 @@ function buildQuests() {
     }
   } catch { /* optional */ }
   const monFromField = (f) => (f && f !== "0" && !f.startsWith("*") ? Number(f.replace(/[^0-9]/g, "")) : null);
+  const cellGlyph = (ch, symbols, prefSym) => {
+    const info = symbols.get(ch) || prefSym.get(ch);
+    const monField = info && (info.monster != null ? info.monster : (info.rest && info.rest[1]));
+    const mid = monField != null ? monFromField(monField) : null;
+    if (mid != null) {
+      const m = MON_BY_ID.get(mid);
+      if (m && m.symbol) return { character: m.symbol.character, color: m.symbol.color || "White" };
+    }
+    if (info && info.feature) {
+      const t = TERR_BY_KEY.get(info.feature);
+      if (t && t.symbol) return { character: t.symbol.character, color: t.symbol.color || "White" };
+    }
+    return { character: ch === " " ? " " : ch, color: "White" };
+  };
+  const glyphText = (s) => s ? `${esc((s.character || " ") === " " ? "␣" : s.character)}（${esc(s.color || "White")}）` : "";
+  const questMapSvg = (mapRows, symbols, prefSym) => {
+    const cellW = 12, cellH = 16, fontSize = 14;
+    const cols = Math.max(0, ...mapRows.map((row) => row.length));
+    const width = cols * cellW, height = mapRows.length * cellH;
+    let body = `<rect width="${width}" height="${height}" fill="#000000"/>`;
+    for (let r = 0; r < mapRows.length; r++) {
+      const row = mapRows[r];
+      for (let c = 0; c < row.length; c++) {
+        const ch = row[c];
+        if (ch === " ") continue;
+        const g = cellGlyph(ch, symbols, prefSym);
+        if (!g.character || g.character === " ") continue;
+        const hex = LIT_GLYPH[g.color] || COLOR_HEX[g.color] || "#FFFFFF";
+        body += `<text x="${c * cellW + cellW / 2}" y="${r * cellH + Math.round(cellH * 0.75)}" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="${fontSize}" fill="${hex}" text-anchor="middle">${xmlText(g.character)}</text>`;
+      }
+    }
+    return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}">${body}</svg>\n`;
+  };
   const detailPages = [];
   for (const id of fixed) {
     const src = fileSrc.get(id);
@@ -3888,7 +3922,7 @@ function buildQuests() {
       const mon = mid != null ? MON_BY_ID.get(mid) : null;
       const label = isRand ? `ランダムモンスター（\`${info.monster}\`）`
         : (mon ? monLink(mon) : `#${mid}`) + (/^c/.test(info.monster) ? "（増殖）" : "");
-      monRows.push({ ch, label, count, sort: mid || 0 });
+      monRows.push({ ch, label, count, sort: mid || 0, mon });
     }
     monRows.sort((a, b) => b.count - a.count || a.sort - b.sort);
     // terrain legend: non-monster symbols used in the map
@@ -3910,8 +3944,16 @@ function buildQuests() {
       } else if (info && info.rest && info.rest[1] && info.rest[1].startsWith("*")) {
         note = "（ランダムアイテム）";
       }
-      terrRows.push([`\`${ch === " " ? "␣" : ch}\``, esc(ja) + note]);
+      const t = TERR_BY_KEY.get(feat);
+      terrRows.push([`\`${ch === " " ? "␣" : ch}\``, glyphText(t && t.symbol), esc(ja) + note]);
     }
+    const mapImage = mapRows.length
+      ? (() => {
+        const filename = `quest-map-${id}.svg`;
+        SYM_ASSETS.set(filename, questMapSvg(mapRows, symbols, prefSym));
+        return `<img src="${RAW_WIKI}images/${filename}" alt="quest map">`;
+      })()
+      : "";
     const bldg = questTown.has(id)
       ? (() => { const gs = townGivers.get(questTown.get(id)); for (const [bt, s] of gs) if (s.has(id)) return `${questTown.get(id)}（\`${bt}\`）`; return questTown.get(id); })()
       : "鉄獄（自動受託）";
@@ -3946,11 +3988,11 @@ function buildQuests() {
         ? "## クエストメッセージ / Messages\n\n" + msgBlock("依頼時", msg.request) + msgBlock("達成（報酬）時", msg.reward) + msgBlock("失敗時", msg.failed)
         : "") +
       (monRows.length
-        ? "## 出現モンスター / Monsters\n\n" + mdTable(["記号", "モンスター", "体数"], monRows.map((r) => [`\`${r.ch === " " ? "␣" : r.ch}\``, r.label, String(r.count)])) + "\n\n"
+        ? "## 出現モンスター / Monsters\n\n" + mdTable(["記号", "表示", "モンスター", "体数"], monRows.map((r) => [`\`${r.ch === " " ? "␣" : r.ch}\``, glyphText(r.mon && r.mon.symbol), r.label, String(r.count)])) + "\n\n"
         : "") +
       (mapRows.length
-        ? "## 地形・マップ / Map\n\n初期位置と固定配置。記号の意味は下の凡例を参照。\n\n```\n" + mapText + "\n```\n\n" +
-          (terrRows.length ? "**地形の凡例**\n\n" + mdTable(["記号", "地形 / 内容"], terrRows) + "\n\n" : "")
+        ? "## 地形・マップ / Map\n\n初期位置と固定配置。記号の意味は下の凡例を参照。\n\n" + mapImage + "\n\n<details><summary>ASCIIマップ</summary>\n\n```\n" + mapText + "\n```\n\n</details>\n\n" +
+          (terrRows.length ? "**地形の凡例**\n\n" + mdTable(["記号", "表示", "地形 / 内容"], terrRows) + "\n\n" : "")
         : "") +
       guideFooter("`lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`");
     detailPages.push({ file: `${questSlug(id)}.md`, content });

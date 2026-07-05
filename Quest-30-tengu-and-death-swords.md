@@ -44,16 +44,20 @@ Fixed quest "Tengu and Death Swords": objective, reward, terrain, monsters and m
 
 ## 出現モンスター / Monsters
 
-| 記号 | モンスター | 体数 |
-| --- | --- | --- |
-| `|` | [デスソード / Death sword](Monster-107-death-sword) | 8 |
-| `1` | [デスソード / Death sword](Monster-107-death-sword) | 8 |
-| `u` | [テング / Tengu](Monster-194-tengu) | 8 |
-| `j` | [ゼラチナス・キューブ / Gelatinous cube](Monster-286-gelatinous-cube) | 4 |
+| 記号 | 表示 | モンスター | 体数 |
+| --- | --- | --- | --- |
+| `|` | \|（Light Gray） | [デスソード / Death sword](Monster-107-death-sword) | 8 |
+| `1` | \|（Light Gray） | [デスソード / Death sword](Monster-107-death-sword) | 8 |
+| `u` | u（Blue） | [テング / Tengu](Monster-194-tengu) | 8 |
+| `j` | j（Light Blue） | [ゼラチナス・キューブ / Gelatinous cube](Monster-286-gelatinous-cube) | 4 |
 
 ## 地形・マップ / Map
 
 初期位置と固定配置。記号の意味は下の凡例を参照。
+
+<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-30.svg" alt="quest map">
+
+<details><summary>ASCIIマップ</summary>
 
 ```
 XXXXXXXXXXXXXXXXXXXXX
@@ -77,22 +81,24 @@ Xxxxxxxxx^<^xxxxxxxxX
 XXXXXXXXXXXXXXXXXXXXX
 ```
 
+</details>
+
 **地形の凡例**
 
-| 記号 | 地形 / 内容 |
-| --- | --- |
-| `X` | 永久岩の壁 |
-| `x` | 床 |
-| `^` | 警報装置 |
-| `%` | 花崗岩の壁 |
-| `D` | ドア |
-| `␣` | 床 |
-| `"` | 床 ＋ 反テレポート |
-| `<` | 上り階段 |
+| 記号 | 表示 | 地形 / 内容 |
+| --- | --- | --- |
+| `X` | #（Light Brown） | 永久岩の壁 |
+| `x` | .（White） | 床 |
+| `^` | ^（Light Red） | 警報装置 |
+| `%` | #（White） | 花崗岩の壁 |
+| `D` | +（Light Brown） | ドア |
+| `␣` | .（White） | 床 |
+| `"` | .（White） | 床 ＋ 反テレポート |
+| `<` | <（White） | 上り階段 |
 
 
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:14 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

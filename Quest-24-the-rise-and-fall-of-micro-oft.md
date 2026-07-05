@@ -44,23 +44,27 @@ Fixed quest "The Rise and Fall of Micro$oft": objective, reward, terrain, monste
 
 ## 出現モンスター / Monsters
 
-| 記号 | モンスター | 体数 |
-| --- | --- | --- |
-| `a` | [ソフトウェア・バグ / Software bug](Monster-246-software-bug) | 16 |
-| `e` | [大盗賊 / Master rogue](Monster-376-master-rogue) | 16 |
-| `b` | [見習盗賊 / Novice rogue](Monster-44-novice-rogue) | 12 |
-| `f` | [大泥棒 / Master thief](Monster-516-master-thief) | 11 |
-| `d` | [追い剥ぎ / Bandit](Monster-150-bandit) | 8 |
-| `%` | [大泥棒 / Master thief](Monster-516-master-thief) | 5 |
-| `h` | [エッヂ / Chronium edge](Monster-1245-chronium-edge) | 5 |
-| `&` | [ソフトウェア・バグ / Software bug](Monster-246-software-bug) | 4 |
-| `c` | [見習盗賊 / Novice rogue](Monster-44-novice-rogue) | 3 |
-| `i` | [インターネット・エクスプローダー / Internet Exploder](Monster-921-internet-exploder) | 3 |
-| `g` | [リンゴ嫌い『ブル・ゲイツ』 / Bull Gates, the applephobe](Monster-732-bull-gates-the-applephobe) | 1 |
+| 記号 | 表示 | モンスター | 体数 |
+| --- | --- | --- | --- |
+| `a` | I（Red） | [ソフトウェア・バグ / Software bug](Monster-246-software-bug) | 16 |
+| `e` | p（Dark Gray） | [大盗賊 / Master rogue](Monster-376-master-rogue) | 16 |
+| `b` | p（Dark Gray） | [見習盗賊 / Novice rogue](Monster-44-novice-rogue) | 12 |
+| `f` | p（Dark Gray） | [大泥棒 / Master thief](Monster-516-master-thief) | 11 |
+| `d` | p（Dark Gray） | [追い剥ぎ / Bandit](Monster-150-bandit) | 8 |
+| `%` | p（Dark Gray） | [大泥棒 / Master thief](Monster-516-master-thief) | 5 |
+| `h` | e（Blue） | [エッヂ / Chronium edge](Monster-1245-chronium-edge) | 5 |
+| `&` | I（Red） | [ソフトウェア・バグ / Software bug](Monster-246-software-bug) | 4 |
+| `c` | p（Dark Gray） | [見習盗賊 / Novice rogue](Monster-44-novice-rogue) | 3 |
+| `i` | e（Light Blue） | [インターネット・エクスプローダー / Internet Exploder](Monster-921-internet-exploder) | 3 |
+| `g` | p（Dark Gray） | [リンゴ嫌い『ブル・ゲイツ』 / Bull Gates, the applephobe](Monster-732-bull-gates-the-applephobe) | 1 |
 
 ## 地形・マップ / Map
 
 初期位置と固定配置。記号の意味は下の凡例を参照。
+
+<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-24.svg" alt="quest map">
+
+<details><summary>ASCIIマップ</summary>
 
 ```
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -120,35 +124,37 @@ X<..XtttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
 
+</details>
+
 **地形の凡例**
 
-| 記号 | 地形 / 内容 |
-| --- | --- |
-| `X` | 永久岩の壁 |
-| `.` | 床 |
-| `A` | 床 |
-| `t` | 床 |
-| `B` | 床 |
-| `+` | ドア |
-| `s` | 床 |
-| `l` | 浅い溶岩の流れ |
-| `5` | 深い溶岩溜り |
-| `I` | 浅い溶岩の流れ |
-| `E` | 浅い溶岩の流れ |
-| `F` | 浅い溶岩の流れ |
-| `J` | 浅い溶岩の流れ |
-| `6` | 深い溶岩溜り |
-| `D` | 浅い溶岩の流れ |
-| `C` | 浅い溶岩の流れ |
-| `H` | 浅い溶岩の流れ |
-| `G` | 浅い溶岩の流れ |
-| `#` | 花崗岩の壁 |
-| `$` | 床 ＋ 金塊 |
-| `<` | 上り階段 |
+| 記号 | 表示 | 地形 / 内容 |
+| --- | --- | --- |
+| `X` | #（Light Brown） | 永久岩の壁 |
+| `.` | .（White） | 床 |
+| `A` | .（White） | 床 |
+| `t` | .（White） | 床 |
+| `B` | .（White） | 床 |
+| `+` | +（Light Brown） | ドア |
+| `s` | .（White） | 床 |
+| `l` | ~（Orange） | 浅い溶岩の流れ |
+| `5` | ~（Red） | 深い溶岩溜り |
+| `I` | ~（Orange） | 浅い溶岩の流れ |
+| `E` | ~（Orange） | 浅い溶岩の流れ |
+| `F` | ~（Orange） | 浅い溶岩の流れ |
+| `J` | ~（Orange） | 浅い溶岩の流れ |
+| `6` | ~（Red） | 深い溶岩溜り |
+| `D` | ~（Orange） | 浅い溶岩の流れ |
+| `C` | ~（Orange） | 浅い溶岩の流れ |
+| `H` | ~（Orange） | 浅い溶岩の流れ |
+| `G` | ~（Orange） | 浅い溶岩の流れ |
+| `#` | #（White） | 花崗岩の壁 |
+| `$` | .（White） | 床 ＋ 金塊 |
+| `<` | <（White） | 上り階段 |
 
 
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:14 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

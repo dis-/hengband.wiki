@@ -44,17 +44,21 @@ Fixed quest "Dark Elven Lords Quest": objective, reward, terrain, monsters and m
 
 ## 出現モンスター / Monsters
 
-| 記号 | モンスター | 体数 |
-| --- | --- | --- |
-| `y` | [閾に棲む者 / Dweller on the threshold](Monster-263-dweller-on-the-threshold) | 6 |
-| `#` | [スタンウォール / Stunwall](Monster-326-stunwall) | 6 |
-| `h` | [ダークエルフ・ロード / Dark elven lord](Monster-348-dark-elven-lord) | 5 |
-| `P` | [ストーン・ジャイアント / Stone giant](Monster-321-stone-giant) | 4 |
-| `g` | [石ゴーレム / Stone golem](Monster-323-stone-golem) | 4 |
+| 記号 | 表示 | モンスター | 体数 |
+| --- | --- | --- | --- |
+| `y` | Y（Gray） | [閾に棲む者 / Dweller on the threshold](Monster-263-dweller-on-the-threshold) | 6 |
+| `#` | #（Light Gray） | [スタンウォール / Stunwall](Monster-326-stunwall) | 6 |
+| `h` | h（Dark Gray） | [ダークエルフ・ロード / Dark elven lord](Monster-348-dark-elven-lord) | 5 |
+| `P` | P（Gray） | [ストーン・ジャイアント / Stone giant](Monster-321-stone-giant) | 4 |
+| `g` | g（Gray） | [石ゴーレム / Stone golem](Monster-323-stone-golem) | 4 |
 
 ## 地形・マップ / Map
 
 初期位置と固定配置。記号の意味は下の凡例を参照。
+
+<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-32.svg" alt="quest map">
+
+<details><summary>ASCIIマップ</summary>
 
 ```
 XXXXXXXXX
@@ -80,19 +84,21 @@ X   <   X
 XXXXXXXXX
 ```
 
+</details>
+
 **地形の凡例**
 
-| 記号 | 地形 / 内容 |
-| --- | --- |
-| `X` | 永久岩の壁 |
-| `␣` | 床 |
-| `D` | ドア |
-| `%` | 花崗岩の壁 |
-| `<` | 上り階段 |
+| 記号 | 表示 | 地形 / 内容 |
+| --- | --- | --- |
+| `X` | #（Light Brown） | 永久岩の壁 |
+| `␣` | .（White） | 床 |
+| `D` | +（Light Brown） | ドア |
+| `%` | #（White） | 花崗岩の壁 |
+| `<` | <（White） | 上り階段 |
 
 
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:07 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

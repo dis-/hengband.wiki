@@ -44,27 +44,31 @@ Fixed quest "The Cloning Pits": objective, reward, terrain, monsters and message
 
 ## 出現モンスター / Monsters
 
-| 記号 | モンスター | 体数 |
-| --- | --- | --- |
-| `5` | ランダムモンスター（`*5`） | 6 |
-| `c` | [農夫マゴットの飼犬『きば』 / Fang, Farmer Maggot's dog](Monster-55-fang-farmer-maggot-s-dog)（増殖） | 6 |
-| `f` | [好まざる猫『フリージア』 / Freesia](Monster-57-freesia)（増殖） | 6 |
-| `g` | [『究極ダンジョン=クリーナー』 / The Ultimate Dungeon Cleaner](Monster-451-the-ultimate-dungeon-cleaner)（増殖） | 6 |
-| `O` | [『グレンデル』 / Grendel](Monster-431-grendel)（増殖） | 5 |
-| `M` | [岩トロル『トム』 / Tom the Stone Troll](Monster-495-tom-the-stone-troll)（増殖） | 5 |
-| `P` | [『巨人ファゾルト』 / Fasolt the Giant](Monster-506-fasolt-the-giant)（増殖） | 5 |
-| `r` | [ブラック・トロル『ログログ』 / Rogrog the Black Troll](Monster-551-rogrog-the-black-troll)（増殖） | 5 |
-| `t` | [『ボーシン』 / The Borshin](Monster-177-the-borshin)（増殖） | 4 |
-| `I` | [それ / It](Monster-393-it)（増殖） | 3 |
-| `R` | [『ガチャピン』 / Gachapin](Monster-441-gachapin)（増殖） | 3 |
-| `S` | [『ボクラグ』 / Bokrug](Monster-489-bokrug)（増殖） | 3 |
-| `p` | [人間トランプ『ジャート』 / Jurt the Living Trump](Monster-517-jurt-the-living-trump)（増殖） | 3 |
-| `a` | [『女王アリ』 / The Queen Ant](Monster-581-the-queen-ant)（増殖） | 3 |
-| `u` | [父なる『ダゴン』 / Father Dagon](Monster-595-father-dagon)（増殖） | 3 |
+| 記号 | 表示 | モンスター | 体数 |
+| --- | --- | --- | --- |
+| `5` |  | ランダムモンスター（`*5`） | 6 |
+| `c` | C（White） | [農夫マゴットの飼犬『きば』 / Fang, Farmer Maggot's dog](Monster-55-fang-farmer-maggot-s-dog)（増殖） | 6 |
+| `f` | f（Brown） | [好まざる猫『フリージア』 / Freesia](Monster-57-freesia)（増殖） | 6 |
+| `g` | g（Dark Gray） | [『究極ダンジョン=クリーナー』 / The Ultimate Dungeon Cleaner](Monster-451-the-ultimate-dungeon-cleaner)（増殖） | 6 |
+| `O` | O（Green） | [『グレンデル』 / Grendel](Monster-431-grendel)（増殖） | 5 |
+| `M` | T（Light Gray） | [岩トロル『トム』 / Tom the Stone Troll](Monster-495-tom-the-stone-troll)（増殖） | 5 |
+| `P` | P（Brown） | [『巨人ファゾルト』 / Fasolt the Giant](Monster-506-fasolt-the-giant)（増殖） | 5 |
+| `r` | T（Dark Gray） | [ブラック・トロル『ログログ』 / Rogrog the Black Troll](Monster-551-rogrog-the-black-troll)（増殖） | 5 |
+| `t` | g（White） | [『ボーシン』 / The Borshin](Monster-177-the-borshin)（増殖） | 4 |
+| `I` | .（Light Gray） | [それ / It](Monster-393-it)（増殖） | 3 |
+| `R` | R（Light Green） | [『ガチャピン』 / Gachapin](Monster-441-gachapin)（増殖） | 3 |
+| `S` | R（Green） | [『ボクラグ』 / Bokrug](Monster-489-bokrug)（増殖） | 3 |
+| `p` | p（Light Red） | [人間トランプ『ジャート』 / Jurt the Living Trump](Monster-517-jurt-the-living-trump)（増殖） | 3 |
+| `a` | a（Violet） | [『女王アリ』 / The Queen Ant](Monster-581-the-queen-ant)（増殖） | 3 |
+| `u` | u（Green） | [父なる『ダゴン』 / Father Dagon](Monster-595-father-dagon)（増殖） | 3 |
 
 ## 地形・マップ / Map
 
 初期位置と固定配置。記号の意味は下の凡例を参照。
+
+<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-33.svg" alt="quest map">
+
+<details><summary>ASCIIマップ</summary>
 
 ```
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -100,26 +104,28 @@ Xeee |                               |    |                               | eeeX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
 
+</details>
+
 **地形の凡例**
 
-| 記号 | 地形 / 内容 |
-| --- | --- |
-| `X` | 永久岩の壁 |
-| `␣` | 床 |
-| `|` | 鍵のかかったドア |
-| `E` | 木 |
-| `%` | 花崗岩の壁 |
-| `L` | 深い溶岩溜り |
-| `C` | 暗い穴 |
-| `W` | 深い水 |
-| `<` | 上り階段 |
-| `5` | 床 |
-| `e` | 床 ＋ エルフの行糧 |
-| `Y` | 床 ＋ \*体力回復\* |
+| 記号 | 表示 | 地形 / 内容 |
+| --- | --- | --- |
+| `X` | #（Light Brown） | 永久岩の壁 |
+| `␣` | .（White） | 床 |
+| `|` | +（Light Brown） | 鍵のかかったドア |
+| `E` | #（Light Green） | 木 |
+| `%` | #（White） | 花崗岩の壁 |
+| `L` | ~（Red） | 深い溶岩溜り |
+| `C` | #（Dark Gray） | 暗い穴 |
+| `W` | ~（Blue） | 深い水 |
+| `<` | <（White） | 上り階段 |
+| `5` | .（White） | 床 |
+| `e` | .（White） | 床 ＋ エルフの行糧 |
+| `Y` | .（White） | 床 ＋ \*体力回復\* |
 
 
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:07 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

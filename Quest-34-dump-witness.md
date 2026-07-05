@@ -44,15 +44,19 @@ Fixed quest "Dump Witness": objective, reward, terrain, monsters and messages.
 
 ## 出現モンスター / Monsters
 
-| 記号 | モンスター | 体数 |
-| --- | --- | --- |
-| `|` | [デスソード / Death sword](Monster-107-death-sword) | 2 |
-| `I` | [殺人蜂 / Killer bee](Monster-174-killer-bee) | 1 |
-| `(` | [クローカー / Cloaker](Monster-243-cloaker) | 1 |
+| 記号 | 表示 | モンスター | 体数 |
+| --- | --- | --- | --- |
+| `|` | \|（Light Gray） | [デスソード / Death sword](Monster-107-death-sword) | 2 |
+| `I` | I（Yellow） | [殺人蜂 / Killer bee](Monster-174-killer-bee) | 1 |
+| `(` | (（Green） | [クローカー / Cloaker](Monster-243-cloaker) | 1 |
 
 ## 地形・マップ / Map
 
 初期位置と固定配置。記号の意味は下の凡例を参照。
+
+<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-34.svg" alt="quest map">
+
+<details><summary>ASCIIマップ</summary>
 
 ```
 XXXXXXXXXXXXXXXXXXXXXX
@@ -70,32 +74,34 @@ X.1  X??X|X~D%!!   X7X
 XXXXXXXXXXXXXXXXXXXXXX
 ```
 
+</details>
+
 **地形の凡例**
 
-| 記号 | 地形 / 内容 |
-| --- | --- |
-| `X` | 永久岩の壁 |
-| `.` | 床 |
-| `<` | 上り階段 |
-| `+` | くさびが打たれたガラスのドア |
-| `~` | 床 ＋ あばかれた箱 |
-| `4` | 鍵のかかったガラスのドア |
-| `␣` | 床 |
-| `%` | 床 ＋ 人間の骨 |
-| `3` | 床 ＋ 酔っ払い |
-| `D` | ドア |
-| `2` | 開いたドア |
-| `5` | 床 ＋ 油つぼ |
-| `&` | 床 ＋ 小さな木の箱 |
-| `6` | 床 ＋ 真鍮のランタン |
-| `1` | 鍵のかかったドア |
-| `?` | 床 ＋ テレポート |
-| `!` | 床 ＋ 致命傷の治癒 |
-| `7` | 床 ＋ 金塊 |
+| 記号 | 表示 | 地形 / 内容 |
+| --- | --- | --- |
+| `X` | #（Light Brown） | 永久岩の壁 |
+| `.` | .（White） | 床 |
+| `<` | <（White） | 上り階段 |
+| `+` | +（White） | くさびが打たれたガラスのドア |
+| `~` | .（White） | 床 ＋ あばかれた箱 |
+| `4` | +（White） | 鍵のかかったガラスのドア |
+| `␣` | .（White） | 床 |
+| `%` | .（White） | 床 ＋ 人間の骨 |
+| `3` | .（White） | 床 ＋ 酔っ払い |
+| `D` | +（Light Brown） | ドア |
+| `2` | '（Light Brown） | 開いたドア |
+| `5` | .（White） | 床 ＋ 油つぼ |
+| `&` | .（White） | 床 ＋ 小さな木の箱 |
+| `6` | .（White） | 床 ＋ 真鍮のランタン |
+| `1` | +（Light Brown） | 鍵のかかったドア |
+| `?` | .（White） | 床 ＋ テレポート |
+| `!` | .（White） | 床 ＋ 致命傷の治癒 |
+| `7` | .（White） | 床 ＋ 金塊 |
 
 
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:14 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

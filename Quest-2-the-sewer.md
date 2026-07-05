@@ -44,25 +44,29 @@ Fixed quest "The Sewer": objective, reward, terrain, monsters and messages.
 
 ## 出現モンスター / Monsters
 
-| 記号 | モンスター | 体数 |
-| --- | --- | --- |
-| `g` | [大蜘蛛 / Giant spider](Monster-175-giant-spider) | 6 |
-| `l` | [浅い水たまり / Shallow puddle](Monster-885-shallow-puddle) | 5 |
-| `a` | [巨大白ネズミ / Giant white rat](Monster-86-giant-white-rat) | 3 |
-| `b` | [死体の塊 / Undead mass](Monster-202-undead-mass) | 3 |
-| `d` | [チョウチンアンコウ / Devilfish](Monster-918-devilfish) | 2 |
-| `k` | [深い水たまり / Deep puddle](Monster-944-deep-puddle) | 2 |
-| `i` | [銀緑ムカデ / Metallic green centipede](Monster-42-metallic-green-centipede) | 1 |
-| `c` | [巨大ナメクジ / Giant slug](Monster-120-giant-slug) | 1 |
-| `h` | [グレムリン / Gremlin](Monster-153-gremlin) | 1 |
-| `j` | [冥界イモムシの大群 / Nether worm mass](Monster-213-nether-worm-mass) | 1 |
-| `f` | [青ベトベト / Blue icky thing](Monster-252-blue-icky-thing) | 1 |
-| `e` | [ワーラット / Wererat](Monster-270-wererat) | 1 |
-| `m` | [白ワニ / White crocodile](Monster-1044-white-crocodile) | 1 |
+| 記号 | 表示 | モンスター | 体数 |
+| --- | --- | --- | --- |
+| `g` | S（Gray） | [大蜘蛛 / Giant spider](Monster-175-giant-spider) | 6 |
+| `l` | ~（Light Blue） | [浅い水たまり / Shallow puddle](Monster-885-shallow-puddle) | 5 |
+| `a` | r（Light Gray） | [巨大白ネズミ / Giant white rat](Monster-86-giant-white-rat) | 3 |
+| `b` | j（Brown） | [死体の塊 / Undead mass](Monster-202-undead-mass) | 3 |
+| `d` | l（Violet） | [チョウチンアンコウ / Devilfish](Monster-918-devilfish) | 2 |
+| `k` | ~（Blue） | [深い水たまり / Deep puddle](Monster-944-deep-puddle) | 2 |
+| `i` | c（Light Green） | [銀緑ムカデ / Metallic green centipede](Monster-42-metallic-green-centipede) | 1 |
+| `c` | w（Light Brown） | [巨大ナメクジ / Giant slug](Monster-120-giant-slug) | 1 |
+| `h` | u（Brown） | [グレムリン / Gremlin](Monster-153-gremlin) | 1 |
+| `j` | w（Dark Gray） | [冥界イモムシの大群 / Nether worm mass](Monster-213-nether-worm-mass) | 1 |
+| `f` | i（Blue） | [青ベトベト / Blue icky thing](Monster-252-blue-icky-thing) | 1 |
+| `e` | r（Dark Gray） | [ワーラット / Wererat](Monster-270-wererat) | 1 |
+| `m` | R（White） | [白ワニ / White crocodile](Monster-1044-white-crocodile) | 1 |
 
 ## 地形・マップ / Map
 
 初期位置と固定配置。記号の意味は下の凡例を参照。
+
+<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-2.svg" alt="quest map">
+
+<details><summary>ASCIIマップ</summary>
 
 ```
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -91,20 +95,22 @@ X%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%.......X
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
 
+</details>
+
 **地形の凡例**
 
-| 記号 | 地形 / 内容 |
-| --- | --- |
-| `X` | 永久岩の壁 |
-| `.` | 床 |
-| `<` | 上り階段 |
-| `%` | 花崗岩の壁 |
-| `V` | 浅い水の流れ |
-| `W` | 深い水 |
+| 記号 | 表示 | 地形 / 内容 |
+| --- | --- | --- |
+| `X` | #（Light Brown） | 永久岩の壁 |
+| `.` | .（White） | 床 |
+| `<` | <（White） | 上り階段 |
+| `%` | #（White） | 花崗岩の壁 |
+| `V` | ~（Light Blue） | 浅い水の流れ |
+| `W` | ~（Blue） | 深い水 |
 
 
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:07 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

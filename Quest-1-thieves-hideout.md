@@ -52,14 +52,18 @@ Fixed quest "Thieves Hideout": objective, reward, terrain, monsters and messages
 
 ## 出現モンスター / Monsters
 
-| 記号 | モンスター | 体数 |
-| --- | --- | --- |
-| `a` | [見習盗賊 / Novice rogue](Monster-44-novice-rogue) | 2 |
-| `b` | [追い剥ぎ / Bandit](Monster-150-bandit) | 2 |
+| 記号 | 表示 | モンスター | 体数 |
+| --- | --- | --- | --- |
+| `a` | p（Dark Gray） | [見習盗賊 / Novice rogue](Monster-44-novice-rogue) | 2 |
+| `b` | p（Dark Gray） | [追い剥ぎ / Bandit](Monster-150-bandit) | 2 |
 
 ## 地形・マップ / Map
 
 初期位置と固定配置。記号の意味は下の凡例を参照。
+
+<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-1.svg" alt="quest map">
+
+<details><summary>ASCIIマップ</summary>
 
 ```
 XXXXXXXXXXXXXXX
@@ -74,19 +78,21 @@ X<..D.........X
 XXXXXXXXXXXXXXX
 ```
 
+</details>
+
 **地形の凡例**
 
-| 記号 | 地形 / 内容 |
-| --- | --- |
-| `X` | 永久岩の壁 |
-| `.` | 床 |
-| `T` | 床 |
-| `D` | ドア |
-| `<` | 上り階段 |
+| 記号 | 表示 | 地形 / 内容 |
+| --- | --- | --- |
+| `X` | #（Light Brown） | 永久岩の壁 |
+| `.` | .（White） | 床 |
+| `T` | .（White） | 床 |
+| `D` | +（Light Brown） | ドア |
+| `<` | <（White） | 上り階段 |
 
 
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:07 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

@@ -44,20 +44,24 @@ Fixed quest "Killing Fields": objective, reward, terrain, monsters and messages.
 
 ## 出現モンスター / Monsters
 
-| 記号 | モンスター | 体数 |
-| --- | --- | --- |
-| `b` | [地雷 / Landmine](Monster-333-landmine) | 24 |
-| `W` | [暁の戦士 / Warrior of the Dawn](Monster-693-warrior-of-the-dawn) | 21 |
-| `w` | [暁の戦士 / Warrior of the Dawn](Monster-693-warrior-of-the-dawn) | 20 |
-| `a` | [地雷犬 / Mine-dog](Monster-221-mine-dog) | 18 |
-| `c` | [時限爆弾 / Time bomb](Monster-567-time-bomb) | 12 |
-| `!` | [活発な機雷 / Bouncing mine](Monster-889-bouncing-mine) | 6 |
-| `m` | [ミノタウロス / Minotaur](Monster-641-minotaur) | 5 |
-| `M` | [マウロタウロス / Maulotaur](Monster-723-maulotaur) | 1 |
+| 記号 | 表示 | モンスター | 体数 |
+| --- | --- | --- | --- |
+| `b` | .（White） | [地雷 / Landmine](Monster-333-landmine) | 24 |
+| `W` | p（Light Red） | [暁の戦士 / Warrior of the Dawn](Monster-693-warrior-of-the-dawn) | 21 |
+| `w` | p（Light Red） | [暁の戦士 / Warrior of the Dawn](Monster-693-warrior-of-the-dawn) | 20 |
+| `a` | C（Brown） | [地雷犬 / Mine-dog](Monster-221-mine-dog) | 18 |
+| `c` | .（White） | [時限爆弾 / Time bomb](Monster-567-time-bomb) | 12 |
+| `!` | .（Light Blue） | [活発な機雷 / Bouncing mine](Monster-889-bouncing-mine) | 6 |
+| `m` | H（Light Brown） | [ミノタウロス / Minotaur](Monster-641-minotaur) | 5 |
+| `M` | H（Brown） | [マウロタウロス / Maulotaur](Monster-723-maulotaur) | 1 |
 
 ## 地形・マップ / Map
 
 初期位置と固定配置。記号の意味は下の凡例を参照。
+
+<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-26.svg" alt="quest map">
+
+<details><summary>ASCIIマップ</summary>
 
 ```
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -88,23 +92,25 @@ XTTTTTTTTTTTTTTX^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^X
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
 
+</details>
+
 **地形の凡例**
 
-| 記号 | 地形 / 内容 |
-| --- | --- |
-| `X` | 永久岩の壁 |
-| `T` | 木 |
-| `.` | 床 |
-| `^` | 床 |
-| `s` | 床 |
-| `1` | 床 ＋ 体力回復 |
-| `<` | 上り階段 |
-| `#` | 花崗岩の壁 |
-| `2` | 床 ＋ 生命 |
+| 記号 | 表示 | 地形 / 内容 |
+| --- | --- | --- |
+| `X` | #（Light Brown） | 永久岩の壁 |
+| `T` | #（Light Green） | 木 |
+| `.` | .（White） | 床 |
+| `^` | .（White） | 床 |
+| `s` | .（White） | 床 |
+| `1` | .（White） | 床 ＋ 体力回復 |
+| `<` | <（White） | 上り階段 |
+| `#` | #（White） | 花崗岩の壁 |
+| `2` | .（White） | 床 ＋ 生命 |
 
 
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:14 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

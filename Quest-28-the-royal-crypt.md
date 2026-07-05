@@ -38,32 +38,36 @@ Fixed quest "The Royal Crypt": objective, reward, terrain, monsters and messages
 
 ## 出現モンスター / Monsters
 
-| 記号 | モンスター | 体数 |
-| --- | --- | --- |
-| `a` | [窖に潜むもの / Crypt Creep](Monster-124-crypt-creep) | 14 |
-| `b` | [幽体獣 / Phantom beast](Monster-385-phantom-beast) | 13 |
-| `c` | [王のミイラ / Greater mummy](Monster-522-greater-mummy) | 10 |
-| `d` | [グレイ・レイス / Grey wraith](Monster-554-grey-wraith) | 7 |
-| `n` | [ドリードマスター / Dreadmaster](Monster-690-dreadmaster) | 7 |
-| `e` | [マスター・バンパイア / Master vampire](Monster-520-master-vampire) | 5 |
-| `g` | [ブラック・レイス / Black wraith](Monster-607-black-wraith) | 5 |
-| `o` | [灰色の掠奪者 / Lesser black reaver](Monster-694-lesser-black-reaver) | 5 |
-| `s` | [シャドウ・ロード / Shadowlord](Monster-774-shadowlord) | 5 |
-| `t` | [アーチリッチ / Archlich](Monster-776-archlich) | 5 |
-| `j` | [バンパイア・ロード / Vampire lord](Monster-623-vampire-lord) | 4 |
-| `m` | [ドリード / Dread](Monster-667-dread) | 4 |
-| `q` | [目のドルジ / Eye druj](Monster-749-eye-druj) | 4 |
-| `r` | [頭蓋のドルジ / Skull druj](Monster-750-skull-druj) | 4 |
-| `p` | [デミリッチ / Demilich](Monster-742-demilich) | 2 |
-| `u` | [黒き掠奪者 / Black reaver](Monster-798-black-reaver) | 2 |
-| `l` | [アイアン・リッチ / Iron lich](Monster-1181-iron-lich) | 2 |
-| `f` | [窖の怪物 / Crypt thing](Monster-577-crypt-thing) | 1 |
-| `i` | [冥界レイス / Nether wraith](Monster-612-nether-wraith) | 1 |
-| `k` | [マスターリッチ / Master lich](Monster-658-master-lich) | 1 |
+| 記号 | 表示 | モンスター | 体数 |
+| --- | --- | --- | --- |
+| `a` | s（Dark Gray） | [窖に潜むもの / Crypt Creep](Monster-124-crypt-creep) | 14 |
+| `b` | G（Light Blue） | [幽体獣 / Phantom beast](Monster-385-phantom-beast) | 13 |
+| `c` | z（Light Gray） | [王のミイラ / Greater mummy](Monster-522-greater-mummy) | 10 |
+| `d` | W（Gray） | [グレイ・レイス / Grey wraith](Monster-554-grey-wraith) | 7 |
+| `n` | G（Orange） | [ドリードマスター / Dreadmaster](Monster-690-dreadmaster) | 7 |
+| `e` | V（Gray） | [マスター・バンパイア / Master vampire](Monster-520-master-vampire) | 5 |
+| `g` | W（Dark Gray） | [ブラック・レイス / Black wraith](Monster-607-black-wraith) | 5 |
+| `o` | L（Dark Gray） | [灰色の掠奪者 / Lesser black reaver](Monster-694-lesser-black-reaver) | 5 |
+| `s` | G（Blue） | [シャドウ・ロード / Shadowlord](Monster-774-shadowlord) | 5 |
+| `t` | L（Light Blue） | [アーチリッチ / Archlich](Monster-776-archlich) | 5 |
+| `j` | V（Blue） | [バンパイア・ロード / Vampire lord](Monster-623-vampire-lord) | 4 |
+| `m` | G（Orange） | [ドリード / Dread](Monster-667-dread) | 4 |
+| `q` | s（Red） | [目のドルジ / Eye druj](Monster-749-eye-druj) | 4 |
+| `r` | s（Orange） | [頭蓋のドルジ / Skull druj](Monster-750-skull-druj) | 4 |
+| `p` | L（Light Brown） | [デミリッチ / Demilich](Monster-742-demilich) | 2 |
+| `u` | L（Dark Gray） | [黒き掠奪者 / Black reaver](Monster-798-black-reaver) | 2 |
+| `l` | L（Gray） | [アイアン・リッチ / Iron lich](Monster-1181-iron-lich) | 2 |
+| `f` | L（Light Blue） | [窖の怪物 / Crypt thing](Monster-577-crypt-thing) | 1 |
+| `i` | W（Light Red） | [冥界レイス / Nether wraith](Monster-612-nether-wraith) | 1 |
+| `k` | L（Light Gray） | [マスターリッチ / Master lich](Monster-658-master-lich) | 1 |
 
 ## 地形・マップ / Map
 
 初期位置と固定配置。記号の意味は下の凡例を参照。
+
+<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-28.svg" alt="quest map">
+
+<details><summary>ASCIIマップ</summary>
 
 ```
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -90,24 +94,26 @@ XbbbX~X~X~X~X~X~X~X~X^^^^^#n+,+nX,,,,,XcXcXcXcXcXcXcXcXcXcX,,,,,,~X^^^X
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
 
+</details>
+
 **地形の凡例**
 
-| 記号 | 地形 / 内容 |
-| --- | --- |
-| `X` | 永久岩の壁 |
-| `,` | 床 |
-| `#` | 花崗岩の壁 |
-| `+` | 鍵のかかったドア |
-| `'` | 壊れたドア |
-| `^` | 床 |
-| `.` | 床 |
-| `<` | 上り階段 |
-| `W` | 深い水 |
-| `~` | 床 ＋ 人間の骨 |
+| 記号 | 表示 | 地形 / 内容 |
+| --- | --- | --- |
+| `X` | #（Light Brown） | 永久岩の壁 |
+| `,` | .（White） | 床 |
+| `#` | #（White） | 花崗岩の壁 |
+| `+` | +（Light Brown） | 鍵のかかったドア |
+| `'` | '（Brown） | 壊れたドア |
+| `^` | .（White） | 床 |
+| `.` | .（White） | 床 |
+| `<` | <（White） | 上り階段 |
+| `W` | ~（Blue） | 深い水 |
+| `~` | .（White） | 床 ＋ 人間の骨 |
 
 
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 02:28 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

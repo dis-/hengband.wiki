@@ -44,26 +44,30 @@ Fixed quest "Water Cave": objective, reward, terrain, monsters and messages.
 
 ## 出現モンスター / Monsters
 
-| 記号 | モンスター | 体数 |
-| --- | --- | --- |
-| `n` | [深い水たまり / Deep puddle](Monster-944-deep-puddle) | 8 |
-| `h` | [巨大イカ / Giant squid](Monster-482-giant-squid) | 7 |
-| `m` | [絶叫おばけキノコ / Shrieker mushroom patch](Monster-40-shrieker-mushroom-patch) | 6 |
-| `k` | [タツノオトシゴ / Seahorse](Monster-443-seahorse) | 5 |
-| `s` | [セイレーン / Siren](Monster-1272-siren) | 5 |
-| `l` | [メカジキ / Swordfish](Monster-88-swordfish) | 2 |
-| `f` | [大白鮫 / Great white shark](Monster-386-great-white-shark) | 2 |
-| `g` | [吸血イクシツザチトル / Vampiric ixitxachitl](Monster-406-vampiric-ixitxachitl) | 2 |
-| `a` | [カツオノエボシ / Portuguese man-o-war](Monster-160-portuguese-man-o-war) | 1 |
-| `b` | [イクシツザチトル / Ixitxachitl](Monster-220-ixitxachitl) | 1 |
-| `d` | [シュモクザメ / Hammerhead](Monster-292-hammerhead) | 1 |
-| `i` | [レッサー・クラーケン / Lesser kraken](Monster-740-lesser-kraken) | 1 |
-| `j` | [グレーター・クラーケン / Greater kraken](Monster-775-greater-kraken) | 1 |
-| `o` | [クラーケンの子 / Small kraken](Monster-903-small-kraken) | 1 |
+| 記号 | 表示 | モンスター | 体数 |
+| --- | --- | --- | --- |
+| `n` | ~（Blue） | [深い水たまり / Deep puddle](Monster-944-deep-puddle) | 8 |
+| `h` | l（Green） | [巨大イカ / Giant squid](Monster-482-giant-squid) | 7 |
+| `m` | ,（Light Red） | [絶叫おばけキノコ / Shrieker mushroom patch](Monster-40-shrieker-mushroom-patch) | 6 |
+| `k` | l（Orange） | [タツノオトシゴ / Seahorse](Monster-443-seahorse) | 5 |
+| `s` | l（Yellow） | [セイレーン / Siren](Monster-1272-siren) | 5 |
+| `l` | l（Light Gray） | [メカジキ / Swordfish](Monster-88-swordfish) | 2 |
+| `f` | l（White） | [大白鮫 / Great white shark](Monster-386-great-white-shark) | 2 |
+| `g` | l（Dark Gray） | [吸血イクシツザチトル / Vampiric ixitxachitl](Monster-406-vampiric-ixitxachitl) | 2 |
+| `a` | j（Violet） | [カツオノエボシ / Portuguese man-o-war](Monster-160-portuguese-man-o-war) | 1 |
+| `b` | l（Gray） | [イクシツザチトル / Ixitxachitl](Monster-220-ixitxachitl) | 1 |
+| `d` | l（Blue） | [シュモクザメ / Hammerhead](Monster-292-hammerhead) | 1 |
+| `i` | l（Light Green） | [レッサー・クラーケン / Lesser kraken](Monster-740-lesser-kraken) | 1 |
+| `j` | l（Light Green） | [グレーター・クラーケン / Greater kraken](Monster-775-greater-kraken) | 1 |
+| `o` | l（Green） | [クラーケンの子 / Small kraken](Monster-903-small-kraken) | 1 |
 
 ## 地形・マップ / Map
 
 初期位置と固定配置。記号の意味は下の凡例を参照。
+
+<img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-18.svg" alt="quest map">
+
+<details><summary>ASCIIマップ</summary>
 
 ```
 XXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -89,24 +93,26 @@ XX~OOkX~~k~~#CXjXnXh#XiOO#XX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
 
+</details>
+
 **地形の凡例**
 
-| 記号 | 地形 / 内容 |
-| --- | --- |
-| `X` | 永久岩の壁 |
-| `~` | 深い水 |
-| `#` | 溶岩の鉱脈 |
-| `O` | 深い水（ランダムアイテム） |
-| `<` | クエスト出口 |
-| `.` | 浅い水の流れ |
-| `%` | 岩石 |
-| `-` | 浅い水の流れ |
-| `E` | 深い水 ＋ カオス・ブレード |
-| `C` | 深い水 ＋ セスタス |
+| 記号 | 表示 | 地形 / 内容 |
+| --- | --- | --- |
+| `X` | #（Light Brown） | 永久岩の壁 |
+| `~` | ~（Blue） | 深い水 |
+| `#` | %（Gray） | 溶岩の鉱脈 |
+| `O` | ~（Blue） | 深い水（ランダムアイテム） |
+| `<` | <（Yellow） | クエスト出口 |
+| `.` | ~（Light Blue） | 浅い水の流れ |
+| `%` | :（White） | 岩石 |
+| `-` | ~（Light Blue） | 浅い水の流れ |
+| `E` | ~（Blue） | 深い水 ＋ カオス・ブレード |
+| `C` | ~（Blue） | 深い水 ＋ セスタス |
 
 
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:14 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
