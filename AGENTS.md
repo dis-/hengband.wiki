@@ -20,16 +20,37 @@
 
 ## リポジトリ構成とパス / Repos & paths（このマシン固有）
 
-| 対象 | 場所 | 役割 |
+⚠️ **地雷: 複数セッションの scratchpad に古いクローンが散在する。** `build-site.mjs` の
+`--wiki`/`--out` **既定値は古いセッションのディレクトリを指している**ため、無引数で実行すると
+**古いソースから古いチェックアウトへビルドして本番を退行させかねない**。必ず両引数を明示する。
+
+| 対象 | 場所（2026-07-05 時点の生きているチェックアウト） | 役割 |
 | --- | --- | --- |
-| **Wiki**（この repo, `master`） | `scratchpad/hengband.wiki` | 生成された `*.md`（ルート）＋生成ツール（`tools/`） |
-| **Pages**（`gh-pages` ブランチ） | `scratchpad/site`（別チェックアウト） | `build-site.mjs` が吐く幅広・検索・ソート可能な `*.html` |
+| **Wiki**（この repo, `master`） | `…/Temp/claude/C--hengband/5b9625d2-*/scratchpad/wikirepo` | 生成された `*.md`＋生成ツール（`tools/`） |
+| **Pages**（`gh-pages`） | `…/Temp/claude/C--hengband/5b9625d2-*/scratchpad/ghp` | `build-site.mjs` が吐く `*.html`（≈1840ページ） |
 | **本体ソース** | `C:/hengband` | `lib/edit/*.jsonc`＝データ、`src/**/*.cpp`＝挙動。生成の `--src` 既定は `C:/hengband/lib/edit` |
 | **Node（携帯版）** | `C:/Users/user/node-portable/node-v24.17.0-win-x64/node.exe` | PATH に無い。フルパスで呼ぶ |
 
 - Wiki リモート: `https://github.com/dis-/hengband.wiki.git`
 - Pages リモート: `https://github.com/dis-/hengband.git`（`gh-pages` ブランチのみ。**`master`＝ゲーム本体には触れない**）
 - シェルは PowerShell が主だが、`gh api` 等では Git Bash＋`MSYS_NO_PATHCONV=1` を使う。
+
+**チェックアウトが生きているかの検証（コミット前に必ず）:**
+
+```sh
+git -C <dir> ls-files --error-unmatch Class-mage.html   # 古いクローンは NO を返す
+git -C <dir> ls-remote origin <branch>                  # HEAD がリモートと一致すること
+git -C <dir> status --short | wc -l                     # 作業ツリーが素であること
+```
+
+**ディレクトリが消えていた場合の復旧（fresh clone）:**
+
+```sh
+git clone https://github.com/dis-/hengband.wiki.git <wikirepo>
+git clone -b gh-pages --single-branch https://github.com/dis-/hengband.git <ghp>
+cd <wikirepo> && npm i markdown-it        # build-site 用
+# 以降は必ず: node tools/build-site.mjs --wiki=<wikirepo> --out=<ghp>
+```
 
 ## 生成・ビルド・公開 / Regenerate, build, publish
 
@@ -39,11 +60,11 @@ NODE="C:/Users/user/node-portable/node-v24.17.0-win-x64/node.exe"
 # 1) Wiki Markdown を再生成（--src 省略時 C:/hengband/lib/edit）
 "$NODE" tools/generate-wiki.mjs
 
-# 2) Pages 用 HTML をビルド（既定: --wiki=<this repo> --out=<scratchpad>/site）
-"$NODE" tools/build-site.mjs
+# 2) Pages 用 HTML をビルド（⚠️ 既定パスは古い。必ず両引数を明示）
+"$NODE" tools/build-site.mjs --wiki=<wikirepo> --out=<ghp>
 
-# 3a) Wiki を公開:  git add -A && git commit && git push origin master
-# 3b) Pages を公開: site/ 側で git add -A && git commit && git push origin gh-pages
+# 3a) Wiki を公開:  タイムスタンプのみの差分を戻してから add/commit/push origin master（下記「地雷」参照）
+# 3b) Pages を公開: <ghp> 側で同様に精査してから add/commit/push origin gh-pages
 ```
 
 依存は `npm i markdown-it`（build-site 用、`node_modules` は gitignore）。
@@ -60,6 +81,15 @@ kuromoji（読み再生成）は通常不要。詳細・列設計・`specs.json`
    検証: `scratchpad/validate-tables.mjs`（列数ミスマッチ 0 を維持）。
 3. Wiki 内でシンボルは**インラインSVG/CSS/`data:` を使わない**（GitHub が除去する）。
    コミット済み SVG を `<img src="https://raw.githubusercontent.com/wiki/<owner>/<repo>/images/...">` で参照する。
+4. **`esc()`（generate-wiki.mjs）は `*` もエスケープする**。ゲーム内名称の `*解呪*` `*鑑定*` 等が
+   イタリック化しないため。データ側（jsonc / spell-effects.json / analysis 本文）には生の `*` を
+   そのまま書いてよい（テーブルセル経由なら自動エスケープ、コードブロック内は不要）。
+   `esc()` を通らない経路（`bothOf` 直など）で `*` 入り文字列をセルに入れるときは `esc()` で包む。
+   **検証: ビルド後 `grep -rl '<em>' <ghp>/*.html | wc -l` が 0 であること。**
+5. **解析ページの追加 = モジュールスコープの `ANALYSIS` 配列に1エントリ（`cat`:
+   combat/monster/chara/item/system）＋ `tools/analysis/<file>.md` 本文**。解析インデックスと
+   **サイドバーは同じ `ANALYSIS` 配列から自動生成**される（手で `_Sidebar` を編集しない）。
+   検索インデックス（Pages 左上）も全ページのタイトルを自動収載する。
 
 ## 呪文の詳細効果 `tools/spell-effects.json`（ソース導出・重要）
 
@@ -97,15 +127,25 @@ kuromoji（読み再生成）は通常不要。詳細・列設計・`specs.json`
 ## 再生成のタイムスタンプ地雷 / regen timestamp churn（重要）
 
 `generate-wiki.mjs` も `build-site.mjs` も**各ページのフッターに生成時刻を埋め込む**ため、
-再生成すると**約1660ファイル全部**に差分が出る（中身は時刻1行だけ）。実質変更のみをコミットする手順：
+再生成すると**約1840ファイル全部**に差分が出る（中身は時刻1行だけ）。
+
+⚠️ **旧手順の `numstat 1==1/1==1` 判別は使わない**：本物の1行変更（リンク移動＝1挿入1削除、
+`_Sidebar.md`・`app.js`・`tools/` の1行修正など）も 1/1 になり**無言で退行を出荷した実績が3件**ある。
+正しい判別は「**差分から `生成 / Generated:` 行を除いて何も残らないファイルだけ戻す**」：
 
 ```sh
-git diff --numstat > /tmp/ns.txt
-# タイムスタンプのみのノイズ = ちょうど 1挿入/1削除。実変更 = それ以外。
-awk -F'\t' '!($1==1 && $2==1){print $3}' /tmp/ns.txt | while read f; do git add -- "$f"; done
-git checkout -- .            # 残り（時刻のみ）を破棄
-git commit -m "…"
+# 実変更ファイル一覧（= コミットすべきもの。1パス。ファイル毎ループは1800件でタイムアウトする）
+git diff -U0 -- . ':(exclude)tools' | awk '
+  /^\+\+\+ b\// { f=substr($0,7); next }
+  /^[-+]/ && $0 !~ /^(\+\+\+|---)/ { if ($0 !~ /Generated:/) real[f]=1 }
+  END { for (x in real) print x }' | sort > /tmp/keep.txt
+# タイムスタンプのみのファイルを破棄（実変更と tools/ と未追跡は残す）
+comm -23 <(git status --short | grep -v ' tools/' | grep -v '^??' | sed 's/^...//' | sort) /tmp/keep.txt \
+  | tr '\n' '\0' | xargs -0 -r git checkout --
+git add <実変更 + tools/ + 新規ページ> && git commit -m "…"
 ```
+
+なおサイドバー・検索プレースホルダ等**全ページ共通ヘッダの変更時は全1840ファイルが正当な実変更**（gh-pages側）。
 
 ## 並行エージェント運用 / Concurrency（別セッションが同時編集する前提）
 
@@ -130,5 +170,6 @@ git commit -m "…"
 
 ---
 
-参考コミット（2026-07-04 時点）: 本体 `5ebae9734` / wiki `master` 呪文詳細追記済 / Pages `gh-pages` 反映済。
+参考コミット（2026-07-05 時点）: 本体 `5ebae9734` / wiki `master`（職業29ページ・解析≈40項目・
+サイドバー自動生成・検索ページ名対応済）/ Pages `gh-pages` 反映済（≈1840ページ）。
 エントリ数: モンスター1407・ベースアイテム642・アーティファクト270・ダンジョン21・地形190・呪文13領域416・職業29。
