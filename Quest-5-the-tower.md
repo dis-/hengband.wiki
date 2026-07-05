@@ -15,12 +15,21 @@ Fixed quest "The Tower": objective, reward, terrain, monsters and messages.
 | 対象Lv（危険度） | 40 |
 | 目標 | 全エリアの全モンスターを撃破 |
 | 前提クエスト | 4: 宝物庫 |
-| 報酬 | 耐毒（ほか職業別あり） |
+| 報酬 | 耐毒／職業別 1種（下記・個別ページに全列挙） |
 | フラグ | PRESET / TOWER |
 
 ## 達成条件 / Objective
 
 **塔の全フロアの全モンスターを撃破** すると達成。
+
+## 報酬 / Reward
+
+達成後、依頼建物の前に出現する。**職業により異なるため全職業分を列挙**（`$CLASS` 条件つき報酬タイル由来）。
+
+| 対象職業 | 報酬 |
+| --- | --- |
+| パラディン（領域: Death） | 耐毒 |
+| 上記以外の職業（既定） | 耐毒 |
 
 ## クエストメッセージ / Messages
 
@@ -75,4 +84,4 @@ XXXXXXXXXXX
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 02:28 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:07 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

@@ -3647,6 +3647,14 @@ function buildQuests() {
   // FLOORタイル（object=ベースアイテムID / artifact=固定アーティファクトID）から取得（コメントは古い場合あり）。
   const BI_BY_ID = new Map(D.Baseitem.map((b) => [b.id, b]));
   const cleanName = (s) => esc(String(s || "").replace(/[&~]/g, "").replace(/\s+/g, " ").trim());
+  // 職業名 英→日（`$CLASS` トークンは class-info.cpp の英語名と一致）
+  const CLASS_JA = new Map();
+  {
+    const cs = readSource("src/player-info/class-info.cpp");
+    const at = cs.indexOf("class_info =");
+    const end = cs.indexOf("player_titles =");
+    for (const m of cs.slice(at, end > at ? end : undefined).matchAll(/\{\s*\{\s*"([^"]+)",\s*"([^"]+)"\s*\}/g)) CLASS_JA.set(m[2], m[1]);
+  }
   const TOWNS = [
     { file: "lib/edit/towns/01_Outpost_Full.txt", ja: "辺境の町（アウトポスト）" },
     { file: "lib/edit/towns/02_Telmora.txt", ja: "テルモラ" },
@@ -3659,8 +3667,7 @@ function buildQuests() {
   const questTown = new Map();
   const prereq = new Map();
   const townGivers = new Map(); // town ja -> Map(bType -> Set(qid))
-  const reward = new Map(); // qid -> {obj, art}
-  const rewardClassVariant = new Set();
+  const reward = new Map(); // qid -> { def:{obj,art}|null, variants:[{classes|realm, obj, art}] }
   for (const t of TOWNS) {
     let src;
     try {
@@ -3689,8 +3696,13 @@ function buildQuests() {
           const p = line.split(":");
           const obj = Number(p[5] || 0), art = Number(p[7] || 0);
           if (obj > 0 || art > 0) {
-            if (/\$CLASS|\$REALM/.test(guard)) rewardClassVariant.add(qid);
-            else if (!reward.has(qid)) reward.set(qid, { obj, art });
+            if (!reward.has(qid)) reward.set(qid, { def: null, variants: [] });
+            const rec = reward.get(qid);
+            const cm = guard.match(/\[EQU \$CLASS ([^\]]+)\]/);
+            const rlm = guard.match(/\[EQU \$REALM1? ([^\]]+)\]/);
+            if (cm) rec.variants.push({ classes: cm[1].trim().split(/\s+/), realm: rlm ? rlm[1].trim().split(/\s+/) : null, obj, art });
+            else if (rlm) rec.variants.push({ classes: null, realm: rlm[1].trim().split(/\s+/), obj, art });
+            else if (!rec.def) rec.def = { obj, art };
           }
         }
       }
@@ -3698,20 +3710,42 @@ function buildQuests() {
     townGivers.set(t.ja, givers);
     for (const set of givers.values()) for (const q of set) if (!questTown.has(q)) questTown.set(q, t.ja);
   }
-  const rewardText = (qid) => {
-    const r = reward.get(qid);
-    let base = "—";
-    if (r) {
-      if (r.art > 0) {
-        const a = ART_BY_ID.get(r.art);
-        base = a ? `★${cleanName(a.name && a.name.ja)}${a.name && a.name.en ? " / " + cleanName(a.name.en) : ""}` : `★#${r.art}`;
-      } else if (r.obj > 0) {
-        const b = BI_BY_ID.get(r.obj);
-        base = b ? cleanName(b.name && b.name.ja) : `#${r.obj}`;
-      }
+  // 報酬アイテム名（obj=ベースアイテム / art=固定アーティファクト）
+  const rewardItem = (r) => {
+    if (!r) return "—";
+    if (r.art > 0) {
+      const a = ART_BY_ID.get(r.art);
+      return a ? `★${cleanName(a.name && a.name.ja)}${a.name && a.name.en ? " / " + cleanName(a.name.en) : ""}` : `★#${r.art}`;
     }
-    if (rewardClassVariant.has(qid)) base = base === "—" ? "職業・領域により異なる" : `${base}（ほか職業別あり）`;
-    return base;
+    if (r.obj > 0) {
+      const b = BI_BY_ID.get(r.obj);
+      return b ? cleanName(b.name && b.name.ja) : `#${r.obj}`;
+    }
+    return "—";
+  };
+  // 一覧表のセル: 既定報酬＋職業別の件数（全列挙は個別ページ）
+  const rewardText = (qid) => {
+    const rec = reward.get(qid);
+    if (!rec) return "—";
+    let s = rewardItem(rec.def);
+    if (rec.variants.length) s += `${s === "—" ? "" : "／"}職業別 ${rec.variants.length}種（下記・個別ページに全列挙）`;
+    return s;
+  };
+  // 個別ページ用: 全職業・全報酬を列挙するブロック（省略しない）
+  const rewardEnum = (qid) => {
+    const rec = reward.get(qid);
+    if (!rec) return "";
+    if (!rec.variants.length) {
+      return "## 報酬 / Reward\n\n達成後、依頼建物の前に出現する。\n\n- " + rewardItem(rec.def) + "\n\n";
+    }
+    const rows = rec.variants.map((v) => [
+      (v.classes ? v.classes.map((c) => esc(CLASS_JA.get(c) || c)).join("・") : "全職業") +
+        (v.realm ? `（領域: ${v.realm.map((r) => esc(r)).join("・")}）` : ""),
+      rewardItem(v),
+    ]);
+    rows.push(["上記以外の職業（既定）", rewardItem(rec.def)]);
+    return "## 報酬 / Reward\n\n達成後、依頼建物の前に出現する。**職業により異なるため全職業分を列挙**（`$CLASS` 条件つき報酬タイル由来）。\n\n" +
+      mdTable(["対象職業", "報酬"], rows) + "\n\n";
   };
   // チェーン順（前提が先に来るよう並べる。同順位はID昇順）
   const chainOrder = (list) => {
@@ -3878,6 +3912,7 @@ function buildQuests() {
       `\n[← クエスト一覧 / All quests](Quests) · [🏠 ホーム / Home](Home)\n\n` +
       "## 概要 / Overview\n\n" + overview + "\n\n" +
       (cond ? "## 達成条件 / Objective\n\n" + cond + "\n\n" : "") +
+      rewardEnum(id) +
       (msg.request.length || msg.reward.length || msg.failed.length
         ? "## クエストメッセージ / Messages\n\n" + msgBlock("依頼時", msg.request) + msgBlock("達成（報酬）時", msg.reward) + msgBlock("失敗時", msg.failed)
         : "") +
@@ -3902,7 +3937,7 @@ function buildQuests() {
     "## 受注の仕組み / How quests are taken\n\n" +
     "- **受注箇所**: 街の依頼建物に入ると、その建物が担当する未受注クエストを1件だけ提示する（`castle_quest`、`src/market/building-quest.cpp`）。受けると状態が受託（TAKEN）になる。**辺境の町・モリバント・ズルには受注建物が複数あり、建物ごとに別々のクエスト連鎖を持つ**（下表では受注箇所①②…に分けて表示）。\n" +
     "- **受注順**: 各受注建物は **前のクエストを達成（報酬受取）すると次のクエストを提示** する連鎖形式。下表の「前提」がその直前のクエスト。深い町は荒野を旅して到達する必要がある。\n" +
-    "- **報酬**: クエスト達成後、依頼建物の前に報酬アイテムが出現する。下表の「報酬」は達成時ブロックの床タイル（`object`＝ベースアイテム / `artifact`＝固定アーティファクト、★印）から取得。一部は職業・領域により変わる（「ほか職業別あり」）。\n" +
+    "- **報酬**: クエスト達成後、依頼建物の前に報酬アイテムが出現する。下表の「報酬」は達成時ブロックの床タイル（`object`＝ベースアイテム / `artifact`＝固定アーティファクト、★印）から取得。**職業により異なる場合は各クエストの個別ページで全職業分を列挙**（例: 古い城は17通り）。\n" +
     "- **クエスト入口**: 受託すると、その町にクエスト入口（`QUEST_ENTER`）が出現し、そこから専用フロアへ入る。ワーグ（No.14）だけは入口が **イークの洞穴** にある。\n" +
     "- **ダンジョンの守護者**: オベロン（99階）とサーペント（100階）はゲーム開始時に自動受託され、鉄獄の固定階で戦う（`init_dungeon_quests`、`src/birth/game-play-initializer.cpp`）。\n" +
     "- **町構成**: 以下は通常荒野（`$WILDERNESS NORMAL`）の配置。荒野なし（lite）では全クエストが辺境の町に集約され、鉄獄のみ（vanilla）ではクエストが発生しない。\n\n" +

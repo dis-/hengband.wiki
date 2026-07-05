@@ -15,12 +15,40 @@ Fixed quest "The Old Castle": objective, reward, terrain, monsters and messages.
 | 対象Lv（危険度） | 50 |
 | 目標 | エリア内の全モンスターを撃破 |
 | 前提クエスト | 33: クローン地獄 |
-| 報酬 | ★『クリスドゥリアン』 / 'Crisdurian'（ほか職業別あり） |
+| 報酬 | ★『クリスドゥリアン』 / 'Crisdurian'／職業別 20種（下記・個別ページに全列挙） |
 | フラグ | PRESET / ONCE |
 
 ## 達成条件 / Objective
 
 クエストフロアに出現する **全モンスターを撃破** すると達成。
+
+## 報酬 / Reward
+
+達成後、依頼建物の前に出現する。**職業により異なるため全職業分を列挙**（`$CLASS` 条件つき報酬タイル由来）。
+
+| 対象職業 | 報酬 |
+| --- | --- |
+| 鍛冶師 | 万色ドラゴン・スケイルメイル |
+| 観光客 | ★プラチナイェンダー印エクスプレスカード / Platinum Yendorian Express Card |
+| レンジャー・アーチャー | ★『与一の弓』 / of Yoichi |
+| 戦士・狂戦士 | ★『ドラゴンころし』 / 'Dragon slayer' |
+| 騎兵 | ★ドン・キホーテの / of Don Quixote |
+| 混沌の戦士 | ★『ザルクスラ』 / 'Zarcuthra' |
+| 盗賊 | ★バック郷の / of Buckland |
+| 修行僧 | ★シヴァの化身の / of Shiva's Avatar |
+| 忍者 | ★宵闇の / of The Pitch Dark Night |
+| メイジ・ハイ=メイジ・スペルマスター・青魔道師・超能力者 | ★インドラの / of Indra |
+| プリースト・練気術師・元素使い | ★パランティアの石 / Palantir of Westernesse |
+| 吟遊詩人 | ★竪琴師ロビントンの / of Robinton, the masterharper |
+| 鏡使い | ★ヌメノールの / of Numenor |
+| 剣術家・魔法戦士 | ★『アグララング』 / 'Aglarang' |
+| 赤魔道師 | ★『サンブレード』 / 'Sun Blade' |
+| パラディン（領域: Crusade） | ★聖騎士の / of Sacred Knights |
+| パラディン（領域: Death） | ★地獄の / of Hell |
+| 魔道具術師・魔獣使い | ★帯魔力ペンダント / Charmed Pendant |
+| ものまね師 | ★ものまねの始祖ゴゴの / of Gogo |
+| スナイパー | ★名射手ウィリアム・テルの / of Wilhelm Tell |
+| 上記以外の職業（既定） | ★『クリスドゥリアン』 / 'Crisdurian' |
 
 ## クエストメッセージ / Messages
 
@@ -144,4 +172,4 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 02:28 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:07 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

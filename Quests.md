@@ -10,7 +10,7 @@ All quests defined in `lib/edit/quests/*.txt`, organised by where/when they are 
 
 - **受注箇所**: 街の依頼建物に入ると、その建物が担当する未受注クエストを1件だけ提示する（`castle_quest`、`src/market/building-quest.cpp`）。受けると状態が受託（TAKEN）になる。**辺境の町・モリバント・ズルには受注建物が複数あり、建物ごとに別々のクエスト連鎖を持つ**（下表では受注箇所①②…に分けて表示）。
 - **受注順**: 各受注建物は **前のクエストを達成（報酬受取）すると次のクエストを提示** する連鎖形式。下表の「前提」がその直前のクエスト。深い町は荒野を旅して到達する必要がある。
-- **報酬**: クエスト達成後、依頼建物の前に報酬アイテムが出現する。下表の「報酬」は達成時ブロックの床タイル（`object`＝ベースアイテム / `artifact`＝固定アーティファクト、★印）から取得。一部は職業・領域により変わる（「ほか職業別あり」）。
+- **報酬**: クエスト達成後、依頼建物の前に報酬アイテムが出現する。下表の「報酬」は達成時ブロックの床タイル（`object`＝ベースアイテム / `artifact`＝固定アーティファクト、★印）から取得。**職業により異なる場合は各クエストの個別ページで全職業分を列挙**（例: 古い城は17通り）。
 - **クエスト入口**: 受託すると、その町にクエスト入口（`QUEST_ENTER`）が出現し、そこから専用フロアへ入る。ワーグ（No.14）だけは入口が **イークの洞穴** にある。
 - **ダンジョンの守護者**: オベロン（99階）とサーペント（100階）はゲーム開始時に自動受託され、鉄獄の固定階で戦う（`init_dungeon_quests`、`src/birth/game-play-initializer.cpp`）。
 - **町構成**: 以下は通常荒野（`$WILDERNESS NORMAL`）の配置。荒野なし（lite）では全クエストが辺境の町に集約され、鉄獄のみ（vanilla）ではクエストが発生しない。
@@ -51,7 +51,7 @@ All quests defined in `lib/edit/quests/*.txt`, organised by where/when they are 
 
 | No | クエスト / Quest | 種別 | 対象Lv | 目標 | 前提 | 報酬 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [盗賊の隠れ家](Quest-1-thieves-hideout)<br>Thieves Hideout | 全滅 | 5 | エリア内の全モンスターを撃破 | —（最初） | ロング・ソード（ほか職業別あり） |
+| 1 | [盗賊の隠れ家](Quest-1-thieves-hideout)<br>Thieves Hideout | 全滅 | 5 | エリア内の全モンスターを撃破 | —（最初） | ロング・ソード／職業別 6種（下記・個別ページに全列挙） |
 | 14 | [ワーグを殱滅せよ](Quest-14-warg-problem)<br>Warg problem | 特定ユニーク撃破 | 5 | [ワーグ / Warg](Monster-257-warg) ×16 | 1: 盗賊の隠れ家 | ライト・クロスボウ |
 | 18 | [湖の洞窟](Quest-18-water-cave)<br>Water Cave | 脱出 | 35 | フロアから脱出 | 1: 盗賊の隠れ家 | 経験 |
 | 25 | [幽霊屋敷](Quest-25-haunted-house)<br>Haunted House | 全滅 | 48 | エリア内の全モンスターを撃破 | 18: 湖の洞窟 | テレパシー |
@@ -65,7 +65,7 @@ All quests defined in `lib/edit/quests/*.txt`, organised by where/when they are 
 | 31 | [柳じじい](Quest-31-old-man-willow-quest)<br>Old Man Willow Quest | 全滅 | 22 | エリア内の全モンスターを撃破 | 34: もの言えぬ証人 | 耐混乱 |
 | 32 | [ダークエルフの王](Quest-32-dark-elven-lords-quest)<br>Dark Elven Lords Quest | 全滅 | 25 | エリア内の全モンスターを撃破 | 31: 柳じじい | ★ガラドリエルの / of Galadriel |
 | 33 | [クローン地獄](Quest-33-the-cloning-pits)<br>The Cloning Pits | 全滅 | 45 | エリア内の全モンスターを撃破 | 32: ダークエルフの王 | ★シヴァの化身の / of Shiva's Avatar |
-| 27 | [古い城](Quest-27-the-old-castle)<br>The Old Castle | 全滅 | 50 | エリア内の全モンスターを撃破 | 33: クローン地獄 | ★『クリスドゥリアン』 / 'Crisdurian'（ほか職業別あり） |
+| 27 | [古い城](Quest-27-the-old-castle)<br>The Old Castle | 全滅 | 50 | エリア内の全モンスターを撃破 | 33: クローン地獄 | ★『クリスドゥリアン』 / 'Crisdurian'／職業別 20種（下記・個別ページに全列挙） |
 
 ### テルモラ（7件）
 
@@ -74,7 +74,7 @@ All quests defined in `lib/edit/quests/*.txt`, organised by where/when they are 
 | 2 | [下水道](Quest-2-the-sewer)<br>The Sewer | 全滅 | 15 | エリア内の全モンスターを撃破 | —（最初） | フェアノールのランプ |
 | 3 | [ログルス使い](Quest-3-logrus-master)<br>Logrus Master | 特定ユニーク撃破 | 25 | [ログルス使い / Logrus master](Monster-498-logrus-master) | 2: 下水道 | スピード |
 | 4 | [宝物庫](Quest-4-the-vault)<br>The Vault | アーティファクト発見 | 30 | 指定アーティファクト | 3: ログルス使い | — |
-| 5 | [塔](Quest-5-the-tower)<br>The Tower | 塔 | 40 | 全エリアの全モンスターを撃破 | 4: 宝物庫 | 耐毒（ほか職業別あり） |
+| 5 | [塔](Quest-5-the-tower)<br>The Tower | 塔 | 40 | 全エリアの全モンスターを撃破 | 4: 宝物庫 | 耐毒／職業別 1種（下記・個別ページに全列挙） |
 | 16 | [モンサルヴァト城への侵攻](Quest-16-assault-on-montsalvat)<br>Assault on Montsalvat | 全滅 | 40 | エリア内の全モンスターを撃破 | 5: 塔 | 反射 |
 | 26 | [激戦場](Quest-26-killing-fields)<br>Killing Fields | 特定ユニーク撃破 | 50 | [マウロタウロス / Maulotaur](Monster-723-maulotaur) | 5: 塔 | \*破壊\* |
 | 15 | [エリックの要塞](Quest-15-eric-s-stronghold)<br>Eric's Stronghold | 特定ユニーク撃破 | 70 | [王位簒奪者『エリック』 / Eric the Usurper](Monster-813-eric-the-usurper) | 26: 激戦場 | 増強 |
@@ -159,4 +159,4 @@ All quests defined in `lib/edit/quests/*.txt`, organised by where/when they are 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/towns/*.txt`, `src/market/building-quest.cpp`, `src/system/dungeon/quest-definition.h`, `src/floor/fixed-map-generator.cpp`, `src/dungeon/quest.cpp`, `src/birth/game-play-initializer.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 02:28 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:07 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

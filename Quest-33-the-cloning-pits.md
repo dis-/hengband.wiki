@@ -22,6 +22,12 @@ Fixed quest "The Cloning Pits": objective, reward, terrain, monsters and message
 
 クエストフロアに出現する **全モンスターを撃破** すると達成。
 
+## 報酬 / Reward
+
+達成後、依頼建物の前に出現する。
+
+- ★シヴァの化身の / of Shiva's Avatar
+
 ## クエストメッセージ / Messages
 
 **依頼時**
@@ -116,4 +122,4 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 02:28 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:07 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
