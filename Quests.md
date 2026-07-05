@@ -8,8 +8,9 @@ All quests defined in `lib/edit/quests/*.txt`, organised by where/when they are 
 
 ## 受注の仕組み / How quests are taken
 
-- **受注箇所**: 街の依頼建物（`BUILDING_1`＝領主の館など）に入ると、その町の未受注クエストを1件だけ提示する（`castle_quest`、`src/market/building-quest.cpp`）。受けると状態が受託（TAKEN）になる。
-- **受注順**: 各町の依頼建物は **前のクエストを達成（報酬受取）すると次のクエストを提示** する連鎖形式。下表の「前提クエスト」がその直前のクエスト。深い町は荒野を旅して到達する必要がある。
+- **受注箇所**: 街の依頼建物に入ると、その建物が担当する未受注クエストを1件だけ提示する（`castle_quest`、`src/market/building-quest.cpp`）。受けると状態が受託（TAKEN）になる。**辺境の町・モリバント・ズルには受注建物が複数あり、建物ごとに別々のクエスト連鎖を持つ**（下表では受注箇所①②…に分けて表示）。
+- **受注順**: 各受注建物は **前のクエストを達成（報酬受取）すると次のクエストを提示** する連鎖形式。下表の「前提」がその直前のクエスト。深い町は荒野を旅して到達する必要がある。
+- **報酬**: クエスト達成後、依頼建物の前に報酬アイテムが出現する。下表の「報酬」は達成時ブロックの床タイル（`object`＝ベースアイテム / `artifact`＝固定アーティファクト、★印）から取得。一部は職業・領域により変わる（「ほか職業別あり」）。
 - **クエスト入口**: 受託すると、その町にクエスト入口（`QUEST_ENTER`）が出現し、そこから専用フロアへ入る。ワーグ（No.14）だけは入口が **イークの洞穴** にある。
 - **ダンジョンの守護者**: オベロン（99階）とサーペント（100階）はゲーム開始時に自動受託され、鉄獄の固定階で戦う（`init_dungeon_quests`、`src/birth/game-play-initializer.cpp`）。
 - **町構成**: 以下は通常荒野（`$WILDERNESS NORMAL`）の配置。荒野なし（lite）では全クエストが辺境の町に集約され、鉄獄のみ（vanilla）ではクエストが発生しない。
@@ -40,61 +41,98 @@ All quests defined in `lib/edit/quests/*.txt`, organised by where/when they are 
 
 ## 町ごとの固定クエスト / Town quests
 
-「対象Lv」はクエストフロアの危険度（相当階）。「目標」の ×N は必要撃破数。表の並びが受注順。
+「対象Lv」はクエストフロアの危険度（相当階）。「目標」の ×N は必要撃破数。表の並びが受注順。すべて `PRESET`（街の固定マップ）／`ONCE`（一度きり）。受注建物が複数ある町は受注箇所①②…で分割。
 
-### 辺境の町（アウトポスト）（10件）
+### 辺境の町（アウトポスト）（10件 / 受注箇所 2 か所）
 
-| No | クエスト / Quest | 種別 | 対象Lv | 目標 | 前提クエスト | フラグ |
+この町には独立した受注建物が **2 か所** あり、それぞれ別のクエスト連鎖を持つ（建物ごとに前のクエスト達成で次を提示）。
+
+#### 受注箇所①（依頼建物 `BUILDING_1`・5件）
+
+| No | クエスト / Quest | 種別 | 対象Lv | 目標 | 前提 | 報酬 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 盗賊の隠れ家<br>Thieves Hideout | 全滅 | 5 | エリア内の全モンスターを撃破 | —（最初に提示） | PRESET / ONCE |
-| 14 | ワーグを殱滅せよ<br>Warg problem | 特定ユニーク撃破 | 5 | [ワーグ / Warg](Monster-257-warg) ×16 | 1: 盗賊の隠れ家 | - |
-| 18 | 湖の洞窟<br>Water Cave | 脱出 | 35 | フロアから脱出 | 1: 盗賊の隠れ家 | PRESET / ONCE |
-| 25 | 幽霊屋敷<br>Haunted House | 全滅 | 48 | エリア内の全モンスターを撃破 | 18: 湖の洞窟 | PRESET / ONCE |
-| 27 | 古い城<br>The Old Castle | 全滅 | 50 | エリア内の全モンスターを撃破 | —（最初に提示） | PRESET / ONCE |
-| 28 | 王家の墓<br>The Royal Crypt | 特定ユニーク撃破 | 70 | [アーチリッチ / Archlich](Monster-776-archlich) ×5 | 25: 幽霊屋敷 | PRESET / ONCE |
-| 31 | 柳じじい<br>Old Man Willow Quest | 全滅 | 22 | エリア内の全モンスターを撃破 | —（最初に提示） | PRESET / ONCE |
-| 32 | ダークエルフの王<br>Dark Elven Lords Quest | 全滅 | 25 | エリア内の全モンスターを撃破 | —（最初に提示） | PRESET / ONCE |
-| 33 | クローン地獄<br>The Cloning Pits | 全滅 | 45 | エリア内の全モンスターを撃破 | —（最初に提示） | PRESET / ONCE |
-| 34 | もの言えぬ証人<br>Dump Witness | 全滅 | 5 | エリア内の全モンスターを撃破 | —（最初に提示） | PRESET / ONCE |
+| 1 | 盗賊の隠れ家<br>Thieves Hideout | 全滅 | 5 | エリア内の全モンスターを撃破 | —（最初） | ロング・ソード（ほか職業別あり） |
+| 14 | ワーグを殱滅せよ<br>Warg problem | 特定ユニーク撃破 | 5 | [ワーグ / Warg](Monster-257-warg) ×16 | 1: 盗賊の隠れ家 | ライト・クロスボウ |
+| 18 | 湖の洞窟<br>Water Cave | 脱出 | 35 | フロアから脱出 | 1: 盗賊の隠れ家 | 経験 |
+| 25 | 幽霊屋敷<br>Haunted House | 全滅 | 48 | エリア内の全モンスターを撃破 | 18: 湖の洞窟 | テレパシー |
+| 28 | 王家の墓<br>The Royal Crypt | 特定ユニーク撃破 | 70 | [アーチリッチ / Archlich](Monster-776-archlich) ×5 | 25: 幽霊屋敷 | — |
+
+#### 受注箇所②（依頼建物 `BUILDING_0`・5件）
+
+| No | クエスト / Quest | 種別 | 対象Lv | 目標 | 前提 | 報酬 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 34 | もの言えぬ証人<br>Dump Witness | 全滅 | 5 | エリア内の全モンスターを撃破 | —（最初） | 警告 |
+| 31 | 柳じじい<br>Old Man Willow Quest | 全滅 | 22 | エリア内の全モンスターを撃破 | 34: もの言えぬ証人 | 耐混乱 |
+| 32 | ダークエルフの王<br>Dark Elven Lords Quest | 全滅 | 25 | エリア内の全モンスターを撃破 | 31: 柳じじい | ★ガラドリエルの / of Galadriel |
+| 33 | クローン地獄<br>The Cloning Pits | 全滅 | 45 | エリア内の全モンスターを撃破 | 32: ダークエルフの王 | ★シヴァの化身の / of Shiva's Avatar |
+| 27 | 古い城<br>The Old Castle | 全滅 | 50 | エリア内の全モンスターを撃破 | 33: クローン地獄 | ★『クリスドゥリアン』 / 'Crisdurian'（ほか職業別あり） |
 
 ### テルモラ（7件）
 
-| No | クエスト / Quest | 種別 | 対象Lv | 目標 | 前提クエスト | フラグ |
+| No | クエスト / Quest | 種別 | 対象Lv | 目標 | 前提 | 報酬 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2 | 下水道<br>The Sewer | 全滅 | 15 | エリア内の全モンスターを撃破 | —（最初に提示） | PRESET / ONCE |
-| 3 | ログルス使い<br>Logrus Master | 特定ユニーク撃破 | 25 | [ログルス使い / Logrus master](Monster-498-logrus-master) | 2: 下水道 | PRESET / ONCE |
-| 4 | 宝物庫<br>The Vault | アーティファクト発見 | 30 | 指定アーティファクト | 3: ログルス使い | PRESET / ONCE |
-| 5 | 塔<br>The Tower | 塔 | 40 | 全エリアの全モンスターを撃破 | 4: 宝物庫 | PRESET / TOWER |
-| 16 | モンサルヴァト城への侵攻<br>Assault on Montsalvat | 全滅 | 40 | エリア内の全モンスターを撃破 | 5: 塔 | PRESET / ONCE |
-| 26 | 激戦場<br>Killing Fields | 特定ユニーク撃破 | 50 | [マウロタウロス / Maulotaur](Monster-723-maulotaur) | 5: 塔 | PRESET / ONCE |
-| 15 | エリックの要塞<br>Eric's Stronghold | 特定ユニーク撃破 | 70 | [王位簒奪者『エリック』 / Eric the Usurper](Monster-813-eric-the-usurper) | 26: 激戦場 | PRESET / ONCE |
+| 2 | 下水道<br>The Sewer | 全滅 | 15 | エリア内の全モンスターを撃破 | —（最初） | フェアノールのランプ |
+| 3 | ログルス使い<br>Logrus Master | 特定ユニーク撃破 | 25 | [ログルス使い / Logrus master](Monster-498-logrus-master) | 2: 下水道 | スピード |
+| 4 | 宝物庫<br>The Vault | アーティファクト発見 | 30 | 指定アーティファクト | 3: ログルス使い | — |
+| 5 | 塔<br>The Tower | 塔 | 40 | 全エリアの全モンスターを撃破 | 4: 宝物庫 | 耐毒（ほか職業別あり） |
+| 16 | モンサルヴァト城への侵攻<br>Assault on Montsalvat | 全滅 | 40 | エリア内の全モンスターを撃破 | 5: 塔 | 反射 |
+| 26 | 激戦場<br>Killing Fields | 特定ユニーク撃破 | 50 | [マウロタウロス / Maulotaur](Monster-723-maulotaur) | 5: 塔 | \*破壊\* |
+| 15 | エリックの要塞<br>Eric's Stronghold | 特定ユニーク撃破 | 70 | [王位簒奪者『エリック』 / Eric the Usurper](Monster-813-eric-the-usurper) | 26: 激戦場 | 増強 |
 
-### モリバント（5件）
+### モリバント（5件 / 受注箇所 2 か所）
 
-| No | クエスト / Quest | 種別 | 対象Lv | 目標 | 前提クエスト | フラグ |
+この町には独立した受注建物が **2 か所** あり、それぞれ別のクエスト連鎖を持つ（建物ごとに前のクエスト達成で次を提示）。
+
+#### 受注箇所①（依頼建物 `BUILDING_1`・3件）
+
+| No | クエスト / Quest | 種別 | 対象Lv | 目標 | 前提 | 報酬 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 20 | 謎の障気<br>Vapor Quest | 全滅 | 25 | エリア内の全モンスターを撃破 | —（最初に提示） | PRESET / ONCE |
-| 21 | 破滅のクエスト２<br>Doom Quest 2 | 全滅 | 55 | エリア内の全モンスターを撃破 | —（最初に提示） | PRESET / ONCE |
-| 24 | マイクロンフトの興亡<br>The Rise and Fall of Micro$oft | 特定ユニーク撃破 | 50 | [リンゴ嫌い『ブル・ゲイツ』 / Bull Gates, the applephobe](Monster-732-bull-gates-the-applephobe) | 20: 謎の障気 | PRESET / ONCE |
-| 29 | ミミックの財宝<br>The Mimic's Treasure | 全滅 | 25 | エリア内の全モンスターを撃破 | —（最初に提示） | PRESET / ONCE |
-| 30 | テングとデスソード<br>Tengu and Death Swords | 全滅 | 25 | エリア内の全モンスターを撃破 | —（最初に提示） | PRESET / ONCE |
+| 20 | 謎の障気<br>Vapor Quest | 全滅 | 25 | エリア内の全モンスターを撃破 | —（最初） | 全感知 |
+| 21 | 破滅のクエスト２<br>Doom Quest 2 | 全滅 | 55 | エリア内の全モンスターを撃破 | —（最初） | 体力回復 |
+| 24 | マイクロンフトの興亡<br>The Rise and Fall of Micro$oft | 特定ユニーク撃破 | 50 | [リンゴ嫌い『ブル・ゲイツ』 / Bull Gates, the applephobe](Monster-732-bull-gates-the-applephobe) | 20: 謎の障気 | 耐劣化 |
+
+#### 受注箇所②（依頼建物 `BUILDING_10`・2件）
+
+| No | クエスト / Quest | 種別 | 対象Lv | 目標 | 前提 | 報酬 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 29 | ミミックの財宝<br>The Mimic's Treasure | 全滅 | 25 | エリア内の全モンスターを撃破 | —（最初） | 透明物体感知 |
+| 30 | テングとデスソード<br>Tengu and Death Swords | 全滅 | 25 | エリア内の全モンスターを撃破 | 29: ミミックの財宝 | 麻痺知らず |
 
 ### アングウィル（3件）
 
-| No | クエスト / Quest | 種別 | 対象Lv | 目標 | 前提クエスト | フラグ |
+| No | クエスト / Quest | 種別 | 対象Lv | 目標 | 前提 | 報酬 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 22 | オークのキャンプ<br>Orc Camp | 全滅 | 15 | エリア内の全モンスターを撃破 | —（最初に提示） | PRESET / ONCE |
-| 19 | 破滅のクエスト１<br>Doom Quest 1 | 全滅 | 15 | エリア内の全モンスターを撃破 | 22: オークのキャンプ | PRESET / ONCE |
-| 23 | 増殖地獄<br>Spawning Pits | 全滅 | 65 | エリア内の全モンスターを撃破 | 19: 破滅のクエスト１ | PRESET / ONCE |
+| 22 | オークのキャンプ<br>Orc Camp | 全滅 | 15 | エリア内の全モンスターを撃破 | —（最初） | エルフのクローク |
+| 19 | 破滅のクエスト１<br>Doom Quest 1 | 全滅 | 15 | エリア内の全モンスターを撃破 | 22: オークのキャンプ | 火炎 |
+| 23 | 増殖地獄<br>Spawning Pits | 全滅 | 65 | エリア内の全モンスターを撃破 | 19: 破滅のクエスト１ | バランスドラゴン・スケイルメイル |
 
-### ズル（4件）
+### ズル（4件 / 受注箇所 4 か所）
 
-| No | クエスト / Quest | 種別 | 対象Lv | 目標 | 前提クエスト | フラグ |
+この町には独立した受注建物が **4 か所** あり、それぞれ別のクエスト連鎖を持つ（建物ごとに前のクエスト達成で次を提示）。
+
+#### 受注箇所①（依頼建物 `BUILDING_8`・1件）
+
+| No | クエスト / Quest | 種別 | 対象Lv | 目標 | 前提 | 報酬 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 10 | 仙術エネルギー特異点<br>Node of Sorcery | 全滅 | 65 | エリア内の全モンスターを撃破 | —（最初に提示） | PRESET / ONCE |
-| 11 | カオスの特異点<br>Node of Chaos | 全滅 | 65 | エリア内の全モンスターを撃破 | —（最初に提示） | PRESET / ONCE |
-| 12 | 自然魔術の特異点<br>Node of Nature | 全滅 | 65 | エリア内の全モンスターを撃破 | —（最初に提示） | PRESET / ONCE |
-| 13 | 秘術の特異点<br>Node of Arcane | 全滅 | 65 | エリア内の全モンスターを撃破 | —（最初に提示） | PRESET / ONCE |
+| 10 | 仙術エネルギー特異点<br>Node of Sorcery | 全滅 | 65 | エリア内の全モンスターを撃破 | —（最初） | [力の魔道書] |
+
+#### 受注箇所②（依頼建物 `BUILDING_14`・1件）
+
+| No | クエスト / Quest | 種別 | 対象Lv | 目標 | 前提 | 報酬 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 | カオスの特異点<br>Node of Chaos | 全滅 | 65 | エリア内の全モンスターを撃破 | —（最初） | — |
+
+#### 受注箇所③（依頼建物 `BUILDING_15`・1件）
+
+| No | クエスト / Quest | 種別 | 対象Lv | 目標 | 前提 | 報酬 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 12 | 自然魔術の特異点<br>Node of Nature | 全滅 | 65 | エリア内の全モンスターを撃破 | —（最初） | — |
+
+#### 受注箇所④（依頼建物 `BUILDING_16`・1件）
+
+| No | クエスト / Quest | 種別 | 対象Lv | 目標 | 前提 | 報酬 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 13 | 秘術の特異点<br>Node of Arcane | 全滅 | 65 | エリア内の全モンスターを撃破 | —（最初） | — |
 
 ## ダンジョンの守護者 / Dungeon guardians
 
@@ -121,4 +159,4 @@ All quests defined in `lib/edit/quests/*.txt`, organised by where/when they are 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/towns/*.txt`, `src/market/building-quest.cpp`, `src/system/dungeon/quest-definition.h`, `src/floor/fixed-map-generator.cpp`, `src/dungeon/quest.cpp`, `src/birth/game-play-initializer.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 02:02 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 02:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

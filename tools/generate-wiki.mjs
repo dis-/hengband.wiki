@@ -3638,9 +3638,12 @@ function buildQuests() {
     return id === 0 ? "—（街固定マップ）" : d ? `${esc(d.name && d.name.ja)}` : `#${id}`;
   };
 
-  // --- 受注箇所（町）と受注順（チェーン）: 通常荒野（$WILDERNESS NORMAL）の町マップから抽出 ---
-  // 各町の依頼建物（BUILDING_1、末尾がクエストID）が UNTAKEN のクエストを1件ずつ提示し、達成
-  // （status 3）で次のクエストを提示する。受託するとクエスト入口（QUEST_ENTER、末尾がID）が現れる。
+  // --- 受注箇所（町・建物）・受注順（チェーン）・報酬: 通常荒野（$WILDERNESS NORMAL）の町マップから抽出 ---
+  // 各町には受注できる建物（BUILDING_x、末尾=クエストID）が1か所以上あり、それぞれ「達成(status3)で次を
+  // 提示」する独立した連鎖を持つ。受託するとクエスト入口(QUEST_ENTER)が出現。報酬は達成ブロックの
+  // FLOORタイル（object=ベースアイテムID / artifact=固定アーティファクトID）から取得（コメントは古い場合あり）。
+  const BI_BY_ID = new Map(D.Baseitem.map((b) => [b.id, b]));
+  const cleanName = (s) => esc(String(s || "").replace(/[&~]/g, "").replace(/\s+/g, " ").trim());
   const TOWNS = [
     { file: "lib/edit/towns/01_Outpost_Full.txt", ja: "辺境の町（アウトポスト）" },
     { file: "lib/edit/towns/02_Telmora.txt", ja: "テルモラ" },
@@ -3648,12 +3651,13 @@ function buildQuests() {
     { file: "lib/edit/towns/04_Angwil.txt", ja: "アングウィル" },
     { file: "lib/edit/towns/05_Zul.txt", ja: "ズル" },
   ];
-  const RE_ENTER = /:QUEST_ENTER:\d+:\d+:\d+:\d+:\d+:[A-Z_]+:(\d+)\s*$/;
-  const RE_GIVER = /:BUILDING_1:\d+:\d+:\d+:\d+:\d+:[A-Z_]+:(\d+)\s*$/;
-  const RE_GUARD = /\[EQU \$QUEST(\d+) 3\]/;
+  const RE_GIVER = /:(BUILDING_\d+):\d+:\d+:\d+:\d+:\d+:[A-Z_]+:(\d+)\s*$/;
+  const RE_QG = /\[EQU \$QUEST(\d+) 3\]/;
   const questTown = new Map();
   const prereq = new Map();
-  const townQuests = new Map();
+  const townGivers = new Map(); // town ja -> Map(bType -> Set(qid))
+  const reward = new Map(); // qid -> {obj, art}
+  const rewardClassVariant = new Set();
   for (const t of TOWNS) {
     let src;
     try {
@@ -3661,24 +3665,51 @@ function buildQuests() {
     } catch {
       continue;
     }
-    const set = new Set();
+    const givers = new Map();
     let guard = "";
     for (const line of src.split(/\r?\n/)) {
       if (line.startsWith("?:")) { guard = line; continue; }
-      const em = line.match(RE_ENTER);
-      if (em) set.add(Number(em[1]));
       const gm = line.match(RE_GIVER);
       if (gm) {
-        const off = Number(gm[1]);
-        set.add(off);
-        const pm = guard.match(RE_GUARD);
-        if (pm && Number(pm[1]) !== off && defs.has(off) && !prereq.has(off)) prereq.set(off, Number(pm[1]));
+        const bType = gm[1], off = Number(gm[2]);
+        if (defs.has(off) && defs.get(off).type !== 7) {
+          if (!givers.has(bType)) givers.set(bType, new Set());
+          givers.get(bType).add(off);
+          const pm = guard.match(RE_QG);
+          if (pm && Number(pm[1]) !== off && !prereq.has(off)) prereq.set(off, Number(pm[1]));
+        }
+      }
+      if (line.includes(":FLOOR:")) {
+        const pm = guard.match(RE_QG);
+        if (pm) {
+          const qid = Number(pm[1]);
+          const p = line.split(":");
+          const obj = Number(p[5] || 0), art = Number(p[7] || 0);
+          if (obj > 0 || art > 0) {
+            if (/\$CLASS|\$REALM/.test(guard)) rewardClassVariant.add(qid);
+            else if (!reward.has(qid)) reward.set(qid, { obj, art });
+          }
+        }
       }
     }
-    const list = [...set].filter((id) => defs.has(id) && defs.get(id).type !== 7);
-    townQuests.set(t.ja, list);
-    for (const id of list) if (!questTown.has(id)) questTown.set(id, t.ja);
+    townGivers.set(t.ja, givers);
+    for (const set of givers.values()) for (const q of set) if (!questTown.has(q)) questTown.set(q, t.ja);
   }
+  const rewardText = (qid) => {
+    const r = reward.get(qid);
+    let base = "—";
+    if (r) {
+      if (r.art > 0) {
+        const a = ART_BY_ID.get(r.art);
+        base = a ? `★${cleanName(a.name && a.name.ja)}${a.name && a.name.en ? " / " + cleanName(a.name.en) : ""}` : `★#${r.art}`;
+      } else if (r.obj > 0) {
+        const b = BI_BY_ID.get(r.obj);
+        base = b ? cleanName(b.name && b.name.ja) : `#${r.obj}`;
+      }
+    }
+    if (rewardClassVariant.has(qid)) base = base === "—" ? "職業・領域により異なる" : `${base}（ほか職業別あり）`;
+    return base;
+  };
   // チェーン順（前提が先に来るよう並べる。同順位はID昇順）
   const chainOrder = (list) => {
     const remaining = new Set(list);
@@ -3697,7 +3728,7 @@ function buildQuests() {
   const townRow = (id) => {
     const q = defs.get(id);
     const p = prereq.get(id);
-    const preTxt = p != null ? `${p}: ${esc(jaName.get(p) || "")}` : "—（最初に提示）";
+    const preTxt = p != null ? `${p}: ${esc(jaName.get(p) || "")}` : "—（最初）";
     return [
       String(id),
       biCell(jaName.get(id), enName.get(id)),
@@ -3705,10 +3736,10 @@ function buildQuests() {
       String(q.level),
       goal(q),
       preTxt,
-      flagText(q.flags),
+      rewardText(id),
     ];
   };
-  const townHeaders = ["No", "クエスト / Quest", "種別", "対象Lv", "目標", "前提クエスト", "フラグ"];
+  const townHeaders = ["No", "クエスト / Quest", "種別", "対象Lv", "目標", "前提", "報酬"];
 
   // 町に属さない固定クエスト: ダンジョン守護者（オベロン/サーペント）と、塔の上層（TOWERフラグ）を分離
   const orphan = fixed.filter((id) => !questTown.has(id)).sort((a, b) => a - b);
@@ -3721,13 +3752,23 @@ function buildQuests() {
   const kindRows = Object.entries(KIND).map(([v, ja]) => [`\`${v}\``, esc(ja)]);
   const flagRows = FLAG_DEFS.map(([b, n, d]) => [`\`0x${b.toString(16).padStart(2, "0")}\``, `\`${n}\``, esc(d)]);
 
+  const CIRC = ["①", "②", "③", "④", "⑤", "⑥"];
   let townSections = "";
   for (const t of TOWNS) {
-    const list = chainOrder(townQuests.get(t.ja) || []);
-    if (!list.length) continue;
-    townSections +=
-      `### ${esc(t.ja)}（${list.length}件）\n\n` +
-      mdTable(townHeaders, list.map(townRow)) + "\n\n";
+    const givers = townGivers.get(t.ja);
+    if (!givers || !givers.size) continue;
+    const bEntries = [...givers.entries()]
+      .map(([bType, set]) => ({ bType, quests: chainOrder([...set]) }))
+      .sort((a, b) => a.quests[0] - b.quests[0]);
+    const total = bEntries.reduce((s, e) => s + e.quests.length, 0);
+    townSections += `### ${esc(t.ja)}（${total}件${bEntries.length > 1 ? ` / 受注箇所 ${bEntries.length} か所` : ""}）\n\n`;
+    if (bEntries.length > 1) {
+      townSections += `この町には独立した受注建物が **${bEntries.length} か所** あり、それぞれ別のクエスト連鎖を持つ（建物ごとに前のクエスト達成で次を提示）。\n\n`;
+    }
+    bEntries.forEach((e, i) => {
+      if (bEntries.length > 1) townSections += `#### 受注箇所${CIRC[i]}（依頼建物 \`${e.bType}\`・${e.quests.length}件）\n\n`;
+      townSections += mdTable(townHeaders, e.quests.map(townRow)) + "\n\n";
+    });
   }
 
   const body =
@@ -3738,8 +3779,9 @@ function buildQuests() {
     ) +
     "\n[🏠 ホーム / Home](Home)\n\n" +
     "## 受注の仕組み / How quests are taken\n\n" +
-    "- **受注箇所**: 街の依頼建物（`BUILDING_1`＝領主の館など）に入ると、その町の未受注クエストを1件だけ提示する（`castle_quest`、`src/market/building-quest.cpp`）。受けると状態が受託（TAKEN）になる。\n" +
-    "- **受注順**: 各町の依頼建物は **前のクエストを達成（報酬受取）すると次のクエストを提示** する連鎖形式。下表の「前提クエスト」がその直前のクエスト。深い町は荒野を旅して到達する必要がある。\n" +
+    "- **受注箇所**: 街の依頼建物に入ると、その建物が担当する未受注クエストを1件だけ提示する（`castle_quest`、`src/market/building-quest.cpp`）。受けると状態が受託（TAKEN）になる。**辺境の町・モリバント・ズルには受注建物が複数あり、建物ごとに別々のクエスト連鎖を持つ**（下表では受注箇所①②…に分けて表示）。\n" +
+    "- **受注順**: 各受注建物は **前のクエストを達成（報酬受取）すると次のクエストを提示** する連鎖形式。下表の「前提」がその直前のクエスト。深い町は荒野を旅して到達する必要がある。\n" +
+    "- **報酬**: クエスト達成後、依頼建物の前に報酬アイテムが出現する。下表の「報酬」は達成時ブロックの床タイル（`object`＝ベースアイテム / `artifact`＝固定アーティファクト、★印）から取得。一部は職業・領域により変わる（「ほか職業別あり」）。\n" +
     "- **クエスト入口**: 受託すると、その町にクエスト入口（`QUEST_ENTER`）が出現し、そこから専用フロアへ入る。ワーグ（No.14）だけは入口が **イークの洞穴** にある。\n" +
     "- **ダンジョンの守護者**: オベロン（99階）とサーペント（100階）はゲーム開始時に自動受託され、鉄獄の固定階で戦う（`init_dungeon_quests`、`src/birth/game-play-initializer.cpp`）。\n" +
     "- **町構成**: 以下は通常荒野（`$WILDERNESS NORMAL`）の配置。荒野なし（lite）では全クエストが辺境の町に集約され、鉄獄のみ（vanilla）ではクエストが発生しない。\n\n" +
@@ -3749,7 +3791,7 @@ function buildQuests() {
     "## クエストのフラグ / Quest flags\n\n" +
     mdTable(["ビット", "フラグ", "意味"], flagRows) + "\n\n" +
     "## 町ごとの固定クエスト / Town quests\n\n" +
-    "「対象Lv」はクエストフロアの危険度（相当階）。「目標」の ×N は必要撃破数。表の並びが受注順。\n\n" +
+    "「対象Lv」はクエストフロアの危険度（相当階）。「目標」の ×N は必要撃破数。表の並びが受注順。すべて `PRESET`（街の固定マップ）／`ONCE`（一度きり）。受注建物が複数ある町は受注箇所①②…で分割。\n\n" +
     townSections +
     "## ダンジョンの守護者 / Dungeon guardians\n\n" +
     "ゲーム開始時に自動受託され、鉄獄（Angband）の固定階で戦う。撃破が最終目標への必須条件。\n\n" +
