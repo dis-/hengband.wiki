@@ -3568,6 +3568,120 @@ function buildMutations() {
   return [{ file: "Mutations.md", content: index }, ...pages];
 }
 
+// ---- クエスト / Quests: parsed from lib/edit/quests/*.txt (old Q: format). Definition line
+// Q:<id>:Q:type:num_mon:cur_num:max_num:level:r_idx:fa_id:dungeon:[flags] (per
+// src/floor/fixed-map-generator.cpp). Monster/dungeon/artifact names cross-referenced. ----
+function buildQuests() {
+  const DUN_BY_ID = new Map(D.Dungeon.map((d) => [d.id, d]));
+  const KIND = {
+    1: "特定ユニーク撃破",
+    2: "ランダム選出ユニーク撃破",
+    3: "アーティファクト発見",
+    4: "脱出",
+    5: "規定数撃破",
+    6: "全滅",
+    7: "ランダムクエスト",
+    8: "塔",
+  };
+  const FLAG_DEFS = [
+    [0x01, "SILENT", "完了メッセージを抑止"],
+    [0x02, "PRESET", "ダンジョン外（街の固定マップ）で発生"],
+    [0x04, "ONCE", "フロアを出た時点で完了"],
+    [0x08, "TOWER", "塔形式で進行"],
+  ];
+  // Enumerate quest files from the include list, then collect every Q: line across them.
+  const listSrc = readSource("lib/edit/QuestDefinitionList.txt");
+  const rels = [...listSrc.matchAll(/^%:(quests\/\S+\.txt)$/gm)].map((m) => `lib/edit/${m[1]}`);
+  const jaName = new Map();
+  const enName = new Map();
+  const defs = new Map();
+  for (const rel of rels) {
+    let src;
+    try {
+      src = readSource(rel);
+    } catch {
+      continue;
+    }
+    for (const m of src.matchAll(/^Q:(\d+):N:(.+)$/gm)) jaName.set(Number(m[1]), m[2].trim());
+    for (const m of src.matchAll(/^Q:\$(\d+):N:(.+)$/gm)) enName.set(Number(m[1]), m[2].trim());
+    for (const m of src.matchAll(/^Q:(\d+):Q:(.+)$/gm)) {
+      const f = m[2].split(":").map((x) => Number(x));
+      defs.set(Number(m[1]), {
+        type: f[0], num_mon: f[1], max_num: f[3], level: f[4],
+        r_idx: f[5], fa_id: f[6], dungeon: f[7], flags: f[8] || 0,
+      });
+    }
+  }
+  const ids = [...defs.keys()].sort((a, b) => a - b);
+  const goal = (q) => {
+    switch (q.type) {
+      case 1: case 2: {
+        const m = MON_BY_ID.get(q.r_idx);
+        const nm = m ? monLink(m) : `#${q.r_idx}`;
+        return q.max_num > 1 ? `${nm} ×${q.max_num}` : nm;
+      }
+      case 3: {
+        const a = ART_BY_ID.get(q.fa_id);
+        return a ? `★${esc(a.name && a.name.ja)} / ${esc(a.name && a.name.en)}` : "指定アーティファクト";
+      }
+      case 4: return "フロアから脱出";
+      case 5: return `モンスターを ${q.max_num} 体撃破`;
+      case 6: return "エリア内の全モンスターを撃破";
+      case 7: return "選出されたユニーク1体を撃破";
+      case 8: return "全エリアの全モンスターを撃破";
+      default: return "-";
+    }
+  };
+  const flagText = (fl) => FLAG_DEFS.filter(([b]) => fl & b).map(([, n]) => n).join(" / ") || "-";
+  const dunText = (id) => {
+    const d = DUN_BY_ID.get(id);
+    return id === 0 ? "—（街固定マップ）" : d ? `${esc(d.name && d.name.ja)}` : `#${id}`;
+  };
+
+  const fixed = ids.filter((id) => defs.get(id).type !== 7);
+  const fixedRows = fixed.map((id) => {
+    const q = defs.get(id);
+    return [
+      String(id),
+      biCell(jaName.get(id), enName.get(id)),
+      esc(KIND[q.type] || q.type),
+      String(q.level),
+      goal(q),
+      dunText(q.dungeon),
+      flagText(q.flags),
+    ];
+  });
+
+  const randomIds = ids.filter((id) => defs.get(id).type === 7);
+  const randomLevels = randomIds.map((id) => defs.get(id).level).sort((a, b) => a - b);
+
+  const kindRows = Object.entries(KIND).map(([v, ja]) => [`\`${v}\``, esc(ja)]);
+  const flagRows = FLAG_DEFS.map(([b, n, d]) => [`\`0x${b.toString(16).padStart(2, "0")}\``, `\`${n}\``, esc(d)]);
+
+  const body =
+    pageHead(
+      "クエスト", "Quests",
+      "変愚蛮怒のクエスト（`lib/edit/quests/*.txt` の定義）を一覧化します。最終目標は **混沌のサーペント（100階）** の討伐で、その手前で **オベロン（99階）** を倒す必要があります。クエストは街のNPCやダンジョンで受ける固定クエストと、鉄獄の特定階で発生するランダムクエストに分かれます。",
+      "All quests defined in `lib/edit/quests/*.txt`, cross-referenced to monster / dungeon / artifact data."
+    ) +
+    "\n[🏠 ホーム / Home](Home)\n\n" +
+    "## クエストの種別 / Quest kinds\n\n" +
+    "`QuestKindType`（`src/system/dungeon/quest-definition.h`）による目的の分類。\n\n" +
+    mdTable(["種別ID", "内容"], kindRows) + "\n\n" +
+    "## クエストのフラグ / Quest flags\n\n" +
+    mdTable(["ビット", "フラグ", "意味"], flagRows) + "\n\n" +
+    "## 固定クエスト一覧 / Fixed quests\n\n" +
+    `全 ${fixed.length} 件。「対象Lv」はクエストフロアの危険度（相当階）。「目標」の ×N は必要撃破数。\n\n` +
+    mdTable(["No", "クエスト / Quest", "種別", "対象Lv", "目標", "発生ダンジョン", "フラグ"], fixedRows) + "\n\n" +
+    "## ランダムクエスト / Random quests\n\n" +
+    `固定で **${randomIds.length} 個**。鉄獄（Angband）の **${randomLevels.join("・")} 階** で発生し、各階に到達すると1体のユニークモンスターが割り当てられる。\n\n` +
+    "- 対象は `determine_random_questor()`（`src/dungeon/quest.cpp`）が選ぶ。実効レベル `対象階 + 5 + 1d(対象階/10)` で抽選し、そのモンスターのレベルが `対象階 + 対象階/20` を超えるユニークが選ばれるまで繰り返す（合体分離モンスターは除外）。\n" +
+    "- 必要撃破数は1体（`max_num = 1`）。撃破するとそのフロアで報酬（高級な床落ちアイテム）を得られる。\n" +
+    "- ゲーム開始時に `init_dungeon_quests()`（`src/birth/game-play-initializer.cpp`）で全ランダムクエストとオベロン・サーペントが受託状態になる。\n" +
+    guideFooter("`lib/edit/quests/*.txt`, `src/system/dungeon/quest-definition.h`, `src/floor/fixed-map-generator.cpp`, `src/dungeon/quest.cpp`, `src/birth/game-play-initializer.cpp`");
+  return [{ file: "Quests.md", content: body }];
+}
+
 function buildHome() {
   const n = (cat, f = (e) => e.id !== 0) => D[cat].filter(f).length;
   const content =
@@ -3580,6 +3694,7 @@ function buildHome() {
     `- 🗡️ **[ベースアイテム / Base Items](Items)** — ${n("Baseitem")}\n` +
     `- 💎 **[アーティファクト / Artifacts](Artifacts)** — ${n("Artifact")}\n` +
     `- 🏰 **[ダンジョン / Dungeons](Dungeons)** — ${D.Dungeon.length}\n` +
+    `- 📜 **[クエスト / Quests](Quests)** — 固定＋ランダム\n` +
     `- 🌲 **[地形 / Terrain](Terrain)** — ${D.Terrain.length}\n` +
     `- ✨ **[呪文 / Spells](Spells)** — ${D.Spell.length} 領域 / realms\n` +
     `- 🎓 **[クラス別魔法 / Class Magic](Class-Magic)** — ${D.ClassMagic.length} 職業 / classes\n` +
@@ -3625,6 +3740,7 @@ function buildSidebar() {
     `- [🗡️ アイテム / Items](Items)\n` +
     `- [💎 アーティファクト / Artifacts](Artifacts)\n` +
     `- [🏰 ダンジョン / Dungeons](Dungeons)\n` +
+    `- [📜 クエスト / Quests](Quests)\n` +
     `- [🌲 地形 / Terrain](Terrain)\n` +
     `- [✨ 呪文 / Spells](Spells)\n` +
     `- [🏟️ アリーナ（テルモラ闘技場） / Telmora Arena](Arena)\n` +
@@ -3657,6 +3773,7 @@ const outputs = [
   ...buildBaseitem(),
   ...buildArtifact(),
   ...buildDungeon(),
+  ...buildQuests(),
   ...buildFlatSingle("Terrain", "Terrain.md", "地形一覧", "Terrain List"),
   ...buildSpell(),
   ...buildClassMagic(),

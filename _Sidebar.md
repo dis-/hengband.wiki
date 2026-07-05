@@ -12,6 +12,7 @@
 - [🗡️ アイテム / Items](Items)
 - [💎 アーティファクト / Artifacts](Artifacts)
 - [🏰 ダンジョン / Dungeons](Dungeons)
+- [📜 クエスト / Quests](Quests)
 - [🌲 地形 / Terrain](Terrain)
 - [✨ 呪文 / Spells](Spells)
 - [🏟️ アリーナ（テルモラ闘技場） / Telmora Arena](Arena)
