@@ -3595,6 +3595,7 @@ function buildQuests() {
   const jaName = new Map();
   const enName = new Map();
   const defs = new Map();
+  const fileSrc = new Map(); // quest id -> its quest file source (for detail pages)
   for (const rel of rels) {
     let src;
     try {
@@ -3606,10 +3607,12 @@ function buildQuests() {
     for (const m of src.matchAll(/^Q:\$(\d+):N:(.+)$/gm)) enName.set(Number(m[1]), m[2].trim());
     for (const m of src.matchAll(/^Q:(\d+):Q:(.+)$/gm)) {
       const f = m[2].split(":").map((x) => Number(x));
-      defs.set(Number(m[1]), {
+      const id = Number(m[1]);
+      defs.set(id, {
         type: f[0], num_mon: f[1], max_num: f[3], level: f[4],
         r_idx: f[5], fa_id: f[6], dungeon: f[7], flags: f[8] || 0,
       });
+      fileSrc.set(id, src);
     }
   }
   const ids = [...defs.keys()].sort((a, b) => a - b);
@@ -3725,13 +3728,15 @@ function buildQuests() {
   };
 
   const fixed = ids.filter((id) => defs.get(id).type !== 7);
+  const questSlug = (id) => `Quest-${id}-${slugify(enName.get(id) || String(id))}`;
+  const questCell = (id) => `[${esc(jaName.get(id) || String(id))}](${questSlug(id)})<br>${esc(enName.get(id) || "")}`;
   const townRow = (id) => {
     const q = defs.get(id);
     const p = prereq.get(id);
     const preTxt = p != null ? `${p}: ${esc(jaName.get(p) || "")}` : "—（最初）";
     return [
       String(id),
-      biCell(jaName.get(id), enName.get(id)),
+      questCell(id),
       esc(KIND[q.type] || q.type),
       String(q.level),
       goal(q),
@@ -3771,6 +3776,122 @@ function buildQuests() {
     });
   }
 
+  // ---- 各固定クエストの個別ページ: 達成条件・報酬・地形・出現モンスター・メッセージ ----
+  const TERRAIN_JA = new Map(D.Terrain.map((f) => [f.tag || f.key, f.name && f.name.ja]));
+  // Default map symbols shared by all quests (QuestPreferences.txt).
+  const prefSym = new Map();
+  try {
+    for (const line of readSource("lib/edit/QuestPreferences.txt").split(/\r?\n/)) {
+      const m = line.match(/^F:(.):([A-Z_0-9]+)(?::(.*))?$/);
+      if (m) prefSym.set(m[1], { feature: m[2], rest: (m[3] || "").split(":") });
+    }
+  } catch { /* optional */ }
+  const monFromField = (f) => (f && f !== "0" && !f.startsWith("*") ? Number(f.replace(/[^0-9]/g, "")) : null);
+  const detailPages = [];
+  for (const id of fixed) {
+    const src = fileSrc.get(id);
+    if (!src) continue;
+    const q = defs.get(id);
+    // messages by state
+    const msg = { request: [], reward: [], failed: [] };
+    let g = null;
+    const symbols = new Map(); // char -> {feature, monster, object, artifact}
+    const mapRows = [];
+    for (const line of src.split(/\r?\n/)) {
+      if (line.startsWith("?:")) {
+        g = /\[LEQ \$QUEST\d+ 2\]/.test(line) ? "request"
+          : /\[EQU \$QUEST\d+ 3\]/.test(line) ? "reward"
+          : /\[EQU \$QUEST\d+ 5\]/.test(line) ? "failed" : null;
+        continue;
+      }
+      const tm = line.match(/^Q:\d+:T:(.*)$/); // ja text (no $)
+      if (tm && g) { msg[g].push(tm[1]); continue; }
+      const fm = line.match(/^F:(.):([A-Z_0-9]+)(?::(.*))?$/);
+      if (fm) {
+        const p = (fm[3] || "").split(":");
+        symbols.set(fm[1], { feature: fm[2], monster: p[1] || "0", object: p[2] || "0", artifact: p[4] || "0" });
+        continue;
+      }
+      if (line.startsWith("D:")) mapRows.push(line.slice(2));
+    }
+    const mapText = mapRows.join("\n");
+    // monsters present: symbol -> monster, counted from map
+    const monRows = [];
+    for (const [ch, info] of symbols) {
+      const mid = monFromField(info.monster);
+      const isRand = info.monster.startsWith("*");
+      if (mid == null && !isRand) continue;
+      const count = mapText.split("").filter((c) => c === ch).length;
+      if (!count) continue;
+      const mon = mid != null ? MON_BY_ID.get(mid) : null;
+      const label = isRand ? `ランダムモンスター（\`${info.monster}\`）`
+        : (mon ? monLink(mon) : `#${mid}`) + (/^c/.test(info.monster) ? "（増殖）" : "");
+      monRows.push({ ch, label, count, sort: mid || 0 });
+    }
+    monRows.sort((a, b) => b.count - a.count || a.sort - b.sort);
+    // terrain legend: non-monster symbols used in the map
+    const usedChars = new Set(mapText.split("").filter((c) => c !== "\n"));
+    const terrRows = [];
+    for (const ch of usedChars) {
+      if (symbols.has(ch) && monFromField(symbols.get(ch).monster) != null) continue; // monster symbol
+      const info = symbols.get(ch) || prefSym.get(ch);
+      let feat = info && info.feature;
+      if (!feat) continue;
+      const ja = TERRAIN_JA.get(feat) || feat;
+      const extra = symbols.get(ch);
+      let note = "";
+      if (extra && extra.artifact !== "0" && !extra.artifact.startsWith("*")) {
+        const a = ART_BY_ID.get(Number(extra.artifact));
+        note = a ? ` ＋ ★${cleanName(a.name && a.name.ja)}` : "";
+      } else if (extra && extra.object && extra.object !== "0") {
+        note = extra.object.startsWith("*") ? "（ランダムアイテム）" : (() => { const b = BI_BY_ID.get(Number(extra.object)); return b ? ` ＋ ${cleanName(b.name && b.name.ja)}` : ""; })();
+      } else if (info && info.rest && info.rest[1] && info.rest[1].startsWith("*")) {
+        note = "（ランダムアイテム）";
+      }
+      terrRows.push([`\`${ch === " " ? "␣" : ch}\``, esc(ja) + note]);
+    }
+    const bldg = questTown.has(id)
+      ? (() => { const gs = townGivers.get(questTown.get(id)); for (const [bt, s] of gs) if (s.has(id)) return `${questTown.get(id)}（\`${bt}\`）`; return questTown.get(id); })()
+      : "鉄獄（自動受託）";
+    const pre = prereq.get(id);
+    const overview = mdTable(["項目", "内容"], [
+      ["受注箇所", esc(bldg)],
+      ["種別", esc(KIND[q.type] || String(q.type))],
+      ["対象Lv（危険度）", String(q.level)],
+      ["目標", goal(q)],
+      ["前提クエスト", pre != null ? `${pre}: ${esc(jaName.get(pre) || "")}` : "—"],
+      ["報酬", rewardText(id)],
+      ["フラグ", flagText(q.flags)],
+    ]);
+    const cond =
+      q.type === 6 ? "クエストフロアに出現する **全モンスターを撃破** すると達成。"
+      : q.type === 8 ? "**塔の全フロアの全モンスターを撃破** すると達成。"
+      : q.type === 4 ? "クエストフロアから **脱出（下り階段に到達）** すると達成。"
+      : q.type === 3 ? "指定の **アーティファクトを発見** すると達成。"
+      : q.type === 5 ? `指定モンスターを **${q.max_num} 体撃破** すると達成。`
+      : (q.type === 1 || q.type === 2) ? `目標モンスターを **${q.max_num > 1 ? q.max_num + " 体" : "1 体"}撃破** すると達成。`
+      : "";
+    const msgBlock = (title, lines) => lines.length ? `**${title}**\n\n> ${lines.map(esc).join("<br>")}\n\n` : "";
+    const lg = { ja: jaName.get(id) || String(id), en: enName.get(id) || "" };
+    const content =
+      pageHead(lg.ja, lg.en, `固定クエスト「${lg.ja}」の達成条件・報酬・地形・出現モンスター・クエストメッセージ。`, `Fixed quest "${lg.en}": objective, reward, terrain, monsters and messages.`) +
+      `\n[← クエスト一覧 / All quests](Quests) · [🏠 ホーム / Home](Home)\n\n` +
+      "## 概要 / Overview\n\n" + overview + "\n\n" +
+      (cond ? "## 達成条件 / Objective\n\n" + cond + "\n\n" : "") +
+      (msg.request.length || msg.reward.length || msg.failed.length
+        ? "## クエストメッセージ / Messages\n\n" + msgBlock("依頼時", msg.request) + msgBlock("達成（報酬）時", msg.reward) + msgBlock("失敗時", msg.failed)
+        : "") +
+      (monRows.length
+        ? "## 出現モンスター / Monsters\n\n" + mdTable(["記号", "モンスター", "体数"], monRows.map((r) => [`\`${r.ch === " " ? "␣" : r.ch}\``, r.label, String(r.count)])) + "\n\n"
+        : "") +
+      (mapRows.length
+        ? "## 地形・マップ / Map\n\n初期位置と固定配置。記号の意味は下の凡例を参照。\n\n```\n" + mapText + "\n```\n\n" +
+          (terrRows.length ? "**地形の凡例**\n\n" + mdTable(["記号", "地形 / 内容"], terrRows) + "\n\n" : "")
+        : "") +
+      guideFooter("`lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`");
+    detailPages.push({ file: `${questSlug(id)}.md`, content });
+  }
+
   const body =
     pageHead(
       "クエスト", "Quests",
@@ -3798,7 +3919,7 @@ function buildQuests() {
     mdTable(["No", "クエスト / Quest", "種別", "対象階", "目標", "フラグ"],
       guardians.map((id) => {
         const q = defs.get(id);
-        return [String(id), biCell(jaName.get(id), enName.get(id)), esc(KIND[q.type] || q.type), `鉄獄 ${q.level}階`, goal(q), flagText(q.flags)];
+        return [String(id), questCell(id), esc(KIND[q.type] || q.type), `鉄獄 ${q.level}階`, goal(q), flagText(q.flags)];
       })) + "\n\n" +
     (towerFloors.length
       ? `テルモラの No.5「塔」は多層構造で、上層 ${towerFloors.map((id) => `No.${id}`).join("・")}（TOWERフラグ）が続けて出現する。各層はエリア内の全モンスター撃破が目標。\n\n`
@@ -3810,7 +3931,7 @@ function buildQuests() {
     "- 必要撃破数は1体（`max_num = 1`）。撃破するとそのフロアで報酬（高級な床落ちアイテム）を得られる。\n" +
     "- ゲーム開始時に `init_dungeon_quests()` で全ランダムクエストとオベロン・サーペントが受託状態になる。\n" +
     guideFooter("`lib/edit/quests/*.txt`, `lib/edit/towns/*.txt`, `src/market/building-quest.cpp`, `src/system/dungeon/quest-definition.h`, `src/floor/fixed-map-generator.cpp`, `src/dungeon/quest.cpp`, `src/birth/game-play-initializer.cpp`");
-  return [{ file: "Quests.md", content: body }];
+  return [{ file: "Quests.md", content: body }, ...detailPages];
 }
 
 function buildHome() {

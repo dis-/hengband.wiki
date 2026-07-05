@@ -1,0 +1,138 @@
+# 宝物庫 / The Vault
+
+固定クエスト「宝物庫」の達成条件・報酬・地形・出現モンスター・クエストメッセージ。
+
+Fixed quest "The Vault": objective, reward, terrain, monsters and messages.
+
+[← クエスト一覧 / All quests](Quests) · [🏠 ホーム / Home](Home)
+
+## 概要 / Overview
+
+| 項目 | 内容 |
+| --- | --- |
+| 受注箇所 | テルモラ（`BUILDING_1`） |
+| 種別 | アーティファクト発見 |
+| 対象Lv（危険度） | 30 |
+| 目標 | 指定アーティファクト |
+| 前提クエスト | 3: ログルス使い |
+| 報酬 | — |
+| フラグ | PRESET / ONCE |
+
+## 達成条件 / Objective
+
+指定の **アーティファクトを発見** すると達成。
+
+## クエストメッセージ / Messages
+
+**依頼時**
+
+> 街の外の蔵は小規模な要塞として使われていて、多くの貴重な品物が<br>蓄えられていました。しかし今ではモンスターどもに占拠されてしまっています。<br>まだ中にあるはずの伝説の武具を見つけ出し、我々の元に持ち帰って下さい！<br>武具を拾った時点でクエスト達成となるでしょう。しかし、どの部屋にあるか<br>分からないので、部屋を一つずつ見てまわって下さい。ここのモンスターは<br>手強く、また罠もしかけられています。くれぐれも注意して下さい。<br>町の外の蔵は小規模な要塞として使われていて、多くの貴重な品物が<br>蓄えられていました。しかし今ではモンスターどもに占拠されてしまっています。<br>多くの品物が失われましたが、せめて蔵だけでも取り返したいのです！<br>蔵を占拠するモンスターを全て打ち倒してください。
+
+**達成（報酬）時**
+
+> その武器はお持ち下さい。これからの冒険の助けになるでしょう。<br>蔵の物品はお礼にお持ちください。空いた蔵は演劇場にしようと思います。
+
+**失敗時**
+
+> あの武器を見つけられなかったのですか？おそらく、モンスターどもが持っていって<br>しまったんでしょうな。とても残念です。アレはこの街から悪を一掃する<br>のにとても役に立ったでしょうに。
+
+## 出現モンスター / Monsters
+
+| 記号 | モンスター | 体数 |
+| --- | --- | --- |
+| `4` | [ホワイト・ドラゴン / Mature white dragon](Monster-549-mature-white-dragon) | 4 |
+| `6` | [ブルー・ドラゴン / Mature blue dragon](Monster-560-mature-blue-dragon) | 4 |
+| `m` | [ミスリルのクリーピングコイン / Creeping mithril coins](Monster-239-creeping-mithril-coins) | 3 |
+| `w` | [ウォーター・ボルテックス / Water vortex](Monster-355-water-vortex) | 3 |
+| `3` | [レッド・ドラゴン / Mature red dragon](Monster-589-mature-red-dragon) | 3 |
+| `5` | [ブラック・ドラゴン / Mature black dragon](Monster-592-mature-black-dragon) | 3 |
+| `$` | [クリーピング・オブシディアン / Creeping obsidians](Monster-1378-creeping-obsidians) | 3 |
+| `@` | [絶叫おばけキノコ / Shrieker mushroom patch](Monster-40-shrieker-mushroom-patch) | 2 |
+| `M` | [ミミック(巻物) / Scroll mimic](Monster-352-scroll-mimic) | 2 |
+| `f` | [ファイア・ボルテックス / Fire vortex](Monster-354-fire-vortex) | 2 |
+| `c` | [コールド・ボルテックス / Cold vortex](Monster-358-cold-vortex) | 2 |
+| `*` | [宙に浮かぶ宝珠 / Floating orb](Monster-912-floating-orb) | 2 |
+| `o` | [オブシディアン・ゴーレム / Obsidian golem](Monster-1371-obsidian-golem) | 2 |
+| `s` | [サファイア・ゴーレム / Sapphire golem](Monster-1373-sapphire-golem) | 2 |
+| `r` | [ルビー・ゴーレム / Ruby golem](Monster-1374-ruby-golem) | 2 |
+| `g` | [ダイヤモンド・ゴーレム / Diamond golem](Monster-1375-diamond-golem) | 2 |
+| `v` | [シャドウ・ボルテックス / Shadow vortex](Monster-1377-shadow-vortex) | 2 |
+| `d` | [クリーピング・ダイヤモンド / Creeping diamonds](Monster-1384-creeping-diamonds) | 2 |
+| `R` | [ローパー / Roper](Monster-426-roper) | 1 |
+| `!` | [ラアルの破壊集大成 / Raal's Tome of Destruction](Monster-557-raal-s-tome-of-destruction) | 1 |
+| `G` | [クリーピング・ガーネット / Creeping garnets](Monster-1379-creeping-garnets) | 1 |
+| `O` | [クリーピング・オパール / Creeping opals](Monster-1380-creeping-opals) | 1 |
+| `S` | [クリーピング・サファイア / Creeping saphires](Monster-1382-creeping-saphires) | 1 |
+| `1` | [クリーピング・ルビー / Creeping rubies](Monster-1383-creeping-rubies) | 1 |
+| `u` | [クリーピング・ルビー / Creeping rubies](Monster-1383-creeping-rubies) | 1 |
+
+## 地形・マップ / Map
+
+初期位置と固定配置。記号の意味は下の凡例を参照。
+
+```
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXX.+b+a+b+..XXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXX.+b+b+b+..XXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXX$......5........XXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXX..v..........$..XXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXX........R.........XXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXX..%.%.%8%8%.%.%.%.XXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXX.....$8...8......5XXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXX..5..8.....8...v..XXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXX...8.......8....XXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXX..8..o....o.8...XXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXX...++++...XXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXXXXXXDDXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXXXXXX..XXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXX.....O..9.XXXXXXXXXX..XXXXXXXXXX7..6......XXXXX
+XX...%..4...9%....XXXXXXX..XXXXXXX....7......%..S.XX
+XX.d..%....9%...g.XXXXXXX..XXXXXXX.s...7....%.....XX
+X+.....%..9%.c....+XXXXX++++XXXXX+....w.7..%......+X
+Xb......%9%.......+D....+<.+....D+..m....7%......6aX
+Xb......%9%.......+D....+<.+....D+..m....7%......6bX
+Xa4.....M%........+D....+..+....D+.......%*.w.....bX
+Xb4.....M%........+D....+..+....D+.......%*.w.....bX
+X+......%9%.......+XXXXX++++XXXXX+......%7........+X
+XX.c...%..9%....g.XXXXXXX..XXXXXXX.s...%7.........XX
+XX....%....9%.d...XXXXXXX..XXXXXXX....%7...m......XX
+XXXXX..4....9..XXXXXXXXXX..XXXXXXXXXX.7......6.XXXXX
+XXXXXXXXXXXXXXXXXXXXXXXXX..XXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXXXXXXDDXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXX^..+++^^^@XXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXX^1^^......f^^.G.XXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXX^^%^.r...^^r....XXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXX^^!%....^^....%.3.XXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXX^%%%%%^^......%...XXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXX^^.%@^......%%%%%.XXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXX.3.%..........%...XXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXX.............%..XXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXX...f...3...u....XXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXX.+b+b+a+..XXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXX.+b+b+b+..XXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+```
+
+**地形の凡例**
+
+| 記号 | 地形 / 内容 |
+| --- | --- |
+| `X` | 永久岩の壁 |
+| `.` | 床 |
+| `+` | 奇妙なルーン |
+| `b` | 床 |
+| `a` | 床 |
+| `%` | 花崗岩の壁 |
+| `8` | 落とし穴 |
+| `D` | ドア |
+| `9` | トラップ・ドア |
+| `7` | ピラニア・トラップ |
+| `<` | 上り階段 |
+| `^` | 警報装置 |
+
+
+
+---
+
+> 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
+> 生成 / Generated: 2026-07-05 02:28 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
