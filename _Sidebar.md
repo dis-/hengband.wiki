@@ -69,6 +69,7 @@
   - [折れた武器修復](Analysis-WeaponRepair)
 - ⚙️ システム・その他 / System
   - [スコアの算出方法 / Scoring](Score)
+  - [フロア生成](Analysis-FloorGeneration)
   - [店舗](Analysis-Store)
   - [噂](Analysis-Rumor)
   - [自動拾い](Analysis-Autopick)

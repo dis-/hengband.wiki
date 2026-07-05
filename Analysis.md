@@ -61,6 +61,7 @@
 
 | 項目 | 内容 |
 | --- | --- |
+| [フロア生成](Analysis-FloorGeneration) | ダンジョン階の生成手順（フロアサイズ・洞窟/湖/破壊・部屋とトンネル・階段・物とモンスターの配置・連結性チェック・雰囲気）と特殊フロア |
 | [店舗](Analysis-Store) | 店の在庫更新と売買価格の計算 |
 | [噂](Analysis-Rumor) | 噂の階級・種類・取得方法（宿屋/店主/巻物）と副次効果（街解禁・帰還・知識） |
 | [自動拾い](Analysis-Autopick) | 自動拾い設定の書式とマッチング判定 |
@@ -81,4 +82,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `mars.kmc.gr.jp/~dis/heng_wiki` 解析/* を現行ソースで再検証）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 12:40 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 16:17 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

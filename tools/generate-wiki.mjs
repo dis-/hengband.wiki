@@ -3393,6 +3393,7 @@ const ANALYSIS = [
     { file: "Analysis-DeviceUse", ja: "魔法道具使用成功率", cat: "item", desc: "杖・魔法棒・ロッドの使用成否（使用魔法道具技能とアイテムレベルの判定式・成功率）とキャラ画面表示との対応", src: "`src/object-use/zapwand-execution.cpp`, `src/object-use/use-execution.cpp`, `src/object-use/zaprod-execution.cpp`, `src/player/player-status.cpp`（calc_device_ability）, `src/view/status-first-page.cpp`（likert）, `src/system/gamevalue.h`" },
     { file: "Analysis-EatMagic", ja: "魔力喰い", cat: "item", desc: "杖・魔法棒・ロッドから魔力を吸収してMPへ変換する能力の成功率・MP回復量・暴発時の破損率", src: "`src/mind/mind-mage.cpp`（eat_magic）, `src/racial/racial-switcher.cpp`, `src/action/mutation-execution.cpp`" },
     { file: "Analysis-WeaponRepair", ja: "折れた武器修復", cat: "item", desc: "折れた武器・アーティファクトの修復サービス", src: "`src/market/building-craft-fix.cpp`" },
+    { file: "Analysis-FloorGeneration", ja: "フロア生成", cat: "system", desc: "ダンジョン階の生成手順（フロアサイズ・洞窟/湖/破壊・部屋とトンネル・階段・物とモンスターの配置・連結性チェック・雰囲気）と特殊フロア", src: "`src/floor/floor-generator.cpp`, `src/floor/cave-generator.cpp`, `src/room/room-generator.cpp`, `src/grid/feature-generator.cpp`, `src/floor/floor-events.cpp`" },
     { file: "Analysis-Store", ja: "店舗", cat: "system", desc: "店の在庫更新と売買価格の計算", src: "`src/store/`" },
     { file: "Analysis-Rumor", ja: "噂", cat: "system", desc: "噂の階級・種類・取得方法（宿屋/店主/巻物）と副次効果（街解禁・帰還・知識）", src: "`src/rumor/`, `src/store/rumor.cpp`, `src/store/say-comments.cpp`, `src/cmd-building/cmd-inn.cpp`" },
     { file: "Analysis-Autopick", ja: "自動拾い", cat: "system", desc: "自動拾い設定の書式とマッチング判定", src: "`src/autopick/`" },
