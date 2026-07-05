@@ -13,7 +13,7 @@ Fixed quest "The Vault": objective, reward, terrain, monsters and messages.
 | 受注箇所 | テルモラ（`BUILDING_1`） |
 | 種別 | アーティファクト発見 |
 | 対象Lv（危険度） | 30 |
-| 目標 | 指定アーティファクト |
+| 目標 | 候補アーティファクトから1つを発見（個別ページに一覧） |
 | 前提クエスト | 3: ログルス使い |
 | 報酬 | — |
 | フラグ | PRESET / ONCE |
@@ -21,6 +21,38 @@ Fixed quest "The Vault": objective, reward, terrain, monsters and messages.
 ## 達成条件 / Objective
 
 指定の **アーティファクトを発見** すると達成。
+
+## 対象アーティファクト候補 / Target artifact candidates
+
+このクエストは下記 **25 種** のうち、まだ生成されていない1つがランダムに対象アーティファクトとして選ばれる（`parse_qtw_QR`、`src/floor/fixed-map-generator.cpp`）。すべて生成済みの場合は「全滅」クエストに変化する。
+
+| ID | アーティファクト |
+| --- | --- |
+| `88` | ★『つらぬき丸』 / 'Sting' |
+| `76` | ★『グアサング』 / 'Gurthang' |
+| `90` | ★混沌の王子マーリンの / of Merlin |
+| `93` | ★更正せるセオデン王の / of Theoden |
+| `98` | ★『ロンギヌス』 / of Destiny |
+| `101` | ★不死ドゥリンの / of Durin |
+| `102` | ★旗手エオンウェの / of Eonwe |
+| `103` | ★石の手バリの / of Balli Stonehand |
+| `105` | ★ドワーフの / of the Dwarves |
+| `106` | ★『バルクケレド』 / 'Barukkheled' |
+| `110` | ★『暁の剣』 / of the Dawn |
+| `113` | ★『稲妻の拳』 / 'Thunderfist' |
+| `114` | ★『血流の刺』 / 'Bloodspike' |
+| `116` | ★『タラトル』 / 'Taratol' |
+| `118` | ★『ナル=イ=バギル』 / 'Nar-i-vagil' |
+| `119` | ★『エリリル』 / 'Eriril' |
+| `128` | ★『草薙之剣』 / 'Kusanagi-no-tsurugi' |
+| `136` | ★『ミュルニール』 / 'Mjollnir' |
+| `145` | ★『龍争虎鬪』 / of Xiaolong |
+| `155` | ★至高神ファリスの / of Falis |
+| `167` | ★『噛尾刀』 / 'Tailbiter' |
+| `208` | ★『イージス・ファング』 / 'Aegis Fang' |
+| `213` | ★天性寺聖地蔵尊の六環 / of The Bronze Octopus |
+| `227` | ★『降妖宝杖』 / of Sha Wujing |
+| `228` | ★殺人鬼エルミの / of Elmi the Murderer |
 
 ## クエストメッセージ / Messages
 
@@ -135,4 +167,4 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 02:28 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:20 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

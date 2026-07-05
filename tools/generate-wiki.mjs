@@ -3596,6 +3596,7 @@ function buildQuests() {
   const enName = new Map();
   const defs = new Map();
   const fileSrc = new Map(); // quest id -> its quest file source (for detail pages)
+  const questArtifacts = new Map(); // quest id -> [候補アーティファクトID]（Q:id:R: 行）
   for (const rel of rels) {
     let src;
     try {
@@ -3614,6 +3615,9 @@ function buildQuests() {
       });
       fileSrc.set(id, src);
     }
+    for (const m of src.matchAll(/^Q:(\d+):R:(.+)$/gm)) {
+      questArtifacts.set(Number(m[1]), m[2].split(":").map((x) => Number(x)).filter((n) => n > 0));
+    }
   }
   const ids = [...defs.keys()].sort((a, b) => a - b);
   const goal = (q) => {
@@ -3625,7 +3629,7 @@ function buildQuests() {
       }
       case 3: {
         const a = ART_BY_ID.get(q.fa_id);
-        return a ? `★${esc(a.name && a.name.ja)} / ${esc(a.name && a.name.en)}` : "指定アーティファクト";
+        return a ? `★${esc(a.name && a.name.ja)} / ${esc(a.name && a.name.en)}` : "候補アーティファクトから1つを発見（個別ページに一覧）";
       }
       case 4: return "フロアから脱出";
       case 5: return `モンスターを ${q.max_num} 体撃破`;
@@ -3692,7 +3696,9 @@ function buildQuests() {
           if (pm && Number(pm[1]) !== off && !prereq.has(off)) prereq.set(off, Number(pm[1]));
         }
       }
-      if (line.includes(":FLOOR:")) {
+      // 報酬タイル: 地形はFLOORとは限らない（ズルはGRASSに置く）。任意の地形フィーチャの
+      // object/artifact フィールドを見る。BUILDING/QUEST_ENTER は当該フィールドが0なので除外される。
+      if (/^F:.:[A-Z_0-9]+:/.test(line)) {
         const pm = guard.match(RE_QG);
         if (pm) {
           const qid = Number(pm[1]);
@@ -3753,6 +3759,21 @@ function buildQuests() {
     rows.push(["上記以外の職業（既定）", rewardItem(rec.def)]);
     return "## 報酬 / Reward\n\n達成後、依頼建物の前に出現する。**職業により異なるため全職業分を列挙**（`$CLASS` 条件つき報酬タイル由来）。\n\n" +
       mdTable(["対象職業", "報酬"], rows) + "\n\n";
+  };
+  // 候補アーティファクト（Q:id:R: 行）。宝物庫(FIND_ARTIFACT)は対象、他は報酬候補。
+  const artifactCandidates = (id) => {
+    const arts = questArtifacts.get(id);
+    if (!arts || !arts.length) return "";
+    const isFind = defs.get(id).type === 3;
+    const rows = arts.map((aid) => {
+      const a = ART_BY_ID.get(aid);
+      return [`\`${aid}\``, a ? `★${cleanName(a.name && a.name.ja)} / ${cleanName(a.name && a.name.en)}` : `#${aid}`];
+    });
+    const title = isFind ? "対象アーティファクト候補 / Target artifact candidates" : "報酬アーティファクト候補 / Reward artifact candidates";
+    const note = isFind
+      ? `このクエストは下記 **${arts.length} 種** のうち、まだ生成されていない1つがランダムに対象アーティファクトとして選ばれる（`+"`parse_qtw_QR`、`src/floor/fixed-map-generator.cpp`"+`）。すべて生成済みの場合は「全滅」クエストに変化する。`
+      : `達成時、下記 **${arts.length} 種** のうちまだ生成されていない1つがランダムに報酬アーティファクトとなる。`;
+    return `## ${title}\n\n${note}\n\n` + mdTable(["ID", "アーティファクト"], rows) + "\n\n";
   };
   // チェーン順（前提が先に来るよう並べる。同順位はID昇順）
   const chainOrder = (list) => {
@@ -3919,6 +3940,7 @@ function buildQuests() {
       `\n[← クエスト一覧 / All quests](Quests) · [🏠 ホーム / Home](Home)\n\n` +
       "## 概要 / Overview\n\n" + overview + "\n\n" +
       (cond ? "## 達成条件 / Objective\n\n" + cond + "\n\n" : "") +
+      artifactCandidates(id) +
       rewardEnum(id) +
       (msg.request.length || msg.reward.length || msg.failed.length
         ? "## クエストメッセージ / Messages\n\n" + msgBlock("依頼時", msg.request) + msgBlock("達成（報酬）時", msg.reward) + msgBlock("失敗時", msg.failed)

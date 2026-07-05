@@ -73,7 +73,7 @@ All quests defined in `lib/edit/quests/*.txt`, organised by where/when they are 
 | --- | --- | --- | --- | --- | --- | --- |
 | 2 | [下水道](Quest-2-the-sewer)<br>The Sewer | 全滅 | 15 | エリア内の全モンスターを撃破 | —（最初） | フェアノールのランプ |
 | 3 | [ログルス使い](Quest-3-logrus-master)<br>Logrus Master | 特定ユニーク撃破 | 25 | [ログルス使い / Logrus master](Monster-498-logrus-master) | 2: 下水道 | スピードの杖 |
-| 4 | [宝物庫](Quest-4-the-vault)<br>The Vault | アーティファクト発見 | 30 | 指定アーティファクト | 3: ログルス使い | — |
+| 4 | [宝物庫](Quest-4-the-vault)<br>The Vault | アーティファクト発見 | 30 | 候補アーティファクトから1つを発見（個別ページに一覧） | 3: ログルス使い | — |
 | 5 | [塔](Quest-5-the-tower)<br>The Tower | 塔 | 40 | 全エリアの全モンスターを撃破 | 4: 宝物庫 | 耐毒の指輪／職業別 1種（下記・個別ページに全列挙） |
 | 16 | [モンサルヴァト城への侵攻](Quest-16-assault-on-montsalvat)<br>Assault on Montsalvat | 全滅 | 40 | エリア内の全モンスターを撃破 | 5: 塔 | 反射のアミュレット |
 | 26 | [激戦場](Quest-26-killing-fields)<br>Killing Fields | 特定ユニーク撃破 | 50 | [マウロタウロス / Maulotaur](Monster-723-maulotaur) | 5: 塔 | \*破壊\*の杖 |
@@ -120,19 +120,19 @@ All quests defined in `lib/edit/quests/*.txt`, organised by where/when they are 
 
 | No | クエスト / Quest | 種別 | 対象Lv | 目標 | 前提 | 報酬 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [カオスの特異点](Quest-11-node-of-chaos)<br>Node of Chaos | 全滅 | 65 | エリア内の全モンスターを撃破 | —（最初） | — |
+| 11 | [カオスの特異点](Quest-11-node-of-chaos)<br>Node of Chaos | 全滅 | 65 | エリア内の全モンスターを撃破 | —（最初） | [ハルマゲドン大全] |
 
 #### 受注箇所③（依頼建物 `BUILDING_15`・1件）
 
 | No | クエスト / Quest | 種別 | 対象Lv | 目標 | 前提 | 報酬 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12 | [自然魔術の特異点](Quest-12-node-of-nature)<br>Node of Nature | 全滅 | 65 | エリア内の全モンスターを撃破 | —（最初） | — |
+| 12 | [自然魔術の特異点](Quest-12-node-of-nature)<br>Node of Nature | 全滅 | 65 | エリア内の全モンスターを撃破 | —（最初） | [自然の脅威] |
 
 #### 受注箇所④（依頼建物 `BUILDING_16`・1件）
 
 | No | クエスト / Quest | 種別 | 対象Lv | 目標 | 前提 | 報酬 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 13 | [秘術の特異点](Quest-13-node-of-arcane)<br>Node of Arcane | 全滅 | 65 | エリア内の全モンスターを撃破 | —（最初） | — |
+| 13 | [秘術の特異点](Quest-13-node-of-arcane)<br>Node of Arcane | 全滅 | 65 | エリア内の全モンスターを撃破 | —（最初） | [秘術大全] |
 
 ## ダンジョンの守護者 / Dungeon guardians
 
@@ -159,4 +159,4 @@ All quests defined in `lib/edit/quests/*.txt`, organised by where/when they are 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/towns/*.txt`, `src/market/building-quest.cpp`, `src/system/dungeon/quest-definition.h`, `src/floor/fixed-map-generator.cpp`, `src/dungeon/quest.cpp`, `src/birth/game-play-initializer.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:14 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:20 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
