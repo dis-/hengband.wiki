@@ -38,7 +38,7 @@ Fixed quest "The Tower 2": objective, reward, terrain, monsters and messages.
 | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-5.svg" alt="tower 1F"> | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-6.svg" alt="tower 2F"> | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/quest-map-7.svg" alt="tower 3F"> |
 
-<details><summary>ASCIIマップ（塔 2F・現在フロア）</summary>
+<details><summary>ASCIIマップ（塔 2F）</summary>
 
 ```
 XXXXXXXXX
@@ -54,7 +54,7 @@ XXXXXXXXX
 
 </details>
 
-**地形の凡例（現在フロア）**
+**地形の凡例（塔 2F）**
 
 | 記号 | 表示 | 地形 / 内容 |
 | --- | --- | --- |
@@ -68,4 +68,4 @@ XXXXXXXXX
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:51 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:53 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

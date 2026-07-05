@@ -4000,8 +4000,8 @@ function buildQuests() {
               mdTable(towerIds.map((tid) => `塔 ${towerLabel.get(tid)}${tid === id ? "（現在）" : ""}`),
                 [towerIds.map((tid) => `<img src="${RAW_WIKI}images/quest-map-${tid}.svg" alt="tower ${towerLabel.get(tid)}">`)]) + "\n\n"
             : "## 地形・マップ / Map\n\n初期位置と固定配置。記号の意味は下の凡例を参照。\n\n" + mapImage + "\n\n") +
-          "<details><summary>ASCIIマップ（塔 " + (q.type === 8 ? towerLabel.get(id) + "・" : "") + "現在フロア）</summary>\n\n```\n" + mapText + "\n```\n\n</details>\n\n" +
-          (terrRows.length ? "**地形の凡例（現在フロア）**\n\n" + mdTable(["記号", "表示", "地形 / 内容"], terrRows) + "\n\n" : "")
+          "<details><summary>ASCIIマップ" + (q.type === 8 ? `（塔 ${towerLabel.get(id)}）` : "") + "</summary>\n\n```\n" + mapText + "\n```\n\n</details>\n\n" +
+          (terrRows.length ? "**地形の凡例" + (q.type === 8 ? `（塔 ${towerLabel.get(id)}）` : "") + "**\n\n" + mdTable(["記号", "表示", "地形 / 内容"], terrRows) + "\n\n" : "")
         : "") +
       guideFooter("`lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`");
     detailPages.push({ file: `${questSlug(id)}.md`, content });
