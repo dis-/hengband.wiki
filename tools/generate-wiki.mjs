@@ -3363,6 +3363,7 @@ const ANALYSIS = [
     { file: "Analysis-Shooting", ja: "射撃攻撃", cat: "combat", desc: "弓・弩の射撃ダメージ・命中・射程・矢弾破損", src: "`src/combat/shoot.cpp`, `src/system/baseitem/baseitem-key.cpp`" },
     { file: "Analysis-Critical", ja: "会心の一撃", cat: "combat", desc: "近接・射撃のクリティカル判定式と威力倍率", src: "`src/combat/attack-criticality.cpp`, `src/combat/shoot.cpp`" },
     { file: "Analysis-Blows", ja: "攻撃回数", cat: "combat", desc: "近接の攻撃回数（num_blow）の決定ルール", src: "`src/player/player-status.cpp`, `src/combat/attack-power-table.cpp`" },
+    { file: "Analysis-MonsterGen", ja: "モンスター生成", cat: "monster", desc: "フロア初期配置・継続スポーン・階層による選択・経過日数のOOD（格上）化・グループ/護衛/大群・生成時の睡眠", src: "`src/monster-floor/monster-generator.cpp`, `src/monster/monster-list.cpp`（get_mon_num）, `src/monster-floor/one-monster-placer.cpp`, `src/floor/cave-generator.cpp`, `src/world/world-turn-processor.cpp`" },
     { file: "Analysis-MonsterMelee", ja: "モンスターの近接攻撃", cat: "monster", desc: "モンスター打撃の命中・効果・状態異常", src: "`src/monster-attack/`" },
     { file: "Analysis-MonsterSpells", ja: "モンスターの攻撃魔法", cat: "monster", desc: "ブレス/ボルト/ボール等のダメージ式", src: "`src/mspell/mspell-damage-calculator.cpp`" },
     { file: "Analysis-MonsterFlags", ja: "モンスターフラグ", cat: "monster", desc: "種族フラグの分類と意味", src: "`src/monster-race/`" },
