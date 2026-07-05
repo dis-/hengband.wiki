@@ -3647,6 +3647,9 @@ function buildQuests() {
   // FLOORタイル（object=ベースアイテムID / artifact=固定アーティファクトID）から取得（コメントは古い場合あり）。
   const BI_BY_ID = new Map(D.Baseitem.map((b) => [b.id, b]));
   const cleanName = (s) => esc(String(s || "").replace(/[&~]/g, "").replace(/\s+/g, " ").trim());
+  // 種別が名前だけでは分かりにくい報酬（薬・杖・指輪・アミュレット・魔法棒・ロッド・巻物）に種別を併記
+  const ITEM_CAT = legends("Baseitem").itemType || new Map();
+  const LABEL_TVALS = new Set([40, 45, 55, 65, 66, 70, 75]); // AMULET/RING/STAFF/WAND/ROD/SCROLL/POTION
   // 職業名 英→日（`$CLASS` トークンは class-info.cpp の英語名と一致）
   const CLASS_JA = new Map();
   {
@@ -3719,7 +3722,11 @@ function buildQuests() {
     }
     if (r.obj > 0) {
       const b = BI_BY_ID.get(r.obj);
-      return b ? cleanName(b.name && b.name.ja) : `#${r.obj}`;
+      if (!b) return `#${r.obj}`;
+      const nm = cleanName(b.name && b.name.ja);
+      const tv = b.itemkind && b.itemkind.type_value;
+      const c = LABEL_TVALS.has(tv) ? ITEM_CAT.get(String(tv)) : null;
+      return c ? `${nm}の${esc(c.ja)}` : nm;
     }
     return "—";
   };

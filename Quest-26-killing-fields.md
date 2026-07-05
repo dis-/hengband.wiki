@@ -15,7 +15,7 @@ Fixed quest "Killing Fields": objective, reward, terrain, monsters and messages.
 | 対象Lv（危険度） | 50 |
 | 目標 | [マウロタウロス / Maulotaur](Monster-723-maulotaur) |
 | 前提クエスト | 5: 塔 |
-| 報酬 | \*破壊\* |
+| 報酬 | \*破壊\*の杖 |
 | フラグ | PRESET / ONCE |
 
 ## 達成条件 / Objective
@@ -26,7 +26,7 @@ Fixed quest "Killing Fields": objective, reward, terrain, monsters and messages.
 
 達成後、依頼建物の前に出現する。
 
-- \*破壊\*
+- \*破壊\*の杖
 
 ## クエストメッセージ / Messages
 
@@ -107,4 +107,4 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:07 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:14 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

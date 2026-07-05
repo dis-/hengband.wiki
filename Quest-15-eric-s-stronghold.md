@@ -15,7 +15,7 @@ Fixed quest "Eric's Stronghold": objective, reward, terrain, monsters and messag
 | 対象Lv（危険度） | 70 |
 | 目標 | [王位簒奪者『エリック』 / Eric the Usurper](Monster-813-eric-the-usurper) |
 | 前提クエスト | 26: 激戦場 |
-| 報酬 | 増強 |
+| 報酬 | 増強の薬 |
 | フラグ | PRESET / ONCE |
 
 ## 達成条件 / Objective
@@ -26,7 +26,7 @@ Fixed quest "Eric's Stronghold": objective, reward, terrain, monsters and messag
 
 達成後、依頼建物の前に出現する。
 
-- 増強
+- 増強の薬
 
 ## クエストメッセージ / Messages
 
@@ -110,4 +110,4 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:07 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 07:14 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
