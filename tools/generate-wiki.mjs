@@ -3887,6 +3887,32 @@ function buildQuests() {
   // 各フロアのページに全フロアのマップを横並びで表示する。
   const towerIds = fixed.filter((x) => defs.get(x).type === 8).sort((a, b) => a - b);
   const towerLabel = new Map(towerIds.map((tid, i) => [tid, `${i + 1}F`]));
+  // クエストファイルからモンスター配置を集計: key(monster identity) -> {mid, mon, label, count}
+  const floorMonsters = (src) => {
+    const monByChar = new Map();
+    const rows = [];
+    for (const line of (src || "").split(/\r?\n/)) {
+      const fm = line.match(/^F:(.):[A-Z_0-9]+(?::(.*))?$/);
+      if (fm) { monByChar.set(fm[1], ((fm[2] || "").split(":"))[1] || "0"); continue; }
+      if (line.startsWith("D:")) rows.push(line.slice(2));
+    }
+    const mapText = rows.join("\n");
+    const out = new Map();
+    for (const [ch, field] of monByChar) {
+      const mid = monFromField(field);
+      const isRand = field.startsWith("*");
+      if (mid == null && !isRand) continue;
+      const count = mapText.split("").filter((c) => c === ch).length;
+      if (!count) continue;
+      const key = mid != null ? `m${mid}` : `r${field}`;
+      const mon = mid != null ? MON_BY_ID.get(mid) : null;
+      const label = isRand ? `ランダムモンスター（\`${field}\`）` : (mon ? monLink(mon) : `#${mid}`) + (/^c/.test(field) ? "（増殖）" : "");
+      const rec = out.get(key) || { mid: mid || 0, mon, label, count: 0 };
+      rec.count += count;
+      out.set(key, rec);
+    }
+    return out;
+  };
   const detailPages = [];
   for (const id of fixed) {
     const src = fileSrc.get(id);
@@ -3980,6 +4006,19 @@ function buildQuests() {
       : (q.type === 1 || q.type === 2) ? `目標モンスターを **${q.max_num > 1 ? q.max_num + " 体" : "1 体"}撃破** すると達成。`
       : "";
     const msgBlock = (title, lines) => lines.length ? `**${title}**\n\n> ${lines.map(esc).join("<br>")}\n\n` : "";
+    // 塔クエストは 1F〜最上階のモンスターを合算して表示（フロア別内訳＋合計）
+    const isTower = q.type === 8 && towerIds.length > 1;
+    let towerMon = null;
+    if (isTower) {
+      const perFloor = towerIds.map((tid) => floorMonsters(fileSrc.get(tid)));
+      const keys = new Set();
+      perFloor.forEach((m) => m.forEach((_, k) => keys.add(k)));
+      towerMon = [...keys].map((k) => {
+        const rec = perFloor.map((m) => m.get(k)).find(Boolean);
+        const counts = perFloor.map((m) => (m.get(k) ? m.get(k).count : 0));
+        return { label: rec.label, mon: rec.mon, mid: rec.mid, counts, total: counts.reduce((a, b) => a + b, 0) };
+      }).sort((a, b) => b.total - a.total || a.mid - b.mid);
+    }
     const lg = { ja: jaName.get(id) || String(id), en: enName.get(id) || "" };
     const content =
       pageHead(lg.ja, lg.en, `固定クエスト「${lg.ja}」の達成条件・報酬・地形・出現モンスター・クエストメッセージ。`, `Fixed quest "${lg.en}": objective, reward, terrain, monsters and messages.`) +
@@ -3991,9 +4030,15 @@ function buildQuests() {
       (msg.request.length || msg.reward.length || msg.failed.length
         ? "## クエストメッセージ / Messages\n\n" + msgBlock("依頼時", msg.request) + msgBlock("達成（報酬）時", msg.reward) + msgBlock("失敗時", msg.failed)
         : "") +
-      (monRows.length
-        ? "## 出現モンスター / Monsters\n\n" + mdTable(["記号", "表示", "モンスター", "体数"], monRows.map((r) => [`\`${r.ch === " " ? "␣" : r.ch}\``, glyphText(r.mon && r.mon.symbol), r.label, String(r.count)])) + "\n\n"
-        : "") +
+      (isTower
+        ? (towerMon.length
+            ? "## 出現モンスター（塔 全" + towerIds.length + "フロア合算） / Monsters\n\n各フロアの内訳と合計。\n\n" +
+              mdTable(["表示", "モンスター", ...towerIds.map((tid) => `塔${towerLabel.get(tid)}`), "合計"],
+                towerMon.map((r) => [glyphText(r.mon && r.mon.symbol), r.label, ...r.counts.map(String), String(r.total)])) + "\n\n"
+            : "")
+        : (monRows.length
+            ? "## 出現モンスター / Monsters\n\n" + mdTable(["記号", "表示", "モンスター", "体数"], monRows.map((r) => [`\`${r.ch === " " ? "␣" : r.ch}\``, glyphText(r.mon && r.mon.symbol), r.label, String(r.count)])) + "\n\n"
+            : "")) +
       (mapRows.length
         ? (q.type === 8 && towerIds.length > 1
             ? "## 地形・マップ（塔 全" + towerIds.length + "フロア） / Map\n\n塔は複数フロアが連続する。下は全フロアのマップを下層→上層の順に横並びで表示（このページは **塔 " + towerLabel.get(id) + "**）。各フロアの全モンスターを撃破すると次フロアへ進む。\n\n" +

@@ -22,13 +22,17 @@ Fixed quest "The Tower 2": objective, reward, terrain, monsters and messages.
 
 **塔の全フロアの全モンスターを撃破** すると達成。
 
-## 出現モンスター / Monsters
+## 出現モンスター（塔 全3フロア合算） / Monsters
 
-| 記号 | 表示 | モンスター | 体数 |
-| --- | --- | --- | --- |
-| `@` | ,（Light Red） | [絶叫おばけキノコ / Shrieker mushroom patch](Monster-40-shrieker-mushroom-patch) | 3 |
-| `d` | d（Green） | [グリーン・ドラゴン / Mature green dragon](Monster-561-mature-green-dragon) | 3 |
-| `#` | #（Yellow） | [有毒ガス / Noxious fume](Monster-884-noxious-fume) | 2 |
+各フロアの内訳と合計。
+
+| 表示 | モンスター | 塔1F | 塔2F | 塔3F | 合計 |
+| --- | --- | --- | --- | --- | --- |
+| ,（Light Red） | [絶叫おばけキノコ / Shrieker mushroom patch](Monster-40-shrieker-mushroom-patch) | 2 | 3 | 5 | 10 |
+| d（Green） | [グリーン・ドラゴン / Mature green dragon](Monster-561-mature-green-dragon) | 0 | 3 | 4 | 7 |
+| #（Yellow） | [有毒ガス / Noxious fume](Monster-884-noxious-fume) | 2 | 2 | 2 | 6 |
+| d（Green） | [ヤング・グリーン・ドラゴン / Young green dragon](Monster-461-young-green-dragon) | 3 | 0 | 0 | 3 |
+| D（Light Green） | [古代グリーン・ドラゴン / Ancient green dragon](Monster-618-ancient-green-dragon) | 0 | 0 | 1 | 1 |
 
 ## 地形・マップ（塔 全3フロア） / Map
 
@@ -68,4 +72,4 @@ XXXXXXXXX
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:53 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 08:00 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
