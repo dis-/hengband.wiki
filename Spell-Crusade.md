@@ -49,7 +49,7 @@ Spellbooks and spells of the Crusade realm.
 
 | No. | 呪文名 / Spell | 効果 / Effect | 詳細効果（ソース準拠） |
 | --- | --- | --- | --- |
-| 24 | 邪悪追放<br>Banish Evil | 視界内の全ての邪悪なモンスターをテレポートさせる。抵抗されると無効。<br>Teleports all evil monsters in sight away unless resisted. | 視界内の邪悪なモンスターを追放する。威力 100。 |
+| 24 | 邪悪追放<br>Banish Evil | 視界内の全ての邪悪なモンスターをテレポートさせる。抵抗されると無効。<br>Teleports all evil monsters in sight away unless resisted. | 視界内の邪悪なモンスターをテレポートさせて遠ざける（AWAY_EVIL）。テレポート距離 100。テレポート耐性を持つ邪悪モンスターには無効。同じ階のランダムな地点へ移動するだけで、階から除去（抹殺）されるわけではない。 |
 | 25 | ハルマゲドン<br>Armageddon | 周辺のアイテム、モンスター、地形を破壊する。<br>Destroys everything in nearby area. | 周囲一帯を破壊する。半径 12+1d4。 |
 | 26 | 目には目を<br>An Eye for an Eye | 一定時間、自分がダメージを受けたときに攻撃を行ったモンスターに対して同等のダメージを与える。<br>Gives special aura for a while. When you are attacked by a monster, the monster is injured with same amount of damage as you took. | 一定時間、受けたダメージを相手に反射する。期間 10+1d10 ターン。 |
 | 27 | 黒の防御円<br>Circle of Protection Black | 一定時間、暗黒に対する免疫を得る。<br>Gives an immunity to darkness for a while. | 一定時間、暗黒への完全免疫。期間 20+1d20 ターン。 |
@@ -62,4 +62,4 @@ Spellbooks and spells of the Crusade realm.
 
 > 🤖 このページは `lib/edit/SpellDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/SpellDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 14:16 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 00:03 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

@@ -30,7 +30,7 @@ Spellbooks and spells of the Trump realm.
 | 12 | テレポート・レベル<br>Teleport Level | 瞬時に上か下の階にテレポートする。<br>Instantly teleports you up or down a level. | 一つ上か下の階へ移動する（確認あり）。 |
 | 13 | 次元の扉<br>Dimension Door | 短距離内の指定した場所にテレポートする。<br>Teleports you to a given location. | 視界内の指定地点へテレポートする。射程 Lv/2+10。 |
 | 14 | 帰還の呪文<br>Word of Recall | 地上にいるときはダンジョンの最深階へ、ダンジョンにいるときは地上へと移動する。<br>Recalls player from dungeon to town or from town to the deepest level of dungeon. | 街と最深到達階の間を往復する。発動まで 15+1d20 ターン。 |
-| 15 | 怪物追放<br>Banish | 視界内の全てのモンスターをテレポートさせる。抵抗されると無効。<br>Teleports all monsters in sight away unless resisted. | 視界内のモンスターを階から追放する。威力 Lv×4。 |
+| 15 | 怪物追放<br>Banish | 視界内の全てのモンスターをテレポートさせる。抵抗されると無効。<br>Teleports all monsters in sight away unless resisted. | 視界内の全モンスターをテレポートさせて遠ざける（AWAY_ALL＝テレポート・アウェイ）。テレポート距離 Lv×4。テレポート耐性を持つモンスターには無効。相手は同じ階のランダムな地点へ移動するだけで、階から除去（抹殺）されるわけではない。 |
 
 ## [運命の切札] / [Trumps of Doom]
 
@@ -62,4 +62,4 @@ Spellbooks and spells of the Trump realm.
 
 > 🤖 このページは `lib/edit/SpellDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/SpellDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 00:03 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`

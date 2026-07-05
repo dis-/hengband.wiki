@@ -55,11 +55,11 @@ Spellbooks and spells of the Sorcery realm.
 | 27 | 千里眼<br>Clairvoyance | その階全体を永久に照らし、ダンジョン内すべてのアイテムを感知する。さらに、一定時間テレパシー能力を得る。<br>Maps and lights whole dungeon level. Knows all objects location. And gives telepathy for a while. | フロア全体を照らして感知する。テレパシー未所持なら一定時間ESP（期間 25+1d30 ターン）。 |
 | 28 | 魅了の視線<br>Charm monsters | 視界内の全てのモンスターを魅了する。抵抗されると無効。<br>Attempts to charm all monsters in sight. | 視界内のモンスターを魅了する。威力 Lv×2。 |
 | 29 | 錬金術<br>Alchemy | アイテム1つをお金に変える。<br>Turns an item into 1/3 of its value in gold. | アイテムを金（ゴールド）に変える。 |
-| 30 | 怪物追放<br>Banishment | 視界内の全てのモンスターをテレポートさせる。抵抗されると無効。<br>Teleports all monsters in sight away unless resisted. | 視界内のモンスターを階から追放する。威力 Lv×4。 |
+| 30 | 怪物追放<br>Banishment | 視界内の全てのモンスターをテレポートさせる。抵抗されると無効。<br>Teleports all monsters in sight away unless resisted. | 視界内の全モンスターをテレポートさせて遠ざける（AWAY_ALL＝テレポート・アウェイ）。テレポート距離 Lv×4。テレポート耐性を持つモンスターには無効。相手は同じ階のランダムな地点へ移動するだけで、階から除去（抹殺）されるわけではない。 |
 | 31 | 無傷の球<br>Globe of Invulnerability | 一定時間、ダメージを受けなくなるバリアを張る。切れた瞬間に少しターンを消費するので注意。<br>Generates a barrier which completely protects you from almost all damage. Takes a few of your turns when the barrier breaks or duration time is exceeded. | 一定時間、無敵になる。期間 4+1d4 ターン。 |
 
 ---
 
 > 🤖 このページは `lib/edit/SpellDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/SpellDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-04 22:15 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-05 00:03 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
