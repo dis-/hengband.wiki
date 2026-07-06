@@ -19,6 +19,7 @@
 | 項目 | 内容 |
 | --- | --- |
 | [モンスター生成](Analysis-MonsterGen) | フロア初期配置・継続スポーン・階層による選択・経過日数のOOD（格上）化・グループ/護衛/大群・生成時の睡眠 |
+| [特殊部屋生成](Analysis-SpecialRooms) | 巣・巣窟・ヴォールトの出現条件（部屋タイプ別の最小階と階層別頻度）、巣/巣窟のテーマ別最小階、記号別の格上モンスター生成レベル |
 | [モンスターの近接攻撃](Analysis-MonsterMelee) | モンスター打撃の命中・効果・状態異常 |
 | [モンスターの攻撃魔法](Analysis-MonsterSpells) | ブレス/ボルト/ボール等のダメージ式 |
 | [モンスターフラグ](Analysis-MonsterFlags) | 種族フラグの分類と意味 |
@@ -82,4 +83,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `mars.kmc.gr.jp/~dis/heng_wiki` 解析/* を現行ソースで再検証）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 16:17 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-06 20:23 UTC · hengband `6d4c6945c9` · `tools/generate-wiki.mjs`

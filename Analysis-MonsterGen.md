@@ -76,7 +76,7 @@
 - 上記の引き上げは `get_mon_num` の `max_level` を高めるだけなので、**「抽選」の多重抽選（40/50/10 で最深を採用）や、経過日数によるOOD化も重ねて効く**。実際の個体は表の値より更に深くなりうる。
 - 引き上げ後もユニークの討伐済み判定・生成可否などの通常の除外は同様に適用される。
 - `階` は正確には `base_level`（通常は `dun_level` と同じ）。処理中だけ `monster_level` を書き換え、直後に元へ戻す。
-- ヴォールト・巣・巣窟自体の出現条件（階層・確率・部屋数）は [フロア生成](Analysis-FloorGeneration) を参照。
+- ヴォールト・巣・巣窟自体の出現条件（階層・確率・部屋数）は [特殊部屋生成](Analysis-SpecialRooms) を参照。
 
 ## グループ・大群の頭数（place_monster_group）
 
@@ -143,4 +143,4 @@ extra は ±9 で頭打ち
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/monster-floor/monster-generator.cpp`, `src/monster/monster-list.cpp`（get_mon_num）, `src/monster-floor/one-monster-placer.cpp`, `src/floor/cave-generator.cpp`, `src/world/world-turn-processor.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-06 15:20 UTC · hengband `6d4c6945c9` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-06 20:23 UTC · hengband `6d4c6945c9` · `tools/generate-wiki.mjs`

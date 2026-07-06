@@ -3364,6 +3364,7 @@ const ANALYSIS = [
     { file: "Analysis-Critical", ja: "会心の一撃", cat: "combat", desc: "近接・射撃のクリティカル判定式と威力倍率", src: "`src/combat/attack-criticality.cpp`, `src/combat/shoot.cpp`" },
     { file: "Analysis-Blows", ja: "攻撃回数", cat: "combat", desc: "近接の攻撃回数（num_blow）の決定ルール", src: "`src/player/player-status.cpp`, `src/combat/attack-power-table.cpp`" },
     { file: "Analysis-MonsterGen", ja: "モンスター生成", cat: "monster", desc: "フロア初期配置・継続スポーン・階層による選択・経過日数のOOD（格上）化・グループ/護衛/大群・生成時の睡眠", src: "`src/monster-floor/monster-generator.cpp`, `src/monster/monster-list.cpp`（get_mon_num）, `src/monster-floor/one-monster-placer.cpp`, `src/floor/cave-generator.cpp`, `src/world/world-turn-processor.cpp`" },
+    { file: "Analysis-SpecialRooms", ja: "特殊部屋生成", cat: "monster", desc: "巣・巣窟・ヴォールトの出現条件（部屋タイプ別の最小階と階層別頻度）、巣/巣窟のテーマ別最小階、記号別の格上モンスター生成レベル", src: "`src/room/room-info-table.cpp`, `src/room/room-generator.cpp`, `src/room/rooms-nest.cpp`, `src/room/rooms-pit.cpp`, `src/room/pit-nest-util.cpp`, `src/room/rooms-vault.cpp`, `src/room/treasure-deployment.cpp`" },
     { file: "Analysis-MonsterMelee", ja: "モンスターの近接攻撃", cat: "monster", desc: "モンスター打撃の命中・効果・状態異常", src: "`src/monster-attack/`" },
     { file: "Analysis-MonsterSpells", ja: "モンスターの攻撃魔法", cat: "monster", desc: "ブレス/ボルト/ボール等のダメージ式", src: "`src/mspell/mspell-damage-calculator.cpp`" },
     { file: "Analysis-MonsterFlags", ja: "モンスターフラグ", cat: "monster", desc: "種族フラグの分類と意味", src: "`src/monster-race/`" },
@@ -3593,7 +3594,17 @@ function buildQuests() {
     [0x08, "TOWER", "塔形式で進行"],
   ];
   // Enumerate quest files from the include list, then collect every Q: line across them.
-  const listSrc = readSource("lib/edit/QuestDefinitionList.txt");
+  // NOTE: quests were migrated .txt -> per-quest .jsonc on branch feature/quest-jsonc;
+  // once QuestDefinitionList.txt is gone this legacy .txt reader can't run. Skip quest
+  // pages gracefully in that case (generate-wiki is write-only, so already-generated
+  // Quest*.md stay put) until this parser is ported to the JSONC schema.
+  let listSrc;
+  try {
+    listSrc = readSource("lib/edit/QuestDefinitionList.txt");
+  } catch {
+    console.warn("buildQuests: lib/edit/QuestDefinitionList.txt not found (quests migrated to JSONC?); skipping quest pages");
+    return [];
+  }
   const rels = [...listSrc.matchAll(/^%:(quests\/\S+\.txt)$/gm)].map((m) => `lib/edit/${m[1]}`);
   const jaName = new Map();
   const enName = new Map();
