@@ -97,14 +97,14 @@ MAZE 以外・NO_ROOM 以外のダンジョンは、複数の部屋を並べて�
 | 十字部屋 (CROSS) | 3 | 十字型・T字型の部屋 |
 | 内壁部屋 (INNER_FEAT) | 3 | 内部に壁や柱・小部屋を持つ部屋 |
 | モンスターNEST | 10 | 同種傾向のモンスターが密集する巣 |
-| モンスターPIT | 10 | 強敵が整列して詰まった巣 |
+| モンスターの巣窟（PIT） | 10 | 強敵が整列して詰まった巣窟 |
 | 小ヴォールト (LESSER_VAULT) | 10 | 固定レイアウトの宝物庫（小） |
 | 大ヴォールト (GREATER_VAULT) | 20 | 固定レイアウトの宝物庫（大・高難度） |
 | フラクタル洞窟 (FRACAVE) | 10 | 自然洞窟状の不定形空間 |
 | ランダムヴォールト (RANDOM_VAULT) | 10 | 自動生成される変則ヴォールト |
 | 円形/楕円部屋 (OVAL) | 3 | 円・楕円状の部屋 |
 | 納骨堂 (CRYPT) | 10 | 十字/円のアンデッド向き部屋 |
-| トラップPIT (TRAP_PIT) | 20 | 罠で固めたPIT |
+| トラップの巣窟 (TRAP_PIT) | 20 | 罠で固めた巣窟 |
 | トラップ部屋 (TRAP) | 20 | 罠が集中する部屋 |
 | ガラス部屋 (GLASS) | 40 | ガラス地形の部屋（GLASS_ROOM ダンジョンのみ） |
 | アーケード (ARCADE) | 1 | 店舗が並ぶ区画（ARCADE ダンジョンのみ） |
@@ -214,4 +214,4 @@ alloc_object_num = dun_level / 3       （2〜10 にクランプ）
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/floor/floor-generator.cpp`, `src/floor/cave-generator.cpp`, `src/room/room-generator.cpp`, `src/grid/feature-generator.cpp`, `src/floor/floor-events.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 16:17 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-06 15:20 UTC · hengband `6d4c6945c9` · `tools/generate-wiki.mjs`
