@@ -23,6 +23,7 @@
 | [モンスターの近接攻撃](Analysis-MonsterMelee) | モンスター打撃の命中・効果・状態異常 |
 | [モンスターの攻撃魔法](Analysis-MonsterSpells) | ブレス/ボルト/ボール等のダメージ式 |
 | [モンスターフラグ](Analysis-MonsterFlags) | 種族フラグの分類と意味 |
+| [モンスターの行動決定](Analysis-MonsterAI) | 1ターンの行動決定フロー（エネルギーと距離による足切り・起床判定・魔法詠唱の可否と選択優先順位・SMART_LEARN耐性回避・移動方向決定・逃走判断・移動先グリッド探索） |
 | [モンスター死亡処理](Analysis-MonsterDeath) | 死亡時のドロップ・召喚・クエスト処理 |
 | [敵打撃の充填魔力吸収処理](Analysis-DrainCharge) | 敵打撃による杖・魔法棒・MPの吸収 |
 
@@ -89,4 +90,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `mars.kmc.gr.jp/~dis/heng_wiki` 解析/* を現行ソースで再検証）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-08 16:58 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`

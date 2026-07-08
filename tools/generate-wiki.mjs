@@ -3368,6 +3368,7 @@ const ANALYSIS = [
     { file: "Analysis-MonsterMelee", ja: "モンスターの近接攻撃", cat: "monster", desc: "モンスター打撃の命中・効果・状態異常", src: "`src/monster-attack/`" },
     { file: "Analysis-MonsterSpells", ja: "モンスターの攻撃魔法", cat: "monster", desc: "ブレス/ボルト/ボール等のダメージ式", src: "`src/mspell/mspell-damage-calculator.cpp`" },
     { file: "Analysis-MonsterFlags", ja: "モンスターフラグ", cat: "monster", desc: "種族フラグの分類と意味", src: "`src/monster-race/`" },
+    { file: "Analysis-MonsterAI", ja: "モンスターの行動決定", cat: "monster", desc: "1ターンの行動決定フロー（エネルギーと距離による足切り・起床判定・魔法詠唱の可否と選択優先順位・SMART_LEARN耐性回避・移動方向決定・逃走判断・移動先グリッド探索）", src: "`src/monster/monster-processor.cpp`, `src/monster-floor/monster-direction.cpp`, `src/monster-floor/monster-sweep-grid.cpp`, `src/monster-floor/monster-safety-hiding.cpp`, `src/monster-floor/monster-runaway.cpp`, `src/mspell/mspell-attack.cpp`, `src/mspell/mspell-selector.cpp`, `src/mspell/improper-mspell-remover.cpp`, `src/monster/monster-status.cpp`" },
     { file: "Analysis-MonsterDeath", ja: "モンスター死亡処理", cat: "monster", desc: "死亡時のドロップ・召喚・クエスト処理", src: "`src/monster-floor/monster-death.cpp` ほか" },
     { file: "Analysis-Experience", ja: "経験値", cat: "chara", desc: "レベルアップ閾値とモンスター撃破経験値の計算", src: "`src/monster/monster-damage.cpp`, `src/player/player-status-table.cpp`" },
     { file: "Analysis-HitPoints", ja: "最大HP（ヒットポイント）", cat: "chara", desc: "体力ロール配列・ヒットダイス・CON補正・職業補正（狂戦士/スペルマスター）・一時効果による最大HPの計算", src: "`src/player/player-status.cpp`（update_max_hitpoints）, `src/spell/spells-status.cpp`（roll_hitdice）, `src/player/player-status-table.cpp`（adj_con_mhp）" },
