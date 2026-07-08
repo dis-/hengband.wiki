@@ -3401,6 +3401,7 @@ const ANALYSIS = [
     { file: "Analysis-Glass", ja: "ガラス地形", cat: "system", desc: "ガラス地形の性質（視線・破壊・通過）", src: "`lib/edit/TerrainDefinitions.jsonc`, `src/system/enums/terrain/terrain-characteristics.h`" },
     { file: "Analysis-AncientGrudge", ja: "太古の怨念", cat: "system", desc: "TY_CURSE が起こす凶悪なランダム効果", src: "`src/spell-kind/spells-random.cpp`" },
     { file: "Analysis-WizardCommand", ja: "ウィザードコマンド", cat: "system", desc: "デバッグ用ウィザードコマンド一覧", src: "`src/wizard/`" },
+    { file: "Analysis-FixedQuestJsonc", ja: "固定クエストのJSONC移行", cat: "dev", desc: "固定クエスト定義の .txt → per-quest JSONC 移行の仕様（ファイル構成・スキーマ・データモデル・旧 parse_qtw_* との挙動対応）とフォローアップ予定", src: "`lib/edit/quests/*.jsonc`, `src/info-reader/quest-reader.cpp`, `src/system/dungeon/quest-fixed-map.cpp`, `src/floor/fixed-map-generator.cpp`, `schema/Quest.schema.json`" },
   ];
   const GENERATED_ANALYSIS = [
     { file: "Analysis-AttributeTypes", ja: "AttributeType 一覧", cat: "catalog", desc: "効果属性ID（酸・火炎…）別の対象別処理（属性→効果の順引き）", src: "`src/effect/attribute-types.h`, `src/effect/effect-*-switcher.cpp`" },
@@ -3416,6 +3417,7 @@ const ANALYSIS_SIDEBAR_CATS = [
   ["chara", "🧙 キャラクター / Character"],
   ["item", "🎒 アイテム / Items"],
   ["system", "⚙️ システム・その他 / System"],
+  ["dev", "🛠️ 開発 / Development"],
 ];
 
 function buildAnalysis() {
@@ -3436,6 +3438,7 @@ function buildAnalysis() {
     ["chara", "🧙 キャラクター / Character"],
     ["item", "🎒 アイテム / Items"],
     ["system", "⚙️ システム・その他 / System"],
+    ["dev", "🛠️ 開発 / Development"],
     ["catalog", "🗂️ 逆引き・一覧 / Catalogs"],
   ];
   const idx = [

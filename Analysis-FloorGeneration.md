@@ -214,4 +214,4 @@ alloc_object_num = dun_level / 3       （2〜10 にクランプ）
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/floor/floor-generator.cpp`, `src/floor/cave-generator.cpp`, `src/room/room-generator.cpp`, `src/grid/feature-generator.cpp`, `src/floor/floor-events.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-06 15:20 UTC · hengband `6d4c6945c9` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`

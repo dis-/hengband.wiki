@@ -136,4 +136,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/timed-effect/player-stun.cpp`, `src/status/bad-status-setter.cpp`, `src/core/magic-effects-timeout-reducer.cpp`, `src/monster/monster-status.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 08:09 UTC · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`

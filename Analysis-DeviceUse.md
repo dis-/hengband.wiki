@@ -133,4 +133,4 @@ if (chance < 3)  chance = 3
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/object-use/zapwand-execution.cpp`, `src/object-use/use-execution.cpp`, `src/object-use/zaprod-execution.cpp`, `src/player/player-status.cpp`（calc_device_ability）, `src/view/status-first-page.cpp`（likert）, `src/system/gamevalue.h`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-04 23:50 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`

@@ -112,4 +112,4 @@ level_index = min(10, round(現在階 / 10))          # 出現比テーブルの
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/room/room-info-table.cpp`, `src/room/room-generator.cpp`, `src/room/rooms-nest.cpp`, `src/room/rooms-pit.cpp`, `src/room/pit-nest-util.cpp`, `src/room/rooms-vault.cpp`, `src/room/treasure-deployment.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-06 20:23 UTC · hengband `6d4c6945c9` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`

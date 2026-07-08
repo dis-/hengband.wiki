@@ -33,4 +33,4 @@ Bilingual (Japanese / English) reference tables auto-generated from Hengband's g
 
 > 🤖 全ページ自動生成。手動編集しないでください（`tools/generate-wiki.mjs` で再生成）。
 > All pages auto-generated — do not edit by hand (regenerate via `tools/generate-wiki.mjs`).
-> 生成 / Generated: 2026-07-05 01:47 UTC · hengband `5ebae9734b`
+> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4`
