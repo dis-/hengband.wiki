@@ -15,7 +15,7 @@ Fixed quest "Doom Quest 2": objective, reward, terrain, monsters and messages.
 | 対象Lv（危険度） | 55 |
 | 目標 | エリア内の全モンスターを撃破 |
 | 前提クエスト | — |
-| 報酬 | 体力回復の杖 |
+| 報酬 | 体力回復の杖 / Staff of Healing |
 | フラグ | PRESET / ONCE |
 
 ## 達成条件 / Objective
@@ -26,7 +26,7 @@ Fixed quest "Doom Quest 2": objective, reward, terrain, monsters and messages.
 
 達成後、依頼建物の前に出現する。
 
-- 体力回復の杖
+- 体力回復の杖 / Staff of Healing
 
 ## クエストメッセージ / Messages
 
@@ -114,4 +114,4 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-09 06:08 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`

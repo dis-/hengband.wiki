@@ -15,7 +15,7 @@ Fixed quest "Warg problem": objective, reward, terrain, monsters and messages.
 | 対象Lv（危険度） | 5 |
 | 目標 | [ワーグ / Warg](Monster-257-warg) ×16 |
 | 前提クエスト | 1: 盗賊の隠れ家 |
-| 報酬 | ライト・クロスボウ |
+| 報酬 | ライト・クロスボウ / Light Crossbow |
 | フラグ | - |
 
 ## 達成条件 / Objective
@@ -26,7 +26,7 @@ Fixed quest "Warg problem": objective, reward, terrain, monsters and messages.
 
 達成後、依頼建物の前に出現する。
 
-- ライト・クロスボウ
+- ライト・クロスボウ / Light Crossbow
 
 ## クエストメッセージ / Messages
 
@@ -47,4 +47,4 @@ Fixed quest "Warg problem": objective, reward, terrain, monsters and messages.
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:07 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-09 06:08 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`

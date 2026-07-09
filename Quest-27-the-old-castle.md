@@ -28,7 +28,7 @@ Fixed quest "The Old Castle": objective, reward, terrain, monsters and messages.
 
 | 対象職業 | 報酬 |
 | --- | --- |
-| 鍛冶師 | 万色ドラゴン・スケイルメイル |
+| 鍛冶師 | 万色ドラゴン・スケイルメイル / Multi-Hued Dragon Scale Mail |
 | 観光客 | ★プラチナイェンダー印エクスプレスカード / Platinum Yendorian Express Card |
 | レンジャー・アーチャー | ★ロング・ボウ『与一の弓』 / The Long Bow of Yoichi |
 | 戦士・狂戦士 | ★グレート・ソード『ドラゴンころし』 / The Two-Handed Sword 'Dragon slayer' |
@@ -178,4 +178,4 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-09 06:01 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-09 06:08 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`

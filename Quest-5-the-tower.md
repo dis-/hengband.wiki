@@ -15,7 +15,7 @@ Fixed quest "The Tower": objective, reward, terrain, monsters and messages.
 | 対象Lv（危険度） | 40 |
 | 目標 | 全エリアの全モンスターを撃破 |
 | 前提クエスト | 4: 宝物庫 |
-| 報酬 | 耐毒の指輪／職業別 1種（下記・個別ページに全列挙） |
+| 報酬 | 耐毒の指輪 / Ring of Poison Resistance／職業別 1種（下記・個別ページに全列挙） |
 | フラグ | PRESET / TOWER |
 
 ## 達成条件 / Objective
@@ -28,8 +28,8 @@ Fixed quest "The Tower": objective, reward, terrain, monsters and messages.
 
 | 対象職業 | 報酬 |
 | --- | --- |
-| パラディン（領域: Death） | 耐毒の指輪 |
-| 上記以外の職業（既定） | 耐毒の指輪 |
+| パラディン（領域: Death） | 耐毒の指輪 / Ring of Poison Resistance |
+| 上記以外の職業（既定） | 耐毒の指輪 / Ring of Poison Resistance |
 
 ## クエストメッセージ / Messages
 
@@ -96,4 +96,4 @@ XXXXXXXXXXX
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 08:00 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-09 06:08 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`

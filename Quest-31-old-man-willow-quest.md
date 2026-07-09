@@ -15,7 +15,7 @@ Fixed quest "Old Man Willow Quest": objective, reward, terrain, monsters and mes
 | 対象Lv（危険度） | 22 |
 | 目標 | エリア内の全モンスターを撃破 |
 | 前提クエスト | 34: もの言えぬ証人 |
-| 報酬 | 耐混乱の指輪 |
+| 報酬 | 耐混乱の指輪 / Ring of Confusion Resistance |
 | フラグ | PRESET / ONCE |
 
 ## 達成条件 / Objective
@@ -26,7 +26,7 @@ Fixed quest "Old Man Willow Quest": objective, reward, terrain, monsters and mes
 
 達成後、依頼建物の前に出現する。
 
-- 耐混乱の指輪
+- 耐混乱の指輪 / Ring of Confusion Resistance
 
 ## クエストメッセージ / Messages
 
@@ -99,4 +99,4 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-09 06:08 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`

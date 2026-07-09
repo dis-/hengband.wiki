@@ -828,6 +828,27 @@ const TERR_BY_KEY = new Map(D.Terrain.map((f) => [f.key, f]));
   }
 }
 
+// ベースアイテム名をゲーム内表記（鑑定済）へ変換する (src/flavor/tval-description-switcher.cpp 準拠)。
+// JSONC の name はテンプレートの「%」置換部のみ（例: 薬 sv=SPEED → "スピード"、ゲーム内は「スピードの薬」）。
+// FOOD は sv<32 がキノコ（%のキノコ）、以降は完成名。EN は "&"/"~" マーカーを除去。
+const BASEITEM_NAME_WRAP = new Map([
+  [40, ["%のアミュレット", "Amulet of %"]],
+  [45, ["%の指輪", "Ring of %"]],
+  [55, ["%の杖", "Staff of %"]],
+  [65, ["%の魔法棒", "Wand of %"]],
+  [66, ["%のロッド", "Rod of %"]],
+  [70, ["%の巻物", "Scroll of %"]],
+  [75, ["%の薬", "Potion of %"]],
+]);
+function baseitemInGameName(b) {
+  const strip = (s) => String(s || "").replace(/[&~]/g, "").replace(/\s+/g, " ").trim();
+  const ja = strip(b?.name?.ja);
+  const en = strip(b?.name?.en);
+  const tv = b?.itemkind?.type_value;
+  const wrap = tv === 80 && b?.itemkind?.subtype_value < 32 ? ["%のキノコ", "Mushroom of %"] : BASEITEM_NAME_WRAP.get(tv);
+  return wrap ? { ja: wrap[0].replace("%", ja), en: wrap[1].replace("%", en) } : { ja, en };
+}
+
 const ART_BY_ID = new Map(D.Artifact.map((a) => [a.id, a]));
 const MON_BANDS = [[0, 4], [5, 9], [10, 19], [20, 29], [30, 39], [40, 49], [50, 69], [70, 99], [100, 9999]];
 
@@ -2560,7 +2581,8 @@ function buildCharacterSetupPages() {
     const isCeremony = e.monTok === "VICTORY";
     const phase = e.index <= arenaEntries.length - 2 ? `${e.index}` : "真の最終戦";
     const mon = isCeremony ? "優勝セレモニー / Victory ceremony" : e.mon ? monLink(e.mon) : `\`${e.monTok}\``;
-    const item = e.itemKindTok === "NONE" ? "-" : e.item ? `${esc(e.item.name?.ja)} / ${esc(e.item.name?.en)}` : `\`${e.itemKindTok}:${e.svalTok}\``;
+    const nm = e.item ? baseitemInGameName(e.item) : null;
+    const item = e.itemKindTok === "NONE" ? "-" : nm ? `${esc(nm.ja)} / ${esc(nm.en)}` : `\`${e.itemKindTok}:${e.svalTok}\``;
     return [phase, mon, e.mon?.level ?? "", item];
   });
   const arena =
@@ -3699,9 +3721,6 @@ function buildQuests() {
   // FLOORタイル（object=ベースアイテムID / artifact=固定アーティファクトID）から取得（コメントは古い場合あり）。
   const BI_BY_ID = new Map(D.Baseitem.map((b) => [b.id, b]));
   const cleanName = (s) => esc(String(s || "").replace(/[&~]/g, "").replace(/\s+/g, " ").trim());
-  // 種別が名前だけでは分かりにくい報酬（薬・杖・指輪・アミュレット・魔法棒・ロッド・巻物）に種別を併記
-  const ITEM_CAT = legends("Baseitem").itemType || new Map();
-  const LABEL_TVALS = new Set([40, 45, 55, 65, 66, 70, 75]); // AMULET/RING/STAFF/WAND/ROD/SCROLL/POTION
   // 職業名 英→日（`$CLASS` トークンは class-info.cpp の英語名と一致）
   const CLASS_JA = new Map();
   {
@@ -3777,10 +3796,8 @@ function buildQuests() {
     if (r.obj > 0) {
       const b = BI_BY_ID.get(r.obj);
       if (!b) return `#${r.obj}`;
-      const nm = cleanName(b.name && b.name.ja);
-      const tv = b.itemkind && b.itemkind.type_value;
-      const c = LABEL_TVALS.has(tv) ? ITEM_CAT.get(String(tv)) : null;
-      return c ? `${nm}の${esc(c.ja)}` : nm;
+      const n = baseitemInGameName(b);
+      return `${esc(n.ja)}${n.en ? " / " + esc(n.en) : ""}`;
     }
     return "—";
   };
