@@ -3404,10 +3404,13 @@ const ANALYSIS = [
     { file: "Analysis-WizardCommand", ja: "ウィザードコマンド", cat: "system", desc: "デバッグ用ウィザードコマンド一覧", src: "`src/wizard/`" },
     { file: "Analysis-FixedQuestJsonc", ja: "固定クエストのJSONC移行", cat: "dev", desc: "固定クエスト定義の .txt → per-quest JSONC 移行の仕様（ファイル構成・スキーマ・データモデル・旧 parse_qtw_* との挙動対応）とフォローアップ予定", src: "`lib/edit/quests/*.jsonc`, `src/info-reader/quest-reader.cpp`, `src/system/dungeon/quest-fixed-map.cpp`, `src/floor/fixed-map-generator.cpp`, `schema/Quest.schema.json`" },
   ];
+  // Categorised to match the sidebar's Analysis grouping (buildSidebar): Resistances and
+  // Mutations sit under Character, AttributeType under System (last, after the system prose
+  // pages). Score is injected at the top of the System section in the index loop below.
   const GENERATED_ANALYSIS = [
-    { file: "Analysis-AttributeTypes", ja: "AttributeType 一覧", cat: "catalog", desc: "効果属性ID（酸・火炎…）別の対象別処理（属性→効果の順引き）", src: "`src/effect/attribute-types.h`, `src/effect/effect-*-switcher.cpp`" },
-    { file: "Resistances", ja: "プレイヤー耐性一覧", cat: "catalog", desc: "耐性・免疫・弱点・能力値維持・防御能力の具体的効果（耐性→軽減の逆引き）", src: "`src/object-enchant/tr-types.h`" },
-    { file: "Mutations", ja: "突然変異一覧", cat: "catalog", desc: "発動型・ランダム発動型・常時型の全96種を種類別に分類", src: "`src/mutation/mutation-flag-types.h`" },
+    { file: "Resistances", ja: "プレイヤー耐性一覧", cat: "chara", desc: "耐性・免疫・弱点・能力値維持・防御能力の具体的効果（耐性→軽減の逆引き）", src: "`src/object-enchant/tr-types.h`" },
+    { file: "Mutations", ja: "突然変異一覧", cat: "chara", desc: "発動型・ランダム発動型・常時型の全96種を種類別に分類", src: "`src/mutation/mutation-flag-types.h`" },
+    { file: "Analysis-AttributeTypes", ja: "AttributeType 一覧", cat: "system", desc: "効果属性ID（酸・火炎…）別の対象別処理（属性→効果の順引き）", src: "`src/effect/attribute-types.h`, `src/effect/effect-*-switcher.cpp`" },
   ];
 
 // Sidebar shares ANALYSIS above; these are the per-category groups it renders (combat/
@@ -3433,6 +3436,9 @@ function buildAnalysis() {
   }));
   const attributeTypePages = buildAttributeTypeAnalysisPages();
 
+  // Same categories and order as the sidebar (ANALYSIS_SIDEBAR_CATS); no separate Catalogs
+  // group — its pages are folded into Character (Resistances/Mutations) and System (Score,
+  // AttributeType) to mirror the sidebar exactly.
   const CATS = [
     ["combat", "⚔️ 戦闘 / Combat"],
     ["monster", "👹 モンスター / Monsters"],
@@ -3440,7 +3446,6 @@ function buildAnalysis() {
     ["item", "🎒 アイテム / Items"],
     ["system", "⚙️ システム・その他 / System"],
     ["dev", "🛠️ 開発 / Development"],
-    ["catalog", "🗂️ 逆引き・一覧 / Catalogs"],
   ];
   const idx = [
     "# 解析 / Analysis",
@@ -3452,10 +3457,12 @@ function buildAnalysis() {
     const rows = ALL_ANALYSIS.filter((e) => e.cat === c);
     if (!rows.length) continue;
     idx.push(`## ${label}`, "", "| 項目 | 内容 |", "| --- | --- |");
+    // System leads with Score (its own guide page, not in ANALYSIS), matching the sidebar.
+    if (c === "system") idx.push(`| [スコアの算出方法 / Scoring](Score) | ハイスコアの計算式 |`);
     for (const e of rows) idx.push(`| [${e.ja}](${e.file}) | ${e.desc} |`);
     idx.push("");
   }
-  idx.push("※ 旧 Wiki「解析」の全項目を移植し、現行ソースで再検証・再導出済みです。関連: [スコアの算出方法](Score) ・ [鉄人オプション](Ironman)。");
+  idx.push("※ 旧 Wiki「解析」の全項目を移植し、現行ソースで再検証・再導出済みです。関連: [鉄人オプション](Ironman)。");
   const analysisIndex = idx.join("\n") + guideFooter("`mars.kmc.gr.jp/~dis/heng_wiki` 解析/* を現行ソースで再検証");
 
   return [{ file: "Analysis.md", content: analysisIndex }, ...analysisPages, ...attributeTypePages];

@@ -49,6 +49,8 @@
 | [暗黒領域の失敗ペナルティ](Analysis-DarkRealmPenalty) | 死の領域などの詠唱失敗時の副作用 |
 | [最大MPへの装備重量ペナルティ](Analysis-ArmorManaPenalty) | 装備重量・籠手による最大MP減少 |
 | [騎乗時処理](Analysis-Riding) | 騎乗の速度・落馬判定・戦闘への影響 |
+| [プレイヤー耐性一覧](Resistances) | 耐性・免疫・弱点・能力値維持・防御能力の具体的効果（耐性→軽減の逆引き） |
+| [突然変異一覧](Mutations) | 発動型・ランダム発動型・常時型の全96種を種類別に分類 |
 
 ## 🎒 アイテム / Items
 
@@ -63,6 +65,7 @@
 
 | 項目 | 内容 |
 | --- | --- |
+| [スコアの算出方法 / Scoring](Score) | ハイスコアの計算式 |
 | [フロア生成](Analysis-FloorGeneration) | ダンジョン階の生成手順（フロアサイズ・洞窟/湖/破壊・部屋とトンネル・階段・物とモンスターの配置・連結性チェック・雰囲気）と特殊フロア |
 | [店舗](Analysis-Store) | 店の在庫更新と売買価格の計算 |
 | [噂](Analysis-Rumor) | 噂の階級・種類・取得方法（宿屋/店主/巻物）と副次効果（街解禁・帰還・知識） |
@@ -70,6 +73,7 @@
 | [ガラス地形](Analysis-Glass) | ガラス地形の性質（視線・破壊・通過） |
 | [太古の怨念](Analysis-AncientGrudge) | TY_CURSE が起こす凶悪なランダム効果 |
 | [ウィザードコマンド](Analysis-WizardCommand) | デバッグ用ウィザードコマンド一覧 |
+| [AttributeType 一覧](Analysis-AttributeTypes) | 効果属性ID（酸・火炎…）別の対象別処理（属性→効果の順引き） |
 
 ## 🛠️ 開発 / Development
 
@@ -77,17 +81,9 @@
 | --- | --- |
 | [固定クエストのJSONC移行](Analysis-FixedQuestJsonc) | 固定クエスト定義の .txt → per-quest JSONC 移行の仕様（ファイル構成・スキーマ・データモデル・旧 parse_qtw_* との挙動対応）とフォローアップ予定 |
 
-## 🗂️ 逆引き・一覧 / Catalogs
-
-| 項目 | 内容 |
-| --- | --- |
-| [AttributeType 一覧](Analysis-AttributeTypes) | 効果属性ID（酸・火炎…）別の対象別処理（属性→効果の順引き） |
-| [プレイヤー耐性一覧](Resistances) | 耐性・免疫・弱点・能力値維持・防御能力の具体的効果（耐性→軽減の逆引き） |
-| [突然変異一覧](Mutations) | 発動型・ランダム発動型・常時型の全96種を種類別に分類 |
-
-※ 旧 Wiki「解析」の全項目を移植し、現行ソースで再検証・再導出済みです。関連: [スコアの算出方法](Score) ・ [鉄人オプション](Ironman)。
+※ 旧 Wiki「解析」の全項目を移植し、現行ソースで再検証・再導出済みです。関連: [鉄人オプション](Ironman)。
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `mars.kmc.gr.jp/~dis/heng_wiki` 解析/* を現行ソースで再検証）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-08 16:58 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-09 02:37 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
