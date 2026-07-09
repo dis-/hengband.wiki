@@ -652,14 +652,26 @@ const HANDLERS = {
       const g = e.generation || {};
       return `${g.objGood ?? ""}%/${g.objGreat ?? ""}%`;
     },
+    // 最深階の守護者・配置アイテムをゲーム内表記へ展開（守護者はモンスター詳細へのリンク、
+    // アーティファクトは合成済みフルネームに★、ベースアイテムは baseitemInGameName で鑑定済表記）。
     "@finalFloor": (e) => {
       const ff = e.final_floor;
       if (!ff) return "—";
       const p = [];
-      if (ff.guardian != null) p.push(`guardian#${ff.guardian}`);
-      if (ff.object != null) p.push(`object#${ff.object}`);
-      if (ff.artifact != null) p.push(`artifact#${ff.artifact}`);
-      return p.join(", ") || "—";
+      if (ff.guardian != null) {
+        const m = MON_BY_ID.get(ff.guardian);
+        p.push(`守護者/Guardian: ${m ? monLink(m) : `#${ff.guardian}`}`);
+      }
+      if (ff.object != null) {
+        const b = D.Baseitem.find((x) => x.id === ff.object);
+        const n = b ? baseitemInGameName(b) : null;
+        p.push(`配置/Placed: ${n ? `${esc(n.ja)} / ${esc(n.en)}` : `object#${ff.object}`}`);
+      }
+      if (ff.artifact != null) {
+        const a = ART_BY_ID.get(ff.artifact);
+        p.push(`配置/Placed: ${a?.name ? `★${esc(a.name.ja)} / ${esc(a.name.en)}` : `artifact#${ff.artifact}`}`);
+      }
+      return p.join(" ・ ") || "—";
     },
     "monsters.flagsMode": (e, L) => {
       const v = getPath(e, "monsters.flagsMode");

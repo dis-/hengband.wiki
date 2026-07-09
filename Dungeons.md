@@ -49,7 +49,7 @@ Dungeon definitions for Hengband. These govern the 21 dungeons the player can de
 - **種別条件 / Filter mode**: いずれかを満たす/Match any flag
 - **出現記号 / Symbols**: y
 - **生成フラグ / Gen flags**: ヴォルトなし, 初心者向け, 洞窟
-- **最深階配置 / Final floor**: guardian#237, object#426
+- **最深階配置 / Final floor**: 守護者/Guardian: [イークの大王『ボルドール』 / Boldor, King of the Yeeks](Monster-237-boldor-king-of-the-yeeks) ・ 配置/Placed: 耐光耐暗の指輪 / Ring of Light and Darkness Resistance
 - **良/優品率 / Good/Great %**: 75%/20%
 - **通常モンスター率 / Normal rate %**: 25
 
@@ -69,7 +69,7 @@ Dungeon definitions for Hengband. These govern the 21 dungeons the player can de
 - **巣穴 (pit) / Pits**: オーク, シンボル(善), シンボル(悪)
 - **巣 (nest) / Nests**: クローン, シンボル(善), シンボル(悪), 狂気, 犬小屋
 - **生成フラグ / Gen flags**: 洞窟, 水の川, 洞穴(巨大空洞), 樹木の湖, 破壊された領域, 最大
-- **最深階配置 / Final floor**: guardian#373, object#148
+- **最深階配置 / Final floor**: 守護者/Guardian: [ウルク=ハイの大王『アゾグ』 / Azog, King of the Uruk-Hai](Monster-373-azog-king-of-the-uruk-hai) ・ 配置/Placed: 氷の指輪 / Ring of Ice
 - **良/優品率 / Good/Great %**: 75%/20%
 - **通常モンスター率 / Normal rate %**: 15
 
@@ -85,7 +85,7 @@ Dungeon definitions for Hengband. These govern the 21 dungeons the player can de
 - **荒野座標 (y,x) / Wild (y,x)**: 57, 31
 - **種別条件 / Filter mode**: 制限なし/No restriction
 - **生成フラグ / Gen flags**: 迷路, 最小, 地図を忘れる
-- **最深階配置 / Final floor**: guardian#1034, object#354
+- **最深階配置 / Final floor**: 守護者/Guardian: [『迷宮のミノタウロス』 / The Minotaur of the Labyrinth](Monster-1034-the-minotaur-of-the-labyrinth) ・ 配置/Placed: 帰還のロッド / Rod of Recall
 - **良/優品率 / Good/Great %**: 75%/20%
 - **通常モンスター率 / Normal rate %**: 100
 
@@ -123,7 +123,7 @@ Dungeon definitions for Hengband. These govern the 21 dungeons the player can de
 - **巣穴 (pit) / Pits**: 狂気, シンボル(悪), デーモン
 - **巣 (nest) / Nests**: クローン, ゼリー, シンボル(悪), ミミック, 狂気, 犬小屋, アンデッド
 - **生成フラグ / Gen flags**: 水の川, 破壊された領域, 闘技場(障害物なし広間), 水の湖, 瓦礫の湖, 毒の湖, 毒の川
-- **最深階配置 / Final floor**: guardian#804, artifact#89
+- **最深階配置 / Final floor**: 守護者/Guardian: [エンペラー・リッチ『ベクナ』 / Vecna, the Emperor Lich](Monster-804-vecna-the-emperor-lich) ・ 配置/Placed: ★シミター『ソウルソード』 / The Scimitar 'Soulsword'
 - **良/優品率 / Good/Great %**: 75%/20%
 - **通常モンスター率 / Normal rate %**: 6
 
@@ -143,7 +143,7 @@ Dungeon definitions for Hengband. These govern the 21 dungeons the player can de
 - **巣穴 (pit) / Pits**: オーク
 - **巣 (nest) / Nests**: ゼリー, ミミック, 犬小屋
 - **生成フラグ / Gen flags**: 扉なし, 水の川
-- **最深階配置 / Final floor**: guardian#481, object#592
+- **最深階配置 / Final floor**: 守護者/Guardian: [闇の蜘蛛『シェロブ』 / Shelob, Spider of Darkness](Monster-481-shelob-spider-of-darkness) ・ 配置/Placed: 毒針 / Poison Needle
 - **良/優品率 / Good/Great %**: 75%/20%
 - **通常モンスター率 / Normal rate %**: 23
 
@@ -162,7 +162,7 @@ Dungeon definitions for Hengband. These govern the 21 dungeons the player can de
 - **巣穴 (pit) / Pits**: オーク, トロル, 巨人, 狂気, シンボル(善), シンボル(悪), ドラゴン, デーモン
 - **巣 (nest) / Nests**: クローン, シンボル(善), シンボル(悪), ミミック, 狂気, 犬小屋, 動物園, アンデッド
 - **生成フラグ / Gen flags**: 洞窟, 洞穴(巨大空洞), 溶岩の湖, 溶岩の川, 破壊された領域
-- **最深階配置 / Final floor**: guardian#972, object#629
+- **最深階配置 / Final floor**: 守護者/Guardian: [火竜山の魔竜『シューティングスター』 / Shooting Star the Red Dragon](Monster-972-shooting-star-the-red-dragon) ・ 配置/Placed: 魔力の嵐の杖 / Staff of Mana Storm
 - **良/優品率 / Good/Great %**: 80%/30%
 - **通常モンスター率 / Normal rate %**: 0
 
@@ -215,7 +215,7 @@ Dungeon definitions for Hengband. These govern the 21 dungeons the player can de
 - **種別条件 / Filter mode**: いずれかを満たす/Match any flag
 - **モンスター種別 / Monster kinds**: 泳ぐことができる, 飛行可能, 水棲生物, 海洋に出現
 - **生成フラグ / Gen flags**: 水の湖, 水の川, 破壊された領域
-- **最深階配置 / Final floor**: guardian#854, artifact#107
+- **最深階配置 / Final floor**: 守護者/Guardian: [ミドガルドの大蛇『ヨルムンガンド』 / Jormungand the Midgard Serpent](Monster-854-jormungand-the-midgard-serpent) ・ 配置/Placed: ★憤怒の三叉槍 / The Trifurcate Spear of Wrath
 - **良/優品率 / Good/Great %**: 80%/30%
 - **通常モンスター率 / Normal rate %**: 0
 
@@ -235,7 +235,7 @@ Dungeon definitions for Hengband. These govern the 21 dungeons the player can de
 - **巣穴 (pit) / Pits**: オーク, トロル, 巨人, 狂気, シンボル(善), シンボル(悪), 教会, デーモン, ダークエルフ
 - **巣 (nest) / Nests**: クローン, ゼリー, シンボル(善), シンボル(悪), ミミック, 狂気, 教会, アンデッド
 - **生成フラグ / Gen flags**: 闘技場(障害物なし広間), 洞窟なし, カーテン, ガラスの部屋
-- **最深階配置 / Final floor**: guardian#882
+- **最深階配置 / Final floor**: 守護者/Guardian: [皇帝『レイザーク』 / Layzark, the Emperor](Monster-882-layzark-the-emperor)
 - **良/優品率 / Good/Great %**: 75%/20%
 - **通常モンスター率 / Normal rate %**: 25
 
@@ -254,7 +254,7 @@ Dungeon definitions for Hengband. These govern the 21 dungeons the player can de
 - **巣穴 (pit) / Pits**: 狂気, シンボル(悪), ドラゴン, デーモン
 - **巣 (nest) / Nests**: クローン, ゼリー, シンボル(善), シンボル(悪), ミミック, 狂気, アンデッド
 - **生成フラグ / Gen flags**: 闘技場(障害物なし広間), 大きい, 水の川, 水の湖, 酸の湖, 酸の川, 毒の湖, 毒の川
-- **最深階配置 / Final floor**: guardian#857, artifact#129
+- **最深階配置 / Final floor**: 守護者/Guardian: [『偉大なるクトゥルフ』 / Great Cthulhu](Monster-857-great-cthulhu) ・ 配置/Placed: ★万色ドラゴン・スケイルメイル『剣竜の鎧』 / The Multi-Hued Dragon Scale Mail 'Razorback'
 - **良/優品率 / Good/Great %**: 75%/20%
 - **通常モンスター率 / Normal rate %**: 25
 
@@ -274,7 +274,7 @@ Dungeon definitions for Hengband. These govern the 21 dungeons the player can de
 - **巣穴 (pit) / Pits**: オーク, トロル, 巨人, シンボル(善), シンボル(悪), ドラゴン
 - **巣 (nest) / Nests**: クローン, ゼリー, シンボル(善), シンボル(悪), ミミック, 犬小屋, 動物園
 - **生成フラグ / Gen flags**: 水の川, 洞窟, 洞穴(巨大空洞), 扉なし, 最大
-- **最深階配置 / Final floor**: guardian#468, object#239
+- **最深階配置 / Final floor**: 守護者/Guardian: [大鷲王『ソロンドール』 / Thorondor](Monster-468-thorondor) ・ 配置/Placed: 新生の薬 / Potion of New Life
 - **良/優品率 / Good/Great %**: 75%/20%
 - **通常モンスター率 / Normal rate %**: 25
 
@@ -342,7 +342,7 @@ Dungeon definitions for Hengband. These govern the 21 dungeons the player can de
 - **種別条件 / Filter mode**: いずれかを満たす/Match any flag
 - **モンスター種別 / Monster kinds**: カメレオン
 - **生成フラグ / Gen flags**: 洞穴(巨大空洞), 水の川, 溶岩の川, 闘技場(障害物なし広間), 破壊された領域, 水の湖, 溶岩の湖, 瓦礫の湖, 樹木の湖, カメレオン出現
-- **最深階配置 / Final floor**: guardian#1041, object#617
+- **最深階配置 / Final floor**: 守護者/Guardian: [カメレオンの王 / Chameleon Lord](Monster-1041-chameleon-lord) ・ 配置/Placed: 突然変異の薬 / Potion of Polymorph
 - **良/優品率 / Good/Great %**: 75%/20%
 - **通常モンスター率 / Normal rate %**: 0
 
@@ -360,7 +360,7 @@ Dungeon definitions for Hengband. These govern the 21 dungeons the player can de
 - **巣穴 (pit) / Pits**: オーク, トロル, 巨人, 狂気, シンボル(善), シンボル(悪), 教会, ドラゴン, デーモン, ダークエルフ
 - **巣 (nest) / Nests**: クローン, ゼリー, シンボル(善), シンボル(悪), ミミック, 狂気, 犬小屋, 動物園, 教会, アンデッド
 - **生成フラグ / Gen flags**: 洞穴(巨大空洞), 水の川, 溶岩の川, 闘技場(障害物なし広間), 破壊された領域, 小さい, ガラスの部屋, 水の湖, 溶岩の湖, 瓦礫の湖, 樹木の湖, 酸の湖, 酸の川, 毒の湖, 毒の川, 暗黒(照明なし)
-- **最深階配置 / Final floor**: guardian#803
+- **最深階配置 / Final floor**: 守護者/Guardian: [生ける虚無『ヌル』 / Null the Living Void](Monster-803-null-the-living-void)
 - **良/優品率 / Good/Great %**: 80%/30%
 - **通常モンスター率 / Normal rate %**: 100
 
@@ -517,4 +517,4 @@ Dungeon definitions for Hengband. These govern the 21 dungeons the player can de
 
 > 🤖 このページは `lib/edit/DungeonDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/DungeonDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-09 06:24 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
