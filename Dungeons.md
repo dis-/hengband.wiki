@@ -123,7 +123,7 @@ Dungeon definitions for Hengband. These govern the 21 dungeons the player can de
 - **巣穴 (pit) / Pits**: 狂気, シンボル(悪), デーモン
 - **巣 (nest) / Nests**: クローン, ゼリー, シンボル(悪), ミミック, 狂気, 犬小屋, アンデッド
 - **生成フラグ / Gen flags**: 水の川, 破壊された領域, 闘技場(障害物なし広間), 水の湖, 瓦礫の湖, 毒の湖, 毒の川
-- **最深階配置 / Final floor**: 守護者/Guardian: [エンペラー・リッチ『ベクナ』 / Vecna, the Emperor Lich](Monster-804-vecna-the-emperor-lich) ・ 配置/Placed: ★シミター『ソウルソード』 / The Scimitar 'Soulsword'
+- **最深階配置 / Final floor**: 守護者/Guardian: [エンペラー・リッチ『ベクナ』 / Vecna, the Emperor Lich](Monster-804-vecna-the-emperor-lich) ・ 配置/Placed: ★[シミター『ソウルソード』 / The Scimitar 'Soulsword'](Artifact-89-the-scimitar-soulsword)
 - **良/優品率 / Good/Great %**: 75%/20%
 - **通常モンスター率 / Normal rate %**: 6
 
@@ -215,7 +215,7 @@ Dungeon definitions for Hengband. These govern the 21 dungeons the player can de
 - **種別条件 / Filter mode**: いずれかを満たす/Match any flag
 - **モンスター種別 / Monster kinds**: 泳ぐことができる, 飛行可能, 水棲生物, 海洋に出現
 - **生成フラグ / Gen flags**: 水の湖, 水の川, 破壊された領域
-- **最深階配置 / Final floor**: 守護者/Guardian: [ミドガルドの大蛇『ヨルムンガンド』 / Jormungand the Midgard Serpent](Monster-854-jormungand-the-midgard-serpent) ・ 配置/Placed: ★憤怒の三叉槍 / The Trifurcate Spear of Wrath
+- **最深階配置 / Final floor**: 守護者/Guardian: [ミドガルドの大蛇『ヨルムンガンド』 / Jormungand the Midgard Serpent](Monster-854-jormungand-the-midgard-serpent) ・ 配置/Placed: ★[憤怒の三叉槍 / The Trifurcate Spear of Wrath](Artifact-107-the-trifurcate-spear-of-wrath)
 - **良/優品率 / Good/Great %**: 80%/30%
 - **通常モンスター率 / Normal rate %**: 0
 
@@ -254,7 +254,7 @@ Dungeon definitions for Hengband. These govern the 21 dungeons the player can de
 - **巣穴 (pit) / Pits**: 狂気, シンボル(悪), ドラゴン, デーモン
 - **巣 (nest) / Nests**: クローン, ゼリー, シンボル(善), シンボル(悪), ミミック, 狂気, アンデッド
 - **生成フラグ / Gen flags**: 闘技場(障害物なし広間), 大きい, 水の川, 水の湖, 酸の湖, 酸の川, 毒の湖, 毒の川
-- **最深階配置 / Final floor**: 守護者/Guardian: [『偉大なるクトゥルフ』 / Great Cthulhu](Monster-857-great-cthulhu) ・ 配置/Placed: ★万色ドラゴン・スケイルメイル『剣竜の鎧』 / The Multi-Hued Dragon Scale Mail 'Razorback'
+- **最深階配置 / Final floor**: 守護者/Guardian: [『偉大なるクトゥルフ』 / Great Cthulhu](Monster-857-great-cthulhu) ・ 配置/Placed: ★[万色ドラゴン・スケイルメイル『剣竜の鎧』 / The Multi-Hued Dragon Scale Mail 'Razorback'](Artifact-129-the-multi-hued-dragon-scale-mail-razorback)
 - **良/優品率 / Good/Great %**: 75%/20%
 - **通常モンスター率 / Normal rate %**: 25
 
@@ -517,4 +517,4 @@ Dungeon definitions for Hengband. These govern the 21 dungeons the player can de
 
 > 🤖 このページは `lib/edit/DungeonDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/DungeonDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-09 06:24 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-09 08:50 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`

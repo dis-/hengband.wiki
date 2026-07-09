@@ -23,7 +23,7 @@
 
 - アイテムのみ落とす/Drops only items ・ アイテム1d2個/1d2 items ・ アイテム2d2個/2d2 items ・ 上質以上を落とす/Drops good ・ 死体を残す/Leaves corpse
 - 通常ドロップ数 / Drop count: 3-6
-- ★ 酒呑童子の鉄棒 / The Tetsubo of Shuten-douji — 33%
+- ★ [酒呑童子の鉄棒 / The Tetsubo of Shuten-douji](Artifact-194-the-tetsubo-of-shuten-douji) — 33%
 
 ## 打撃 / Blows
 
@@ -48,4 +48,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-09 06:01 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-09 08:50 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`

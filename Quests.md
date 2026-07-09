@@ -63,9 +63,9 @@ All quests defined in `lib/edit/quests/*.txt`, organised by where/when they are 
 | --- | --- | --- | --- | --- | --- | --- |
 | 34 | [もの言えぬ証人](Quest-34-dump-witness)<br>Dump Witness | 全滅 | 5 | エリア内の全モンスターを撃破 | —（最初） | 警告の指輪 / Ring of Warning |
 | 31 | [柳じじい](Quest-31-old-man-willow-quest)<br>Old Man Willow Quest | 全滅 | 22 | エリア内の全モンスターを撃破 | 34: もの言えぬ証人 | 耐混乱の指輪 / Ring of Confusion Resistance |
-| 32 | [ダークエルフの王](Quest-32-dark-elven-lords-quest)<br>Dark Elven Lords Quest | 全滅 | 25 | エリア内の全モンスターを撃破 | 31: 柳じじい | ★ガラドリエルの玻璃瓶 / The Phial of Galadriel |
-| 33 | [クローン地獄](Quest-33-the-cloning-pits)<br>The Cloning Pits | 全滅 | 45 | エリア内の全モンスターを撃破 | 32: ダークエルフの王 | ★シヴァの化身の軟革ブーツ / The Pair of Soft Leather Boots of Shiva's Avatar |
-| 27 | [古い城](Quest-27-the-old-castle)<br>The Old Castle | 全滅 | 50 | エリア内の全モンスターを撃破 | 33: クローン地獄 | ★クレイモア『クリスドゥリアン』 / The Claymore 'Crisdurian'／職業別 20種（下記・個別ページに全列挙） |
+| 32 | [ダークエルフの王](Quest-32-dark-elven-lords-quest)<br>Dark Elven Lords Quest | 全滅 | 25 | エリア内の全モンスターを撃破 | 31: 柳じじい | ★[ガラドリエルの玻璃瓶 / The Phial of Galadriel](Artifact-1-the-phial-of-galadriel) |
+| 33 | [クローン地獄](Quest-33-the-cloning-pits)<br>The Cloning Pits | 全滅 | 45 | エリア内の全モンスターを撃破 | 32: ダークエルフの王 | ★[シヴァの化身の軟革ブーツ / The Pair of Soft Leather Boots of Shiva's Avatar](Artifact-63-the-pair-of-soft-leather-boots-of-shiva-s-avatar) |
+| 27 | [古い城](Quest-27-the-old-castle)<br>The Old Castle | 全滅 | 50 | エリア内の全モンスターを撃破 | 33: クローン地獄 | ★[クレイモア『クリスドゥリアン』 / The Claymore 'Crisdurian'](Artifact-80-the-claymore-crisdurian)／職業別 20種（下記・個別ページに全列挙） |
 
 ### テルモラ（7件）
 
@@ -159,4 +159,4 @@ All quests defined in `lib/edit/quests/*.txt`, organised by where/when they are 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/towns/*.txt`, `src/market/building-quest.cpp`, `src/system/dungeon/quest-definition.h`, `src/floor/fixed-map-generator.cpp`, `src/dungeon/quest.cpp`, `src/birth/game-play-initializer.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-09 06:08 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-09 08:50 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`

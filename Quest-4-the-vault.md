@@ -28,31 +28,31 @@ Fixed quest "The Vault": objective, reward, terrain, monsters and messages.
 
 | ID | アーティファクト |
 | --- | --- |
-| `88` | ★スモール・ソード『つらぬき丸』 / The Small Sword 'Sting' |
-| `76` | ★グレート・ソード『グアサング』 / The Two-Handed Sword 'Gurthang' |
-| `90` | ★混沌の王子マーリンのショート・ソード / The Short Sword of Merlin |
-| `93` | ★更正せるセオデン王のビークド・アックス / The Beaked Axe of Theoden |
-| `98` | ★ブロード・スピア『ロンギヌス』 / The Broad Spear of Destiny |
-| `101` | ★不死ドゥリンのグレート・アックス / The Great Axe of Durin |
-| `102` | ★旗手エオンウェのグレート・アックス / The Great Axe of Eonwe |
-| `103` | ★石の手バリのバトル・アックス / The Battle Axe of Balli Stonehand |
-| `105` | ★ドワーフのロッホアーバー・アックス / The Lochaber Axe of the Dwarves |
-| `106` | ★ブロード・アックス『バルクケレド』 / The Broad Axe 'Barukkheled' |
-| `110` | ★ロング・ソード『暁の剣』 / The Long Sword of the Dawn |
-| `113` | ★ヘヴィ・フレイル『稲妻の拳』 / The Two-Handed Flail 'Thunderfist' |
-| `114` | ★モーニング・スター『血流の刺』 / The Morning Star 'Bloodspike' |
-| `116` | ★メイス『タラトル』 / The Mace 'Taratol' |
-| `118` | ★クォータースタッフ『ナル=イ=バギル』 / The Quarterstaff 'Nar-i-vagil' |
-| `119` | ★魔術師の杖『エリリル』 / The Wizardstaff 'Eriril' |
-| `128` | ★カタナ『草薙之剣』 / The Katana 'Kusanagi-no-tsurugi' |
-| `136` | ★ウォー・ハンマー『ミュルニール』 / The War Hammer 'Mjollnir' |
-| `145` | ★ヌンチャク『龍争虎鬪』 / The Nunchaku of Xiaolong |
-| `155` | ★至高神ファリスのロング・ソード / The Long Sword of Falis |
-| `167` | ★ブロード・ソード『噛尾刀』 / The Broad Sword 'Tailbiter' |
-| `208` | ★ウォー・ハンマー『イージス・ファング』 / The War Hammer 'Aegis Fang' |
-| `213` | ★天性寺聖地蔵尊の六環錫杖 / The Jo Staff of The Bronze Octopus |
-| `227` | ★ラジャタン『降妖宝杖』 / The Lajatang of Sha Wujing |
-| `228` | ★殺人鬼エルミのハチェット / The Hatchet of Elmi the Murderer |
+| `88` | ★[スモール・ソード『つらぬき丸』 / The Small Sword 'Sting'](Artifact-88-the-small-sword-sting) |
+| `76` | ★[グレート・ソード『グアサング』 / The Two-Handed Sword 'Gurthang'](Artifact-76-the-two-handed-sword-gurthang) |
+| `90` | ★[混沌の王子マーリンのショート・ソード / The Short Sword of Merlin](Artifact-90-the-short-sword-of-merlin) |
+| `93` | ★[更正せるセオデン王のビークド・アックス / The Beaked Axe of Theoden](Artifact-93-the-beaked-axe-of-theoden) |
+| `98` | ★[ブロード・スピア『ロンギヌス』 / The Broad Spear of Destiny](Artifact-98-the-broad-spear-of-destiny) |
+| `101` | ★[不死ドゥリンのグレート・アックス / The Great Axe of Durin](Artifact-101-the-great-axe-of-durin) |
+| `102` | ★[旗手エオンウェのグレート・アックス / The Great Axe of Eonwe](Artifact-102-the-great-axe-of-eonwe) |
+| `103` | ★[石の手バリのバトル・アックス / The Battle Axe of Balli Stonehand](Artifact-103-the-battle-axe-of-balli-stonehand) |
+| `105` | ★[ドワーフのロッホアーバー・アックス / The Lochaber Axe of the Dwarves](Artifact-105-the-lochaber-axe-of-the-dwarves) |
+| `106` | ★[ブロード・アックス『バルクケレド』 / The Broad Axe 'Barukkheled'](Artifact-106-the-broad-axe-barukkheled) |
+| `110` | ★[ロング・ソード『暁の剣』 / The Long Sword of the Dawn](Artifact-110-the-long-sword-of-the-dawn) |
+| `113` | ★[ヘヴィ・フレイル『稲妻の拳』 / The Two-Handed Flail 'Thunderfist'](Artifact-113-the-two-handed-flail-thunderfist) |
+| `114` | ★[モーニング・スター『血流の刺』 / The Morning Star 'Bloodspike'](Artifact-114-the-morning-star-bloodspike) |
+| `116` | ★[メイス『タラトル』 / The Mace 'Taratol'](Artifact-116-the-mace-taratol) |
+| `118` | ★[クォータースタッフ『ナル=イ=バギル』 / The Quarterstaff 'Nar-i-vagil'](Artifact-118-the-quarterstaff-nar-i-vagil) |
+| `119` | ★[魔術師の杖『エリリル』 / The Wizardstaff 'Eriril'](Artifact-119-the-wizardstaff-eriril) |
+| `128` | ★[カタナ『草薙之剣』 / The Katana 'Kusanagi-no-tsurugi'](Artifact-128-the-katana-kusanagi-no-tsurugi) |
+| `136` | ★[ウォー・ハンマー『ミュルニール』 / The War Hammer 'Mjollnir'](Artifact-136-the-war-hammer-mjollnir) |
+| `145` | ★[ヌンチャク『龍争虎鬪』 / The Nunchaku of Xiaolong](Artifact-145-the-nunchaku-of-xiaolong) |
+| `155` | ★[至高神ファリスのロング・ソード / The Long Sword of Falis](Artifact-155-the-long-sword-of-falis) |
+| `167` | ★[ブロード・ソード『噛尾刀』 / The Broad Sword 'Tailbiter'](Artifact-167-the-broad-sword-tailbiter) |
+| `208` | ★[ウォー・ハンマー『イージス・ファング』 / The War Hammer 'Aegis Fang'](Artifact-208-the-war-hammer-aegis-fang) |
+| `213` | ★[天性寺聖地蔵尊の六環錫杖 / The Jo Staff of The Bronze Octopus](Artifact-213-the-jo-staff-of-the-bronze-octopus) |
+| `227` | ★[ラジャタン『降妖宝杖』 / The Lajatang of Sha Wujing](Artifact-227-the-lajatang-of-sha-wujing) |
+| `228` | ★[殺人鬼エルミのハチェット / The Hatchet of Elmi the Murderer](Artifact-228-the-hatchet-of-elmi-the-murderer) |
 
 ## クエストメッセージ / Messages
 
@@ -173,4 +173,4 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-09 06:01 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-09 08:50 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`

@@ -18,7 +18,7 @@
 ## ドロップ / Drops
 
 - 死体を残す/Leaves corpse
-- ★ Ｔシャツ『GHB を倒したけどこんな嫌なＴシャツしか手に入らなかったよ！』 / The T-shirt 'I killed the GHB and all I got was this lousy t-shirt!' — 100%
+- ★ [Ｔシャツ『GHB を倒したけどこんな嫌なＴシャツしか手に入らなかったよ！』 / The T-shirt 'I killed the GHB and all I got was this lousy t-shirt!'](Artifact-192-the-t-shirt-i-killed-the-ghb-and-all-i-got-was-this-lousy-t-shir) — 100%
 
 ## 打撃 / Blows
 
@@ -49,4 +49,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-09 06:01 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-09 08:50 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`

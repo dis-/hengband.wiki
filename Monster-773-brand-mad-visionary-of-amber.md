@@ -23,8 +23,8 @@
 
 - 骨を残す/Leaves skeleton ・ 死体を残す/Leaves corpse ・ アイテムのみ落とす/Drops only items ・ アイテム2d2個/2d2 items ・ アイテム3d2個/3d2 items ・ アイテム4d2個/4d2 items ・ 上質以上を落とす/Drops good
 - 通常ドロップ数 / Drop count: 9-18
-- ★ ロング・ソード『ワーウィンドル』 / The Long Sword 'Werewindle' — 33%
-- ★ 狂気の夢想家ブランドのライト・クロスボウ / The Light Crossbow of Brand — 25%
+- ★ [ロング・ソード『ワーウィンドル』 / The Long Sword 'Werewindle'](Artifact-84-the-long-sword-werewindle) — 33%
+- ★ [狂気の夢想家ブランドのライト・クロスボウ / The Light Crossbow of Brand](Artifact-126-the-light-crossbow-of-brand) — 25%
 
 ## 打撃 / Blows
 
@@ -58,4 +58,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-09 06:01 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-09 08:50 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`

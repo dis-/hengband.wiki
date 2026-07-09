@@ -669,7 +669,7 @@ const HANDLERS = {
       }
       if (ff.artifact != null) {
         const a = ART_BY_ID.get(ff.artifact);
-        p.push(`配置/Placed: ${a?.name ? `★${esc(a.name.ja)} / ${esc(a.name.en)}` : `artifact#${ff.artifact}`}`);
+        p.push(`配置/Placed: ${a?.name ? `★[${esc(a.name.ja)} / ${esc(a.name.en)}](${artTarget(a)})` : `artifact#${ff.artifact}`}`);
       }
       return p.join(" ・ ") || "—";
     },
@@ -1268,7 +1268,7 @@ function monDetail(m, L) {
     if (dropRange) body += `- 通常ドロップ数 / Drop count: ${dropRange.min}-${dropRange.max}\n`;
     for (const ad of m.artifacts || []) {
       const art = ART_BY_ID.get(ad.drop_artifact_id);
-      const an = art ? `${esc(art.name && art.name.ja)} / ${esc(art.name && art.name.en)}` : `#${ad.drop_artifact_id}`;
+      const an = art?.name ? `[${esc(art.name.ja)} / ${esc(art.name.en)}](${artTarget(art)})` : `#${ad.drop_artifact_id}`;
       body += `- ★ ${an} — ${esc(ad.drop_probability)}%\n`;
     }
   }
@@ -3748,7 +3748,7 @@ function buildQuests() {
       }
       case 3: {
         const a = ART_BY_ID.get(q.fa_id);
-        return a ? `★${esc(a.name && a.name.ja)} / ${esc(a.name && a.name.en)}` : "候補アーティファクトから1つを発見（個別ページに一覧）";
+        return a?.name ? `★[${esc(a.name.ja)} / ${esc(a.name.en)}](${artTarget(a)})` : "候補アーティファクトから1つを発見（個別ページに一覧）";
       }
       case 4: return "フロアから脱出";
       case 5: return `モンスターを ${q.max_num} 体撃破`;
@@ -3840,7 +3840,7 @@ function buildQuests() {
     if (!r) return "—";
     if (r.art > 0) {
       const a = ART_BY_ID.get(r.art);
-      return a ? `★${cleanName(a.name && a.name.ja)}${a.name && a.name.en ? " / " + cleanName(a.name.en) : ""}` : `★#${r.art}`;
+      return a?.name ? `★[${cleanName(a.name.ja)}${a.name.en ? " / " + cleanName(a.name.en) : ""}](${artTarget(a)})` : `★#${r.art}`;
     }
     if (r.obj > 0) {
       const b = BI_BY_ID.get(r.obj);
@@ -3881,7 +3881,7 @@ function buildQuests() {
     const isFind = defs.get(id).type === 3;
     const rows = arts.map((aid) => {
       const a = ART_BY_ID.get(aid);
-      return [`\`${aid}\``, a ? `★${cleanName(a.name && a.name.ja)} / ${cleanName(a.name && a.name.en)}` : `#${aid}`];
+      return [`\`${aid}\``, a?.name ? `★[${cleanName(a.name.ja)} / ${cleanName(a.name.en)}](${artTarget(a)})` : `#${aid}`];
     });
     const title = isFind ? "対象アーティファクト候補 / Target artifact candidates" : "報酬アーティファクト候補 / Reward artifact candidates";
     const note = isFind
@@ -4081,7 +4081,7 @@ function buildQuests() {
       let note = "";
       if (extra && extra.artifact !== "0" && !extra.artifact.startsWith("*")) {
         const a = ART_BY_ID.get(Number(extra.artifact));
-        note = a ? ` ＋ ★${cleanName(a.name && a.name.ja)}` : "";
+        note = a?.name ? ` ＋ ★[${cleanName(a.name.ja)}](${artTarget(a)})` : "";
       } else if (extra && extra.object && extra.object !== "0") {
         note = extra.object.startsWith("*") ? "（ランダムアイテム）" : (() => { const b = BI_BY_ID.get(Number(extra.object)); return b ? ` ＋ ${cleanName(b.name && b.name.ja)}` : ""; })();
       } else if (info && info.rest && info.rest[1] && info.rest[1].startsWith("*")) {

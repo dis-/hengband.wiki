@@ -15,7 +15,7 @@ Fixed quest "The Old Castle": objective, reward, terrain, monsters and messages.
 | 対象Lv（危険度） | 50 |
 | 目標 | エリア内の全モンスターを撃破 |
 | 前提クエスト | 33: クローン地獄 |
-| 報酬 | ★クレイモア『クリスドゥリアン』 / The Claymore 'Crisdurian'／職業別 20種（下記・個別ページに全列挙） |
+| 報酬 | ★[クレイモア『クリスドゥリアン』 / The Claymore 'Crisdurian'](Artifact-80-the-claymore-crisdurian)／職業別 20種（下記・個別ページに全列挙） |
 | フラグ | PRESET / ONCE |
 
 ## 達成条件 / Objective
@@ -29,26 +29,26 @@ Fixed quest "The Old Castle": objective, reward, terrain, monsters and messages.
 | 対象職業 | 報酬 |
 | --- | --- |
 | 鍛冶師 | 万色ドラゴン・スケイルメイル / Multi-Hued Dragon Scale Mail |
-| 観光客 | ★プラチナイェンダー印エクスプレスカード / Platinum Yendorian Express Card |
-| レンジャー・アーチャー | ★ロング・ボウ『与一の弓』 / The Long Bow of Yoichi |
-| 戦士・狂戦士 | ★グレート・ソード『ドラゴンころし』 / The Two-Handed Sword 'Dragon slayer' |
-| 騎兵 | ★ドン・キホーテのヘヴィ・ランス / The Heavy Lance of Don Quixote |
-| 混沌の戦士 | ★グレート・ソード『ザルクスラ』 / The Two-Handed Sword 'Zarcuthra' |
-| 盗賊 | ★バック郷のスリング / The Sling of Buckland |
-| 修行僧 | ★シヴァの化身の皮ジャケット / The Leather Jacket of Shiva's Avatar |
-| 忍者 | ★宵闇のアミュレット / The Amulet of The Pitch Dark Night |
-| メイジ・ハイ=メイジ・スペルマスター・青魔道師・超能力者 | ★インドラの硬革帽子 / The Hard Leather Cap of Indra |
-| プリースト・練気術師・元素使い | ★パランティアの石 / Palantir of Westernesse |
-| 吟遊詩人 | ★竪琴師ロビントンのハープ / The Harp of Robinton, the masterharper |
-| 鏡使い | ★ヌメノールの宝冠 / The Jewel Encrusted Crown of Numenor |
-| 剣術家・魔法戦士 | ★カタナ『アグララング』 / The Katana 'Aglarang' |
-| 赤魔道師 | ★バスタード・ソード『サンブレード』 / The Bastard Sword 'Sun Blade' |
-| パラディン（領域: Crusade） | ★聖騎士の首飾り / The Amulet of Sacred Knights |
-| パラディン（領域: Death） | ★地獄の首輪 / The Collar Harness of Hell |
-| 魔道具術師・魔獣使い | ★帯魔力ペンダント / Charmed Pendant |
-| ものまね師 | ★ものまねの始祖ゴゴのペンダント / The Pendant of Gogo |
-| スナイパー | ★名射手ウィリアム・テルのライト・クロスボウ / The Light Crossbow of Wilhelm Tell |
-| 上記以外の職業（既定） | ★クレイモア『クリスドゥリアン』 / The Claymore 'Crisdurian' |
+| 観光客 | ★[プラチナイェンダー印エクスプレスカード / Platinum Yendorian Express Card](Artifact-141-platinum-yendorian-express-card) |
+| レンジャー・アーチャー | ★[ロング・ボウ『与一の弓』 / The Long Bow of Yoichi](Artifact-148-the-long-bow-of-yoichi) |
+| 戦士・狂戦士 | ★[グレート・ソード『ドラゴンころし』 / The Two-Handed Sword 'Dragon slayer'](Artifact-266-the-two-handed-sword-dragon-slayer) |
+| 騎兵 | ★[ドン・キホーテのヘヴィ・ランス / The Heavy Lance of Don Quixote](Artifact-255-the-heavy-lance-of-don-quixote) |
+| 混沌の戦士 | ★[グレート・ソード『ザルクスラ』 / The Two-Handed Sword 'Zarcuthra'](Artifact-77-the-two-handed-sword-zarcuthra) |
+| 盗賊 | ★[バック郷のスリング / The Sling of Buckland](Artifact-134-the-sling-of-buckland) |
+| 修行僧 | ★[シヴァの化身の皮ジャケット / The Leather Jacket of Shiva's Avatar](Artifact-26-the-leather-jacket-of-shiva-s-avatar) |
+| 忍者 | ★[宵闇のアミュレット / The Amulet of The Pitch Dark Night](Artifact-215-the-amulet-of-the-pitch-dark-night) |
+| メイジ・ハイ=メイジ・スペルマスター・青魔道師・超能力者 | ★[インドラの硬革帽子 / The Hard Leather Cap of Indra](Artifact-33-the-hard-leather-cap-of-indra) |
+| プリースト・練気術師・元素使い | ★[パランティアの石 / Palantir of Westernesse](Artifact-15-palantir-of-westernesse) |
+| 吟遊詩人 | ★[竪琴師ロビントンのハープ / The Harp of Robinton, the masterharper](Artifact-251-the-harp-of-robinton-the-masterharper) |
+| 鏡使い | ★[ヌメノールの宝冠 / The Jewel Encrusted Crown of Numenor](Artifact-132-the-jewel-encrusted-crown-of-numenor) |
+| 剣術家・魔法戦士 | ★[カタナ『アグララング』 / The Katana 'Aglarang'](Artifact-81-the-katana-aglarang) |
+| 赤魔道師 | ★[バスタード・ソード『サンブレード』 / The Bastard Sword 'Sun Blade'](Artifact-252-the-bastard-sword-sun-blade) |
+| パラディン（領域: Crusade） | ★[聖騎士の首飾り / The Amulet of Sacred Knights](Artifact-217-the-amulet-of-sacred-knights) |
+| パラディン（領域: Death） | ★[地獄の首輪 / The Collar Harness of Hell](Artifact-218-the-collar-harness-of-hell) |
+| 魔道具術師・魔獣使い | ★[帯魔力ペンダント / Charmed Pendant](Artifact-219-charmed-pendant) |
+| ものまね師 | ★[ものまねの始祖ゴゴのペンダント / The Pendant of Gogo](Artifact-220-the-pendant-of-gogo) |
+| スナイパー | ★[名射手ウィリアム・テルのライト・クロスボウ / The Light Crossbow of Wilhelm Tell](Artifact-223-the-light-crossbow-of-wilhelm-tell) |
+| 上記以外の職業（既定） | ★[クレイモア『クリスドゥリアン』 / The Claymore 'Crisdurian'](Artifact-80-the-claymore-crisdurian) |
 
 ## クエストメッセージ / Messages
 
@@ -178,4 +178,4 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-09 06:08 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-09 08:50 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
