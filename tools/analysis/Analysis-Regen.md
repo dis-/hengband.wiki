@@ -53,7 +53,7 @@ regen_amount = regen_amount × mutant_regenerate_mod / 100
 `mutant_regenerate_mod`（%）は `calc_mutant_regenerate_mod()`（`src/mutation/mutation-calculator.cpp`）で算出され、突然変異が無ければ 100（等倍）。変異数に応じて回復速度が低下する。
 
 - 通常は 1変異につき 10% 減少（`mod = 10`）。
-- ビーストマンは変異10個までペナルティ無し、それ以降は 1変異につき 5% 減少（`count -= 10; mod = 5`）。
+- 獣人は変異10個までペナルティ無し、それ以降は 1変異につき 5% 減少（`count -= 10; mod = 5`）。
 - 性格「幸運」は変異カウントを 1 減らす。
 - 下限は 10%（`regen < 10` なら 10 に補正）。
 
