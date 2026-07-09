@@ -8,7 +8,7 @@ Fixed artifacts whose base item is クロスボウの矢 / Bolt (tval 18) — 1 
 
 | ID / ID | 名前 / Name | 階層 / Depth | 希少度 / Rarity | 重量 / Weight | 売値 / Cost | pval / pval | ダイス / Dice | AC / AC | 発動 / Activation | 能力フラグ / Flags | フレーバー / Flavor |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 224 | 名射手ウィリアム・テルの<br>of Wilhelm Tell | 35 | 35 | 2 | 5000 |  | 6d5 (+20,+16) |  |  | KILL_HUMAN | かつてウィリアム・テルが撃ち放った1本のクロスボウの矢だ。悪代官ゲスラーの命を正確に奪ったという。<br>It is said that Wilhelm Tell slew Gessler, the Austrian magistrate, with this bolt. |
+| 224 | 名射手ウィリアム・テルのクロスボウの矢<br>The Bolt of Wilhelm Tell | 35 | 35 | 2 | 5000 |  | 6d5 (+20,+16) |  |  | KILL_HUMAN | かつてウィリアム・テルが撃ち放った1本のクロスボウの矢だ。悪代官ゲスラーの命を正確に奪ったという。<br>It is said that Wilhelm Tell slew Gessler, the Austrian magistrate, with this bolt. |
 ---
 
 ### 凡例 / Legend
@@ -186,4 +186,4 @@ Fixed artifacts whose base item is クロスボウの矢 / Bolt (tval 18) — 1 
 
 > 🤖 このページは `lib/edit/ArtifactDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ArtifactDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-09 06:01 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`

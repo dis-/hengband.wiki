@@ -8,7 +8,7 @@ Fixed artifacts whose base item is 矢 / Arrow (tval 17) — 1 entries.
 
 | ID / ID | 名前 / Name | 階層 / Depth | 希少度 / Rarity | 重量 / Weight | 売値 / Cost | pval / pval | ダイス / Dice | AC / AC | 発動 / Activation | 能力フラグ / Flags | フレーバー / Flavor |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 153 | 射手バルド王の黒い<br>of Bard | 35 | 35 | 2 | 5000 |  | 8d4 (+30,+19) |  |  | 竜殺し, 瞬間生成 | 後に王となる湖の街の陰気面バルドが龍を射抜いた伝説の黒い矢だ。彼が龍を射抜いたこの矢は歌に唄われ語り継がれている。<br>Deadliest of arrows, imbued with elemental strength, this shaft is feared especially by the wyrmkin. |
+| 153 | 射手バルド王の黒い矢<br>The Black Arrow of Bard | 35 | 35 | 2 | 5000 |  | 8d4 (+30,+19) |  |  | 竜殺し, 瞬間生成 | 後に王となる湖の街の陰気面バルドが龍を射抜いた伝説の黒い矢だ。彼が龍を射抜いたこの矢は歌に唄われ語り継がれている。<br>Deadliest of arrows, imbued with elemental strength, this shaft is feared especially by the wyrmkin. |
 ---
 
 ### 凡例 / Legend
@@ -186,4 +186,4 @@ Fixed artifacts whose base item is 矢 / Arrow (tval 17) — 1 entries.
 
 > 🤖 このページは `lib/edit/ArtifactDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ArtifactDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-09 06:01 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`

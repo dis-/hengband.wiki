@@ -806,6 +806,28 @@ const navBack = "[← モンスター一覧 / Back to index](Monsters)";
 
 const MON_BY_ID = new Map(D.Monster.map((m) => [m.id, m]));
 const TERR_BY_KEY = new Map(D.Terrain.map((f) => [f.key, f]));
+
+// アーティファクト名をゲーム内表記のフルネームへ合成して差し替える。
+// JSONC の name はベースアイテム名を含まない修飾部のみ（例:「ガラドリエルの」/ "of Galadriel"）。
+// ゲーム内表記 (src/flavor/named-item-describer.cpp) は:
+//   JA: FULL_NAME フラグ → 名前のみ ／ 『…』始まり → ベース名+『名前』 ／ それ以外 → 名前+ベース名
+//   EN: FULL_NAME → 名前のみ ／ それ以外 → "The <ベース名> <名前>"
+// ここで一括変換するので、以降の全消費箇所（Artifacts 表・クエスト報酬等）が in-game 表記になる。
+{
+  const biByKey = new Map(D.Baseitem.map((b) => [`${b.itemkind?.type_value}|${b.itemkind?.subtype_value}`, b]));
+  const stripMarkers = (s) => String(s || "").replace(/[&~]/g, "").replace(/\s+/g, " ").trim(); // "& Phial~" → "Phial"
+  for (const a of D.Artifact) {
+    if (!a || a.id === 0 || !a.name || (a.flags || []).includes("FULL_NAME")) continue;
+    const base = biByKey.get(`${a.base_item?.type_value}|${a.base_item?.subtype_value}`);
+    if (!base?.name) continue;
+    const ja = String(a.name.ja || "");
+    a.name = {
+      ja: ja.startsWith("『") ? stripMarkers(base.name.ja) + ja : ja + stripMarkers(base.name.ja),
+      en: `The ${stripMarkers(base.name.en)} ${String(a.name.en || "")}`.trim(),
+    };
+  }
+}
+
 const ART_BY_ID = new Map(D.Artifact.map((a) => [a.id, a]));
 const MON_BANDS = [[0, 4], [5, 9], [10, 19], [20, 29], [30, 39], [40, 49], [50, 69], [70, 99], [100, 9999]];
 

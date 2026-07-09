@@ -15,7 +15,7 @@ Fixed quest "The Cloning Pits": objective, reward, terrain, monsters and message
 | 対象Lv（危険度） | 45 |
 | 目標 | エリア内の全モンスターを撃破 |
 | 前提クエスト | 32: ダークエルフの王 |
-| 報酬 | ★シヴァの化身の / of Shiva's Avatar |
+| 報酬 | ★シヴァの化身の軟革ブーツ / The Pair of Soft Leather Boots of Shiva's Avatar |
 | フラグ | PRESET / ONCE |
 
 ## 達成条件 / Objective
@@ -26,7 +26,7 @@ Fixed quest "The Cloning Pits": objective, reward, terrain, monsters and message
 
 達成後、依頼建物の前に出現する。
 
-- ★シヴァの化身の / of Shiva's Avatar
+- ★シヴァの化身の軟革ブーツ / The Pair of Soft Leather Boots of Shiva's Avatar
 
 ## クエストメッセージ / Messages
 
@@ -128,4 +128,4 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/quests/*.txt`, `lib/edit/QuestPreferences.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-05 07:41 UTC · hengband `5ebae9734b` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-09 06:01 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`

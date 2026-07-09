@@ -23,7 +23,7 @@
 
 - 死体を残す/Leaves corpse ・ アイテムのみ落とす/Drops only items ・ アイテム1d2個/1d2 items ・ アイテム3d2個/3d2 items ・ 特別品を落とす/Drops great
 - 通常ドロップ数 / Drop count: 4-8
-- ★ 『クリムゾン』 / 'Crimson' — 50%
+- ★ 進化する銃『クリムゾン』 / The Gun 'Crimson' — 50%
 
 ## 打撃 / Blows
 
@@ -57,4 +57,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-09 06:01 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
