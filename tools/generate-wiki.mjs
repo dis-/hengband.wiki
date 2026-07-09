@@ -4149,12 +4149,18 @@ function buildHome() {
 
 function buildSidebar() {
   // Analysis category groups, generated from the shared ANALYSIS list so a new page
-  // auto-appears here. System group keeps its two special extras: Score (own page) on top
-  // and the AttributeType catalog at the bottom, matching the on-page layout.
+  // auto-appears here. Two groups keep special extras (own pages, not in ANALYSIS):
+  // chara gets Resistances + Mutations; system gets Score on top and the AttributeType
+  // catalog at the bottom — matching the on-page layout.
   const analysisGroups = ANALYSIS_SIDEBAR_CATS.map(([cat, label]) => {
     const lines = [`- ${label}`];
     if (cat === "system") lines.push(`  - [スコアの算出方法 / Scoring](Score)`);
     for (const e of ANALYSIS.filter((x) => x.cat === cat)) lines.push(`  - [${e.ja}](${e.file})`);
+    if (cat === "chara") {
+      lines.push(`  - 🛡️ [プレイヤー耐性一覧 / Resistances](Resistances)`);
+      lines.push(`  - 🧬 [突然変異一覧 / Mutations](Mutations)`);
+      lines.push(`    - [発動型](Mutations-Activatable) ・ [ランダム発動型](Mutations-Random) ・ [常時型](Mutations-Constant)`);
+    }
     if (cat === "system") lines.push(`  - [AttributeType 一覧](Analysis-AttributeTypes)`);
     return lines.join("\n");
   }).join("\n");
@@ -4185,10 +4191,7 @@ function buildSidebar() {
     `  - [悪夢モード / Nightmare](Nightmare)\n` +
     `  - [帰還・上り階段なし / Downward](Ironman-Downward)\n` +
     `\n### [🔬 解析 / Analysis](Analysis)\n\n` +
-    analysisGroups + `\n` +
-    `- 🛡️ [プレイヤー耐性一覧 / Resistances](Resistances)\n` +
-    `- 🧬 [突然変異一覧 / Mutations](Mutations)\n` +
-    `  - [発動型](Mutations-Activatable) ・ [ランダム発動型](Mutations-Random) ・ [常時型](Mutations-Constant)\n`;
+    analysisGroups + `\n`;
   return [{ file: "_Sidebar.md", content }];
 }
 

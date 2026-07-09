@@ -64,6 +64,9 @@
   - [暗黒領域の失敗ペナルティ](Analysis-DarkRealmPenalty)
   - [最大MPへの装備重量ペナルティ](Analysis-ArmorManaPenalty)
   - [騎乗時処理](Analysis-Riding)
+  - 🛡️ [プレイヤー耐性一覧 / Resistances](Resistances)
+  - 🧬 [突然変異一覧 / Mutations](Mutations)
+    - [発動型](Mutations-Activatable) ・ [ランダム発動型](Mutations-Random) ・ [常時型](Mutations-Constant)
 - 🎒 アイテム / Items
   - [アイテムレベルが決まるルール](Analysis-ItemLevel)
   - [魔法道具使用成功率](Analysis-DeviceUse)
@@ -81,6 +84,3 @@
   - [AttributeType 一覧](Analysis-AttributeTypes)
 - 🛠️ 開発 / Development
   - [固定クエストのJSONC移行](Analysis-FixedQuestJsonc)
-- 🛡️ [プレイヤー耐性一覧 / Resistances](Resistances)
-- 🧬 [突然変異一覧 / Mutations](Mutations)
-  - [発動型](Mutations-Activatable) ・ [ランダム発動型](Mutations-Random) ・ [常時型](Mutations-Constant)
