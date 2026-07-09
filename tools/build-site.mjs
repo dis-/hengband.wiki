@@ -6,13 +6,20 @@
 
 import MarkdownIt from "markdown-it";
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, copyFileSync } from "node:fs";
-import { join, basename } from "node:path";
+import { join, basename, dirname, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
 import { parseJsonc } from "./jsonc.mjs";
 
 const arg = (k, d) => (process.argv.find((a) => a.startsWith(`--${k}=`)) || `--${k}=${d}`).split("=").slice(1).join("=");
-const WIKI = arg("wiki", "C:/Users/user/AppData/Local/Temp/claude/C--hengband/41b657df-2bf4-42dd-aecc-e2a1962477c9/scratchpad/hengband.wiki");
+// --wiki defaults to the repo containing this script (tools/..) — always correct.
+// --out has no safe default (a stale path could clobber a live checkout): required.
+const WIKI = arg("wiki", resolve(dirname(fileURLToPath(import.meta.url)), ".."));
 const SRC = arg("src", "C:/hengband/lib/edit");
-const OUT = arg("out", "C:/Users/user/AppData/Local/Temp/claude/C--hengband/41b657df-2bf4-42dd-aecc-e2a1962477c9/scratchpad/site");
+const OUT = arg("out", "");
+if (!OUT) {
+  console.error("error: --out=<siteDir> is required (no default; refusing to guess a target checkout)");
+  process.exit(1);
+}
 
 const md = new MarkdownIt({ html: true, linkify: false, breaks: false });
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));

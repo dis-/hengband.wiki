@@ -4229,8 +4229,24 @@ const outputs = [
 
 mkdirSync(join(OUT, "images"), { recursive: true });
 for (const [name, svg] of SYM_ASSETS) writeFileSync(join(OUT, "images", name), svg, "utf8");
+
+// Write-if-changed: if a page differs from the existing file only in its
+// "生成 / Generated:" stamp line, keep the old file (and its old stamp).
+// The stamp thus means "when this page's content last changed", git diffs are
+// exact after every regen (`git add -A` is always safe), and the old
+// timestamp-churn triage (filter ~1840 stamp-only diffs per run) is obsolete.
+const stripStamp = (s) => s.replace(/^.*Generated:.*$/gm, "");
+let written = 0;
 for (const { file, content } of outputs) {
-  writeFileSync(join(OUT, file), content.replace(/\r?\n/g, "\n"), "utf8");
+  const path = join(OUT, file);
+  const next = content.replace(/\r?\n/g, "\n");
+  let prev = null;
+  try {
+    prev = readFileSync(path, "utf8");
+  } catch {}
+  if (prev !== null && stripStamp(prev) === stripStamp(next)) continue;
+  writeFileSync(path, next, "utf8");
+  written++;
+  console.log(`  wrote ${file.padEnd(26)} ${next.length} bytes`);
 }
-console.log(`Wrote ${SYM_ASSETS.size} symbol SVGs + ${outputs.length} pages to ${OUT}`);
-for (const o of outputs) console.log(`  ${o.file.padEnd(26)} ${o.content.length} bytes`);
+console.log(`Wrote ${SYM_ASSETS.size} symbol SVGs + ${written}/${outputs.length} pages to ${OUT} (${outputs.length - written} unchanged, kept old stamp)`);

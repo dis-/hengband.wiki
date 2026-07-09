@@ -85,8 +85,11 @@ node tools/generate-wiki.mjs --src=/path/to/hengband/lib/edit
 #   --src=C:/hengband/lib/edit
 ```
 
-生成後に `git add -A && git commit && git push` でWikiへ反映されます。
-After generating, `git add -A && git commit && git push` publishes to the wiki.
+書き込みは **write-if-changed**：フッターの `生成 / Generated:` 行を除いて内容が変わらない
+ページは書き換えず旧スタンプを保持します（スタンプ＝そのページの内容が最後に変わった日時）。
+このため再生成後の git 差分は実変更のみで、`git add -A && git commit && git push` で安全に反映できます。
+Writes are change-detected (ignoring the `Generated:` stamp line), so post-regen diffs contain only
+real changes and `git add -A && git commit && git push` is always safe.
 
 ## 構成 / Files
 
@@ -122,12 +125,16 @@ HTML site (needs `markdown-it`). Published from the **`gh-pages` branch** of `di
 
 ```sh
 npm i markdown-it                                              # once
+git clone -b gh-pages --single-branch git@github.com:dis-/hengband.git <siteDir>   # once
 node tools/generate-wiki.mjs --src=/path/to/hengband/lib/edit # 1) refresh wiki Markdown
-node tools/build-site.mjs --wiki=<this repo> --src=/path/to/hengband/lib/edit --out=<siteDir>  # 2) build HTML
-# 3) publish <siteDir> to the gh-pages branch of dis-/hengband:
-cd <siteDir> && git init -b gh-pages && git add -A && git commit -m "update site" \
-  && git remote add origin https://github.com/dis-/hengband.git && git push -f origin gh-pages
+node tools/build-site.mjs --out=<siteDir>                     # 2) build HTML（--wiki は自repoが既定 / defaults to this repo）
+git -C <siteDir> add -A && git -C <siteDir> commit -m "update site" && git -C <siteDir> push origin gh-pages  # 3) publish
 ```
+
+`--out` は必須です（誤ビルド防止のため既定値なし）。build-site は md から決定的に生成する
+純関数なので、md が変わらなければ HTML の git 差分も出ません。
+`--out` is required (no default, to avoid building into a stale checkout). The build is a pure
+function of the wiki markdown, so unchanged pages produce no git diff.
 
 サイトは `<siteDir>` に自己完結（HTML＋`images/`＋`style.css`＋`app.js`＋`search-index.json`＋`.nojekyll`）。
 `style.css`/`app.js`（検索・ソート）は `build-site.mjs` 内に定義。

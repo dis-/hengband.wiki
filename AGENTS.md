@@ -18,54 +18,46 @@
   `gh-pages` ブランチの `*.html`）。どちらも `tools/` のスクリプトが吐く。
 - 表の中身は手入力ではなくデータ由来。データ更新後に再生成すれば全ページが最新化される。
 
-## リポジトリ構成とパス / Repos & paths（このマシン固有）
+## リポジトリ構成とパス / Repos & paths
 
-⚠️ **地雷: 複数セッションの scratchpad に古いクローンが散在する。** `build-site.mjs` の
-`--wiki`/`--out` **既定値は古いセッションのディレクトリを指している**ため、無引数で実行すると
-**古いソースから古いチェックアウトへビルドして本番を退行させかねない**。必ず両引数を明示する。
+チェックアウトは使い捨てで良い（セッションの scratchpad に fresh clone すれば数秒）。
+`build-site.mjs` の `--wiki` 既定値は**スクリプト自身が入っている repo**（`tools/..`）を指すので
+常に正しく、`--out` は**必須引数**（未指定はエラー終了）——古い既定パスへ誤ビルドする地雷は撤去済み。
 
-| 対象 | 場所（2026-07-05 時点の生きているチェックアウト） | 役割 |
+| 対象 | 場所 | 役割 |
 | --- | --- | --- |
-| **Wiki**（この repo, `master`） | `…/Temp/claude/C--hengband/5b9625d2-*/scratchpad/wikirepo` | 生成された `*.md`＋生成ツール（`tools/`） |
-| **Pages**（`gh-pages`） | `…/Temp/claude/C--hengband/5b9625d2-*/scratchpad/ghp` | `build-site.mjs` が吐く `*.html`（≈1840ページ） |
+| **Wiki**（この repo, `master`） | 任意（fresh clone 可） | 生成された `*.md`＋生成ツール（`tools/`） |
+| **Pages**（`gh-pages`） | 任意（fresh clone 可） | `build-site.mjs` が吐く `*.html`（≈1880ページ） |
 | **本体ソース** | `C:/hengband` | `lib/edit/*.jsonc`＝データ、`src/**/*.cpp`＝挙動。生成の `--src` 既定は `C:/hengband/lib/edit` |
-| **Node（携帯版）** | `C:/Users/user/node-portable/node-v24.17.0-win-x64/node.exe` | PATH に無い。フルパスで呼ぶ |
+| **Node** | マシン依存 | まず `node --version` を試す（PATH にあることが多い）。無ければ携帯版等をフルパスで |
 
 - Wiki リモート: `https://github.com/dis-/hengband.wiki.git`
 - Pages リモート: `https://github.com/dis-/hengband.git`（`gh-pages` ブランチのみ。**`master`＝ゲーム本体には触れない**）
 - シェルは PowerShell が主だが、`gh api` 等では Git Bash＋`MSYS_NO_PATHCONV=1` を使う。
 
-**チェックアウトが生きているかの検証（コミット前に必ず）:**
+古いクローンを使い回す場合はコミット前に `git -C <dir> ls-remote origin <branch>` で
+HEAD がリモートと一致することだけ確認する（遅れていれば pull / reset で追従）。
+
+**セットアップ（fresh clone）:**
 
 ```sh
-git -C <dir> ls-files --error-unmatch Class-mage.html   # 古いクローンは NO を返す
-git -C <dir> ls-remote origin <branch>                  # HEAD がリモートと一致すること
-git -C <dir> status --short | wc -l                     # 作業ツリーが素であること
-```
-
-**ディレクトリが消えていた場合の復旧（fresh clone）:**
-
-```sh
-git clone https://github.com/dis-/hengband.wiki.git <wikirepo>
-git clone -b gh-pages --single-branch https://github.com/dis-/hengband.git <ghp>
+git clone git@github.com:dis-/hengband.wiki.git <wikirepo>
+git clone -b gh-pages --single-branch git@github.com:dis-/hengband.git <ghp>
 cd <wikirepo> && npm i markdown-it        # build-site 用
-# 以降は必ず: node tools/build-site.mjs --wiki=<wikirepo> --out=<ghp>
 ```
 
 ## 生成・ビルド・公開 / Regenerate, build, publish
 
 ```sh
-NODE="C:/Users/user/node-portable/node-v24.17.0-win-x64/node.exe"
-
-# 1) Wiki Markdown を再生成（--src 省略時 C:/hengband/lib/edit）
-"$NODE" tools/generate-wiki.mjs
-
-# 2) Pages 用 HTML をビルド（⚠️ 既定パスは古い。必ず両引数を明示）
-"$NODE" tools/build-site.mjs --wiki=<wikirepo> --out=<ghp>
-
-# 3a) Wiki を公開:  タイムスタンプのみの差分を戻してから add/commit/push origin master（下記「地雷」参照）
-# 3b) Pages を公開: <ghp> 側で同様に精査してから add/commit/push origin gh-pages
+cd <wikirepo>
+node tools/generate-wiki.mjs                 # 1) Wiki md 再生成（--src 省略時 C:/hengband/lib/edit）
+node tools/build-site.mjs --out=<ghp>        # 2) Pages HTML ビルド（--wiki は自 repo が既定）
+# 3) 公開（write-if-changed により差分＝実変更。両側とも add -A で安全）
+git add -A && git commit && git push origin master
+git -C <ghp> add -A && git -C <ghp> commit && git -C <ghp> push origin gh-pages
 ```
+
+検証はビルド後に `grep -rl '<em>' <ghp>/*.html | wc -l` が 0 であることを確認（絶対規則4）。
 
 依存は `npm i markdown-it`（build-site 用、`node_modules` は gitignore）。
 kuromoji（読み再生成）は通常不要。詳細・列設計・`specs.json`・SVGタイルは `tools/README.md` 参照。
@@ -124,33 +116,25 @@ kuromoji（読み再生成）は通常不要。詳細・列設計・`specs.json`
 
 > ⚠️ **`CRUSADE|Summon_Angel` は既に敵対情報あり**（2/3味方）＝再編集不要、という具合に既存記述を確認してから触ること。
 
-## 再生成のタイムスタンプ地雷 / regen timestamp churn（重要）
+## タイムスタンプの扱い / Page stamps（2026-07-09 以降は自動で安全）
 
-`generate-wiki.mjs` も `build-site.mjs` も**各ページのフッターに生成時刻を埋め込む**ため、
-再生成すると**約1840ファイル全部**に差分が出る（中身は時刻1行だけ）。
+`generate-wiki.mjs` は **write-if-changed**：`生成 / Generated:` 行を除いて内容が既存ファイルと
+同一なら書き込まず、旧ファイル（旧スタンプ）を温存する。スタンプの意味は「そのページの内容が
+最後に実変更された日時」。`build-site.mjs` は独自スタンプを持たない純関数（md→HTML）なので、
+md が変わらなければ HTML も変わらない。
 
-⚠️ **旧手順の `numstat 1==1/1==1` 判別は使わない**：本物の1行変更（リンク移動＝1挿入1削除、
-`_Sidebar.md`・`app.js`・`tools/` の1行修正など）も 1/1 になり**無言で退行を出荷した実績が3件**ある。
-正しい判別は「**差分から `生成 / Generated:` 行を除いて何も残らないファイルだけ戻す**」：
+したがって **再生成・再ビルド後の `git status` の差分＝実変更そのもの**であり、
+両リポジトリとも **`git add -A` で常に安全にコミットできる**。旧手順（`numstat 1/1` 判別や
+awk による `Generated:` 行フィルタ＋選別 checkout）は**不要になった**。
 
-```sh
-# 実変更ファイル一覧（= コミットすべきもの。1パス。ファイル毎ループは1800件でタイムアウトする）
-git diff -U0 -- . ':(exclude)tools' | awk '
-  /^\+\+\+ b\// { f=substr($0,7); next }
-  /^[-+]/ && $0 !~ /^(\+\+\+|---)/ { if ($0 !~ /Generated:/) real[f]=1 }
-  END { for (x in real) print x }' | sort > /tmp/keep.txt
-# タイムスタンプのみのファイルを破棄（実変更と tools/ と未追跡は残す）
-comm -23 <(git status --short | grep -v ' tools/' | grep -v '^??' | sed 's/^...//' | sort) /tmp/keep.txt \
-  | tr '\n' '\0' | xargs -0 -r git checkout --
-git add <実変更 + tools/ + 新規ページ> && git commit -m "…"
-```
-
-なおサイドバー・検索プレースホルダ等**全ページ共通ヘッダの変更時は全1840ファイルが正当な実変更**（gh-pages側）。
+> 歴史的経緯: かつては両方のスクリプトが毎回全ページに壁時計を書き込み、再生成のたび
+> 約1840ファイルに時刻1行だけの差分が出た。その選別作業で退行を3件出荷した末、
+> 2026-07-09 に write-if-changed 化して問題自体を除去した。
 
 ## 並行エージェント運用 / Concurrency（別セッションが同時編集する前提）
 
 - **Wiki push** は通常 fast-forward。reject 時は `git -c rebase.autoStash=true pull --rebase origin master` してから再push（リトライループ）。
-- **gh-pages push** は「`git fetch && git reset --hard origin/gh-pages` → 再ビルド → 実変更のみ add → push」を
+- **gh-pages push** は「`git fetch && git reset --hard origin/gh-pages` → 再ビルド → `add -A` → push」を
   reject 時に繰り返す（build-site は wiki から決定的に生成されるので、最新wikiでビルドした側が勝てば内容は正しい）。
 - `generate-wiki.mjs` は**書き込みのみ（削除しない）**。他セッションが足した新規ページ（Races/Analysis/Guide 等）は
   再生成しても消えない。`reset --hard origin/…` で相手の最新を取り込んでから自分の変更を再適用すること。
