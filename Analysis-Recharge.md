@@ -57,6 +57,13 @@ pval += recharge_amount                          （充填回数に加算）
 
 （ベースpval = そのアイテム種別の標準 `pval`、`get_baseitem_pval()`）
 
+## オーバーチャージ (満充填を超える場合)
+
+充填量が満充填を超えるときの扱いは種別で異なり、専用の分岐処理が入る／入らないの差がある。
+
+- **ロッド**: `timeout` は下限 0 でクランプされる。`recharge_amount` が残り `timeout` 以上でも `timeout = 0`（満充填）になるだけで、超過分は単に捨てられる。負値にはならず、追加のペナルティも無い（`if (timeout > recharge_amount) timeout -= amount; else timeout = 0;`）。
+- **魔法棒・杖**: 充填回数 `pval` に上限クランプは無く、成功するたび際限なく加算される（`item->pval += recharge_amount`）。ただし成否判定の `recharge_strength` に `- 8 × pval`（魔法棒のスタックは `- 8 × pval / 個数`）の項があるため、現在の充填回数が多いほど成功率が下がる。`8 × pval ≥ 100 + power - lv` に達すると `recharge_strength` が 0 に張り付き、`one_in_(0)` が真＝以降の充填は必ず失敗する（＝破損リスクだけが残る）。したがって固定の上限値ではなく、power とアイテムレベルに応じた「実質的な上限」を確率的に形成する。
+
 ## 失敗時の破損
 
 失敗すると、対象の種別とプレイヤーのクラスに応じて破損内容が決まる。
@@ -92,4 +99,4 @@ pval += recharge_amount                          （充填回数に加算）
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/spell-kind/magic-item-recharger.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-09 03:04 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-09 03:12 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
