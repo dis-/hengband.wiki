@@ -27,10 +27,9 @@ Bilingual (Japanese / English) reference tables auto-generated from Hengband's g
 ## 解析 / Analysis
 
 - 🔬 **[解析 / Analysis](Analysis)** — ソースコードから再導出したゲーム内部仕様の解説（戦闘・モンスター・キャラクター・システム）
-  - 🧮 [スコアの算出方法 / Scoring](Score) ・ 🗂️ [AttributeType 一覧](Analysis-AttributeTypes) ・ 🛡️ [プレイヤー耐性一覧](Resistances) ・ 🧬 [突然変異一覧](Mutations)
 
 ---
 
 > 🤖 全ページ自動生成。手動編集しないでください（`tools/generate-wiki.mjs` で再生成）。
 > All pages auto-generated — do not edit by hand (regenerate via `tools/generate-wiki.mjs`).
-> 生成 / Generated: 2026-07-09 02:09 UTC · hengband `fb8802bf02`
+> 生成 / Generated: 2026-07-09 02:32 UTC · hengband `fb8802bf02`
