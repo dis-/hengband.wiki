@@ -167,7 +167,17 @@ function rewrite(html) {
 }
 const titleOf = (t) => {
   const m = t.match(/^#\s+(.+)$/m);
-  return m ? m[1].replace(/<[^>]+>/g, "").replace(/[`*]/g, "").trim() : "変愚蛮怒データ";
+  if (!m) return "変愚蛮怒データ";
+  // バックスラッシュでエスケープされた \* は名前の一部（例: the *thorny* bat）なので
+  // プレースホルダで保護してから、markdown 強調用の裸の ` * を除去し、最後に復元する。
+  // （\` は保護しない: 記号ページ H1 のコードスパン内 `\` と衝突するため。生成名に
+  //   バッククォートは存在しない。）
+  return m[1]
+    .replace(/<[^>]+>/g, "")
+    .replace(/\\\*/g, "\u0001")
+    .replace(/[`*]/g, "")
+    .replace(/\u0001/g, "*")
+    .trim();
 };
 
 const sidebarHtml = rewrite(md.render(readFileSync(join(WIKI, "_Sidebar.md"), "utf8")));
@@ -193,16 +203,14 @@ const bspec = specs.find((s) => s.category === "Baseitem");
 const itemTypeEn = new Map();
 for (const lg of bspec ? bspec.enumLegends : []) if (lg.name === "itemType") for (const v of lg.values) itemTypeEn.set(v.token, v.en);
 const itemPage = (tv) => `Items-${tv}-${slugify(itemTypeEn.get(String(tv)) || "tval-" + tv)}.html`;
-const aspec = specs.find((s) => s.category === "Artifact");
-const artTypeEn = new Map();
-for (const lg of aspec ? aspec.enumLegends : []) if (lg.name === "itemType") for (const v of lg.values) artTypeEn.set(v.token, v.en);
-const artPage = (tv) => `Artifacts-${tv}-${slugify(artTypeEn.get(String(tv)) || "tval-" + tv)}.html`;
 const index = [];
 for (const m of load("MonraceDefinitions.jsonc").monsters) {
   if (m.id === 0) continue;
   index.push({ ja: m.name.ja, en: m.name.en, url: `Monster-${m.id}-${slugify(m.name.en)}.html`, t: "モンスター" });
 }
-for (const a of load("ArtifactDefinitions.jsonc").artifacts) { if (a.id !== 0) index.push({ ja: a.name.ja, en: a.name.en, url: artPage(a.base_item && a.base_item.type_value), t: "アーティファクト" }); }
+// アーティファクトは JSONC の生名（ベースアイテム名を含まない修飾部）でなく、
+// 個別ページ (Artifact-<id>-<slug>.html) のタイトル（ゲーム内表記のフルネーム）で
+// 下の汎用ページ収載により索引される。ここでは登録しない。
 for (const b of load("BaseitemDefinitions.jsonc").baseitems) { if (b.id !== 0) index.push({ ja: b.name.ja, en: (b.name.en || "").replace(/[&~]/g, "").trim(), url: itemPage(b.itemkind && b.itemkind.type_value), t: "アイテム" }); }
 try {
   const racesMd = readFileSync(join(WIKI, "Races.md"), "utf8");
@@ -232,7 +240,7 @@ for (const f of readdirSync(WIKI).filter((x) => x.endsWith(".md") && x !== "_Sid
     const slash = title.indexOf(" / ");
     const ja = (slash >= 0 ? title.slice(0, slash) : title).trim();
     const en = (slash >= 0 ? title.slice(slash + 3) : basename(out, ".html")).trim();
-    index.push({ ja, en, url: out, t: "ページ" });
+    index.push({ ja, en, url: out, t: out.startsWith("Artifact-") ? "アーティファクト" : "ページ" });
     seenUrl.add(out);
   }
 }

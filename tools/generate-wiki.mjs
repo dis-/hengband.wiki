@@ -615,7 +615,7 @@ const HANDLERS = {
     activate: (e, L) => (e.activate ? esc(bothOf(L, "activation", e.activate)) : ""),
   },
   Artifact: {
-    name: (e) => biCell(e.name && e.name.ja, e.name && e.name.en),
+    name: (e) => `[${esc(e.name?.ja)}](${artTarget(e)})<br>[${esc(e.name?.en)}](${artTarget(e)})`,
     "base_item.type_value": (e, L) => {
       const v = getPath(e, "base_item.type_value");
       return v == null ? "" : bothOf(L, "itemType", String(v));
@@ -761,7 +761,8 @@ function renderCell(cat, col, e, L) {
 const DROP = {
   Monster: new Set(["vision", "alertness", "evolve.to", "flavor.ja"]),
   Baseitem: new Set(["itemkind.type_value", "itemkind.subtype_value"]),
-  Artifact: new Set(["base_item.type_value", "base_item.subtype_value"]),
+  // 一覧は概要列のみ（発動・能力フラグ・フレーバーは個別ページ Artifact-<id>-<slug> に掲載）
+  Artifact: new Set(["base_item.type_value", "base_item.subtype_value", "activate", "@flags", "flavor"]),
 };
 const colsFor = (cat) => SPEC[cat].columns.filter((c) => !(DROP[cat] && DROP[cat].has(c.field)));
 
@@ -825,12 +826,12 @@ const TERR_BY_KEY = new Map(D.Terrain.map((f) => [f.key, f]));
 //   JA: FULL_NAME フラグ → 名前のみ ／ 『…』始まり → ベース名+『名前』 ／ それ以外 → 名前+ベース名
 //   EN: FULL_NAME → 名前のみ ／ それ以外 → "The <ベース名> <名前>"
 // ここで一括変換するので、以降の全消費箇所（Artifacts 表・クエスト報酬等）が in-game 表記になる。
+const BASE_BY_KEY = new Map(D.Baseitem.map((b) => [`${b.itemkind?.type_value}|${b.itemkind?.subtype_value}`, b]));
 {
-  const biByKey = new Map(D.Baseitem.map((b) => [`${b.itemkind?.type_value}|${b.itemkind?.subtype_value}`, b]));
   const stripMarkers = (s) => String(s || "").replace(/[&~]/g, "").replace(/\s+/g, " ").trim(); // "& Phial~" → "Phial"
   for (const a of D.Artifact) {
     if (!a || a.id === 0 || !a.name || (a.flags || []).includes("FULL_NAME")) continue;
-    const base = biByKey.get(`${a.base_item?.type_value}|${a.base_item?.subtype_value}`);
+    const base = BASE_BY_KEY.get(`${a.base_item?.type_value}|${a.base_item?.subtype_value}`);
     if (!base?.name) continue;
     const ja = String(a.name.ja || "");
     a.name = {
@@ -862,6 +863,8 @@ function baseitemInGameName(b) {
 }
 
 const ART_BY_ID = new Map(D.Artifact.map((a) => [a.id, a]));
+// アーティファクト個別ページのターゲット名（モンスター詳細ページと同じ id+slug 方式）
+const artTarget = (a) => `Artifact-${a.id}-${slugify(a.name?.en)}`;
 const MON_BANDS = [[0, 4], [5, 9], [10, 19], [20, 29], [30, 39], [40, 49], [50, 69], [70, 99], [100, 9999]];
 
 const slugify = (s) =>
@@ -1607,12 +1610,11 @@ function buildArtifact() {
         pageHead(
           `${lg.ja}のアーティファクト（tval ${tv}）`,
           `${lg.en} Artifacts (tval ${tv})`,
-          `ベースが「${lg.ja} / ${lg.en}」(tval ${tv}) の固定アーティファクト（${list.length} 種）。`,
-          `Fixed artifacts whose base item is ${lg.ja} / ${lg.en} (tval ${tv}) — ${list.length} entries.`
+          `ベースが「${lg.ja} / ${lg.en}」(tval ${tv}) の固定アーティファクト（${list.length} 種）。名前をクリックすると個別ページ（発動能力・能力フラグ・解説を含む全データ）へ。`,
+          `Fixed artifacts whose base item is ${lg.ja} / ${lg.en} (tval ${tv}) — ${list.length} entries. Click a name for its detail page (activation, flags and flavor).`
         ) +
         `\n[← アーティファクト種別一覧 / All artifact types](Artifacts) · [🏠 ホーム / Home](Home)\n\n` +
         renderTable(cat, cols, list, L) +
-        legendBlocks(cat) +
         footer(cat),
     });
     idxRows.push(`| [${bothOf(L, "itemType", String(tv))}](${typeTarget(tv)}) | ${tv} | [${list.length}](${typeTarget(tv)}) |`);
@@ -1621,11 +1623,46 @@ function buildArtifact() {
     file: "Artifacts.md",
     content:
       pageHead("アーティファクト一覧", "Artifact List", SPEC.Artifact.pageIntroJa, SPEC.Artifact.pageIntroEn) +
-      `\n全 ${items.length} 種をベースアイテムの種別(tval)ごとのページに分割しています。種別名をクリックで各ページへ。 / ${items.length} fixed artifacts, split into one page per base-item type (tval).\n\n` +
+      `\n全 ${items.length} 種をベースアイテムの種別(tval)ごとのページに分割しています。種別名をクリックで各ページへ、アーティファクト名をクリックで個別ページへ。 / ${items.length} fixed artifacts, split into one page per base-item type (tval); artifact names link to per-artifact detail pages.\n\n` +
       `| 種別 / Type | tval | 種数 / Count |\n| --- | --- | --- |\n${idxRows.join("\n")}\n` +
       footer("Artifact"),
   });
   return files;
+}
+
+// アーティファクト個別ページ（Artifact-<id>-<slug>.md）。一覧から外した発動能力・
+// 能力フラグ・フレーバーを含む全データを1体1ページで掲載（モンスター詳細と同構成）。
+function buildArtifactDetails() {
+  const cat = "Artifact";
+  const L = legends(cat);
+  const typeLabel = (tv) => (L.itemType && L.itemType.get(String(tv))) || { ja: `tval ${tv}`, en: `tval ${tv}` };
+  // 一覧と同じ描画関数(renderCell)を使い、ID/名前/種別/フレーバーは専用行・専用節にする
+  const cols = SPEC[cat].columns.filter((c) => !["id", "name", "base_item.type_value", "base_item.subtype_value", "flavor"].includes(c.field));
+  return D.Artifact.filter((a) => a.id !== 0).map((a) => {
+    const tv = getPath(a, "base_item.type_value");
+    const sv = getPath(a, "base_item.subtype_value");
+    const lg = typeLabel(tv);
+    const base = BASE_BY_KEY.get(`${tv}|${sv}`);
+    const bn = base ? baseitemInGameName(base) : null;
+    const rows = [["ID", String(a.id)]];
+    rows.push(["種別 / Type", `[${esc(lg.ja)} / ${esc(lg.en)}](Artifacts-${tv}-${slugify(lg.en)})`]);
+    rows.push(["ベースアイテム / Base item", bn ? `${esc(bn.ja)} / ${esc(bn.en)}` : `tval ${tv}, sval ${sv}`]);
+    for (const c of cols) {
+      const v = renderCell(cat, c, a, L);
+      if (v !== "" && v != null) rows.push([`${esc(c.ja)} / ${esc(c.en)}`, v]);
+    }
+    const flavor = a.flavor ? `\n\n## 解説 / Flavor\n\n${esc(a.flavor.ja || "")}\n\n${esc(a.flavor.en || "")}\n` : "";
+    return {
+      file: `${artTarget(a)}.md`,
+      // esc() で名前中の生 `*`（例: 'Excaliborg, the *thorny* bat'）のイタリック化を防ぐ
+      content:
+        `# ★${esc(a.name?.ja)} / ${esc(a.name?.en)}\n\n` +
+        `[← ${lg.ja}のアーティファクト / ${lg.en} Artifacts](Artifacts-${tv}-${slugify(lg.en)}) ・ [アーティファクト種別一覧 / All types](Artifacts) ・ [🏠 ホーム / Home](Home)\n\n` +
+        mdTable(["項目 / Field", "値 / Value"], rows) +
+        flavor +
+        footer(cat),
+    };
+  });
 }
 
 // Dungeons have many wide fields, so one row-per-dungeon table scrolls badly. Render
@@ -4263,6 +4300,7 @@ const outputs = [
   ...buildRace(),
   ...buildBaseitem(),
   ...buildArtifact(),
+  ...buildArtifactDetails(),
   ...buildDungeon(),
   ...buildQuests(),
   ...buildFlatSingle("Terrain", "Terrain.md", "地形一覧", "Terrain List"),

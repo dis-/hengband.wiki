@@ -4,7 +4,7 @@
 
 **Fixed artifacts** are the legendary, one-of-a-kind weapons and equipment of the game world. This table defines all 271 fixed artifacts in Hengband, governing each item's base-item type, native depth (level), rarity (higher = rarer), weight, value, to-hit/to-damage/AC bonuses, ability flags, and activation power. Many draw their names from Tolkien or Zelazny's Amber series, and carry the `INSTA_ART` (instant-generation) flag along with dedicated flavor text. Weapons carry damage dice (base_dice) plus to-hit/to-dam bonuses, while armor pieces carry a base AC (base_ac) and an AC bonus.
 
-全 270 種をベースアイテムの種別(tval)ごとのページに分割しています。種別名をクリックで各ページへ。 / 270 fixed artifacts, split into one page per base-item type (tval).
+全 270 種をベースアイテムの種別(tval)ごとのページに分割しています。種別名をクリックで各ページへ、アーティファクト名をクリックで個別ページへ。 / 270 fixed artifacts, split into one page per base-item type (tval); artifact names link to per-artifact detail pages.
 
 | 種別 / Type | tval | 種数 / Count |
 | --- | --- | --- |
@@ -33,4 +33,4 @@
 
 > 🤖 このページは `lib/edit/ArtifactDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ArtifactDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-09 07:12 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
