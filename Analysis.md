@@ -60,6 +60,7 @@
 | [魔法道具使用成功率](Analysis-DeviceUse) | 杖・魔法棒・ロッドの使用成否（使用魔法道具技能とアイテムレベルの判定式・成功率）とキャラ画面表示との対応 |
 | [魔力喰い](Analysis-EatMagic) | 杖・魔法棒・ロッドから魔力を吸収してMPへ変換する能力の成功率・MP回復量・暴発時の破損率 |
 | [折れた武器修復](Analysis-WeaponRepair) | 折れた武器・アーティファクトの修復サービス |
+| [魔力充填](Analysis-Recharge) | 魔法棒・杖・ロッドへの魔力充填の充填パワー・成否判定・充填量・失敗時の破損率（クラス別） |
 
 ## ⚙️ システム・その他 / System
 
@@ -86,4 +87,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `mars.kmc.gr.jp/~dis/heng_wiki` 解析/* を現行ソースで再検証）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-09 02:37 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-09 03:04 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`

@@ -72,6 +72,7 @@
   - [魔法道具使用成功率](Analysis-DeviceUse)
   - [魔力喰い](Analysis-EatMagic)
   - [折れた武器修復](Analysis-WeaponRepair)
+  - [魔力充填](Analysis-Recharge)
 - ⚙️ システム・その他 / System
   - [スコアの算出方法 / Scoring](Score)
   - [フロア生成](Analysis-FloorGeneration)
