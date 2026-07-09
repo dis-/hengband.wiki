@@ -3555,7 +3555,7 @@ function buildResistance() {
 // from the actual tables. Body tables in tools/mutations/*.md (source-derived). ----
 function buildMutations() {
   const MUT = [
-    { file: "Mutations-Activatable", ja: "発動型突然変異", desc: '"し"コマンドで任意に発動する能力（最低Lv・消費MP・失率あり）' },
+    { file: "Mutations-Activatable", ja: "発動型突然変異", desc: "「特殊能力を使う」コマンド（U、ローグライクではO）で任意に発動する能力（最低Lv・消費MP・失率あり）" },
     { file: "Mutations-Random", ja: "ランダム発動型突然変異", desc: "時間経過で低確率に自動発動する変異（多くは有害・諸刃）" },
     { file: "Mutations-Constant", ja: "常時型突然変異", desc: "取得中つねに能力値・耐性・オーラ等に影響する変異（相反ペアが多い）" },
   ];
