@@ -4117,27 +4117,29 @@ function buildHome() {
     `# 変愚蛮怒 データ仕様 Wiki / Hengband Data Reference\n\n` +
     `変愚蛮怒 (Hengband) のゲームデータ (\`lib/edit/*.jsonc\`) から自動生成した、日英併記のリファレンスです。\n\n` +
     `Bilingual (Japanese / English) reference tables auto-generated from Hengband's game data (\`lib/edit/*.jsonc\`).\n\n` +
-    `## ページ / Pages\n\n` +
+    // Section order, grouping, labels and hierarchy mirror the sidebar (buildSidebar)
+    // so Home, the sidebar, and the top nav present the same information architecture.
+    `## データ仕様 / Data Reference\n\n` +
     `- 🧬 **[種族 / Races](Races)** — ${loadPlayerRaces().length} 種族 / races\n` +
+    `- 🧑‍🚀 **[職業 / Classes](Classes)** — 能力値・技能・魔法適性の職業補正\n` +
+    `  - 🎓 **[クラス別魔法 / Class Magic](Class-Magic)** — ${D.ClassMagic.length} 職業 / classes\n` +
+    `- 🙂 **[性格 / Personalities](Personalities)** — 能力値・技能・内部フラグの性格補正\n` +
     `- 👹 **[モンスター / Monsters](Monsters)** — ${n("Monster")} 種 / entries\n` +
-    `- 🗡️ **[ベースアイテム / Base Items](Items)** — ${n("Baseitem")}\n` +
+    `  - 🔤 [記号から / By symbol](Monsters-by-Symbol) ・ 🔎 [名前で検索 / By name](Monsters-by-Name)\n` +
+    `- 🗡️ **[アイテム / Items](Items)** — ${n("Baseitem")}\n` +
     `- 💎 **[アーティファクト / Artifacts](Artifacts)** — ${n("Artifact")}\n` +
     `- 🏰 **[ダンジョン / Dungeons](Dungeons)** — ${D.Dungeon.length}\n` +
     `- 📜 **[クエスト / Quests](Quests)** — 固定＋ランダム\n` +
     `- 🌲 **[地形 / Terrain](Terrain)** — ${D.Terrain.length}\n` +
     `- ✨ **[呪文 / Spells](Spells)** — ${D.Spell.length} 領域 / realms\n` +
-    `- 🎓 **[クラス別魔法 / Class Magic](Class-Magic)** — ${D.ClassMagic.length} 職業 / classes\n` +
-    `\n## 解説 / Guides\n\n` +
-    `- 🧑‍🚀 **[職業 / Classes](Classes)** — 能力値・技能・魔法適性の職業補正\n` +
-    `- 🙂 **[性格 / Personalities](Personalities)** — 能力値・技能・内部フラグの性格補正\n` +
     `- 🏟️ **[アリーナ（テルモラ闘技場） / Telmora Arena](Arena)** — 対戦相手と報酬の一覧\n` +
     `- 🎮 **[ゲームモード / Game Modes](GameModes)** — 出生オプションと高難度モード\n` +
     `- ⚙️ **[ゲームオプション / Game Options](GameOptions)** — 入力・表示・ゲーム進行・記録設定\n` +
-    `- 🧮 **[スコアの算出方法 / Scoring](Score)** — ハイスコアの計算式\n` +
     `- 🛡️ **[鉄人オプション / Ironman Options](Ironman)** — 高難度オプション各種\n` +
     `  - [店を使用しない](Ironman-Shops) ・ [最小フロア](Ironman-SmallestFloor) ・ [アリーナフロア強制](Ironman-ForceArenaFloor) ・ [常に特殊な部屋](Ironman-Rooms) ・ [悪夢モード](Nightmare) ・ [帰還・上り階段なし](Ironman-Downward)\n` +
+    `\n## 解析 / Analysis\n\n` +
     `- 🔬 **[解析 / Analysis](Analysis)** — ソースコードから再導出したゲーム内部仕様の解説（戦闘・モンスター・キャラクター・システム）\n` +
-    `  - 🗂️ 逆引き・一覧: [AttributeType 一覧](Analysis-AttributeTypes) ・ [🛡️ プレイヤー耐性一覧](Resistances) ・ [🧬 突然変異一覧](Mutations)\n` +
+    `  - 🧮 [スコアの算出方法 / Scoring](Score) ・ 🗂️ [AttributeType 一覧](Analysis-AttributeTypes) ・ 🛡️ [プレイヤー耐性一覧](Resistances) ・ 🧬 [突然変異一覧](Mutations)\n` +
     `\n---\n\n` +
     `> 🤖 全ページ自動生成。手動編集しないでください（\`tools/generate-wiki.mjs\` で再生成）。\n` +
     `> All pages auto-generated — do not edit by hand (regenerate via \`tools/generate-wiki.mjs\`).\n` +

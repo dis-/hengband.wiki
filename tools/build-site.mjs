@@ -17,11 +17,17 @@ const OUT = arg("out", "C:/Users/user/AppData/Local/Temp/claude/C--hengband/41b6
 const md = new MarkdownIt({ html: true, linkify: false, breaks: false });
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
+// Order/labels mirror the wiki sidebar (buildSidebar in generate-wiki.mjs) so the
+// top bar, sidebar, and Home present the same information architecture. Top-level
+// data-reference destinations only: Classes is the primary (Class-Magic is its sub),
+// and Score lives under Analysis, so neither appears here.
 const NAV = [
-  ["index.html", "🏠 ホーム"], ["Races.html", "🧬 種族"], ["Monsters.html", "👹 モンスター"], ["Items.html", "🗡️ アイテム"],
-  ["Artifacts.html", "💎 アーティファクト"], ["Dungeons.html", "🏰 ダンジョン"], ["Terrain.html", "🌲 地形"],
-  ["Spells.html", "✨ 呪文"], ["Class-Magic.html", "🎓 クラス別魔法"],
-  ["Score.html", "🧮 スコア"], ["Ironman.html", "🛡️ 鉄人"], ["Analysis.html", "🔬 解析"],
+  ["index.html", "🏠 ホーム"], ["Races.html", "🧬 種族"], ["Classes.html", "🧑‍🚀 職業"],
+  ["Personalities.html", "🙂 性格"], ["Monsters.html", "👹 モンスター"], ["Items.html", "🗡️ アイテム"],
+  ["Artifacts.html", "💎 アーティファクト"], ["Dungeons.html", "🏰 ダンジョン"], ["Quests.html", "📜 クエスト"],
+  ["Terrain.html", "🌲 地形"], ["Spells.html", "✨ 呪文"], ["Arena.html", "🏟️ アリーナ"],
+  ["GameModes.html", "🎮 ゲームモード"], ["GameOptions.html", "⚙️ ゲームオプション"],
+  ["Ironman.html", "🛡️ 鉄人"], ["Analysis.html", "🔬 解析"],
 ];
 
 const STYLE = `:root{--bg:#fff;--fg:#1f2328;--muted:#656d76;--line:#d0d7de;--head:#f6f8fa;--link:#0969da}
