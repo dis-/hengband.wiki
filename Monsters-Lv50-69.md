@@ -1,8 +1,8 @@
 # モンスター (Lv50-69) / Monsters (Lv50-69)
 
-出現階層 50〜69 のモンスター（194 種）。名前をクリックすると個別の詳細ページが開きます。
+出現階層 50〜69 のモンスター（198 種）。名前をクリックすると個別の詳細ページが開きます。
 
-Monsters native to dungeon level 50–69 (194). Click a name for its detail page.
+Monsters native to dungeon level 50–69 (198). Click a name for its detail page.
 
 [← モンスター一覧 / Back to index](Monsters)
 
@@ -29,6 +29,7 @@ Monsters native to dungeon level 50–69 (194). Click a name for its detail page
 | 1245 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-101.svg" width="32" height="46" alt="e" title="e · Blue"> | [エッヂ](Monster-1245-chronium-edge)<br>Chronium edge | 50 | 2 | 140 | 20d20 | 0 | 1500 |
 | 1246 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-101.svg" width="32" height="46" alt="e" title="e · Orange"> | [アイ・ホーン](Monster-1246-eye-phorn)<br>Eye phorn | 50 | 2 | 110 | 20d20 | 0 | 500 |
 | 1322 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-126.svg" width="32" height="46" alt="~" title="~ · Light Red"> | [溶岩の怪物『ヨガン』](Monster-1322-magman-lava-monster)<br>Magman, Lava monster | 50 | 4 | 107 | 30d100 | 110 | 15000 |
+| 1412 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-72.svg" width="32" height="46" alt="H" title="H · Red"> | [赤ライネル](Monster-1412-red-lynel)<br>Red lynel | 50 | 2 | 120 | 150d10 | 90 | 7500 |
 | 704 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-68.svg" width="32" height="46" alt="D" title="D · Green"> | [ファスティトカロン](Monster-704-fastitocalon)<br>Fastitocalon | 51 | 3 | 120 | 45d100 | 150 | 16000 |
 | 724 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-90.svg" width="32" height="46" alt="Z" title="Z · Dark Gray"> | [冥界ハウンド](Monster-724-nether-hound)<br>Nether hound | 51 | 2 | 120 | 60d10 | 100 | 5000 |
 | 725 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-90.svg" width="32" height="46" alt="Z" title="Z · Light Green"> | [タイム・ハウンド](Monster-725-time-hound)<br>Time hound | 51 | 4 | 125 | 60d10 | 100 | 5000 |
@@ -101,6 +102,7 @@ Monsters native to dungeon level 50–69 (194). Click a name for its detail page
 | 1352 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-118.svg" width="32" height="46" alt="v" title="v · Violet"> | [アビス・ボルテックス](Monster-1352-abyss-vortex)<br>Abyss vortex | 55 | 2 | 140 | 32d20 | 80 | 4000 |
 | 1361 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-68.svg" width="32" height="46" alt="D" title="D · Red"> | [『メガ・フレイム・ドラゴン』](Monster-1361-great-fire-dragon)<br>Great Fire Dragon | 55 | 4 | 120 | 70d50 | 130 | 20000 |
 | 1368 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Light Gray"> | [石の宝箱](Monster-1368-stone-loot-box-mimic)<br>Stone loot box mimic | 55 | 1 | 115 | 200d25 | 160 | 1000 |
+| 1413 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-72.svg" width="32" height="46" alt="H" title="H · Blue"> | [青ライネル](Monster-1413-blue-lynel)<br>Blue lynel | 55 | 2 | 120 | 225d10 | 100 | 15000 |
 | 709 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-80.svg" width="32" height="46" alt="P" title="P · Gray"> | [フルゥ](Monster-709-hru)<br>Hru | 56 | 3 | 120 | 40d100 | 150 | 17500 |
 | 760 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-106.svg" width="32" height="46" alt="j" title="j · Dark Gray"> | [ありうべからざるもの『ニョグタ』](Monster-760-nyogtha-the-thing-that-should-not-be)<br>Nyogtha, the Thing that Should not Be | 56 | 2 | 130 | 55d99 | 120 | 20000 |
 | 761 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-35.svg" width="32" height="46" alt="#" title="# · Dark Gray"> | [ナイアルラトホテップの化身『アフトゥ』](Monster-761-ahtu-avatar-of-nyarlathotep)<br>Ahtu, Avatar of Nyarlathotep | 56 | 3 | 130 | 50d110 | 120 | 22500 |
@@ -141,6 +143,7 @@ Monsters native to dungeon level 50–69 (194). Click a name for its detail page
 | 1362 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-112.svg" width="32" height="46" alt="p" title="p · White"> | [ティーパーティーの魔女『聖園ミカ』](Monster-1362-mika-misono-the-witch-of-tea-party)<br>Mika Misono, the witch of Tea Party | 60 | 2 | 120 | 888d7 | 160 | 25000 |
 | 1364 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-106.svg" width="32" height="46" alt="j" title="j · Dark Gray"> | [這いずる粘体](Monster-1364-creeping-ooze)<br>Creeping Ooze | 60 | 3 | 118 | 100d20 | 80 | 8000 |
 | 1367 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Yellow"> | [金色の宝箱](Monster-1367-golden-loot-box-mimic)<br>Golden loot box mimic | 60 | 4 | 117 | 20d51 | 80 | 3000 |
+| 1414 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-72.svg" width="32" height="46" alt="H" title="H · White"> | [白ライネル](Monster-1414-white-lynel)<br>White lynel | 60 | 2 | 120 | 300d10 | 110 | 20000 |
 | 742 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-76.svg" width="32" height="46" alt="L" title="L · Light Brown"> | [デミリッチ](Monster-742-demilich)<br>Demilich | 61 | 2 | 120 | 30d100 | 100 | 14500 |
 | 745 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-66.svg" width="32" height="46" alt="B" title="B · Violet"> | [変幻の魔公](Monster-745-lord-of-change)<br>Lord of Change | 61 | 3 | 130 | 50d70 | 150 | 17000 |
 | 746 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-72.svg" width="32" height="46" alt="H" title="H · Violet"> | [禁断の護り手](Monster-746-keeper-of-secrets)<br>Keeper of Secrets | 61 | 3 | 130 | 60d70 | 150 | 17000 |
@@ -182,6 +185,7 @@ Monsters native to dungeon level 50–69 (194). Click a name for its detail page
 | 1045 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-118.svg" width="32" height="46" alt="v" title="v · Gray"> | [分解ボルテックス](Monster-1045-disintegration-vortex)<br>Disintegration vortex | 65 | 6 | 140 | 32d20 | 80 | 5000 |
 | 1249 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-72.svg" width="32" height="46" alt="H" title="H · Light Brown"> | [『リュキアのキマイラ』](Monster-1249-the-lycian-chimaera)<br>The Lycian Chimaera | 65 | 2 | 125 | 45d70 | 200 | 20000 |
 | 1290 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [『ヴィネガー・ドッピオ』](Monster-1290-vinegar-doppio)<br>Vinegar Doppio | 65 | 5 | 130 | 10d100 | 100 | 5555 |
+| 1415 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-72.svg" width="32" height="46" alt="H" title="H · Gray"> | [銀ライネル](Monster-1415-silver-lynel)<br>Silver lynel | 65 | 2 | 125 | 375d10 | 120 | 25000 |
 | 878 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-86.svg" width="32" height="46" alt="V" title="V · Yellow"> | [『ディオ・ブランドー』](Monster-878-dio-brando)<br>Dio Brando | 66 | 4 | 130 | 50d100 | 166 | 33333 |
 | 1193 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-68.svg" width="32" height="46" alt="D" title="D · Red"> | [グレート・ヘル・ワイアーム](Monster-1193-great-hell-wyrm)<br>Great Hell Wyrm | 66 | 2 | 125 | 115d50 | 155 | 35000 |
 | 1291 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [『ディアボロ』](Monster-1291-diavolo)<br>Diavolo | 66 | 255 | 130 | 50d100 | 100 | 55555 |
@@ -206,4 +210,4 @@ Monsters native to dungeon level 50–69 (194). Click a name for its detail page
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-14 04:02 UTC · hengband `559732b34f` · `tools/generate-wiki.mjs`

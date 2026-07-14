@@ -1,8 +1,8 @@
 # モンスター (Lv10-19) / Monsters (Lv10-19)
 
-出現階層 10〜19 のモンスター（217 種）。名前をクリックすると個別の詳細ページが開きます。
+出現階層 10〜19 のモンスター（218 種）。名前をクリックすると個別の詳細ページが開きます。
 
-Monsters native to dungeon level 10–19 (217). Click a name for its detail page.
+Monsters native to dungeon level 10–19 (218). Click a name for its detail page.
 
 [← モンスター一覧 / Back to index](Monsters)
 
@@ -121,6 +121,7 @@ Monsters native to dungeon level 10–19 (217). Click a name for its detail page
 | 1164 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-112.svg" width="32" height="46" alt="p" title="p · Green"> | [鬼殺隊の『先輩』](Monster-1164-senior-the-nameless-member-of-demon-slayer-corps)<br>Senior, the nameless member of Demon Slayer Corps | 14 | 1 | 110 | 25d10 | 35 | 300 |
 | 1371 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-103.svg" width="32" height="46" alt="g" title="g · Dark Gray"> | [オブシディアン・ゴーレム](Monster-1371-obsidian-golem)<br>Obsidian golem | 14 | 4 | 110 | 14d8 | 50 | 70 |
 | 1379 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-36.svg" width="32" height="46" alt="$" title="$ · Red"> | [クリーピング・ガーネット](Monster-1379-creeping-garnets)<br>Creeping garnets | 14 | 6 | 115 | 16d8 | 70 | 70 |
+| 1410 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-72.svg" width="32" height="46" alt="H" title="H · Red"> | [赤オクタロック](Monster-1410-red-octorok)<br>Red Octorok | 14 | 1 | 110 | 8d10 | 20 | 40 |
 | 209 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-72.svg" width="32" height="46" alt="H" title="H · Light Brown"> | [ヒポグリフ](Monster-209-hippogriff)<br>Hippogriff | 15 | 1 | 115 | 40d10 | 60 | 50 |
 | 261 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-103.svg" width="32" height="46" alt="g" title="g · Light Brown"> | [土ゴーレム](Monster-261-clay-golem)<br>Clay golem | 15 | 2 | 110 | 14d8 | 30 | 50 |
 | 262 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-79.svg" width="32" height="46" alt="O" title="O · Dark Gray"> | [ブラック・オーガ](Monster-262-black-ogre)<br>Black ogre | 15 | 2 | 110 | 20d9 | 33 | 75 |
@@ -229,4 +230,4 @@ Monsters native to dungeon level 10–19 (217). Click a name for its detail page
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-14 04:02 UTC · hengband `559732b34f` · `tools/generate-wiki.mjs`

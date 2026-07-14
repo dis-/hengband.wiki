@@ -10,7 +10,7 @@ Bilingual (Japanese / English) reference tables auto-generated from Hengband's g
 - 🧑‍🚀 **[職業 / Classes](Classes)** — 能力値・技能・魔法適性の職業補正
   - 🎓 **[クラス別魔法 / Class Magic](Class-Magic)** — 29 職業 / classes
 - 🙂 **[性格 / Personalities](Personalities)** — 能力値・技能・内部フラグの性格補正
-- 👹 **[モンスター / Monsters](Monsters)** — 1407 種 / entries
+- 👹 **[モンスター / Monsters](Monsters)** — 1416 種 / entries
   - 🔤 [記号から / By symbol](Monsters-by-Symbol) ・ 🔎 [名前で検索 / By name](Monsters-by-Name)
 - 🗡️ **[アイテム / Items](Items)** — 642
 - 💎 **[アーティファクト / Artifacts](Artifacts)** — 270
@@ -32,4 +32,4 @@ Bilingual (Japanese / English) reference tables auto-generated from Hengband's g
 
 > 🤖 全ページ自動生成。手動編集しないでください（`tools/generate-wiki.mjs` で再生成）。
 > All pages auto-generated — do not edit by hand (regenerate via `tools/generate-wiki.mjs`).
-> 生成 / Generated: 2026-07-09 02:32 UTC · hengband `fb8802bf02`
+> 生成 / Generated: 2026-07-14 04:02 UTC · hengband `559732b34f`

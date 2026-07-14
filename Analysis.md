@@ -11,6 +11,7 @@
 | [射撃攻撃](Analysis-Shooting) | 弓・弩の射撃ダメージ・命中・射程・矢弾破損 |
 | [会心の一撃](Analysis-Critical) | 近接・射撃のクリティカル判定式と威力倍率 |
 | [攻撃回数](Analysis-Blows) | 近接の攻撃回数（num_blow）の決定ルール |
+| [命中率計算](Analysis-HitChance) | 基本命中値とACから命中率(%)を求める式、近接/射撃/投擲の命中値合成、モンスター側の命中判定 |
 | [魔術属性攻撃](Analysis-MagicAttribute) | 武器の魔術属性(TR_BRAND_MAGIC)のランダム発動効果 |
 | [カオス的効果](Analysis-ChaosEffect) | カオスブランド武器が起こすランダム効果 |
 
@@ -88,4 +89,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `mars.kmc.gr.jp/~dis/heng_wiki` 解析/* を現行ソースで再検証）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-10 19:51 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-14 04:06 UTC · hengband `559732b34f` · `tools/generate-wiki.mjs`

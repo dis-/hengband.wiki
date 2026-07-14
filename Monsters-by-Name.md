@@ -1486,14 +1486,23 @@ All monsters ordered by the reading of their Japanese name (gojūon / kana order
 
 <a name="name-other"></a>
 
-## 他（漢字・記号・英字 / other）（1）
+## 他（漢字・記号・英字 / other）（10）
 
 | ID | 記号 / Sym | 名前 / Name | 階層 / Lv | 希少度 / Rar | 速度 / Spd | 体力 / HP | AC | 経験値 / Exp |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 975 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-98.svg" width="32" height="46" alt="b" title="b · Blue"> | [『That @$^%& Black Bat』](Monster-975-that-black-bat)<br>That @$^%& Black Bat | 33 | 4 | 130 | 30d10 | 75 | 1000 |
+| 1408 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-121.svg" width="32" height="46" alt="y" title="y · Light Gray"> | [イーク・アーチャー](Monster-1408-yeek-archer)<br>Yeek archer | 9 | 1 | 110 | 4d7 | 20 | 20 |
+| 1409 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-121.svg" width="32" height="46" alt="y" title="y · Light Gray"> | [イークの観光客](Monster-1409-yeek-tourist)<br>Yeek tourist | 3 | 1 | 110 | 1d8 | 12 | 6 |
+| 1415 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-72.svg" width="32" height="46" alt="H" title="H · Gray"> | [銀ライネル](Monster-1415-silver-lynel)<br>Silver lynel | 65 | 2 | 125 | 375d10 | 120 | 25000 |
+| 1411 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-72.svg" width="32" height="46" alt="H" title="H · Blue"> | [青オクタロック](Monster-1411-blue-octorok)<br>Blue Octorok | 24 | 1 | 110 | 16d10 | 40 | 80 |
+| 1413 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-72.svg" width="32" height="46" alt="H" title="H · Blue"> | [青ライネル](Monster-1413-blue-lynel)<br>Blue lynel | 55 | 2 | 120 | 225d10 | 100 | 15000 |
+| 1410 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-72.svg" width="32" height="46" alt="H" title="H · Red"> | [赤オクタロック](Monster-1410-red-octorok)<br>Red Octorok | 14 | 1 | 110 | 8d10 | 20 | 40 |
+| 1412 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-72.svg" width="32" height="46" alt="H" title="H · Red"> | [赤ライネル](Monster-1412-red-lynel)<br>Red lynel | 50 | 2 | 120 | 150d10 | 90 | 7500 |
+| 1416 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-44.svg" width="32" height="46" alt="," title=", · Gray"> | [点滅する点Lv99](Monster-1416-lv-99-blinking-dot)<br>Lv.99 Blinking dot | 99 | 1 | 209 | 99d99 | 99 | 9999 |
+| 1414 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-72.svg" width="32" height="46" alt="H" title="H · White"> | [白ライネル](Monster-1414-white-lynel)<br>White lynel | 60 | 2 | 120 | 300d10 | 110 | 20000 |
 
 ---
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-14 04:02 UTC · hengband `559732b34f` · `tools/generate-wiki.mjs`

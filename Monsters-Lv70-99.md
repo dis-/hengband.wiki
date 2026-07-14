@@ -1,8 +1,8 @@
 # モンスター (Lv70-99) / Monsters (Lv70-99)
 
-出現階層 70〜99 のモンスター（121 種）。名前をクリックすると個別の詳細ページが開きます。
+出現階層 70〜99 のモンスター（122 種）。名前をクリックすると個別の詳細ページが開きます。
 
-Monsters native to dungeon level 70–99 (121). Click a name for its detail page.
+Monsters native to dungeon level 70–99 (122). Click a name for its detail page.
 
 [← モンスター一覧 / Back to index](Monsters)
 
@@ -129,8 +129,9 @@ Monsters native to dungeon level 70–99 (121). Click a name for its detail page
 | 860 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [アンバーの王『オベロン』](Monster-860-oberon-king-of-amber)<br>Oberon, King of Amber | 99 | 1 | 145 | 99d111 | 165 | 130000 |
 | 929 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-78.svg" width="32" height="46" alt="N" title="N · Light Gray"> | [巨大サイバーワイアーム天使悪魔リッチ](Monster-929-greater-cyber-wyrm-angel-daemon-lich)<br>Greater Cyber Wyrm Angel Daemon Lich | 99 | 50 | 150 | 99d99 | 200 | 30000 |
 | 1354 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-66.svg" width="32" height="46" alt="B" title="B · Light Red"> | [赤チォコヴォLv99](Monster-1354-lv-99-red-chiokovo)<br>Lv.99 Red Chiokovo | 99 | 6 | 135 | 80d100 | 150 | 80000 |
+| 1416 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-44.svg" width="32" height="46" alt="," title=", · Gray"> | [点滅する点Lv99](Monster-1416-lv-99-blinking-dot)<br>Lv.99 Blinking dot | 99 | 1 | 209 | 99d99 | 99 | 9999 |
 ---
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-14 04:02 UTC · hengband `559732b34f` · `tools/generate-wiki.mjs`

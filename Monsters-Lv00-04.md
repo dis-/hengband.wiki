@@ -1,8 +1,8 @@
 # モンスター (Lv00-04) / Monsters (Lv00-04)
 
-出現階層 0〜4 のモンスター（114 種）。名前をクリックすると個別の詳細ページが開きます。
+出現階層 0〜4 のモンスター（115 種）。名前をクリックすると個別の詳細ページが開きます。
 
-Monsters native to dungeon level 0–4 (114). Click a name for its detail page.
+Monsters native to dungeon level 0–4 (115). Click a name for its detail page.
 
 [← モンスター一覧 / Back to index](Monsters)
 
@@ -105,6 +105,7 @@ Monsters native to dungeon level 0–4 (114). Click a name for its detail page.
 | 1148 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-116.svg" width="32" height="46" alt="t" title="t · Light Brown"> | [放火魔『雄一』](Monster-1148-yu-uichi-the-arsonist)<br>Yu'uichi, the Arsonist | 3 | 1 | 109 | 7d5 | 15 | 30 |
 | 1297 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-66.svg" width="32" height="46" alt="B" title="B · Light Brown"> | [抜け雀](Monster-1297-passing-sparrow)<br>Passing sparrow | 3 | 3 | 110 | 3d6 | 5 | 10 |
 | 1307 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-114.svg" width="32" height="46" alt="r" title="r · Violet"> | [チンピラウサギ](Monster-1307-thug-rabbit)<br>Thug rabbit | 3 | 2 | 110 | 3d6 | 10 | 12 |
+| 1409 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-121.svg" width="32" height="46" alt="y" title="y · Light Gray"> | [イークの観光客](Monster-1409-yeek-tourist)<br>Yeek tourist | 3 | 1 | 110 | 1d8 | 12 | 6 |
 | 81 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-42.svg" width="32" height="46" alt="*" title="* · Yellow"> | [黄色い光](Monster-81-yellow-light)<br>Yellow light | 4 | 1 | 120 | 2d6 | 12 | 5 |
 | 82 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-82.svg" width="32" height="46" alt="R" title="R · Brown"> | [洞窟トカゲ](Monster-82-cave-lizard)<br>Cave lizard | 4 | 1 | 110 | 3d6 | 16 | 9 |
 | 83 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-112.svg" width="32" height="46" alt="p" title="p · Green"> | [見習レンジャー](Monster-83-novice-ranger)<br>Novice ranger | 4 | 1 | 110 | 6d8 | 6 | 18 |
@@ -126,4 +127,4 @@ Monsters native to dungeon level 0–4 (114). Click a name for its detail page.
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-14 04:02 UTC · hengband `559732b34f` · `tools/generate-wiki.mjs`

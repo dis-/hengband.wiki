@@ -3456,6 +3456,7 @@ const ANALYSIS = [
     { file: "Analysis-Shooting", ja: "射撃攻撃", cat: "combat", desc: "弓・弩の射撃ダメージ・命中・射程・矢弾破損", src: "`src/combat/shoot.cpp`, `src/system/baseitem/baseitem-key.cpp`" },
     { file: "Analysis-Critical", ja: "会心の一撃", cat: "combat", desc: "近接・射撃のクリティカル判定式と威力倍率", src: "`src/combat/attack-criticality.cpp`, `src/combat/shoot.cpp`" },
     { file: "Analysis-Blows", ja: "攻撃回数", cat: "combat", desc: "近接の攻撃回数（num_blow）の決定ルール", src: "`src/player/player-status.cpp`, `src/combat/attack-power-table.cpp`" },
+    { file: "Analysis-HitChance", ja: "命中率計算", cat: "combat", desc: "基本命中値とACから命中率(%)を求める式、近接/射撃/投擲の命中値合成、モンスター側の命中判定", src: "`src/combat/attack-accuracy.cpp`, `src/player/player-status.cpp`, `src/mind/mind-samurai.cpp`" },
     { file: "Analysis-MonsterGen", ja: "モンスター生成", cat: "monster", desc: "フロア初期配置・継続スポーン・階層による選択・経過日数のOOD（格上）化・グループ/護衛/大群・生成時の睡眠", src: "`src/monster-floor/monster-generator.cpp`, `src/monster/monster-list.cpp`（get_mon_num）, `src/monster-floor/one-monster-placer.cpp`, `src/floor/cave-generator.cpp`, `src/world/world-turn-processor.cpp`" },
     { file: "Analysis-SpecialRooms", ja: "特殊部屋生成", cat: "monster", desc: "巣・巣窟・ヴォールトの出現条件（部屋タイプ別の最小階と階層別頻度）、巣/巣窟のテーマ別最小階、記号別の格上モンスター生成レベル", src: "`src/room/room-info-table.cpp`, `src/room/room-generator.cpp`, `src/room/rooms-nest.cpp`, `src/room/rooms-pit.cpp`, `src/room/pit-nest-util.cpp`, `src/room/rooms-vault.cpp`, `src/room/treasure-deployment.cpp`" },
     { file: "Analysis-MonsterMelee", ja: "モンスターの近接攻撃", cat: "monster", desc: "モンスター打撃の命中・効果・状態異常", src: "`src/monster-attack/`" },

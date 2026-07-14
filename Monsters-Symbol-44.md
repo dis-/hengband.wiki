@@ -1,8 +1,8 @@
 # 記号 `,` のモンスター / Monsters with symbol `,`
 
-画面上で `,` と表示されるモンスター（16 種）。
+画面上で `,` と表示されるモンスター（17 種）。
 
-Monsters displayed as `,` on screen (16).
+Monsters displayed as `,` on screen (17).
 
 [← 記号から探す / Browse by symbol](Monsters-by-Symbol) · [モンスター索引 / Index](Monsters)
 
@@ -24,8 +24,9 @@ Monsters displayed as `,` on screen (16).
 | 486 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-44.svg" width="32" height="46" alt="," title=", · Blue"> | [記憶苔](Monster-486-memory-moss)<br>Memory moss | 32 | 3 | 110 | 1d2 | 1 | 150 |
 | 863 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-44.svg" width="32" height="46" alt="," title=", · Violet"> | [量子ドット](Monster-863-quantum-dot)<br>Quantum dot | 35 | 5 | 110 | 4d2 | 100 | 50 |
 | 1080 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-44.svg" width="32" height="46" alt="," title=", · Yellow"> | [『空飛ぶスパゲッティ・モンスター』](Monster-1080-flying-spaghetti-monster)<br>Flying Spaghetti Monster | 70 | 3 | 125 | 91d111 | 111 | 45678 |
+| 1416 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-44.svg" width="32" height="46" alt="," title=", · Gray"> | [点滅する点Lv99](Monster-1416-lv-99-blinking-dot)<br>Lv.99 Blinking dot | 99 | 1 | 209 | 99d99 | 99 | 9999 |
 ---
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-14 04:02 UTC · hengband `559732b34f` · `tools/generate-wiki.mjs`

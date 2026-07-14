@@ -34,6 +34,7 @@
   - [射撃攻撃](Analysis-Shooting)
   - [会心の一撃](Analysis-Critical)
   - [攻撃回数](Analysis-Blows)
+  - [命中率計算](Analysis-HitChance)
   - [魔術属性攻撃](Analysis-MagicAttribute)
   - [カオス的効果](Analysis-ChaosEffect)
 - 👹 モンスター / Monsters

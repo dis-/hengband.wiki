@@ -1,8 +1,8 @@
 # モンスター (Lv20-29) / Monsters (Lv20-29)
 
-出現階層 20〜29 のモンスター（219 種）。名前をクリックすると個別の詳細ページが開きます。
+出現階層 20〜29 のモンスター（220 種）。名前をクリックすると個別の詳細ページが開きます。
 
-Monsters native to dungeon level 20–29 (219). Click a name for its detail page.
+Monsters native to dungeon level 20–29 (220). Click a name for its detail page.
 
 [← モンスター一覧 / Back to index](Monsters)
 
@@ -117,6 +117,7 @@ Monsters native to dungeon level 20–29 (219). Click a name for its detail page
 | 1334 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-42.svg" width="32" height="46" alt="*" title="* · Dark Gray"> | [ブラッジャー](Monster-1334-bludger)<br>Bludger | 24 | 4 | 120 | 60d10 | 80 | 600 |
 | 1372 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-103.svg" width="32" height="46" alt="g" title="g · Light Green"> | [エメラルド・ゴーレム](Monster-1372-emerald-golem)<br>Emerald golem | 24 | 4 | 110 | 80d10 | 80 | 400 |
 | 1381 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-36.svg" width="32" height="46" alt="$" title="$ · Green"> | [クリーピング・エメラルド](Monster-1381-creeping-emeralds)<br>Creeping emeralds | 24 | 6 | 115 | 34d8 | 80 | 150 |
+| 1411 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-72.svg" width="32" height="46" alt="H" title="H · Blue"> | [青オクタロック](Monster-1411-blue-octorok)<br>Blue Octorok | 24 | 1 | 110 | 16d10 | 40 | 80 |
 | 395 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-99.svg" width="32" height="46" alt="c" title="c · Green"> | [キャリオン・クローラー](Monster-395-carrion-crawler)<br>Carrion crawler | 25 | 2 | 110 | 20d12 | 40 | 60 |
 | 396 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-35.svg" width="32" height="46" alt="#" title="# · Dark Gray"> | [ザイクロトル族](Monster-396-xiclotlan)<br>Xiclotlan | 25 | 2 | 110 | 25d25 | 60 | 60 |
 | 397 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-103.svg" width="32" height="46" alt="g" title="g · Gray"> | [キリス・ウンゴルの番人](Monster-397-silent-watcher)<br>Silent watcher | 25 | 5 | 110 | 80d20 | 80 | 590 |
@@ -231,4 +232,4 @@ Monsters native to dungeon level 20–29 (219). Click a name for its detail page
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-14 04:02 UTC · hengband `559732b34f` · `tools/generate-wiki.mjs`

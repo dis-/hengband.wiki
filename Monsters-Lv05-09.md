@@ -1,8 +1,8 @@
 # モンスター (Lv05-09) / Monsters (Lv05-09)
 
-出現階層 5〜9 のモンスター（112 種）。名前をクリックすると個別の詳細ページが開きます。
+出現階層 5〜9 のモンスター（113 種）。名前をクリックすると個別の詳細ページが開きます。
 
-Monsters native to dungeon level 5–9 (112). Click a name for its detail page.
+Monsters native to dungeon level 5–9 (113). Click a name for its detail page.
 
 [← モンスター一覧 / Back to index](Monsters)
 
@@ -120,8 +120,9 @@ Monsters native to dungeon level 5–9 (112). Click a name for its detail page.
 | 1400 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-121.svg" width="32" height="46" alt="y" title="y · Dark Gray"> | [イークのスリ](Monster-1400-pickpocketor-yeek)<br>Pickpocketor yeek | 9 | 1 | 115 | 3d4 | 10 | 16 |
 | 1401 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-121.svg" width="32" height="46" alt="y" title="y · Dark Gray"> | [イークのひったくり](Monster-1401-snatcher-yeek)<br>Snatcher yeek | 9 | 1 | 115 | 3d4 | 10 | 16 |
 | 1403 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-121.svg" width="32" height="46" alt="y" title="y · Red"> | [イーク・ハイメイジ](Monster-1403-high-mage-yeek)<br>High mage yeek | 9 | 1 | 110 | 2d5 | 6 | 22 |
+| 1408 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-121.svg" width="32" height="46" alt="y" title="y · Light Gray"> | [イーク・アーチャー](Monster-1408-yeek-archer)<br>Yeek archer | 9 | 1 | 110 | 4d7 | 20 | 20 |
 ---
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-07-14 04:02 UTC · hengband `559732b34f` · `tools/generate-wiki.mjs`
