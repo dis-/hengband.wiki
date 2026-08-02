@@ -3497,7 +3497,8 @@ const ANALYSIS = [
     { file: "Analysis-Glass", ja: "ガラス地形", cat: "system", desc: "ガラス地形の性質（視線・破壊・通過）", src: "`lib/edit/TerrainDefinitions.jsonc`, `src/system/enums/terrain/terrain-characteristics.h`" },
     { file: "Analysis-AncientGrudge", ja: "太古の怨念", cat: "system", desc: "TY_CURSE が起こす凶悪なランダム効果", src: "`src/spell-kind/spells-random.cpp`" },
     { file: "Analysis-WizardCommand", ja: "ウィザードコマンド", cat: "system", desc: "デバッグ用ウィザードコマンド一覧", src: "`src/wizard/`" },
-    { file: "Analysis-LaunchOptions", ja: "起動オプション", cat: "system", desc: "コマンドライン起動オプション（Windows版＝セーブファイル指定＋デバッグ用のみ・設定はINI＋オプションメニュー／POSIX版＝1文字オプション一覧・-dによるlibディレクトリ再定義・--以降の表示モジュールサブオプション・環境変数ANGBAND_PATH・usageに載るが未実装の-f/-w）", src: "`src/main.cpp`, `src/main-win.cpp`, `src/main-win/commandline-win.cpp`" },
+    { file: "Analysis-LaunchOptions", ja: "起動オプション", cat: "system", desc: "コマンドライン起動オプション（Windows版＝セーブファイル指定＋デバッグ用＋Bot向けJSON出力・設定はINI＋オプションメニュー／POSIX版＝1文字オプション一覧・-dによるlibディレクトリ再定義・--以降の表示モジュールサブオプション・環境変数ANGBAND_PATH・usageに載るが未実装の-f/-w）", src: "`src/main.cpp`, `src/main-win.cpp`, `src/main-win/commandline-win.cpp`" },
+    { file: "Analysis-BotJsonOutput", ja: "Bot向けJSON出力モード", cat: "dev", desc: "`--bot-json-output` で有効になるJSON Lines出力（5種のスナップショットとその出力タイミング・共通スナップショットの全フィールド・記憶マップ/モンスター3系統/アイテムの鑑定段階・store/character/knowledge/lookの各ブロック・ファイル運用とフェアプレイのための伏せ字規則）", src: "`src/bot/bot-json-output.cpp`, `src/bot/bot-json-output.h`, `src/game-option/runtime-arguments.cpp`, `src/main.cpp`, `src/main-win/commandline-win.cpp`" },
     { file: "Analysis-FixedQuestJsonc", ja: "固定クエストのJSONC移行", cat: "dev", desc: "固定クエスト定義の .txt → per-quest JSONC 移行の仕様（ファイル構成・スキーマ・データモデル・旧 parse_qtw_* との挙動対応）とフォローアップ予定", src: "`lib/edit/quests/*.jsonc`, `src/info-reader/quest-reader.cpp`, `src/system/dungeon/quest-fixed-map.cpp`, `src/floor/fixed-map-generator.cpp`, `schema/Quest.schema.json`" },
   ];
   // Categorised to match the sidebar's Analysis grouping (buildSidebar): Resistances and

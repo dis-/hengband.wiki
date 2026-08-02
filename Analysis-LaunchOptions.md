@@ -15,13 +15,17 @@
 
 ## 1. Windows版のコマンドライン
 
-Windows版は `CommandLineToArgvW()` で取得した引数を `CommandLine::handle()` が走査する。認識するのは次の3つだけで、これ以外の引数は**無視される**。
+Windows版は `CommandLineToArgvW()` で取得した引数を `CommandLine::handle()` が走査する。認識するのは次の6つだけで、これ以外の引数は**無視される**。
 
 | オプション | 効果 |
 | --- | --- |
 | `--debug-console` | デバッグ用コンソール（標準出力）を `AllocConsole()` で開く |
 | `--output-spoilers` | スポイラー（各種ゲームデータ一覧）ファイルを生成して即終了（`create_debug_spoiler`） |
+| `--bot-json-output[=path]` | [Bot向けJSON出力モード](Analysis-BotJsonOutput)を有効化（`arg_bot_json_output`）。`=path` で出力先を指定、`=-` で標準出力 |
+| `-o` / `-r` | オリジナル／ローグライク・キー配置を強制（`arg_force_original` / `arg_force_roguelike`） |
 | 先頭が `-` でない最初の引数 | **セーブファイル名**とみなす（`savefile_option`）。以降の非オプション引数は無視 |
+
+なお、起動時の引数ダンプ（`argv[n] : …`）は**標準エラー**へ出力される。`--bot-json-output=-` を指定したときに標準出力をJSONL専用の出力先として使えるようにするためである。
 
 セーブファイル引数は、実質的に**セーブファイルをアイコンにドラッグ&ドロップ／ダブルクリックで起動**したときに Windows が渡すファイル名を受け取るための仕組みである（`check_for_save_file` がそのファイルで `game_in_progress = true` にしてゲームを再開する）。
 
@@ -62,6 +66,7 @@ Windows版の描画・音まわりは起動時に **INIファイル**（`GetPriv
 | `-d<def>` / `-D<def>` | `lib` サブディレクトリのパスを再定義（第3章） |
 | `-x<path>` | 記録済みプレイムービーを再生（`prepare_browse_movie_with_path_build`）。省略時はusage |
 | `--output-spoilers` | スポイラーを出力して終了 |
+| `--bot-json-output[=path]` | [Bot向けJSON出力モード](Analysis-BotJsonOutput)を有効化（`parse_long_opt`）。`=path` で出力先を指定、`=-` で標準出力 |
 | `--` | オプション解析を打ち切り、以降を表示モジュールへ渡す（第4章） |
 
 ### usage に載るが未実装のオプション
@@ -132,12 +137,12 @@ Windows版の描画・音まわりは起動時に **INIファイル**（`GetPriv
 
 ## まとめ
 
-- **Windows版**の実効的なコマンドライン起動オプションは `--debug-console`・`--output-spoilers`・セーブファイル名の3種のみ。ゲーム設定はINI＋オプションメニューで行う。
-- **POSIX/Unix版**は `-n`/`-b`/`-v`/`-g`/`-r`/`-o`/`-s`/`-u`/`-m`/`-M`/`-d`/`-x`・`--output-spoilers`・`--` を持つ。`-u<who>` はプレイヤー名（セーブファイル）指定、`-m<sys>` は表示モジュール強制、`-d<what>=<path>` は lib ディレクトリ再定義に使う。
-- 両版共通で `--output-spoilers` はスポイラーファイルを生成して終了する。
+- **Windows版**の実効的なコマンドライン起動オプションは `--debug-console`・`--output-spoilers`・`--bot-json-output`・`-o`/`-r`・セーブファイル名のみ。描画や音などのゲーム設定はINI＋オプションメニューで行う。
+- **POSIX/Unix版**は `-n`/`-b`/`-v`/`-g`/`-r`/`-o`/`-s`/`-u`/`-m`/`-M`/`-d`/`-x`・`--output-spoilers`・`--bot-json-output`・`--` を持つ。`-u<who>` はプレイヤー名（セーブファイル）指定、`-m<sys>` は表示モジュール強制、`-d<what>=<path>` は lib ディレクトリ再定義に使う。
+- 両版共通で `--output-spoilers` はスポイラーファイルを生成して終了し、`--bot-json-output[=path]` は[Bot向けJSON出力モード](Analysis-BotJsonOutput)を有効化する。
 - usage に載る `-f`（fiddle）・`-w`（wizard）はソース上未実装で、指定するとusageが表示される。
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/main.cpp`, `src/main-win.cpp`, `src/main-win/commandline-win.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-10 19:51 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-08-02 09:58 UTC · hengband `d489d37bb8` · `tools/generate-wiki.mjs`

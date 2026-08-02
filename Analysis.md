@@ -75,13 +75,14 @@
 | [ガラス地形](Analysis-Glass) | ガラス地形の性質（視線・破壊・通過） |
 | [太古の怨念](Analysis-AncientGrudge) | TY_CURSE が起こす凶悪なランダム効果 |
 | [ウィザードコマンド](Analysis-WizardCommand) | デバッグ用ウィザードコマンド一覧 |
-| [起動オプション](Analysis-LaunchOptions) | コマンドライン起動オプション（Windows版＝セーブファイル指定＋デバッグ用のみ・設定はINI＋オプションメニュー／POSIX版＝1文字オプション一覧・-dによるlibディレクトリ再定義・--以降の表示モジュールサブオプション・環境変数ANGBAND_PATH・usageに載るが未実装の-f/-w） |
+| [起動オプション](Analysis-LaunchOptions) | コマンドライン起動オプション（Windows版＝セーブファイル指定＋デバッグ用＋Bot向けJSON出力・設定はINI＋オプションメニュー／POSIX版＝1文字オプション一覧・-dによるlibディレクトリ再定義・--以降の表示モジュールサブオプション・環境変数ANGBAND_PATH・usageに載るが未実装の-f/-w） |
 | [AttributeType 一覧](Analysis-AttributeTypes) | 効果属性ID（酸・火炎…）別の対象別処理（属性→効果の順引き） |
 
 ## 🛠️ 開発 / Development
 
 | 項目 | 内容 |
 | --- | --- |
+| [Bot向けJSON出力モード](Analysis-BotJsonOutput) | `--bot-json-output` で有効になるJSON Lines出力（5種のスナップショットとその出力タイミング・共通スナップショットの全フィールド・記憶マップ/モンスター3系統/アイテムの鑑定段階・store/character/knowledge/lookの各ブロック・ファイル運用とフェアプレイのための伏せ字規則） |
 | [固定クエストのJSONC移行](Analysis-FixedQuestJsonc) | 固定クエスト定義の .txt → per-quest JSONC 移行の仕様（ファイル構成・スキーマ・データモデル・旧 parse_qtw_* との挙動対応）とフォローアップ予定 |
 
 ※ 旧 Wiki「解析」の全項目を移植し、現行ソースで再検証・再導出済みです。関連: [鉄人オプション](Ironman)。
@@ -89,4 +90,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `mars.kmc.gr.jp/~dis/heng_wiki` 解析/* を現行ソースで再検証）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-14 04:06 UTC · hengband `559732b34f` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-08-02 09:58 UTC · hengband `d489d37bb8` · `tools/generate-wiki.mjs`

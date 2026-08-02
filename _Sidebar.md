@@ -86,4 +86,5 @@
   - [起動オプション](Analysis-LaunchOptions)
   - [AttributeType 一覧](Analysis-AttributeTypes)
 - 🛠️ 開発 / Development
+  - [Bot向けJSON出力モード](Analysis-BotJsonOutput)
   - [固定クエストのJSONC移行](Analysis-FixedQuestJsonc)
