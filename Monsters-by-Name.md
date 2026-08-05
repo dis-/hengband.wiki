@@ -10,7 +10,7 @@ All monsters ordered by the reading of their Japanese name (gojūon / kana order
 
 <a name="name-a"></a>
 
-## あ行（212）
+## あ行（218）
 
 | ID | 記号 / Sym | 名前 / Name | 階層 / Lv | 希少度 / Rar | 速度 / Spd | 体力 / HP | AC | 経験値 / Exp |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -29,17 +29,21 @@ All monsters ordered by the reading of their Japanese name (gojūon / kana order
 | 820 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-112.svg" width="32" height="46" alt="p" title="p · Red"> | [アヴァロンの主『コーウィン』](Monster-820-corwin-lord-of-avalon)<br>Corwin, Lord of Avalon | 78 | 1 | 130 | 59d100 | 100 | 35500 |
 | 188 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-72.svg" width="32" height="46" alt="H" title="H · Orange"> | [アウルベア](Monster-188-owlbear)<br>Owlbear | 10 | 1 | 110 | 15d8 | 20 | 35 |
 | 89 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-119.svg" width="32" height="46" alt="w" title="w · Blue"> | [青イモムシの大群](Monster-89-blue-worm-mass)<br>Blue worm mass | 4 | 1 | 100 | 5d8 | 12 | 5 |
+| 1411 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-72.svg" width="32" height="46" alt="H" title="H · Blue"> | [青オクタロック](Monster-1411-blue-octorok)<br>Blue Octorok | 24 | 1 | 110 | 16d10 | 40 | 80 |
 | 1126 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-79.svg" width="32" height="46" alt="O" title="O · Blue"> | [青鬼](Monster-1126-blue-ogre)<br>Blue ogre | 36 | 1 | 110 | 20d18 | 65 | 800 |
 | 762 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-104.svg" width="32" height="46" alt="h" title="h · Light Green"> | [青き衣の『フンディン』](Monster-762-fundin-bluecloak)<br>Fundin Bluecloak | 56 | 2 | 130 | 50d100 | 195 | 20000 |
 | 959 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-106.svg" width="32" height="46" alt="j" title="j · Blue"> | [青ぷよ](Monster-959-blue-puyo)<br>Blue puyo | 25 | 8 | 120 | 3d1 | 20 | 50 |
 | 252 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-105.svg" width="32" height="46" alt="i" title="i · Blue"> | [青ベトベト](Monster-252-blue-icky-thing)<br>Blue icky thing | 14 | 4 | 100 | 10d6 | 20 | 20 |
+| 1413 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-72.svg" width="32" height="46" alt="H" title="H · Blue"> | [青ライネル](Monster-1413-blue-lynel)<br>Blue lynel | 55 | 2 | 120 | 225d10 | 100 | 15000 |
 | 850 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-67.svg" width="32" height="46" alt="C" title="C · Dark Gray"> | [赤顎狼『カルハロス』](Monster-850-carcharoth-the-jaws-of-thirst)<br>Carcharoth, the Jaws of Thirst | 92 | 2 | 135 | 75d200 | 110 | 80000 |
 | 105 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-119.svg" width="32" height="46" alt="w" title="w · Red"> | [赤イモムシの大群](Monster-105-red-worm-mass)<br>Red worm mass | 5 | 1 | 100 | 5d8 | 12 | 6 |
+| 1410 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-72.svg" width="32" height="46" alt="H" title="H · Red"> | [赤オクタロック](Monster-1410-red-octorok)<br>Red Octorok | 14 | 1 | 110 | 8d10 | 20 | 40 |
 | 1125 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-79.svg" width="32" height="46" alt="O" title="O · Light Red"> | [赤鬼](Monster-1125-red-ogre)<br>Red ogre | 36 | 1 | 110 | 20d18 | 65 | 800 |
 | 1274 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-66.svg" width="32" height="46" alt="B" title="B · Red"> | [赤チォコヴォ](Monster-1274-red-chiokovo)<br>Red Chiokovo | 43 | 10 | 120 | 20d55 | 100 | 3000 |
 | 1354 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-66.svg" width="32" height="46" alt="B" title="B · Light Red"> | [赤チォコヴォLv99](Monster-1354-lv-99-red-chiokovo)<br>Lv.99 Red Chiokovo | 99 | 6 | 135 | 80d100 | 150 | 80000 |
 | 693 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-112.svg" width="32" height="46" alt="p" title="p · Light Red"> | [暁の戦士](Monster-693-warrior-of-the-dawn)<br>Warrior of the Dawn | 45 | 2 | 120 | 25d25 | 70 | 500 |
 | 958 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-106.svg" width="32" height="46" alt="j" title="j · Red"> | [赤ぷよ](Monster-958-red-puyo)<br>Red puyo | 25 | 8 | 120 | 3d1 | 20 | 50 |
+| 1412 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-72.svg" width="32" height="46" alt="H" title="H · Red"> | [赤ライネル](Monster-1412-red-lynel)<br>Red lynel | 50 | 2 | 120 | 150d10 | 90 | 7500 |
 | 1238 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-67.svg" width="32" height="46" alt="C" title="C · Light Red"> | [悪意の具現『ヘルハウンド』](Monster-1238-hellhound-the-beast)<br>Hellhound, the Beast | 29 | 2 | 120 | 30d30 | 70 | 1200 |
 | 819 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-112.svg" width="32" height="46" alt="p" title="p · Yellow"> | [悪の魔術師『クリングゾール』](Monster-819-klingsor-evil-master-of-magic)<br>Klingsor, Evil Master of Magic | 78 | 3 | 130 | 70d100 | 100 | 40000 |
 | 1179 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-112.svg" width="32" height="46" alt="p" title="p · Red"> | [悪魔崇拝司祭](Monster-1179-high-demonologist)<br>High demonologist | 41 | 2 | 120 | 28d10 | 50 | 700 |
@@ -78,9 +82,11 @@ All monsters ordered by the reading of their Japanese name (gojūon / kana order
 | 773 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [アンバーの狂気の夢想家『ブランド』](Monster-773-brand-mad-visionary-of-amber)<br>Brand, Mad Visionary of Amber | 60 | 1 | 120 | 50d100 | 100 | 35000 |
 | 807 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-112.svg" width="32" height="46" alt="p" title="p · Brown"> | [アンバーの強者『ジェラード』](Monster-807-gerard-strongman-of-amber)<br>Gerard, Strongman of Amber | 74 | 1 | 130 | 66d101 | 150 | 36500 |
 | 283 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-88.svg" width="32" height="46" alt="X" title="X · Brown"> | [アンバーハルク](Monster-283-umber-hulk)<br>Umber hulk | 16 | 1 | 110 | 20d10 | 50 | 75 |
+| 1408 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-121.svg" width="32" height="46" alt="y" title="y · Light Gray"> | [イーク・アーチャー](Monster-1408-yeek-archer)<br>Yeek archer | 9 | 1 | 110 | 4d7 | 20 | 20 |
 | 1407 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-121.svg" width="32" height="46" alt="y" title="y · Yellow"> | [イーク・キャプテン](Monster-1407-yeek-captain)<br>Yeek captain | 10 | 1 | 110 | 5d8 | 22 | 50 |
 | 1403 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-121.svg" width="32" height="46" alt="y" title="y · Red"> | [イーク・ハイメイジ](Monster-1403-high-mage-yeek)<br>High mage yeek | 9 | 1 | 110 | 2d5 | 6 | 22 |
 | 1399 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-121.svg" width="32" height="46" alt="y" title="y · Orange"> | [イーク・メイジ](Monster-1399-mage-yeek)<br>Mage yeek | 5 | 1 | 110 | 2d4 | 5 | 16 |
+| 1409 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-121.svg" width="32" height="46" alt="y" title="y · Light Gray"> | [イークの観光客](Monster-1409-yeek-tourist)<br>Yeek tourist | 3 | 1 | 110 | 1d8 | 12 | 6 |
 | 1400 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-121.svg" width="32" height="46" alt="y" title="y · Dark Gray"> | [イークのスリ](Monster-1400-pickpocketor-yeek)<br>Pickpocketor yeek | 9 | 1 | 115 | 3d4 | 10 | 16 |
 | 237 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-121.svg" width="32" height="46" alt="y" title="y · Violet"> | [イークの大王『ボルドール』](Monster-237-boldor-king-of-the-yeeks)<br>Boldor, King of the Yeeks | 13 | 3 | 120 | 18d10 | 24 | 200 |
 | 1059 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-121.svg" width="32" height="46" alt="y" title="y · White"> | [イークの大統領『ノボータ・ケシータ』](Monster-1059-noborta-kesyta-the-yeek-president)<br>Noborta Kesyta, the Yeek President | 0 | 255 | 109 | 10d20 | 15 | 0 |
@@ -229,7 +235,7 @@ All monsters ordered by the reading of their Japanese name (gojūon / kana order
 
 <a name="name-ka"></a>
 
-## か行（306）
+## か行（307）
 
 | ID | 記号 / Sym | 名前 / Name | 階層 / Lv | 希少度 / Rar | 速度 / Spd | 体力 / HP | AC | 経験値 / Exp |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -388,6 +394,7 @@ All monsters ordered by the reading of their Japanese name (gojūon / kana order
 | 1329 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-42.svg" width="32" height="46" alt="*" title="* · Yellow"> | [『金のスニッチ』](Monster-1329-golden-snitch)<br>Golden Snitch | 29 | 6 | 135 | 50d10 | 80 | 500 |
 | 42 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-99.svg" width="32" height="46" alt="c" title="c · Light Green"> | [銀緑ムカデ](Monster-42-metallic-green-centipede)<br>Metallic green centipede | 2 | 1 | 120 | 4d4 | 4 | 4 |
 | 864 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-61.svg" width="32" height="46" alt="=" title="= · Yellow"> | [金無垢の指輪](Monster-864-a-plain-gold-ring)<br>a Plain Gold Ring | 110 | 3 | 140 | 160d100 | 200 | 5000000 |
+| 1415 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-72.svg" width="32" height="46" alt="H" title="H · Gray"> | [銀ライネル](Monster-1415-silver-lynel)<br>Silver lynel | 65 | 2 | 125 | 375d10 | 120 | 25000 |
 | 294 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-117.svg" width="32" height="46" alt="u" title="u · Light Gray"> | [クアシト](Monster-294-quasit)<br>Quasit | 16 | 2 | 110 | 6d8 | 30 | 50 |
 | 1098 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-100.svg" width="32" height="46" alt="d" title="d · Gray"> | [クイックシルバー・ドラゴン](Monster-1098-mature-quicksilver-dragon)<br>Mature quicksilver dragon | 39 | 3 | 120 | 54d10 | 110 | 1500 |
 | 342 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-81.svg" width="32" height="46" alt="Q" title="Q · Light Gray"> | [クイルスルグ](Monster-342-quylthulg)<br>Quylthulg | 20 | 1 | 110 | 6d8 | 1 | 250 |
@@ -542,7 +549,7 @@ All monsters ordered by the reading of their Japanese name (gojūon / kana order
 
 <a name="name-sa"></a>
 
-## さ行（199）
+## さ行（200）
 
 | ID | 記号 / Sym | 名前 / Name | 階層 / Lv | 希少度 / Rar | 速度 / Spd | 体力 / HP | AC | 経験値 / Exp |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -660,6 +667,7 @@ All monsters ordered by the reading of their Japanese name (gojūon / kana order
 | 1138 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-114.svg" width="32" height="46" alt="r" title="r · White"> | [白き悪魔『ノロイ』](Monster-1138-norowi-the-white-devil)<br>Norowi, the White Devil | 16 | 2 | 115 | 20d16 | 35 | 220 |
 | 938 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-112.svg" width="32" height="46" alt="p" title="p · White"> | [白騎士](Monster-938-white-knight)<br>White knight | 28 | 1 | 120 | 30d10 | 70 | 240 |
 | 317 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-108.svg" width="32" height="46" alt="l" title="l · Light Gray"> | [白鮫](Monster-317-white-shark)<br>White shark | 18 | 1 | 120 | 10d10 | 50 | 68 |
+| 1414 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-72.svg" width="32" height="46" alt="H" title="H · White"> | [白ライネル](Monster-1414-white-lynel)<br>White lynel | 60 | 2 | 120 | 300d10 | 110 | 20000 |
 | 1044 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-82.svg" width="32" height="46" alt="R" title="R · White"> | [白ワニ](Monster-1044-white-crocodile)<br>White crocodile | 26 | 3 | 115 | 30d10 | 40 | 200 |
 | 214 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-119.svg" width="32" height="46" alt="w" title="w · Dark Gray"> | [深淵イモムシの大群](Monster-214-abyss-worm-mass)<br>Abyss worm mass | 12 | 4 | 100 | 5d8 | 15 | 7 |
 | 4 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-66.svg" width="32" height="46" alt="B" title="B · Red"> | [ズアオアトリ](Monster-4-chaffinch)<br>Chaffinch | 0 | 3 | 110 | 1d1 | 1 | 0 |
@@ -748,7 +756,7 @@ All monsters ordered by the reading of their Japanese name (gojūon / kana order
 
 <a name="name-ta"></a>
 
-## た行（179）
+## た行（180）
 
 | ID | 記号 / Sym | 名前 / Name | 階層 / Lv | 希少度 / Rar | 速度 / Spd | 体力 / HP | AC | 経験値 / Exp |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -867,6 +875,7 @@ All monsters ordered by the reading of their Japanese name (gojūon / kana order
 | 676 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-68.svg" width="32" height="46" alt="D" title="D · Orange"> | [天上界ドラゴン](Monster-676-ethereal-dragon)<br>Ethereal dragon | 41 | 2 | 120 | 12d100 | 100 | 3500 |
 | 504 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-100.svg" width="32" height="46" alt="d" title="d · Orange"> | [天上界ドレイク](Monster-504-ethereal-drake)<br>Ethereal drake | 33 | 2 | 110 | 45d10 | 80 | 700 |
 | 22 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-44.svg" width="32" height="46" alt="," title=", · Gray"> | [点滅する点](Monster-22-blinking-dot)<br>Blinking dot | 1 | 1 | 110 | 1d2 | 1 | 3 |
+| 1416 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-44.svg" width="32" height="46" alt="," title=", · Gray"> | [点滅する点Lv99](Monster-1416-lv-99-blinking-dot)<br>Lv.99 Blinking dot | 99 | 1 | 209 | 99d99 | 99 | 9999 |
 | 738 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-87.svg" width="32" height="46" alt="W" title="W · Dark Gray"> | [東夷『カムル』](Monster-738-khamul-the-easterling)<br>Khamul the Easterling | 53 | 3 | 120 | 35d100 | 100 | 22000 |
 | 169 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-112.svg" width="32" height="46" alt="p" title="p · Orange"> | [東夷『ブロッダ』](Monster-169-brodda-the-easterling)<br>Brodda, the Easterling | 9 | 2 | 110 | 21d10 | 25 | 100 |
 | 527 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-100.svg" width="32" height="46" alt="d" title="d · Violet"> | [ドゥーム・ドレイク](Monster-527-doom-drake)<br>Doom drake | 34 | 3 | 110 | 40d11 | 100 | 750 |
@@ -1486,23 +1495,14 @@ All monsters ordered by the reading of their Japanese name (gojūon / kana order
 
 <a name="name-other"></a>
 
-## 他（漢字・記号・英字 / other）（10）
+## 他（漢字・記号・英字 / other）（1）
 
 | ID | 記号 / Sym | 名前 / Name | 階層 / Lv | 希少度 / Rar | 速度 / Spd | 体力 / HP | AC | 経験値 / Exp |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 975 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-98.svg" width="32" height="46" alt="b" title="b · Blue"> | [『That @$^%& Black Bat』](Monster-975-that-black-bat)<br>That @$^%& Black Bat | 33 | 4 | 130 | 30d10 | 75 | 1000 |
-| 1408 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-121.svg" width="32" height="46" alt="y" title="y · Light Gray"> | [イーク・アーチャー](Monster-1408-yeek-archer)<br>Yeek archer | 9 | 1 | 110 | 4d7 | 20 | 20 |
-| 1409 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-121.svg" width="32" height="46" alt="y" title="y · Light Gray"> | [イークの観光客](Monster-1409-yeek-tourist)<br>Yeek tourist | 3 | 1 | 110 | 1d8 | 12 | 6 |
-| 1415 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-72.svg" width="32" height="46" alt="H" title="H · Gray"> | [銀ライネル](Monster-1415-silver-lynel)<br>Silver lynel | 65 | 2 | 125 | 375d10 | 120 | 25000 |
-| 1411 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-72.svg" width="32" height="46" alt="H" title="H · Blue"> | [青オクタロック](Monster-1411-blue-octorok)<br>Blue Octorok | 24 | 1 | 110 | 16d10 | 40 | 80 |
-| 1413 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-72.svg" width="32" height="46" alt="H" title="H · Blue"> | [青ライネル](Monster-1413-blue-lynel)<br>Blue lynel | 55 | 2 | 120 | 225d10 | 100 | 15000 |
-| 1410 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-72.svg" width="32" height="46" alt="H" title="H · Red"> | [赤オクタロック](Monster-1410-red-octorok)<br>Red Octorok | 14 | 1 | 110 | 8d10 | 20 | 40 |
-| 1412 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-72.svg" width="32" height="46" alt="H" title="H · Red"> | [赤ライネル](Monster-1412-red-lynel)<br>Red lynel | 50 | 2 | 120 | 150d10 | 90 | 7500 |
-| 1416 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-44.svg" width="32" height="46" alt="," title=", · Gray"> | [点滅する点Lv99](Monster-1416-lv-99-blinking-dot)<br>Lv.99 Blinking dot | 99 | 1 | 209 | 99d99 | 99 | 9999 |
-| 1414 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-72.svg" width="32" height="46" alt="H" title="H · White"> | [白ライネル](Monster-1414-white-lynel)<br>White lynel | 60 | 2 | 120 | 300d10 | 110 | 20000 |
 
 ---
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-14 04:02 UTC · hengband `559732b34f` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-08-05 16:31 UTC · hengband `3900afb77f` · `tools/generate-wiki.mjs`

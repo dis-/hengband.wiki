@@ -1,6 +1,6 @@
 import kuromoji from "kuromoji";
 import { readFileSync, writeFileSync } from "node:fs";
-import { parseJsonc } from "../jsonc.mjs";
+import { parseJsonc } from "./jsonc.mjs";
 
 const SRC = process.argv.find(a=>a.startsWith("--src="))?.slice(6) || "C:/hengband/lib/edit";
 const OUT = process.argv.find(a=>a.startsWith("--out="))?.slice(6) || "monster-readings.json";
