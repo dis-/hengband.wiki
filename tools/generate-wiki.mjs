@@ -2180,15 +2180,20 @@ function parseRealmChoices(symbol) {
 
 // Per-class proficiency caps (lib/edit/ClassSkillDefinitions.txt). S:0=素手 1=二刀流 2=乗馬 3=盾 (exp scale);
 // W: lines are per-weapon rank 0-4 — we surface the highest weapon rank the class can reach.
+// Block headers are the class names used by that file, which differ from the jsonc class tokens
+// for four classes (and two contain a space, which the old \w+ header pattern silently skipped —
+// their data then bled into the preceding block). Keyed by BOTH the jsonc token and the N: index.
+const SKILL_BLOCK_TOKEN = { HARPER: "BARD", KIHEI: "CAVALRY", KAJI: "SMITH" };
 function parseClassSkillCaps() {
   const src = readSource("lib/edit/ClassSkillDefinitions.txt");
   const out = new Map();
-  const blocks = src.split(/^###\s*(\w+)\s*###\s*$/m);
+  const blocks = src.split(/^###\s*(.+?)\s*###\s*$/m);
   for (let i = 1; i < blocks.length; i += 2) {
-    const name = blocks[i];
+    const raw = blocks[i].trim().toUpperCase().replace(/\s+/g, "_");
+    const name = SKILL_BLOCK_TOKEN[raw] ?? raw;
     const block = blocks[i + 1] || "";
     const s = {};
-    for (const m of block.matchAll(/^S:(\d+):(\d+):(\d+)/gm)) s[Number(m[1])] = Number(m[3]);
+    for (const m of block.matchAll(/^S:(\d+):(\d+):(\d+)/gm)) s[Number(m[1])] = { start: Number(m[2]), max: Number(m[3]) };
     // Full per-weapon caps: key "tvalOffset|sval" -> {start, max} (rank index 0-4).
     const weapons = new Map();
     let maxWeaponRank = 0;
@@ -2196,7 +2201,18 @@ function parseClassSkillCaps() {
       weapons.set(`${m[1]}|${m[2]}`, { start: Number(m[3]), max: Number(m[4]) });
       maxWeaponRank = Math.max(maxWeaponRank, Number(m[4]));
     }
-    out.set(name, { sude: s[0] ?? 0, nitouryu: s[1] ?? 0, riding: s[2] ?? 0, shield: s[3] ?? 0, maxWeaponRank, weapons });
+    const entry = {
+      sude: s[0]?.max ?? 0,
+      nitouryu: s[1]?.max ?? 0,
+      riding: s[2]?.max ?? 0,
+      shield: s[3]?.max ?? 0,
+      skills: s,
+      maxWeaponRank,
+      weapons,
+    };
+    out.set(name, entry);
+    const idx = (block.match(/^N:(\d+)/m) || [])[1];
+    if (idx !== undefined) out.set(Number(idx), entry);
   }
   return out;
 }
@@ -2518,7 +2534,7 @@ function buildClassPages() {
       );
     }
 
-    out.push("", "## 関連ページ", "", "- [職業一覧 / Classes](Classes)", "- [技能 / Skills](Analysis-Skills)", "- [最大MPへの装備重量ペナルティ](Analysis-ArmorManaPenalty)");
+    out.push("", "## 関連ページ", "", "- [職業一覧 / Classes](Classes)", "- [技能・熟練度 / Skills](Analysis-Skills)", "- [最大MPへの装備重量ペナルティ](Analysis-ArmorManaPenalty)");
     return {
       file: `Class-${slug}.md`,
       content: out.join("\n") + guideFooter("`src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`"),
@@ -2570,7 +2586,7 @@ function buildCharacterSetupPages() {
       "## 関連ページ",
       "",
       "- [クラス別魔法](Class-Magic)",
-      "- [技能](Analysis-Skills)",
+      "- [技能・熟練度](Analysis-Skills)",
       "- [最大MPへの装備重量ペナルティ](Analysis-ArmorManaPenalty)",
     ].join("\n") +
     guideFooter("`src/player-info/class-info.cpp`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`");
@@ -3468,7 +3484,7 @@ const ANALYSIS = [
     { file: "Analysis-HitPoints", ja: "最大HP（ヒットポイント）", cat: "chara", desc: "体力ロール配列・ヒットダイス・CON補正・職業補正（狂戦士/スペルマスター）・一時効果による最大HPの計算", src: "`src/player/player-status.cpp`（update_max_hitpoints）, `src/spell/spells-status.cpp`（roll_hitdice）, `src/player/player-status-table.cpp`（adj_con_mhp）" },
     { file: "Analysis-StatMax", ja: "能力の最大値", cat: "chara", desc: "能力値の内部表現と上限（18/xx の仕組み）", src: "`src/birth/birth-stat.cpp`, `src/player/player-status.cpp`" },
     { file: "Analysis-StatGain", ja: "能力が上昇時にどれだけ増えるか", cat: "chara", desc: "能力上昇時の増加量の計算", src: "`src/status/base-status.cpp`（inc_stat）" },
-    { file: "Analysis-Skills", ja: "技能", cat: "chara", desc: "武器・魔法などの熟練度とランク", src: "`src/player/player-skill.cpp`" },
+    { file: "Analysis-Skills", ja: "技能・熟練度", cat: "chara", desc: "武器・素手・二刀流・乗馬・盾・呪文の熟練度：ランク閾値、上昇の契機と上昇量・条件、命中/AC/消費MP/失率などへの効果、職業別の上限一覧", src: "`src/player/player-skill.cpp`, `src/player/player-status.cpp`, `src/spell/spell-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`" },
     { file: "Analysis-Regen", ja: "自然回復", cat: "chara", desc: "HP/MP の自然回復量の計算", src: "`src/hpmp/hp-mp-processor.cpp`, `src/hpmp/hp-mp-regenerator.cpp`" },
     { file: "Analysis-Speed", ja: "加速内部値", cat: "chara", desc: "速度の内部値と行動頻度の関係", src: "`src/core/speed-table.cpp`, `src/system/gamevalue.h`" },
     { file: "Analysis-TimedEffects", ja: "一時的効果", cat: "chara", desc: "加速・ヒーロー等の一時ステータス一覧", src: "`src/status/buff-setter.cpp` ほか" },
@@ -3521,11 +3537,92 @@ const ANALYSIS_SIDEBAR_CATS = [
   ["dev", "🛠️ 開発 / Development"],
 ];
 
+// Generated tables that an analysis body can embed with a `<!--GEN:name-->` line of its own.
+// Keeps the long prose in tools/analysis/*.md while the data-derived tables stay derived.
+const ANALYSIS_TABLES = {
+  // 職業 × 技能4種（素手・二刀流・乗馬・盾）の開始/上限ランク。
+  "class-skill-caps": () => {
+    const L = legends("ClassMagic");
+    const caps = parseClassSkillCaps();
+    const cell = (sk, rankFn) => {
+      if (!sk) return "-";
+      const start = rankFn(sk.start);
+      const max = rankFn(sk.max);
+      return start === max ? max : `${start} → ${max}`;
+    };
+    const rows = D.ClassMagic.map((c, i) => {
+      const lbl = L.classLabel.get(c.name) || { ja: c.name, en: c.name };
+      const s = (caps.get(c.name) || caps.get(i) || {}).skills || {};
+      return [
+        `[${esc(lbl.ja)}](Class-${CLASS_SLUG(c.name)})`,
+        cell(s[0], weaponExpRank),
+        cell(s[1], weaponExpRank),
+        cell(s[2], ridingExpRank),
+        cell(s[3], weaponExpRank),
+      ];
+    });
+    return mdTable(["職業 / Class", "素手", "二刀流", "乗馬", "盾"], rows);
+  },
+  // 職業 × 武器分類ごとの初期/上限ランクの内訳（同一ランクの武器はまとめ、少数派を全列挙）。
+  "class-weapon-caps": () => {
+    const L = legends("ClassMagic");
+    const caps = parseClassSkillCaps();
+    // ランク別に武器をまとめる。最多のランクは「下記以外」と表記し、残りは武器名を全列挙する。
+    const group = (entries, pick) => {
+      const byRank = new Map();
+      for (const e of entries) {
+        const r = pick(e);
+        if (!byRank.has(r)) byRank.set(r, []);
+        byRank.get(r).push(e.ja);
+      }
+      if (byRank.size === 0) return "-";
+      const ranks = [...byRank.keys()].sort((a, b) => SKILL_RANKS.indexOf(b) - SKILL_RANKS.indexOf(a));
+      if (ranks.length === 1) return `${ranks[0]}（全て）`;
+      let biggest = ranks[0];
+      for (const r of ranks) {
+        if (byRank.get(r).length > byRank.get(biggest).length) biggest = r;
+      }
+      return ranks
+        .map((r) => (r === biggest ? `${r}（下記以外）` : `${r}: ${byRank.get(r).map(esc).join("、")}`))
+        .join(" ／ ");
+    };
+    const rows = [];
+    for (const [i, c] of D.ClassMagic.entries()) {
+      const lbl = L.classLabel.get(c.name) || { ja: c.name, en: c.name };
+      const w = (caps.get(c.name) || caps.get(i) || {}).weapons;
+      for (const [catLabel, tval] of WEAPON_CATEGORIES) {
+        const entries = [];
+        for (const it of WEAPON_ITEMS) {
+          if (it.tval !== tval) continue;
+          const cap = w?.get(`${tval - 19}|${it.sval}`);
+          if (!cap) continue;
+          entries.push({ ja: it.ja, start: SKILL_RANKS[cap.start] ?? "-", max: SKILL_RANKS[cap.max] ?? "-" });
+        }
+        rows.push([
+          `[${esc(lbl.ja)}](Class-${CLASS_SLUG(c.name)})`,
+          catLabel.split(" / ")[0],
+          group(entries, (e) => e.start),
+          group(entries, (e) => e.max),
+        ]);
+      }
+    }
+    return mdTable(["職業 / Class", "分類", "初期ランク", "上限ランク"], rows);
+  },
+};
+
 function buildAnalysis() {
   const analysisNav = "[← 解析 / Analysis](Analysis)";
   const ALL_ANALYSIS = [...ANALYSIS, ...GENERATED_ANALYSIS];
 
-  const readBody = (file) => readFileSync(join(__dirname, "analysis", `${file}.md`), "utf8").replace(/\r?\n/g, "\n").trim();
+  const readBody = (file) =>
+    readFileSync(join(__dirname, "analysis", `${file}.md`), "utf8")
+      .replace(/\r?\n/g, "\n")
+      .trim()
+      .replace(/^<!--GEN:([\w-]+)-->$/gm, (m, key) => {
+        const gen = ANALYSIS_TABLES[key];
+        if (!gen) throw new Error(`unknown GEN table: ${key}`);
+        return gen();
+      });
 
   const analysisPages = ANALYSIS.map((e) => ({
     file: `${e.file}.md`,

@@ -51,7 +51,7 @@
   - [最大HP（ヒットポイント）](Analysis-HitPoints)
   - [能力の最大値](Analysis-StatMax)
   - [能力が上昇時にどれだけ増えるか](Analysis-StatGain)
-  - [技能](Analysis-Skills)
+  - [技能・熟練度](Analysis-Skills)
   - [自然回復](Analysis-Regen)
   - [加速内部値](Analysis-Speed)
   - [一時的効果](Analysis-TimedEffects)

@@ -203,10 +203,10 @@
 ## 関連ページ
 
 - [職業一覧 / Classes](Classes)
-- [技能 / Skills](Analysis-Skills)
+- [技能・熟練度 / Skills](Analysis-Skills)
 - [最大MPへの装備重量ペナルティ](Analysis-ArmorManaPenalty)
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-09-06 07:33 UTC · hengband `899fbee927` · `tools/generate-wiki.mjs`
