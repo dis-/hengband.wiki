@@ -82,6 +82,12 @@ kuromoji（読み再生成）は通常不要。詳細・列設計・`specs.json`
    combat/monster/chara/item/system）＋ `tools/analysis/<file>.md` 本文**。解析インデックスと
    **サイドバーは同じ `ANALYSIS` 配列から自動生成**される（手で `_Sidebar` を編集しない）。
    検索インデックス（Pages 左上）も全ページのタイトルを自動収載する。
+   解析本文に `<!--GEN:name-->` だけの行を書くと、`ANALYSIS_TABLES[name]()` が返す生成表に
+   置換される（`buildAnalysis` の `readBody`）。データ由来の表を解析ページに載せたいときは
+   本文へ表を手書きせず、この仕組みで生成すること。現在の name: `class-skill-caps`（職業×
+   素手/二刀流/乗馬/盾の開始・上限ランク）、`class-weapon-caps`（職業×武器分類の内訳）。
+   検索インデックスはページ見出し（`ja`）を収載するので、利用者が検索しそうな語を題に含める
+   （例: 「技能」だけでは「熟練度」で引けなかったため「技能・熟練度」に改題）。
 
 ## 呪文の詳細効果 `tools/spell-effects.json`（ソース導出・重要）
 
