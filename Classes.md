@@ -16,7 +16,7 @@
 | [混沌の戦士](Class-chaos-warrior)<br>Chaos-Warrior | +2 | +1 | -1 | +0 | +2 | -2 | 6 | 70 | 4 | 仙術/Sorcery | 知能/Intelligence | カオス/Chaos, 悪魔/Daemon |
 | [修行僧](Class-monk)<br>Monk | +2 | -1 | +1 | +3 | +2 | +1 | 6 | 60 | 3 | 生命/Life | 賢さ/Wisdom | 生命/Life, 自然/Nature, 暗黒/Death, 匠/Craft |
 | [超能力者](Class-mindcrafter)<br>Mindcrafter | -1 | +0 | +3 | -1 | -1 | +2 | 2 | 100 | 3 | 魔法なし/None | 賢さ/Wisdom | - |
-| [ハイ=メイジ](Class-high-mage)<br>High-Mage | -4 | +4 | +0 | +0 | -2 | +1 | 0 | 100 | 2 | 仙術/Sorcery | 知能/Intelligence | 生命/Life, 仙術/Sorcery, 自然/Nature, カオス/Chaos, 暗黒/Death, トランプ/Trump, 秘術/Arcane, 匠/Craft, 悪魔/Daemon, 破邪/Crusade |
+| [ハイ=メイジ](Class-high-mage)<br>High-Mage | -4 | +4 | +0 | +0 | -2 | +1 | 0 | 100 | 2 | 仙術/Sorcery | 知能/Intelligence | 生命/Life, 仙術/Sorcery, 自然/Nature, カオス/Chaos, 暗黒/Death, トランプ/Trump, 秘術/Arcane, 匠/Craft, 悪魔/Daemon, 破邪/Crusade, 呪術/Hex |
 | [観光客](Class-tourist)<br>Tourist | -1 | -1 | -1 | -1 | -1 | -1 | 0 | 100 | 3 | 仙術/Sorcery | 知能/Intelligence | 秘術/Arcane |
 | [ものまね師](Class-imitator)<br>Imitator | +0 | +1 | -1 | +2 | +0 | +1 | 5 | 70 | 4 | 魔法なし/None | 腕力/Strength | - |
 | [魔獣使い](Class-beastmaster)<br>BeastMaster | +1 | -1 | -1 | +1 | +0 | +2 | 3 | 70 | 3 | 仙術/Sorcery | 魅力/Charisma | トランプ/Trump |
@@ -81,4 +81,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-info/class-info.cpp`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-09-06 07:33 UTC · hengband `899fbee927` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-09-10 01:44 UTC · hengband `9ca375aff8` · `tools/generate-wiki.mjs`

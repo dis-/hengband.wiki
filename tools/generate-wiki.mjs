@@ -1981,10 +1981,20 @@ function buildSpellNameIndex() {
   return (realm, tag) => byKey.get(`${realm}|${tag}`) || byTag.get(tag) || null;
 }
 
+// Technic realms (Music/Kendo/Hex) live in technic-info-table.cpp (global, class-independent),
+// so they are absent from ClassMagicDefinitions. A caster class can still SELECT one at birth via
+// realm1_choices/realm2_choices (currently only High-Mage → Hex); this appends such realms.
+const TECHNIC_REALM_TOKENS = ["MUSIC", "HISSATSU", "HEX"];
+
 function buildClassMagic() {
   const L = legends("ClassMagic");
   const classes = D.ClassMagic;
   const spellName = buildSpellNameIndex();
+  const technicInfo = parseTechnicInfo();
+  const spellRealmName = legends("Spell").realmName;
+  const spellRealmByToken = new Map(D.Spell.map((r) => [r.name, r]));
+  const realm1Choices = parseRealmChoices("realm1_choices");
+  const realm2Choices = parseRealmChoices("realm2_choices");
   const oh = [
     "職業 / Class", "詠唱型 / Type", "能力値 / Stat", "籠手penalty / Glove",
     "失率上限 / Fail cap", "習得可 / Trainable", "初呪文Lv / 1st Lv", "鎧重量上限 / Armor wt",
@@ -2024,6 +2034,32 @@ function buildClassMagic() {
         ];
       });
       cbody += mdTable(headers, rows) + "\n";
+    }
+    // Selectable technic realms (e.g. High-Mage's Hex): global spell tables, no per-class difficulty/EXP.
+    const ownRealms = new Set(c.realms.map((r) => r.name));
+    const chosen = new Set([...(realm1Choices.get(c.name) || []), ...(realm2Choices.get(c.name) || [])]);
+    for (const rt of TECHNIC_REALM_TOKENS) {
+      if (!chosen.has(rt) || ownRealms.has(rt)) continue;
+      const rl = spellRealmName.get(rt) || { ja: rt, en: rt };
+      const spellSlug = String(rl.en).replace(/[^A-Za-z0-9]+/g, "-").replace(/^-|-$/g, "");
+      const tech = technicInfo.get(rt) || [];
+      cbody += `\n## ${esc(rl.ja)}/${esc(rl.en)}\n\n`;
+      cbody += `[📖 各呪文の効果・詳細効果 / Spell effects → ${esc(rl.ja)}領域](Spell-${spellSlug})\n\n`;
+      cbody += `${esc(rl.ja)}は技術（テクニック）領域のため、習得レベル・消費MP・難度は職業に依存しない共通値です（初回EXP率の設定はありません）。 / ${esc(rl.en)} is a technic realm; its learn level, mana and difficulty are class-independent.\n\n`;
+      const techHeaders = ["呪文 / Spell", "習得Lv / Learn", "消費MP / Mana", "難度 / Diff"];
+      const techRows = [];
+      for (const book of spellRealmByToken.get(rt)?.books || []) {
+        for (const sp of book.spells || []) {
+          const t = tech[Number(sp.spell_id)] || {};
+          techRows.push([
+            sp.name ? biCell(sp.name.ja, sp.name.en) : esc(String(sp.spell_tag).replace(/_/g, " ")),
+            esc(t.level ?? "-"),
+            esc(t.mana ?? "-"),
+            esc(t.fail ?? "-"),
+          ]);
+        }
+      }
+      cbody += mdTable(techHeaders, techRows) + "\n";
     }
     const lg = (L.classLabel && L.classLabel.get(c.name)) || { ja: c.name, en: c.name };
     files.push({
@@ -2545,10 +2581,23 @@ function buildClassPages() {
 function buildCharacterSetupPages() {
   const L = legends("ClassMagic");
   const classInfo = parseClassInfo();
+  const spellRealmName = legends("Spell").realmName;
+  const realm1Choices = parseRealmChoices("realm1_choices");
+  const realm2Choices = parseRealmChoices("realm2_choices");
   const classRows = D.ClassMagic.map((c) => {
     const info = classInfo.get(c.name) || {};
     const lbl = L.classLabel.get(c.name) || { ja: c.name, en: c.name };
-    const realms = c.realms?.length ? c.realms.map((r) => bothOf(L, "realmLabel", r.name)).join(", ") : "-";
+    const realmParts = (c.realms || []).map((r) => bothOf(L, "realmLabel", r.name));
+    // Append selectable technic realms (e.g. High-Mage's Hex), which are not in ClassMagicDefinitions.
+    if (c.realms?.length) {
+      const chosen = new Set([...(realm1Choices.get(c.name) || []), ...(realm2Choices.get(c.name) || [])]);
+      for (const rt of TECHNIC_REALM_TOKENS) {
+        if (!chosen.has(rt)) continue;
+        const rl = spellRealmName.get(rt);
+        realmParts.push(rl ? `${rl.ja}/${rl.en}` : rt);
+      }
+    }
+    const realms = realmParts.length ? realmParts.join(", ") : "-";
     const magic = bothOf(L, "spellType", c.spell_type);
     const stat = bothOf(L, "magicStatus", c.magic_status);
     return [

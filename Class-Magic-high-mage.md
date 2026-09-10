@@ -396,6 +396,47 @@ Spells the ハイ=メイジ / High-Mage class can learn, grouped by realm (learn
 | 神威<br>Divine Intervention | 42 | 85 | 85 | 200 |
 | 神性変異<br>Divine Transformation | 46 | 70 | 75 | 250 |
 
+## 呪術/Hex
+
+[📖 各呪文の効果・詳細効果 / Spell effects → 呪術領域](Spell-Hex)
+
+呪術は技術（テクニック）領域のため、習得レベル・消費MP・難度は職業に依存しない共通値です（初回EXP率の設定はありません）。 / Hex is a technic realm; its learn level, mana and difficulty are class-independent.
+
+| 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難度 / Diff |
+| --- | --- | --- | --- |
+| 邪なる祝福<br>Evily blessing | 1 | 2 | 20 |
+| 軽傷の治癒<br>Cure light wounds | 1 | 2 | 20 |
+| 悪魔のオーラ<br>Demonic aura | 3 | 2 | 30 |
+| 悪臭霧<br>Stinking mist | 5 | 3 | 30 |
+| 腕力強化<br>Extra might | 7 | 3 | 40 |
+| 武器呪縛<br>Curse weapon | 8 | 10 | 60 |
+| 邪悪感知<br>Evil detection | 9 | 3 | 30 |
+| 我慢<br>Patience | 10 | 5 | 40 |
+| 氷の鎧<br>Armor of ice | 12 | 8 | 40 |
+| 重傷の治癒<br>Cure serious wounds | 12 | 9 | 35 |
+| 薬品吸入<br>Inhale potion | 15 | 10 | 50 |
+| 衰弱の霧<br>Hypodynamic mist | 20 | 12 | 45 |
+| 魔剣化<br>Swords to runeswords | 25 | 15 | 50 |
+| 混乱の手<br>Touch of confusion | 30 | 12 | 60 |
+| 肉体強化<br>Building up | 35 | 10 | 60 |
+| 反テレポート結界<br>Anti teleport barrier | 40 | 16 | 70 |
+| 衝撃のクローク<br>Cloak of shock | 15 | 8 | 20 |
+| 致命傷の治癒<br>Cure critical wounds | 18 | 15 | 50 |
+| 呪力封入<br>Recharging | 22 | 10 | 65 |
+| 死者復活<br>Animate Dead | 25 | 28 | 70 |
+| 防具呪縛<br>Curse armor | 28 | 10 | 70 |
+| 影のクローク<br>Cloak of shadow | 30 | 20 | 60 |
+| 苦痛を魔力に<br>Pain to mana | 36 | 22 | 70 |
+| 目には目を<br>Eye for an eye | 40 | 28 | 70 |
+| 反増殖結界<br>Anti multiply barrier | 5 | 6 | 35 |
+| 全復活<br>Restoration | 22 | 24 | 70 |
+| 呪力吸収<br>Drain curse power | 25 | 2 | 65 |
+| 吸血の刃<br>Swords to vampires | 32 | 20 | 50 |
+| 朦朧の言葉<br>Word of stun | 35 | 35 | 70 |
+| 影移動<br>Moving into shadow | 38 | 32 | 70 |
+| 反魔法結界<br>Anti magic barrier | 42 | 24 | 70 |
+| 復讐の宣告<br>Revenge sentence | 46 | 45 | 80 |
+
 ---
 
 ### 凡例 / Legend
@@ -499,4 +540,4 @@ Spells the ハイ=メイジ / High-Mage class can learn, grouped by realm (learn
 
 > 🤖 このページは `lib/edit/ClassMagicDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ClassMagicDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-09-10 01:44 UTC · hengband `9ca375aff8` · `tools/generate-wiki.mjs`
