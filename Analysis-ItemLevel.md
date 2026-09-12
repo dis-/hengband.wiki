@@ -68,7 +68,7 @@ object_level = (dun_level + monster.level) / 2
 
 `randint1(10)` は 1〜10 の一様乱数です。
 
-なお強化モード指定とは別に、`make_object()` は一定確率で「その場限りのアーティファクト (instant artifact)」の生成を試みます。その試行確率は次の通りです。
+なお強化モード指定とは別に、`make_object()` は種類制約の指定がない場合、一定確率で INSTA_ART 型の固定アーティファクト生成を試みます。その入口の試行確率は次の通りです（生成成功率ではありません）。
 
 | モード | instant artifact 試行確率 |
 | --- | --- |
@@ -172,7 +172,7 @@ chance_great = chance_good * 2 / 3          (ダンジョンの obj_great で上
 
 ### アーティファクト化の試行回数
 
-強化パワーとモードからアーティファクト（ランダムアーティファクト）生成の試行回数 `rolls` が決まります。
+強化パワーとモードから通常型の固定アーティファクト生成の試行回数 `rolls` が決まります。ランダムアーティファクト化は別の処理です。品質判定の条件付き確率と各経路の違いは [アイテム生成](Analysis-ItemGeneration) を参照してください。
 
 | 条件 | rolls |
 | --- | --- |
@@ -233,4 +233,4 @@ object_level = base_level（特別部屋・宝箱・モンスタードロップ�
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/floor/floor-object.cpp`, `src/object-enchant/item-magic-applier.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-09-12 11:07 UTC · hengband `fc462b0c6c` · `tools/generate-wiki.mjs`

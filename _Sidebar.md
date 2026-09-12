@@ -69,6 +69,7 @@
   - 🧬 [突然変異一覧 / Mutations](Mutations)
     - [発動型](Mutations-Activatable) ・ [ランダム発動型](Mutations-Random) ・ [常時型](Mutations-Constant)
 - 🎒 アイテム / Items
+  - [アイテム生成（良品・優品・エゴ・アーティファクト）](Analysis-ItemGeneration)
   - [アイテムレベルが決まるルール](Analysis-ItemLevel)
   - [魔法道具使用成功率](Analysis-DeviceUse)
   - [魔力喰い](Analysis-EatMagic)
