@@ -165,6 +165,7 @@
 
 メイジ・スペルマスターは全領域 0（基準表そのまま）、ハイ=メイジは全領域 −1、プリーストの生命は −2 です。
 魔獣使いのトランプは領域が 2 で、「〇〇のカード」（感知のカードを除く）とスピード・モンスター、回復モンスターだけ −1 にしています。
+プリーストの暗黒・悪魔・破邪は領域が 0 で、聖職者らしい魔法（祈り・祝福・退魔・死者と霊・使役・炎・地獄・吸血など、各 16 個）だけ −1 にしています。
 歌（吟遊詩人）・武芸（剣術家）・呪術（ハイ=メイジ）は段階 0 で、現在の `technic_info` の値がそのまま基準表になります。
 
 | 職業 | 領域 | 段階 |
@@ -184,11 +185,59 @@
 | プリースト | 自然 | 1 やや苦手 |
 | プリースト | カオス | 1 やや苦手 |
 | プリースト | 暗黒 | 0 メイジ相当 |
+| プリースト | 暗黒（Malediction） | -1 得意 |
+| プリースト | 暗黒（Detect_Evil） | -1 得意 |
+| プリースト | 暗黒（Horrify） | -1 得意 |
+| プリースト | 暗黒（Enslave_Undead） | -1 得意 |
+| プリースト | 暗黒（Animate_dead） | -1 得意 |
+| プリースト | 暗黒（Invoke_Spirits） | -1 得意 |
+| プリースト | 暗黒（Nether_Wave） | -1 得意 |
+| プリースト | 暗黒（Raise_the_Dead） | -1 得意 |
+| プリースト | 暗黒（Restore_Life） | -1 得意 |
+| プリースト | 暗黒（Hellfire） | -1 得意 |
+| プリースト | 暗黒（Vampiric_Bolt） | -1 得意 |
+| プリースト | 暗黒（Vampiric_Bolts） | -1 得意 |
+| プリースト | 暗黒（Detect_Unlife） | -1 得意 |
+| プリースト | 暗黒（Black_Sleep） | -1 得意 |
+| プリースト | 暗黒（Polymorph_Vampire） | -1 得意 |
+| プリースト | 暗黒（Wraithform） | -1 得意 |
 | プリースト | トランプ | 1 やや苦手 |
 | プリースト | 秘術 | 1 やや苦手 |
 | プリースト | 匠 | 1 やや苦手 |
 | プリースト | 悪魔 | 0 メイジ相当 |
+| プリースト | 悪魔（Evil_Bless） | -1 得意 |
+| プリースト | 悪魔（Summon_Manes） | -1 得意 |
+| プリースト | 悪魔（Nether_Wave） | -1 得意 |
+| プリースト | 悪魔（Summon_Demon） | -1 得意 |
+| プリースト | 悪魔（Summon_Greater_Demon） | -1 得意 |
+| プリースト | 悪魔（Fire_Bolt） | -1 得意 |
+| プリースト | 悪魔（Fire_Ball） | -1 得意 |
+| プリースト | 悪魔（Lava_Flow） | -1 得意 |
+| プリースト | 悪魔（Fireblast） | -1 得意 |
+| プリースト | 悪魔（Fire_Storm） | -1 得意 |
+| プリースト | 悪魔（Nether_Ball） | -1 得意 |
+| プリースト | 悪魔（Nether_Storm） | -1 得意 |
+| プリースト | 悪魔（Devilish_Eye） | -1 得意 |
+| プリースト | 悪魔（Devil_Cloak） | -1 得意 |
+| プリースト | 悪魔（Polymorph_Demon） | -1 得意 |
+| プリースト | 悪魔（Polymorph_Demonlord） | -1 得意 |
 | プリースト | 破邪 | 0 メイジ相当 |
+| プリースト | 破邪（Detect_Evil） | -1 得意 |
+| プリースト | 破邪（Purify） | -1 得意 |
+| プリースト | 破邪（Holy_Orb） | -1 得意 |
+| プリースト | 破邪（Protection_from_Evil） | -1 得意 |
+| プリースト | 破邪（Holy_Word） | -1 得意 |
+| プリースト | 破邪（Holy_Aura） | -1 得意 |
+| プリースト | 破邪（Exorcism） | -1 得意 |
+| プリースト | 破邪（Summon_Angel） | -1 得意 |
+| プリースト | 破邪（Wrath_of_the_God） | -1 得意 |
+| プリースト | 破邪（Divine_Intervention） | -1 得意 |
+| プリースト | 破邪（Punishment） | -1 得意 |
+| プリースト | 破邪（Revelation） | -1 得意 |
+| プリースト | 破邪（Seraphs_Embrace） | -1 得意 |
+| プリースト | 破邪（Judgment_Thunder） | -1 得意 |
+| プリースト | 破邪（Divine_Thunder） | -1 得意 |
+| プリースト | 破邪（Divine_Transformation） | -1 得意 |
 | 盗賊 | 仙術 | 3 かなり苦手 |
 | 盗賊 | 暗黒 | 3 かなり苦手 |
 | 盗賊 | トランプ | 2 苦手 |
@@ -277,7 +326,7 @@
 
 [メイジ](Analysis-ClassMagicAptitude-Mage) ・ [プリースト](Analysis-ClassMagicAptitude-Priest) ・ [盗賊](Analysis-ClassMagicAptitude-Rogue) ・ [レンジャー](Analysis-ClassMagicAptitude-Ranger) ・ [パラディン](Analysis-ClassMagicAptitude-Paladin) ・ [魔法戦士](Analysis-ClassMagicAptitude-WarriorMage) ・ [混沌の戦士](Analysis-ClassMagicAptitude-ChaosWarrior) ・ [修行僧](Analysis-ClassMagicAptitude-Monk) ・ [ハイ=メイジ](Analysis-ClassMagicAptitude-HighMage) ・ [観光客](Analysis-ClassMagicAptitude-Tourist) ・ [魔獣使い](Analysis-ClassMagicAptitude-Beastmaster) ・ [スペルマスター](Analysis-ClassMagicAptitude-Sorcerer) ・ [吟遊詩人](Analysis-ClassMagicAptitude-Bard) ・ [赤魔道師](Analysis-ClassMagicAptitude-RedMage) ・ [剣術家](Analysis-ClassMagicAptitude-Samurai) ・ [練気術師](Analysis-ClassMagicAptitude-ForceTrainer)
 
-職業×領域ごとの「変わる行数」は次のとおりです（2880 行中 1873 行が変わる）。
+職業×領域ごとの「変わる行数」は次のとおりです（2880 行中 1878 行が変わる）。
 
 | 職業 | 領域 | 魔法数 | 変わる行 |
 |---|---|---|---|
@@ -295,12 +344,12 @@
 | プリースト | 仙術 | 32 | 32 |
 | プリースト | 自然 | 32 | 32 |
 | プリースト | カオス | 32 | 32 |
-| プリースト | 暗黒 | 32 | 30 |
+| プリースト | 暗黒 | 32 | 32 |
 | プリースト | トランプ | 32 | 32 |
 | プリースト | 秘術 | 32 | 32 |
 | プリースト | 匠 | 32 | 30 |
 | プリースト | 悪魔 | 32 | 32 |
-| プリースト | 破邪 | 32 | 26 |
+| プリースト | 破邪 | 32 | 29 |
 | 盗賊 | 仙術 | 32 | 31 |
 | 盗賊 | 暗黒 | 32 | 26 |
 | 盗賊 | トランプ | 32 | 29 |
@@ -375,12 +424,12 @@
 - 旧 = 現行の `ClassMagicDefinitions.jsonc`（歌・武芸・呪術は `technic_info`）、新 = 仮仕様の段階表から導いた値。
 - 基準表はメイジの現行値（歌・武芸・呪術は `technic_info`）なので、メイジの値は変わりません。
 - 現行の職業別の値は手調整で、どの式でも完全には再現できません。段階の構造では現行の値との一致より、
-  説明しやすさと調整のしやすさを優先しています（習得レベルが現行と一致する行は 10 以下で約 56%、全体で約 43%）。
+  説明しやすさと調整のしやすさを優先しています（習得レベルが現行と一致する行は 10 以下で約 55%、全体で約 43%）。
 
 ## 移行と互換性
 
 - 基準表はメイジの現行値と `technic_info` から機械的に作ります。段階表と段階は上の初期値で、意図のある例外
-  （観光客の鑑定、パラディンの啓明、魔獣使いのカード類、習得不可の一覧）だけ上書きで残します。
+  （観光客の鑑定、パラディンの啓明、魔獣使いのカード類、プリーストの暗黒・悪魔・破邪の聖職者らしい魔法、習得不可の一覧）だけ上書きで残します。
 - セーブデータの形式は変わりません（魔法は番号で保存）。ただし習得レベルが変わる魔法では、既存のキャラクターで
   「忘れた／思い出した」の表示が出ることがあります。
 - 歌・武芸・呪術の `technic_info` は削除し、読み込み経路を魔法領域と同じにします。
