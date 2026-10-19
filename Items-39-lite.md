@@ -1,8 +1,8 @@
 # 光源（tval 39） / Lite (tval 39)
 
-種別「光源 / Lite」のベースアイテム（11 種）。
+種別「光源 / Lite」のベースアイテム（12 種）。
 
-Base items of type 光源 / Lite (tval 39) — 11 entries.
+Base items of type 光源 / Lite (tval 39) — 12 entries.
 
 [← アイテム種別一覧 / All item types](Items) · [🏠 ホーム / Home](Home)
 
@@ -19,6 +19,7 @@ Base items of type 光源 / Lite (tval 39) — 11 entries.
 | 589 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-42.svg" width="32" height="46" alt="*" title="* · Yellow"> | 石<br>Crystal Ball | 60 |  | 10 | 60000 | 1d1 | 0 |  | 0 | 即アーティファクト化 |  |  |
 | 609 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-42.svg" width="32" height="46" alt="*" title="* · Light Blue"> | 石<br>Levitation Stone | 60 |  | 10 | 60000 | 1d1 | 0 |  | 0 | 即アーティファクト化 |  |  |
 | 669 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-42.svg" width="32" height="46" alt="*" title="* · Light Gray"> | オーブ<br>Orb | 60 |  | 10 | 55000 | 1d1 | 0 |  | 0 | 即アーティファクト化 |  |  |
+| 684 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-126.svg" width="32" height="46" alt="~" title="~ · Light Gray"> | ライター<br>Lighter | 30 |  | 10 | 50000 | 1d1 | 0 |  | 0 | 即アーティファクト化 |  |  |
 ---
 
 ### 凡例 / Legend
@@ -207,4 +208,4 @@ Base items of type 光源 / Lite (tval 39) — 11 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-10-19 12:41 UTC · hengband `c125b7fbc1` · `tools/generate-wiki.mjs`

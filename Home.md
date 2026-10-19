@@ -10,10 +10,10 @@ Bilingual (Japanese / English) reference tables auto-generated from Hengband's g
 - 🧑‍🚀 **[職業 / Classes](Classes)** — 能力値・技能・魔法適性の職業補正
   - 🎓 **[クラス別魔法 / Class Magic](Class-Magic)** — 29 職業 / classes
 - 🙂 **[性格 / Personalities](Personalities)** — 能力値・技能・内部フラグの性格補正
-- 👹 **[モンスター / Monsters](Monsters)** — 1416 種 / entries
-  - 🔤 [記号から / By symbol](Monsters-by-Symbol) ・ 🔎 [名前で検索 / By name](Monsters-by-Name)
-- 🗡️ **[アイテム / Items](Items)** — 642
-- 💎 **[アーティファクト / Artifacts](Artifacts)** — 270
+- 👹 **[モンスター / Monsters](Monsters)** — 1418 種 / entries
+  - 🔤 [記号から / By symbol](Monsters-by-Symbol) ・ 🔎 [名前で検索 / By name](Monsters-by-Name) ・ 🛡️ [耐性表 / Resistance table](Monster-Resistance)
+- 🗡️ **[アイテム / Items](Items)** — 643
+- 💎 **[アーティファクト / Artifacts](Artifacts)** — 271
 - 🏰 **[ダンジョン / Dungeons](Dungeons)** — 21
 - 📜 **[クエスト / Quests](Quests)** — 固定＋ランダム
 - 🌲 **[地形 / Terrain](Terrain)** — 190
@@ -28,8 +28,13 @@ Bilingual (Japanese / English) reference tables auto-generated from Hengband's g
 
 - 🔬 **[解析 / Analysis](Analysis)** — ソースコードから再導出したゲーム内部仕様の解説（戦闘・モンスター・キャラクター・システム）
 
+## 開発 / Development
+
+- 🧪 **[テスト対象一覧 / Test targets](Development-Tests)** — 最新 `develop` の doctest 対象
+- 🎓 **[職業魔法の得意さの段階（仮仕様）](Analysis-ClassMagicAptitude)** — ClassMagicDefinitions を「基準表＋得意さの段階」に変える仮仕様と職業別の差分
+
 ---
 
 > 🤖 全ページ自動生成。手動編集しないでください（`tools/generate-wiki.mjs` で再生成）。
 > All pages auto-generated — do not edit by hand (regenerate via `tools/generate-wiki.mjs`).
-> 生成 / Generated: 2026-07-14 04:02 UTC · hengband `559732b34f`
+> 生成 / Generated: 2026-10-19 12:45 UTC · hengband `c125b7fbc1`

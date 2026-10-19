@@ -1,8 +1,8 @@
 # モンスター (Lv40-49) / Monsters (Lv40-49)
 
-出現階層 40〜49 のモンスター（173 種）。名前をクリックすると個別の詳細ページが開きます。
+出現階層 40〜49 のモンスター（174 種）。名前をクリックすると個別の詳細ページが開きます。
 
-Monsters native to dungeon level 40–49 (173). Click a name for its detail page.
+Monsters native to dungeon level 40–49 (174). Click a name for its detail page.
 
 [← モンスター一覧 / Back to index](Monsters)
 
@@ -49,6 +49,7 @@ Monsters native to dungeon level 40–49 (173). Click a name for its detail page
 | 1220 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-75.svg" width="32" height="46" alt="K" title="K · Light Green"> | [殺人スカラベ](Monster-1220-killer-scarab)<br>Killer scarab | 40 | 1 | 120 | 10d69 | 70 | 350 |
 | 1278 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-85.svg" width="32" height="46" alt="U" title="U · Light Gray"> | [魔界の一匹狼『クラウス・ローゼンバーグ』](Monster-1278-claus-rosenberg-the-maverick-of-demon-s-world)<br>Claus Rosenberg, the maverick of demon's world | 40 | 2 | 120 | 45d40 | 100 | 4949 |
 | 1347 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-114.svg" width="32" height="46" alt="r" title="r · White"> | [『カルバノグの殺人兎』](Monster-1347-the-killer-rabbit-of-caerbannog)<br>The Killer Rabbit of Caerbannog | 40 | 4 | 135 | 20d100 | 220 | 10000 |
+| 1418 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-66.svg" width="32" height="46" alt="B" title="B · Light Gray"> | [ペロロミニオン](Monster-1418-perorominion)<br>Perorominion | 40 | 255 | 110 | 100d10 | 85 | 6500 |
 | 643 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-68.svg" width="32" height="46" alt="D" title="D · Brown"> | [デス・ドレイク](Monster-643-death-drake)<br>Death drake | 41 | 2 | 120 | 12d100 | 90 | 3500 |
 | 645 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-68.svg" width="32" height="46" alt="D" title="D · Yellow"> | [古代ゴールド・ドラゴン](Monster-645-ancient-gold-dragon)<br>Ancient gold dragon | 41 | 2 | 120 | 12d100 | 100 | 3500 |
 | 646 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-68.svg" width="32" height="46" alt="D" title="D · Light Gray"> | [古代クリスタル・ドラゴン](Monster-646-ancient-crystal-dragon)<br>Ancient Crystal Dragon | 41 | 2 | 120 | 12d100 | 90 | 3500 |
@@ -185,4 +186,4 @@ Monsters native to dungeon level 40–49 (173). Click a name for its detail page
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-10-19 12:41 UTC · hengband `c125b7fbc1` · `tools/generate-wiki.mjs`

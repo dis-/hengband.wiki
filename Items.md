@@ -8,7 +8,7 @@
 
 Note: every real entry contains a `symbol` field (display character + color) that is absent from the authoritative schema (`BaseitemDefinitions.schema.json`); it is surfaced here as the `@symbol` column.
 
-全 642 種を種別(tval)ごとのページに分割しています。種別名をクリックで各ページへ。 / 642 base items, split into one page per item type (tval).
+全 643 種を種別(tval)ごとのページに分割しています。種別名をクリックで各ページへ。 / 643 base items, split into one page per item type (tval).
 
 | 種別 / Type | tval | 種数 / Count |
 | --- | --- | --- |
@@ -39,7 +39,7 @@ Note: every real entry contains a `symbol` field (display character + color) tha
 | [軽鎧/Soft Armor](Items-36-soft-armor) | 36 | [18](Items-36-soft-armor) |
 | [重鎧/Hard Armor](Items-37-hard-armor) | 37 | [20](Items-37-hard-armor) |
 | [ドラゴン・スケイルメイル/Dragon Scale Mail](Items-38-dragon-scale-mail) | 38 | [13](Items-38-dragon-scale-mail) |
-| [光源/Lite](Items-39-lite) | 39 | [11](Items-39-lite) |
+| [光源/Lite](Items-39-lite) | 39 | [12](Items-39-lite) |
 | [アミュレット/Amulet](Items-40-amulet) | 40 | [31](Items-40-amulet) |
 | [指輪/Ring](Items-45-ring) | 45 | [56](Items-45-ring) |
 | [エクスプレスカード/Express Card](Items-50-express-card) | 50 | [1](Items-50-express-card) |
@@ -70,4 +70,4 @@ Note: every real entry contains a `symbol` field (display character + color) tha
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-10-19 12:41 UTC · hengband `c125b7fbc1` · `tools/generate-wiki.mjs`

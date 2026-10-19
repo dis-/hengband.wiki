@@ -1,8 +1,8 @@
 # 記号 `H` のモンスター / Monsters with symbol `H`
 
-画面上で `H` と表示されるモンスター（39 種）。
+画面上で `H` と表示されるモンスター（40 種）。
 
-Monsters displayed as `H` on screen (39).
+Monsters displayed as `H` on screen (40).
 
 [← 記号から探す / Browse by symbol](Monsters-by-Symbol) · [モンスター索引 / Index](Monsters)
 
@@ -44,6 +44,7 @@ Monsters displayed as `H` on screen (39).
 | 778 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-72.svg" width="32" height="46" alt="H" title="H · Light Red"> | [ジャバーウォック](Monster-778-jabberwock)<br>Jabberwock | 65 | 4 | 130 | 32d100 | 125 | 19000 |
 | 1249 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-72.svg" width="32" height="46" alt="H" title="H · Light Brown"> | [『リュキアのキマイラ』](Monster-1249-the-lycian-chimaera)<br>The Lycian Chimaera | 65 | 2 | 125 | 45d70 | 200 | 20000 |
 | 1415 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-72.svg" width="32" height="46" alt="H" title="H · Gray"> | [銀ライネル](Monster-1415-silver-lynel)<br>Silver lynel | 65 | 2 | 125 | 375d10 | 120 | 25000 |
+| 1417 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-72.svg" width="32" height="46" alt="H" title="H · White"> | [止め処無い奇談の図書館『ペロロジラ』](Monster-1417-perorodzilla-the-library-of-lore)<br>Perorodzilla, the Library of Lore | 66 | 2 | 120 | 70d100 | 175 | 40000 |
 | 1332 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-72.svg" width="32" height="46" alt="H" title="H · Gray"> | [巨獣『ヅガッダグドマネング』](Monster-1332-the-zguddagdmanaing-gigantic-beast)<br>The Zguddagdmanaing Gigantic-Beast | 67 | 3 | 100 | 111d111 | 111 | 25000 |
 | 796 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-72.svg" width="32" height="46" alt="H" title="H · Light Blue"> | [『ノーサ』](Monster-796-the-norsa)<br>The Norsa | 70 | 4 | 130 | 100d100 | 125 | 47500 |
 | 810 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-72.svg" width="32" height="46" alt="H" title="H · Light Red"> | [『ヰ=ゴロゥナク』](Monster-810-y-golonac)<br>Y'golonac | 75 | 1 | 120 | 130d99 | 160 | 32500 |
@@ -51,4 +52,4 @@ Monsters displayed as `H` on screen (39).
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-14 04:02 UTC · hengband `559732b34f` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-10-19 12:41 UTC · hengband `c125b7fbc1` · `tools/generate-wiki.mjs`

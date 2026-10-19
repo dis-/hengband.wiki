@@ -7,7 +7,7 @@
 // The tables themselves are produced deterministically from the data (no hand
 // entry), so re-running after a data change refreshes every page.
 
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve, join } from "node:path";
 import { execSync } from "node:child_process";
@@ -1404,7 +1404,8 @@ function buildMonster() {
       `${all.length} entries. The list tables show key stats only — click a monster's name for its full detail page.\n\n` +
       `### 探す / Find a monster\n\n` +
       `- 🔤 **[記号から探す / Browse by symbol](Monsters-by-Symbol)** — 表示記号ごとにモンスターを一覧 / group monsters by their on-screen symbol\n` +
-      `- 🔎 **[名前で検索（五十音）/ Search by name](Monsters-by-Name)** — 日本語名の読みで五十音順に整列。Ctrl+F で日英どちらも検索可 / gojūon-ordered index, searchable with Ctrl+F in either language\n\n` +
+      `- 🔎 **[名前で検索（五十音）/ Search by name](Monsters-by-Name)** — 日本語名の読みで五十音順に整列。Ctrl+F で日英どちらも検索可 / gojūon-ordered index, searchable with Ctrl+F in either language\n` +
+      `- 🛡️ **[耐性表 / Resistance table](Monster-Resistance)** — 名前・レベルで行、耐性名で列を絞り込み / filter rows and columns independently\n\n` +
       `### 階層帯別 / By level band\n\n` +
       `| 階層帯 / Level band | 種数 / Count |\n| --- | --- |\n${idxRows}\n| [ユニーク / Uniques](Monsters-Uniques) | ${uniques.length} |\n` +
       legendBlocks("Monster") +
@@ -2214,28 +2215,42 @@ function parseRealmChoices(symbol) {
   return out;
 }
 
-// Per-class proficiency caps (lib/edit/ClassSkillDefinitions.txt). S:0=素手 1=二刀流 2=乗馬 3=盾 (exp scale);
+// Per-class proficiency caps (lib/edit/ClassSkillDefinitions.jsonc). S:0=素手 1=二刀流 2=乗馬 3=盾 (exp scale);
 // W: lines are per-weapon rank 0-4 — we surface the highest weapon rank the class can reach.
 // Block headers are the class names used by that file, which differ from the jsonc class tokens
 // for four classes (and two contain a space, which the old \w+ header pattern silently skipped —
 // their data then bled into the preceding block). Keyed by BOTH the jsonc token and the N: index.
 const SKILL_BLOCK_TOKEN = { HARPER: "BARD", KIHEI: "CAVALRY", KAJI: "SMITH" };
+// ClassSkillDefinitions moved from the old text format (### name ### / S: / W: lines) to JSONC:
+// classes[] in PlayerClassType order with id, weapons.{BOW,DIGGING,HAFTED,POLEARM,SWORD}.{start_ranks,max_ranks}[sval]
+// and skills.{MARTIAL_ARTS,TWO_WEAPON,RIDING,SHIELD}.{start_exp,max_exp}. The map keeps the old shape
+// (skills[0..3] = 素手/二刀流/乗馬/盾 in exp, weapons "tvalOffset|sval" -> rank) and is keyed by the
+// class index and by the jsonc class token (D.ClassMagic order == PlayerClassType order).
+const SKILL_ORDER = ["MARTIAL_ARTS", "TWO_WEAPON", "RIDING", "SHIELD"];
+const WEAPON_TVAL_OFFSET = { BOW: 0, DIGGING: 1, HAFTED: 2, POLEARM: 3, SWORD: 4 };
 function parseClassSkillCaps() {
-  const src = readSource("lib/edit/ClassSkillDefinitions.txt");
+  const data = load("ClassSkillDefinitions.jsonc");
   const out = new Map();
-  const blocks = src.split(/^###\s*(.+?)\s*###\s*$/m);
-  for (let i = 1; i < blocks.length; i += 2) {
-    const raw = blocks[i].trim().toUpperCase().replace(/\s+/g, "_");
-    const name = SKILL_BLOCK_TOKEN[raw] ?? raw;
-    const block = blocks[i + 1] || "";
+  for (const c of data.classes) {
     const s = {};
-    for (const m of block.matchAll(/^S:(\d+):(\d+):(\d+)/gm)) s[Number(m[1])] = { start: Number(m[2]), max: Number(m[3]) };
+    SKILL_ORDER.forEach((key, k) => {
+      const v = c.skills?.[key];
+      if (v) s[k] = { start: Number(v.start_exp), max: Number(v.max_exp) };
+    });
     // Full per-weapon caps: key "tvalOffset|sval" -> {start, max} (rank index 0-4).
     const weapons = new Map();
     let maxWeaponRank = 0;
-    for (const m of block.matchAll(/^W:(\d+):(\d+):(\d+):(\d+)/gm)) {
-      weapons.set(`${m[1]}|${m[2]}`, { start: Number(m[3]), max: Number(m[4]) });
-      maxWeaponRank = Math.max(maxWeaponRank, Number(m[4]));
+    for (const [cat, offset] of Object.entries(WEAPON_TVAL_OFFSET)) {
+      const w = c.weapons?.[cat];
+      if (!w) continue;
+      const starts = w.start_ranks || [];
+      const maxes = w.max_ranks || [];
+      for (let sval = 0; sval < Math.max(starts.length, maxes.length); sval++) {
+        const start = Number(starts[sval] ?? 0);
+        const max = Number(maxes[sval] ?? start);
+        weapons.set(`${offset}|${sval}`, { start, max });
+        maxWeaponRank = Math.max(maxWeaponRank, max);
+      }
     }
     const entry = {
       sude: s[0]?.max ?? 0,
@@ -2246,9 +2261,10 @@ function parseClassSkillCaps() {
       maxWeaponRank,
       weapons,
     };
-    out.set(name, entry);
-    const idx = (block.match(/^N:(\d+)/m) || [])[1];
-    if (idx !== undefined) out.set(Number(idx), entry);
+    const idx = Number(c.id);
+    out.set(idx, entry);
+    const token = D.ClassMagic[idx]?.name;
+    if (token) out.set(token, entry);
   }
   return out;
 }
@@ -2501,7 +2517,7 @@ function buildClassPages() {
       "",
       "## 習熟度の上限",
       "",
-      "各技能で到達できる熟練度の最高ランク（`lib/edit/ClassSkillDefinitions.txt`）。武器種ごとの内訳は次節「武器熟練度」を参照。",
+      "各技能で到達できる熟練度の最高ランク（`lib/edit/ClassSkillDefinitions.jsonc`）。武器種ごとの内訳は次節「武器熟練度」を参照。",
       "",
       mdTable(
         ["技能 / Skill", "上限ランク / Cap"],
@@ -2515,7 +2531,7 @@ function buildClassPages() {
       "",
       "## 武器熟練度",
       "",
-      "武器種ごとの初期ランクと到達できる上限ランク（`lib/edit/ClassSkillDefinitions.txt` の `W:` 定義）。ランクは [初心者] < [入門者] < [熟練者] < [エキスパート] < [達人]。",
+      "武器種ごとの初期ランクと到達できる上限ランク（`lib/edit/ClassSkillDefinitions.jsonc` の `weapons` 定義）。ランクは [初心者] < [入門者] < [熟練者] < [エキスパート] < [達人]。",
       "",
       `<details>\n<summary>全 ${weaponRows.length} 種の武器熟練度を表示</summary>\n\n` +
         mdTable(["分類 / Category", "武器 / Weapon", "初期 / Initial", "上限 / Cap"], weaponRows) +
@@ -2573,7 +2589,7 @@ function buildClassPages() {
     out.push("", "## 関連ページ", "", "- [職業一覧 / Classes](Classes)", "- [技能・熟練度 / Skills](Analysis-Skills)", "- [最大MPへの装備重量ペナルティ](Analysis-ArmorManaPenalty)");
     return {
       file: `Class-${slug}.md`,
-      content: out.join("\n") + guideFooter("`src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`"),
+      content: out.join("\n") + guideFooter("`src/player-info/class-info.cpp`, `lib/edit/ClassSkillDefinitions.jsonc`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`"),
     };
   });
 }
@@ -3533,7 +3549,7 @@ const ANALYSIS = [
     { file: "Analysis-HitPoints", ja: "最大HP（ヒットポイント）", cat: "chara", desc: "体力ロール配列・ヒットダイス・CON補正・職業補正（狂戦士/スペルマスター）・一時効果による最大HPの計算", src: "`src/player/player-status.cpp`（update_max_hitpoints）, `src/spell/spells-status.cpp`（roll_hitdice）, `src/player/player-status-table.cpp`（adj_con_mhp）" },
     { file: "Analysis-StatMax", ja: "能力の最大値", cat: "chara", desc: "能力値の内部表現と上限（18/xx の仕組み）", src: "`src/birth/birth-stat.cpp`, `src/player/player-status.cpp`" },
     { file: "Analysis-StatGain", ja: "能力が上昇時にどれだけ増えるか", cat: "chara", desc: "能力上昇時の増加量の計算", src: "`src/status/base-status.cpp`（inc_stat）" },
-    { file: "Analysis-Skills", ja: "技能・熟練度", cat: "chara", desc: "武器・素手・二刀流・乗馬・盾・呪文の熟練度：ランク閾値、上昇の契機と上昇量・条件、命中/AC/消費MP/失率などへの効果、職業別の上限一覧", src: "`src/player/player-skill.cpp`, `src/player/player-status.cpp`, `src/spell/spell-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`" },
+    { file: "Analysis-Skills", ja: "技能・熟練度", cat: "chara", desc: "武器・素手・二刀流・乗馬・盾・呪文の熟練度：ランク閾値、上昇の契機と上昇量・条件、命中/AC/消費MP/失率などへの効果、職業別の上限一覧", src: "`src/player/player-skill.cpp`, `src/player/player-status.cpp`, `src/spell/spell-info.cpp`, `lib/edit/ClassSkillDefinitions.jsonc`" },
     { file: "Analysis-Regen", ja: "自然回復", cat: "chara", desc: "HP/MP の自然回復量の計算", src: "`src/hpmp/hp-mp-processor.cpp`, `src/hpmp/hp-mp-regenerator.cpp`" },
     { file: "Analysis-Speed", ja: "加速内部値", cat: "chara", desc: "速度の内部値と行動頻度の関係", src: "`src/core/speed-table.cpp`, `src/system/gamevalue.h`" },
     { file: "Analysis-TimedEffects", ja: "一時的効果", cat: "chara", desc: "加速・ヒーロー等の一時ステータス一覧", src: "`src/status/buff-setter.cpp` ほか" },
@@ -3564,8 +3580,10 @@ const ANALYSIS = [
     { file: "Analysis-AncientGrudge", ja: "太古の怨念", cat: "system", desc: "TY_CURSE が起こす凶悪なランダム効果", src: "`src/spell-kind/spells-random.cpp`" },
     { file: "Analysis-WizardCommand", ja: "ウィザードコマンド", cat: "system", desc: "デバッグ用ウィザードコマンド一覧", src: "`src/wizard/`" },
     { file: "Analysis-LaunchOptions", ja: "起動オプション", cat: "system", desc: "コマンドライン起動オプション（Windows版＝セーブファイル指定＋デバッグ用＋Bot向けJSON出力・設定はINI＋オプションメニュー／POSIX版＝1文字オプション一覧・-dによるlibディレクトリ再定義・--以降の表示モジュールサブオプション・環境変数ANGBAND_PATH・usageに載るが未実装の-f/-w）", src: "`src/main.cpp`, `src/main-win.cpp`, `src/main-win/commandline-win.cpp`" },
+    { file: "Analysis-LaunchOptions", ja: "起動オプション", cat: "system", desc: "コマンドライン起動オプション（Windows版＝セーブファイル指定＋デバッグ用＋Bot向けJSON出力・設定はINI＋オプションメニュー／POSIX版＝1文字オプション一覧・-dによるlibディレクトリ再定義・--以降の表示モジュールサブオプション・環境変数ANGBAND_PATH・usageに載るが未実装の-f/-w）", src: "`src/main.cpp`, `src/main-win.cpp`, `src/main-win/commandline-win.cpp`" },
     { file: "Analysis-BotJsonOutput", ja: "Bot向けJSON出力モード", cat: "dev", desc: "`--bot-json-output` で有効になるJSON Lines出力（5種のスナップショットとその出力タイミング・共通スナップショットの全フィールド・記憶マップ/モンスター3系統/アイテムの鑑定段階・store/character/knowledge/lookの各ブロック・ファイル運用とフェアプレイのための伏せ字規則）", src: "`src/bot/bot-json-output.cpp`, `src/bot/bot-json-output.h`, `src/game-option/runtime-arguments.cpp`, `src/main.cpp`, `src/main-win/commandline-win.cpp`" },
     { file: "Analysis-FixedQuestJsonc", ja: "固定クエストのJSONC移行", cat: "dev", desc: "固定クエスト定義の .txt → per-quest JSONC 移行の仕様（ファイル構成・スキーマ・データモデル・旧 parse_qtw_* との挙動対応）とフォローアップ予定", src: "`lib/edit/quests/*.jsonc`, `src/info-reader/quest-reader.cpp`, `src/system/dungeon/quest-fixed-map.cpp`, `src/floor/fixed-map-generator.cpp`, `schema/Quest.schema.json`" },
+    { file: "Analysis-ClassMagicAptitude", ja: "職業魔法の得意さの段階（仮仕様）", cat: "dev", desc: "ClassMagicDefinitions を「魔法の基準表＋得意さの段階」に変える仮仕様（データ形式・導出の式・段階表・職業×領域の段階・移行）と、職業別の現行値との差分一覧", src: "`lib/edit/ClassMagicDefinitions.jsonc`, `lib/edit/SpellDefinitions.jsonc`, `src/info-reader/magic-reader.cpp`, `src/spell/technic-info-table.cpp`" },
   ];
   // Categorised to match the sidebar's Analysis grouping (buildSidebar): Resistances and
   // Mutations sit under Character, AttributeType under System (last, after the system prose
@@ -3704,6 +3722,8 @@ function buildAnalysis() {
     // System leads with Score (its own guide page, not in ANALYSIS), matching the sidebar.
     if (c === "system") idx.push(`| [スコアの算出方法 / Scoring](Score) | ハイスコアの計算式 |`);
     for (const e of rows) idx.push(`| [${e.ja}](${e.file}) | ${e.desc} |`);
+    // Hand-maintained page published directly to gh-pages (not generated from the wiki).
+    if (c === "dev") idx.push(`| [テスト対象一覧 / Test targets](Development-Tests) | 開発用のテスト対象の一覧 |`);
     idx.push("");
   }
   idx.push("※ 旧 Wiki「解析」の全項目を移植し、現行ソースで再検証・再導出済みです。関連: [鉄人オプション](Ironman)。");
@@ -4371,7 +4391,7 @@ function buildHome() {
     `  - 🎓 **[クラス別魔法 / Class Magic](Class-Magic)** — ${D.ClassMagic.length} 職業 / classes\n` +
     `- 🙂 **[性格 / Personalities](Personalities)** — 能力値・技能・内部フラグの性格補正\n` +
     `- 👹 **[モンスター / Monsters](Monsters)** — ${n("Monster")} 種 / entries\n` +
-    `  - 🔤 [記号から / By symbol](Monsters-by-Symbol) ・ 🔎 [名前で検索 / By name](Monsters-by-Name)\n` +
+    `  - 🔤 [記号から / By symbol](Monsters-by-Symbol) ・ 🔎 [名前で検索 / By name](Monsters-by-Name) ・ 🛡️ [耐性表 / Resistance table](Monster-Resistance)\n` +
     `- 🗡️ **[アイテム / Items](Items)** — ${n("Baseitem")}\n` +
     `- 💎 **[アーティファクト / Artifacts](Artifacts)** — ${n("Artifact")}\n` +
     `- 🏰 **[ダンジョン / Dungeons](Dungeons)** — ${D.Dungeon.length}\n` +
@@ -4385,11 +4405,38 @@ function buildHome() {
     `  - [店を使用しない](Ironman-Shops) ・ [最小フロア](Ironman-SmallestFloor) ・ [アリーナフロア強制](Ironman-ForceArenaFloor) ・ [常に特殊な部屋](Ironman-Rooms) ・ [悪夢モード](Nightmare) ・ [帰還・上り階段なし](Ironman-Downward)\n` +
     `\n## 解析 / Analysis\n\n` +
     `- 🔬 **[解析 / Analysis](Analysis)** — ソースコードから再導出したゲーム内部仕様の解説（戦闘・モンスター・キャラクター・システム）\n` +
+    `\n## 開発 / Development\n\n` +
+    // Development-Tests is a hand-maintained page published directly to gh-pages (not generated here).
+    `- 🧪 **[テスト対象一覧 / Test targets](Development-Tests)** — 最新 \`develop\` の doctest 対象\n` +
+    `- 🎓 **[職業魔法の得意さの段階（仮仕様）](Analysis-ClassMagicAptitude)** — ClassMagicDefinitions を「基準表＋得意さの段階」に変える仮仕様と職業別の差分\n` +
     `\n---\n\n` +
     `> 🤖 全ページ自動生成。手動編集しないでください（\`tools/generate-wiki.mjs\` で再生成）。\n` +
     `> All pages auto-generated — do not edit by hand (regenerate via \`tools/generate-wiki.mjs\`).\n` +
     `> 生成 / Generated: ${STAMP}${COMMIT ? ` · hengband \`${COMMIT}\`` : ""}\n`;
   return [{ file: "Home.md", content }];
+}
+
+// ---- 職業魔法の得意さの段階（仮仕様）の職業別差分ページ / per-class diff pages of the
+// class-magic aptitude proposal. Bodies live in tools/analysis/class-magic-aptitude/<Slug>.md
+// (generated offline from the proposal and the current definitions); they are not in ANALYSIS
+// so the sidebar lists only the parent page, which links to each of them. ----
+function buildClassMagicAptitudePages() {
+  const dir = join(__dirname, "analysis", "class-magic-aptitude");
+  if (!existsSync(dir)) return [];
+  const nav = "[← 職業魔法の得意さの段階（仮仕様）](Analysis-ClassMagicAptitude)";
+  return readdirSync(dir)
+    .filter((f) => f.endsWith(".md"))
+    .sort()
+    .map((f) => {
+      const slug = f.replace(/\.md$/, "").replace(/^\d+-/, "");
+      const body = readFileSync(join(dir, f), "utf8").replace(/\r?\n/g, "\n").trim();
+      const title = (body.match(/^# (.+)$/m) || [null, slug])[1];
+      const rest = body.replace(/^# .+\n/, "").trim();
+      return {
+        file: `Analysis-ClassMagicAptitude-${slug}.md`,
+        content: `# ${title}\n\n${nav}\n\n${rest}` + guideFooter("`lib/edit/ClassMagicDefinitions.jsonc` の現行値と仮仕様の導出値の比較（仮仕様の試案から生成）"),
+      };
+    });
 }
 
 function buildSidebar() {
@@ -4407,6 +4454,8 @@ function buildSidebar() {
       lines.push(`    - [発動型](Mutations-Activatable) ・ [ランダム発動型](Mutations-Random) ・ [常時型](Mutations-Constant)`);
     }
     if (cat === "system") lines.push(`  - [AttributeType 一覧](Analysis-AttributeTypes)`);
+    // Hand-maintained page published directly to gh-pages (not generated from the wiki).
+    if (cat === "dev") lines.push(`  - [テスト対象一覧 / Test targets](Development-Tests)`);
     return lines.join("\n");
   }).join("\n");
   const content =
@@ -4419,6 +4468,7 @@ function buildSidebar() {
     `- [👹 モンスター / Monsters](Monsters)\n` +
     `  - [🔤 記号から / By symbol](Monsters-by-Symbol)\n` +
     `  - [🔎 名前で検索 / By name](Monsters-by-Name)\n` +
+    `  - [🛡️ 耐性表 / Resistance table](Monster-Resistance)\n` +
     `- [🗡️ アイテム / Items](Items)\n` +
     `- [💎 アーティファクト / Artifacts](Artifacts)\n` +
     `- [🏰 ダンジョン / Dungeons](Dungeons)\n` +
@@ -4460,6 +4510,7 @@ const outputs = [
   ...buildClassPages(),
   ...buildGuides(),
   ...buildAnalysis(),
+  ...buildClassMagicAptitudePages(),
   ...buildResistance(),
   ...buildMutations(),
   ...buildHome(),

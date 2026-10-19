@@ -304,7 +304,7 @@ All monsters ordered by the reading of their Japanese name (gojūon / kana order
 | 1174 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-112.svg" width="32" height="46" alt="p" title="p · Orange"> | [黄衣の高位修行僧](Monster-1174-high-topaz-monk)<br>High topaz monk | 40 | 2 | 120 | 55d15 | 46 | 800 |
 | 1047 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-112.svg" width="32" height="46" alt="p" title="p · Yellow"> | [黄衣の修行僧](Monster-1047-topaz-monk)<br>Topaz monk | 35 | 2 | 115 | 59d11 | 46 | 800 |
 | 1 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-116.svg" width="32" height="46" alt="t" title="t · Dark Gray"> | [汚いイタズラ小僧](Monster-1-filthy-street-urchin)<br>Filthy street urchin | 0 | 2 | 110 | 1d4 | 1 | 0 |
-| 1308 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-104.svg" width="32" height="46" alt="h" title="h · Violet"> | [気狂いピエロ『ドネルド・マクドネルド』](Monster-1308-roneld-mcdoneld-the-mad-pierrot)<br>Roneld McDoneld, the Mad Pierrot | 36 | 3 | 120 | 50d30 | 80 | 3000 |
+| 1308 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-104.svg" width="32" height="46" alt="h" title="h · Violet"> | [気狂いピエロ『ロネルド・マクドネルド』](Monster-1308-roneld-mcdoneld-the-mad-pierrot)<br>Roneld McDoneld, the Mad Pierrot | 36 | 3 | 120 | 50d30 | 80 | 3000 |
 | 1100 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-119.svg" width="32" height="46" alt="w" title="w · Light Green"> | [甲鱗のワーム](Monster-1100-scaled-wurm)<br>Scaled wurm | 88 | 2 | 110 | 66d101 | 66 | 30000 |
 | 713 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-35.svg" width="32" height="46" alt="#" title="# · Light Green"> | [木の鬚『ファンゴルン』](Monster-713-fangorn)<br>Fangorn | 47 | 3 | 120 | 50d100 | 120 | 13500 |
 | 960 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-106.svg" width="32" height="46" alt="j" title="j · Yellow"> | [黄ぷよ](Monster-960-yellow-puyo)<br>Yellow puyo | 25 | 8 | 120 | 3d1 | 20 | 50 |
@@ -1495,14 +1495,16 @@ All monsters ordered by the reading of their Japanese name (gojūon / kana order
 
 <a name="name-other"></a>
 
-## 他（漢字・記号・英字 / other）（1）
+## 他（漢字・記号・英字 / other）（3）
 
 | ID | 記号 / Sym | 名前 / Name | 階層 / Lv | 希少度 / Rar | 速度 / Spd | 体力 / HP | AC | 経験値 / Exp |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 975 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-98.svg" width="32" height="46" alt="b" title="b · Blue"> | [『That @$^%& Black Bat』](Monster-975-that-black-bat)<br>That @$^%& Black Bat | 33 | 4 | 130 | 30d10 | 75 | 1000 |
+| 1418 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-66.svg" width="32" height="46" alt="B" title="B · Light Gray"> | [ペロロミニオン](Monster-1418-perorominion)<br>Perorominion | 40 | 255 | 110 | 100d10 | 85 | 6500 |
+| 1417 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-72.svg" width="32" height="46" alt="H" title="H · White"> | [止め処無い奇談の図書館『ペロロジラ』](Monster-1417-perorodzilla-the-library-of-lore)<br>Perorodzilla, the Library of Lore | 66 | 2 | 120 | 70d100 | 175 | 40000 |
 
 ---
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-08-05 16:31 UTC · hengband `3900afb77f` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-10-19 12:41 UTC · hengband `c125b7fbc1` · `tools/generate-wiki.mjs`

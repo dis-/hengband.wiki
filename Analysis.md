@@ -77,6 +77,7 @@
 | [太古の怨念](Analysis-AncientGrudge) | TY_CURSE が起こす凶悪なランダム効果 |
 | [ウィザードコマンド](Analysis-WizardCommand) | デバッグ用ウィザードコマンド一覧 |
 | [起動オプション](Analysis-LaunchOptions) | コマンドライン起動オプション（Windows版＝セーブファイル指定＋デバッグ用＋Bot向けJSON出力・設定はINI＋オプションメニュー／POSIX版＝1文字オプション一覧・-dによるlibディレクトリ再定義・--以降の表示モジュールサブオプション・環境変数ANGBAND_PATH・usageに載るが未実装の-f/-w） |
+| [起動オプション](Analysis-LaunchOptions) | コマンドライン起動オプション（Windows版＝セーブファイル指定＋デバッグ用＋Bot向けJSON出力・設定はINI＋オプションメニュー／POSIX版＝1文字オプション一覧・-dによるlibディレクトリ再定義・--以降の表示モジュールサブオプション・環境変数ANGBAND_PATH・usageに載るが未実装の-f/-w） |
 | [AttributeType 一覧](Analysis-AttributeTypes) | 効果属性ID（酸・火炎…）別の対象別処理（属性→効果の順引き） |
 
 ## 🛠️ 開発 / Development
@@ -85,10 +86,12 @@
 | --- | --- |
 | [Bot向けJSON出力モード](Analysis-BotJsonOutput) | `--bot-json-output` で有効になるJSON Lines出力（5種のスナップショットとその出力タイミング・共通スナップショットの全フィールド・記憶マップ/モンスター3系統/アイテムの鑑定段階・store/character/knowledge/lookの各ブロック・ファイル運用とフェアプレイのための伏せ字規則） |
 | [固定クエストのJSONC移行](Analysis-FixedQuestJsonc) | 固定クエスト定義の .txt → per-quest JSONC 移行の仕様（ファイル構成・スキーマ・データモデル・旧 parse_qtw_* との挙動対応）とフォローアップ予定 |
+| [職業魔法の得意さの段階（仮仕様）](Analysis-ClassMagicAptitude) | ClassMagicDefinitions を「魔法の基準表＋得意さの段階」に変える仮仕様（データ形式・導出の式・段階表・職業×領域の段階・移行）と、職業別の現行値との差分一覧 |
+| [テスト対象一覧 / Test targets](Development-Tests) | 開発用のテスト対象の一覧 |
 
 ※ 旧 Wiki「解析」の全項目を移植し、現行ソースで再検証・再導出済みです。関連: [鉄人オプション](Ironman)。
 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `mars.kmc.gr.jp/~dis/heng_wiki` 解析/* を現行ソースで再検証）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-09-12 11:07 UTC · hengband `fc462b0c6c` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-10-19 12:41 UTC · hengband `c125b7fbc1` · `tools/generate-wiki.mjs`

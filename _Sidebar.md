@@ -9,6 +9,7 @@
 - [👹 モンスター / Monsters](Monsters)
   - [🔤 記号から / By symbol](Monsters-by-Symbol)
   - [🔎 名前で検索 / By name](Monsters-by-Name)
+  - [🛡️ 耐性表 / Resistance table](Monster-Resistance)
 - [🗡️ アイテム / Items](Items)
 - [💎 アーティファクト / Artifacts](Artifacts)
 - [🏰 ダンジョン / Dungeons](Dungeons)
@@ -85,7 +86,10 @@
   - [太古の怨念](Analysis-AncientGrudge)
   - [ウィザードコマンド](Analysis-WizardCommand)
   - [起動オプション](Analysis-LaunchOptions)
+  - [起動オプション](Analysis-LaunchOptions)
   - [AttributeType 一覧](Analysis-AttributeTypes)
 - 🛠️ 開発 / Development
   - [Bot向けJSON出力モード](Analysis-BotJsonOutput)
   - [固定クエストのJSONC移行](Analysis-FixedQuestJsonc)
+  - [職業魔法の得意さの段階（仮仕様）](Analysis-ClassMagicAptitude)
+  - [テスト対象一覧 / Test targets](Development-Tests)

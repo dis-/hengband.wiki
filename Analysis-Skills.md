@@ -446,5 +446,5 @@ AC += skill_exp[盾] × (1 + プレイヤーレベル / 22) / 2000
 
 ---
 
-> 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player/player-skill.cpp`, `src/player/player-status.cpp`, `src/spell/spell-info.cpp`, `lib/edit/ClassSkillDefinitions.txt`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-09-06 07:34 UTC · hengband `899fbee927` · `tools/generate-wiki.mjs`
+> 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player/player-skill.cpp`, `src/player/player-status.cpp`, `src/spell/spell-info.cpp`, `lib/edit/ClassSkillDefinitions.jsonc`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
+> 生成 / Generated: 2026-10-19 12:41 UTC · hengband `c125b7fbc1` · `tools/generate-wiki.mjs`

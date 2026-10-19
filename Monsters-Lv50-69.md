@@ -1,8 +1,8 @@
 # モンスター (Lv50-69) / Monsters (Lv50-69)
 
-出現階層 50〜69 のモンスター（198 種）。名前をクリックすると個別の詳細ページが開きます。
+出現階層 50〜69 のモンスター（199 種）。名前をクリックすると個別の詳細ページが開きます。
 
-Monsters native to dungeon level 50–69 (198). Click a name for its detail page.
+Monsters native to dungeon level 50–69 (199). Click a name for its detail page.
 
 [← モンスター一覧 / Back to index](Monsters)
 
@@ -190,6 +190,7 @@ Monsters native to dungeon level 50–69 (198). Click a name for its detail page
 | 1193 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-68.svg" width="32" height="46" alt="D" title="D · Red"> | [グレート・ヘル・ワイアーム](Monster-1193-great-hell-wyrm)<br>Great Hell Wyrm | 66 | 2 | 125 | 115d50 | 155 | 35000 |
 | 1291 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [『ディアボロ』](Monster-1291-diavolo)<br>Diavolo | 66 | 255 | 130 | 50d100 | 100 | 55555 |
 | 1366 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Yellow"> | [虹色の宝箱](Monster-1366-legendary-loot-box-mimic)<br>Legendary loot box mimic | 66 | 8 | 122 | 20d130 | 140 | 7000 |
+| 1417 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-72.svg" width="32" height="46" alt="H" title="H · White"> | [止め処無い奇談の図書館『ペロロジラ』](Monster-1417-perorodzilla-the-library-of-lore)<br>Perorodzilla, the Library of Lore | 66 | 2 | 120 | 70d100 | 175 | 40000 |
 | 783 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-68.svg" width="32" height="46" alt="D" title="D · Violet"> | [カオス・ワイアーム](Monster-783-great-wyrm-of-chaos)<br>Great Wyrm of Chaos | 67 | 2 | 120 | 45d100 | 170 | 25000 |
 | 784 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-68.svg" width="32" height="46" alt="D" title="D · Light Gray"> | [ロー・ワイアーム](Monster-784-great-wyrm-of-law)<br>Great Wyrm of Law | 67 | 2 | 120 | 45d100 | 170 | 25000 |
 | 786 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-69.svg" width="32" height="46" alt="E" title="E · Light Gray"> | [シャンブラー](Monster-786-shambler)<br>Shambler | 67 | 4 | 130 | 50d100 | 150 | 22500 |
@@ -210,4 +211,4 @@ Monsters native to dungeon level 50–69 (198). Click a name for its detail page
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-14 04:02 UTC · hengband `559732b34f` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-10-19 12:41 UTC · hengband `c125b7fbc1` · `tools/generate-wiki.mjs`

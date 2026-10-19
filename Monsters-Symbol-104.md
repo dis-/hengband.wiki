@@ -52,7 +52,7 @@ Monsters displayed as `h` on screen (65).
 | 896 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-104.svg" width="32" height="46" alt="h" title="h · Light Blue"> | [バズーカ](Monster-896-bazooker)<br>Bazooker | 35 | 2 | 110 | 8d40 | 60 | 1500 |
 | 564 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-104.svg" width="32" height="46" alt="h" title="h · Dark Gray"> | [ナイトブレード](Monster-564-nightblade)<br>Nightblade | 36 | 2 | 120 | 19d13 | 60 | 315 |
 | 1224 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-104.svg" width="32" height="46" alt="h" title="h · Brown"> | [ファルメル・グルームルーカー](Monster-1224-falmer-gloomlurker)<br>Falmer gloomlurker | 36 | 3 | 115 | 30d29 | 65 | 1400 |
-| 1308 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-104.svg" width="32" height="46" alt="h" title="h · Violet"> | [気狂いピエロ『ドネルド・マクドネルド』](Monster-1308-roneld-mcdoneld-the-mad-pierrot)<br>Roneld McDoneld, the Mad Pierrot | 36 | 3 | 120 | 50d30 | 80 | 3000 |
+| 1308 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-104.svg" width="32" height="46" alt="h" title="h · Violet"> | [気狂いピエロ『ロネルド・マクドネルド』](Monster-1308-roneld-mcdoneld-the-mad-pierrot)<br>Roneld McDoneld, the Mad Pierrot | 36 | 3 | 120 | 50d30 | 80 | 3000 |
 | 976 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-104.svg" width="32" height="46" alt="h" title="h · Dark Gray"> | [ダークエルフの鍛冶師『エオル』](Monster-976-eol-the-dark-elven-smith)<br>Eol, the Dark Elven Smith | 40 | 3 | 120 | 22d100 | 110 | 8000 |
 | 1006 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-104.svg" width="32" height="46" alt="h" title="h · Light Green"> | [ハイ=エルフ・レンジャー](Monster-1006-high-elven-ranger)<br>High-elven ranger | 40 | 3 | 115 | 50d30 | 70 | 500 |
 | 657 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-104.svg" width="32" height="46" alt="h" title="h · Violet"> | [ダークエルフ・ソーサラー](Monster-657-dark-elven-sorcerer)<br>Dark elven sorcerer | 41 | 2 | 130 | 80d10 | 70 | 3000 |
@@ -77,4 +77,4 @@ Monsters displayed as `h` on screen (65).
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-10-19 12:41 UTC · hengband `c125b7fbc1` · `tools/generate-wiki.mjs`

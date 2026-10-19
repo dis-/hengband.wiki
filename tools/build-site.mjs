@@ -247,6 +247,16 @@ for (const f of readdirSync(WIKI).filter((x) => x.endsWith(".md") && x !== "_Sid
   }
 }
 for (const img of readdirSync(join(WIKI, "images"))) copyFileSync(join(WIKI, "images", img), join(OUT, "images", img));
+// Hand-maintained pages that live only in gh-pages (no wiki source) stay searchable.
+for (const e of [
+  { ja: "テスト対象一覧", en: "Test targets", url: "Development-Tests.html", t: "開発" },
+  { ja: "モンスター耐性表", en: "Monster Resistance Table", url: "Monster-Resistance.html", t: "ページ" },
+]) {
+  if (!seenUrl.has(e.url)) {
+    index.push(e);
+    seenUrl.add(e.url);
+  }
+}
 writeFileSync(join(OUT, "search-index.json"), JSON.stringify(index), "utf8");
 writeFileSync(join(OUT, "style.css"), STYLE);
 writeFileSync(join(OUT, "app.js"), APP);

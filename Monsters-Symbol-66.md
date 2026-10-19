@@ -1,8 +1,8 @@
 # 記号 `B` のモンスター / Monsters with symbol `B`
 
-画面上で `B` と表示されるモンスター（34 種）。
+画面上で `B` と表示されるモンスター（35 種）。
 
-Monsters displayed as `B` on screen (34).
+Monsters displayed as `B` on screen (35).
 
 [← 記号から探す / Browse by symbol](Monsters-by-Symbol) · [モンスター索引 / Index](Monsters)
 
@@ -30,6 +30,7 @@ Monsters displayed as `B` on screen (34).
 | 384 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-66.svg" width="32" height="46" alt="B" title="B · Brown"> | [疾翼『メネルドール』](Monster-384-meneldor-the-swift)<br>Meneldor the Swift | 38 | 1 | 140 | 13d100 | 65 | 7000 |
 | 410 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-66.svg" width="32" height="46" alt="B" title="B · Brown"> | [風早彦『グワイヒア』](Monster-410-gwaihir-the-windlord)<br>Gwaihir the Windlord | 40 | 1 | 142 | 15d100 | 65 | 8000 |
 | 640 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-66.svg" width="32" height="46" alt="B" title="B · Brown"> | [邪舞邪舞鳥](Monster-640-jubjub-bird)<br>Jubjub bird | 40 | 3 | 110 | 80d13 | 70 | 1000 |
+| 1418 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-66.svg" width="32" height="46" alt="B" title="B · Light Gray"> | [ペロロミニオン](Monster-1418-perorominion)<br>Perorominion | 40 | 255 | 110 | 100d10 | 85 | 6500 |
 | 999 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-66.svg" width="32" height="46" alt="B" title="B · Yellow"> | [デヴチォコヴォ](Monster-999-devu-chiokovo)<br>Devu Chiokovo | 43 | 9 | 105 | 35d100 | 180 | 2500 |
 | 1274 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-66.svg" width="32" height="46" alt="B" title="B · Red"> | [赤チォコヴォ](Monster-1274-red-chiokovo)<br>Red Chiokovo | 43 | 10 | 120 | 20d55 | 100 | 3000 |
 | 1146 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-66.svg" width="32" height="46" alt="B" title="B · Green"> | [ハヤブサ](Monster-1146-ki-43-oscar)<br>Ki-43 'Oscar' | 45 | 2 | 115 | 40d25 | 50 | 2000 |
@@ -46,4 +47,4 @@ Monsters displayed as `B` on screen (34).
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-10-19 12:41 UTC · hengband `c125b7fbc1` · `tools/generate-wiki.mjs`

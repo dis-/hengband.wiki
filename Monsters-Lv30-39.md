@@ -191,7 +191,7 @@ Monsters native to dungeon level 30–39 (253). Click a name for its detail page
 | 1157 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-106.svg" width="32" height="46" alt="j" title="j · Blue"> | [二周目の大きな泡](Monster-1157-large-aqua-illusion-in-2nd-lap)<br>Large aqua illusion in 2nd lap | 36 | 2 | 120 | 25d25 | 50 | 500 |
 | 1224 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-104.svg" width="32" height="46" alt="h" title="h · Brown"> | [ファルメル・グルームルーカー](Monster-1224-falmer-gloomlurker)<br>Falmer gloomlurker | 36 | 3 | 115 | 30d29 | 65 | 1400 |
 | 1279 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-112.svg" width="32" height="46" alt="p" title="p · Light Red"> | [紅衣の修行僧](Monster-1279-crimson-monk)<br>Crimson monk | 36 | 2 | 115 | 55d11 | 49 | 800 |
-| 1308 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-104.svg" width="32" height="46" alt="h" title="h · Violet"> | [気狂いピエロ『ドネルド・マクドネルド』](Monster-1308-roneld-mcdoneld-the-mad-pierrot)<br>Roneld McDoneld, the Mad Pierrot | 36 | 3 | 120 | 50d30 | 80 | 3000 |
+| 1308 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-104.svg" width="32" height="46" alt="h" title="h · Violet"> | [気狂いピエロ『ロネルド・マクドネルド』](Monster-1308-roneld-mcdoneld-the-mad-pierrot)<br>Roneld McDoneld, the Mad Pierrot | 36 | 3 | 120 | 50d30 | 80 | 3000 |
 | 1309 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-112.svg" width="32" height="46" alt="p" title="p · Yellow"> | [足なんて飾り『サンダーズ大佐』](Monster-1309-colonel-thunders-the-legless-fryer)<br>Colonel Thunders, the Legless Fryer | 36 | 3 | 120 | 50d30 | 80 | 3000 |
 | 575 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-122.svg" width="32" height="46" alt="z" title="z · White"> | [ミイラ・トロル](Monster-575-mummified-troll)<br>Mummified troll | 37 | 1 | 110 | 19d10 | 50 | 420 |
 | 576 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-100.svg" width="32" height="46" alt="d" title="d · Yellow"> | [炎の使者](Monster-576-fire-angel)<br>Fire angel | 37 | 3 | 120 | 50d10 | 100 | 1500 |
@@ -265,4 +265,4 @@ Monsters native to dungeon level 30–39 (253). Click a name for its detail page
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-10-19 12:41 UTC · hengband `c125b7fbc1` · `tools/generate-wiki.mjs`

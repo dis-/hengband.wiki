@@ -1,8 +1,8 @@
 # ユニークモンスター / Unique Monsters
 
-ゲーム内に1体のみ存在する固有モンスター（366 体）。名前をクリックで詳細ページ。
+ゲーム内に1体のみ存在する固有モンスター（367 体）。名前をクリックで詳細ページ。
 
-One-of-a-kind boss monsters (366). Click a name for its detail page.
+One-of-a-kind boss monsters (367). Click a name for its detail page.
 
 [← モンスター一覧 / Back to index](Monsters)
 
@@ -128,7 +128,7 @@ One-of-a-kind boss monsters (366). Click a name for its detail page.
 | 572 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-81.svg" width="32" height="46" alt="Q" title="Q · Gray"> | [『グレーター地獄魔法おばけキノコ=クイルスルグ人間』](Monster-572-the-greater-hell-magic-mushroom-were-quylthulg)<br>The Greater Hell Magic Mushroom Were-Quylthulg | 36 | 3 | 120 | 19d99 | 80 | 2500 |
 | 573 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [『ボレル公爵』](Monster-573-lord-borel-of-hendrake)<br>Lord Borel of Hendrake | 36 | 2 | 120 | 18d100 | 100 | 1200 |
 | 963 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-80.svg" width="32" height="46" alt="P" title="P · Light Brown"> | [ビルダー帝国帝王『ボ帝ビル』](Monster-963-botei-building-the-emperor)<br>Botei-Building, the Emperor | 36 | 2 | 120 | 12d100 | 130 | 2500 |
-| 1308 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-104.svg" width="32" height="46" alt="h" title="h · Violet"> | [気狂いピエロ『ドネルド・マクドネルド』](Monster-1308-roneld-mcdoneld-the-mad-pierrot)<br>Roneld McDoneld, the Mad Pierrot | 36 | 3 | 120 | 50d30 | 80 | 3000 |
+| 1308 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-104.svg" width="32" height="46" alt="h" title="h · Violet"> | [気狂いピエロ『ロネルド・マクドネルド』](Monster-1308-roneld-mcdoneld-the-mad-pierrot)<br>Roneld McDoneld, the Mad Pierrot | 36 | 3 | 120 | 50d30 | 80 | 3000 |
 | 1309 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-112.svg" width="32" height="46" alt="p" title="p · Yellow"> | [足なんて飾り『サンダーズ大佐』](Monster-1309-colonel-thunders-the-legless-fryer)<br>Colonel Thunders, the Legless Fryer | 36 | 3 | 120 | 50d30 | 80 | 3000 |
 | 581 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-97.svg" width="32" height="46" alt="a" title="a · Violet"> | [『女王アリ』](Monster-581-the-queen-ant)<br>The Queen Ant | 37 | 2 | 120 | 15d100 | 100 | 1000 |
 | 1268 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-66.svg" width="32" height="46" alt="B" title="B · Light Red"> | [『ビッグキューちゃん』](Monster-1268-raphael-the-big-raven)<br>Raphael, the Big Raven | 37 | 3 | 120 | 40d30 | 60 | 7000 |
@@ -271,6 +271,7 @@ One-of-a-kind boss monsters (366). Click a name for its detail page.
 | 1290 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [『ヴィネガー・ドッピオ』](Monster-1290-vinegar-doppio)<br>Vinegar Doppio | 65 | 5 | 130 | 10d100 | 100 | 5555 |
 | 878 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-86.svg" width="32" height="46" alt="V" title="V · Yellow"> | [『ディオ・ブランドー』](Monster-878-dio-brando)<br>Dio Brando | 66 | 4 | 130 | 50d100 | 166 | 33333 |
 | 1291 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [『ディアボロ』](Monster-1291-diavolo)<br>Diavolo | 66 | 255 | 130 | 50d100 | 100 | 55555 |
+| 1417 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-72.svg" width="32" height="46" alt="H" title="H · White"> | [止め処無い奇談の図書館『ペロロジラ』](Monster-1417-perorodzilla-the-library-of-lore)<br>Perorodzilla, the Library of Lore | 66 | 2 | 120 | 70d100 | 175 | 40000 |
 | 787 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-80.svg" width="32" height="46" alt="P" title="P · Light Green"> | [眠りの主『ヒュプノス』](Monster-787-hypnos-lord-of-sleep)<br>Hypnos, Lord of Sleep | 67 | 2 | 130 | 51d99 | 150 | 36000 |
 | 788 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-108.svg" width="32" height="46" alt="l" title="l · Green"> | [『グラーキ』](Monster-788-glaaki)<br>Glaaki | 67 | 2 | 130 | 52d99 | 150 | 36000 |
 | 789 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-112.svg" width="32" height="46" alt="p" title="p · Light Brown"> | [ごまかしの名手『ブレイズ』](Monster-789-bleys-master-of-manipulation)<br>Bleys, Master of Manipulation | 67 | 1 | 130 | 50d100 | 100 | 35000 |
@@ -378,4 +379,4 @@ One-of-a-kind boss monsters (366). Click a name for its detail page.
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-10-19 12:41 UTC · hengband `c125b7fbc1` · `tools/generate-wiki.mjs`
