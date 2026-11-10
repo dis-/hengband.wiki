@@ -241,6 +241,13 @@ book > max_book、または unlearnable にある → 習得不可（99 / 0 / 0 
   - 盗賊: 現行は序盤だけ極端に遅い形で、段階では表せません。序盤の習得が早まります。
   - レンジャーのトランプ: 少し弱くなります（第二領域を −3 に揃えるため）。
 
+## 終盤の魔法の比較
+
+カオス「魔力の嵐」、暗黒「地獄の劫火」、悪魔「深淵招来」、破邪「神威」は終盤の性能を決めるので、
+レベル 50・能力値最大・熟練度最大の条件で、成功率と消費MP を職業ごとに比べた表を別に用意しています。
+
+- [終盤の 4 魔法: Lv50 時点の成功率と消費MP](Analysis-ClassMagicAptitude-Endgame)
+
 ## 移行と互換性
 
 - 基準表はメイジの現行値と `technic_info` から機械的に作ります。意図のある例外
@@ -255,4 +262,4 @@ book > max_book、または unlearnable にある → 習得不可（99 / 0 / 0 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/ClassMagicDefinitions.jsonc`, `lib/edit/SpellDefinitions.jsonc`, `src/info-reader/magic-reader.cpp`, `src/spell/technic-info-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-11-10 21:38 UTC · hengband `925e893e28` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-10 22:05 UTC · hengband `925e893e28` · `tools/generate-wiki.mjs`
