@@ -135,63 +135,63 @@ book > max_book、または unlearnable にある → 習得不可（99 / 0 / 0 
 |  | 匠 | 0 | — | 0 | 0 |
 |  | 悪魔 | 0 | — | 0 | 0 |
 |  | 破邪 | 0 | — | 0 | 0 |
-| [プリースト](Analysis-ClassMagicAptitude-Priest) | 生命（第一領域） | +2 | — | 32 | 26 |
-|  | 生命（第二領域） | +1 | — | 32 | 31 |
-|  | 仙術 | -1 | — | 32 | 9 |
+| [プリースト](Analysis-ClassMagicAptitude-Priest) | 生命（第一領域） | +2 | — | 32 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">26</b> |
+|  | 生命（第二領域） | +1 | — | 32 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">31</b> |
+|  | 仙術 | -1 | — | 32 | <b style="background:rgba(210,153,34,.20);padding:0 .3em;border-radius:3px">9</b> |
 |  | 自然 | -1 | — | 32 | 7 |
 |  | カオス | -1 | — | 32 | 7 |
-|  | 暗黒（第一領域） | +1 | — | 32 | 29 |
-|  | 暗黒（第二領域） | 0 | — | 30 | 18 |
+|  | 暗黒（第一領域） | +1 | — | 32 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">29</b> |
+|  | 暗黒（第二領域） | 0 | — | 30 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">18</b> |
 |  | トランプ | -1 | — | 32 | 3 |
 |  | 秘術 | -1 | — | 32 | 1 |
 |  | 匠 | -1 | — | 32 | 6 |
-|  | 悪魔（第一領域） | +1 | — | 32 | 27 |
-|  | 悪魔（第二領域） | 0 | — | 32 | 16 |
-|  | 破邪（第一領域） | +1 | — | 32 | 17 |
+|  | 悪魔（第一領域） | +1 | — | 32 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">27</b> |
+|  | 悪魔（第二領域） | 0 | — | 32 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">16</b> |
+|  | 破邪（第一領域） | +1 | — | 32 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">17</b> |
 |  | 破邪（第二領域） | 0 | — | 26 | 6 |
-| [盗賊](Analysis-ClassMagicAptitude-Rogue) | 仙術 | -2 | — | 31 | 26 |
-|  | 暗黒 | -2 | — | 26 | 23 |
+| [盗賊](Analysis-ClassMagicAptitude-Rogue) | 仙術 | -2 | — | 31 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">26</b> |
+|  | 暗黒 | -2 | — | 26 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">23</b> |
 |  | トランプ | -2 | — | 29 | 6 |
 |  | 秘術 | 0 | — | 16 | 6 |
-|  | 匠 | -2 | — | 29 | 24 |
-| [レンジャー](Analysis-ClassMagicAptitude-Ranger) | 仙術 | -3 | — | 30 | 19 |
-|  | 自然 | -1 | — | 32 | 18 |
-|  | カオス | -3 | — | 28 | 20 |
-|  | 暗黒 | -3 | — | 26 | 22 |
-|  | トランプ | -3 | — | 27 | 16 |
-|  | 秘術 | 0 | — | 31 | 25 |
-|  | 悪魔 | -3 | — | 26 | 12 |
-| [パラディン](Analysis-ClassMagicAptitude-Paladin) | 暗黒 | -1 | — | 32 | 23 |
-|  | 破邪 | -1 | 1 魔法は +2 | 32 | 8 |
+|  | 匠 | -2 | — | 29 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">24</b> |
+| [レンジャー](Analysis-ClassMagicAptitude-Ranger) | 仙術 | -3 | — | 30 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">19</b> |
+|  | 自然 | -1 | — | 32 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">18</b> |
+|  | カオス | -3 | — | 28 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">20</b> |
+|  | 暗黒 | -3 | — | 26 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">22</b> |
+|  | トランプ | -3 | — | 27 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">16</b> |
+|  | 秘術 | 0 | — | 31 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">25</b> |
+|  | 悪魔 | -3 | — | 26 | <b style="background:rgba(210,153,34,.20);padding:0 .3em;border-radius:3px">12</b> |
+| [パラディン](Analysis-ClassMagicAptitude-Paladin) | 暗黒 | -1 | — | 32 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">23</b> |
+|  | 破邪 | -1 | 1 魔法は +2 | 32 | <b style="background:rgba(210,153,34,.20);padding:0 .3em;border-radius:3px">8</b> |
 | [魔法戦士](Analysis-ClassMagicAptitude-WarriorMage) | 生命 | -1 | — | 32 | 6 |
-|  | 仙術 | -1 | — | 32 | 8 |
-|  | 自然 | -1 | — | 32 | 16 |
-|  | カオス | -1 | — | 32 | 21 |
-|  | 暗黒 | -1 | — | 32 | 12 |
+|  | 仙術 | -1 | — | 32 | <b style="background:rgba(210,153,34,.20);padding:0 .3em;border-radius:3px">8</b> |
+|  | 自然 | -1 | — | 32 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">16</b> |
+|  | カオス | -1 | — | 32 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">21</b> |
+|  | 暗黒 | -1 | — | 32 | <b style="background:rgba(210,153,34,.20);padding:0 .3em;border-radius:3px">12</b> |
 |  | トランプ | -1 | — | 32 | 6 |
-|  | 秘術 | 0 | — | 32 | 10 |
+|  | 秘術 | 0 | — | 32 | <b style="background:rgba(210,153,34,.20);padding:0 .3em;border-radius:3px">10</b> |
 |  | 匠 | -1 | — | 32 | 5 |
-|  | 悪魔 | -1 | — | 32 | 15 |
-|  | 破邪 | -1 | — | 32 | 14 |
-| [混沌の戦士](Analysis-ClassMagicAptitude-ChaosWarrior) | カオス | 0 | — | 27 | 16 |
-|  | 悪魔 | 0 | — | 31 | 17 |
-| [修行僧](Analysis-ClassMagicAptitude-Monk) | 生命 | 0 | — | 28 | 10 |
-|  | 自然 | -2 | — | 32 | 19 |
-|  | 暗黒 | -2 | — | 32 | 10 |
-|  | 匠 | -2 | — | 32 | 15 |
-| [ハイ=メイジ](Analysis-ClassMagicAptitude-HighMage) | 生命 | +2 | — | 32 | 19 |
-|  | 仙術 | +2 | — | 32 | 13 |
-|  | 自然 | +2 | — | 32 | 15 |
-|  | カオス | +2 | — | 32 | 18 |
-|  | 暗黒 | +2 | — | 32 | 18 |
-|  | トランプ | +2 | — | 32 | 17 |
-|  | 秘術 | +2 | — | 32 | 20 |
-|  | 匠 | +2 | — | 32 | 17 |
-|  | 悪魔 | +2 | — | 32 | 19 |
-|  | 破邪 | +2 | — | 32 | 10 |
+|  | 悪魔 | -1 | — | 32 | <b style="background:rgba(210,153,34,.20);padding:0 .3em;border-radius:3px">15</b> |
+|  | 破邪 | -1 | — | 32 | <b style="background:rgba(210,153,34,.20);padding:0 .3em;border-radius:3px">14</b> |
+| [混沌の戦士](Analysis-ClassMagicAptitude-ChaosWarrior) | カオス | 0 | — | 27 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">16</b> |
+|  | 悪魔 | 0 | — | 31 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">17</b> |
+| [修行僧](Analysis-ClassMagicAptitude-Monk) | 生命 | 0 | — | 28 | <b style="background:rgba(210,153,34,.20);padding:0 .3em;border-radius:3px">10</b> |
+|  | 自然 | -2 | — | 32 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">19</b> |
+|  | 暗黒 | -2 | — | 32 | <b style="background:rgba(210,153,34,.20);padding:0 .3em;border-radius:3px">10</b> |
+|  | 匠 | -2 | — | 32 | <b style="background:rgba(210,153,34,.20);padding:0 .3em;border-radius:3px">15</b> |
+| [ハイ=メイジ](Analysis-ClassMagicAptitude-HighMage) | 生命 | +2 | — | 32 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">19</b> |
+|  | 仙術 | +2 | — | 32 | <b style="background:rgba(210,153,34,.20);padding:0 .3em;border-radius:3px">13</b> |
+|  | 自然 | +2 | — | 32 | <b style="background:rgba(210,153,34,.20);padding:0 .3em;border-radius:3px">15</b> |
+|  | カオス | +2 | — | 32 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">18</b> |
+|  | 暗黒 | +2 | — | 32 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">18</b> |
+|  | トランプ | +2 | — | 32 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">17</b> |
+|  | 秘術 | +2 | — | 32 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">20</b> |
+|  | 匠 | +2 | — | 32 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">17</b> |
+|  | 悪魔 | +2 | — | 32 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">19</b> |
+|  | 破邪 | +2 | — | 32 | <b style="background:rgba(210,153,34,.20);padding:0 .3em;border-radius:3px">10</b> |
 |  | 呪術 | 0 | — | 0 | 0 |
 | [観光客](Analysis-ClassMagicAptitude-Tourist) | 秘術 | -1 | 1 魔法は +3 | 24 | 2 |
-| [魔獣使い](Analysis-ClassMagicAptitude-Beastmaster) | トランプ | -2 | 14 魔法は 0 | 25 | 17 |
+| [魔獣使い](Analysis-ClassMagicAptitude-Beastmaster) | トランプ | -2 | 14 魔法は 0 | 25 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">17</b> |
 | [スペルマスター](Analysis-ClassMagicAptitude-Sorcerer) | 生命 | 0 | — | 0 | 0 |
 |  | 仙術 | 0 | — | 0 | 0 |
 |  | 自然 | 0 | — | 0 | 0 |
@@ -204,23 +204,25 @@ book > max_book、または unlearnable にある → 習得不可（99 / 0 / 0 
 |  | 破邪 | 0 | — | 2 | 1 |
 | [吟遊詩人](Analysis-ClassMagicAptitude-Bard) | 歌 | 0 | — | 0 | 0 |
 | [赤魔道師](Analysis-ClassMagicAptitude-RedMage) | 生命 | -2、2 冊目まで | — | 16 | 7 |
-|  | 仙術 | -2、2 冊目まで | — | 16 | 16 |
-|  | 自然 | -2、2 冊目まで | — | 16 | 13 |
-|  | カオス | -2、2 冊目まで | — | 16 | 13 |
-|  | 暗黒 | -2、2 冊目まで | — | 16 | 12 |
+|  | 仙術 | -2、2 冊目まで | — | 16 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">16</b> |
+|  | 自然 | -2、2 冊目まで | — | 16 | <b style="background:rgba(210,153,34,.20);padding:0 .3em;border-radius:3px">13</b> |
+|  | カオス | -2、2 冊目まで | — | 16 | <b style="background:rgba(210,153,34,.20);padding:0 .3em;border-radius:3px">13</b> |
+|  | 暗黒 | -2、2 冊目まで | — | 16 | <b style="background:rgba(210,153,34,.20);padding:0 .3em;border-radius:3px">12</b> |
 |  | トランプ | -2、2 冊目まで | — | 16 | 4 |
 |  | 秘術 | -1 | — | 32 | 3 |
-|  | 匠 | -2、2 冊目まで | — | 16 | 15 |
-|  | 悪魔 | -2、2 冊目まで | — | 16 | 13 |
-|  | 破邪 | -2、2 冊目まで | — | 16 | 15 |
+|  | 匠 | -2、2 冊目まで | — | 16 | <b style="background:rgba(210,153,34,.20);padding:0 .3em;border-radius:3px">15</b> |
+|  | 悪魔 | -2、2 冊目まで | — | 16 | <b style="background:rgba(210,153,34,.20);padding:0 .3em;border-radius:3px">13</b> |
+|  | 破邪 | -2、2 冊目まで | — | 16 | <b style="background:rgba(210,153,34,.20);padding:0 .3em;border-radius:3px">15</b> |
 | [剣術家](Analysis-ClassMagicAptitude-Samurai) | 武芸 | 0 | — | 0 | 0 |
 | [練気術師](Analysis-ClassMagicAptitude-ForceTrainer) | 生命 | 0 | — | 22 | 6 |
-|  | 自然 | -1 | — | 32 | 20 |
-|  | 暗黒 | -1 | — | 32 | 11 |
+|  | 自然 | -1 | — | 32 | <b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">20</b> |
+|  | 暗黒 | -1 | — | 32 | <b style="background:rgba(210,153,34,.20);padding:0 .3em;border-radius:3px">11</b> |
 |  | 匠 | -1 | — | 32 | 7 |
-|  | 破邪 | -1 | — | 32 | 9 |
+|  | 破邪 | -1 | — | 32 | <b style="background:rgba(210,153,34,.20);padding:0 .3em;border-radius:3px">9</b> |
 
 - 旧 = 現行の `ClassMagicDefinitions.jsonc`（歌・武芸・呪術は `technic_info`）、新 = 仮仕様の式で導いた値。
+- 大きな変化の件数は、32 魔法の半分以上を<b style="background:rgba(210,153,34,.45);padding:0 .3em;border-radius:3px">濃い黄</b>、4 分の 1 以上を<b style="background:rgba(210,153,34,.20);padding:0 .3em;border-radius:3px">薄い黄</b>で示します。
+  職業ごとのページでは、基準を超えた値を、強くなる側は<b style="background:rgba(46,160,67,.30);padding:0 .3em;border-radius:3px">緑</b>、弱くなる側は<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">赤</b>で示します。
 - 全体では 3,008 行（2,880 行にプリーストの第二領域の 128 行を加えたもの）のうち 2,034 行が変わり、
   大きな変化（習得レベル ±3 以上、消費MP 25% 以上かつ差 3 以上、難易度 ±10 以上のどれか）を含む行は 1,001 です
   （第一領域の表だけなら 930）。
