@@ -8,14 +8,14 @@ Base items of type 羊皮紙 / Parchment (tval 69) — 8 entries.
 
 | ID / ID | 記号 / Sym | 名前 / Name | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 636 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-63.svg" width="32" height="46" alt="?" title="? · Orange"> | 冒険者のための中つ国ガイド<br>Adventurer's guide to Middle Earth | 0 | 0:255 | 5 | 1 |  |  |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
-| 675 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-63.svg" width="32" height="46" alt="?" title="? · Orange"> | モルデンカイネン著『洞察の魔法大全』第1巻<br>Mordekainen's Magical Compendium of Deep Thought Vol 1. | 0 | 0:255 | 5 | 1 |  |  |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
-| 676 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-63.svg" width="32" height="46" alt="?" title="? · Orange"> | モルデンカイネン著『洞察の魔法大全』第2巻<br>Mordekainen's Magical Compendium of Deep Thought Vol 2. | 0 | 0:255 | 5 | 1 |  |  |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
-| 677 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-63.svg" width="32" height="46" alt="?" title="? · Orange"> | モルデンカイネン著『洞察の魔法大全』第3巻<br>Mordekainen's Magical Compendium of Deep Thought Vol 3. | 0 | 0:255 | 5 | 1 |  |  |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
-| 678 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-63.svg" width="32" height="46" alt="?" title="? · Orange"> | アーティファクトの伝承　第1巻　武器編<br>Artifact Lore, Vol. I "Ancient Weapons" | 0 | 0:255 | 5 | 1 |  |  |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
-| 679 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-63.svg" width="32" height="46" alt="?" title="? · Orange"> | アーティファクトの伝承　第2巻　防具編<br>Artifact Lore, Vol. II, "Ancient Armor" | 0 | 0:255 | 5 | 1 |  |  |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
-| 680 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-63.svg" width="32" height="46" alt="?" title="? · Orange"> | アーティファクトの伝承　第3巻　アクセサリ編<br>Artifact Lore, Vol. III, "Ancient Magical Tools" | 0 | 0:255 | 5 | 1 |  |  |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
-| 681 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-63.svg" width="32" height="46" alt="?" title="? · Orange"> | 宝の地図<br>Treasure map | 0 | 0:255 | 5 | 1 |  |  |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
+| 636 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-63.svg" width="32" height="46" alt="?" title="? · Orange"> | 冒険者のための中つ国ガイド<br>Adventurer's guide to Middle Earth | 0 | 自然生成なし / Not generated | 5 | 1 |  |  |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
+| 675 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-63.svg" width="32" height="46" alt="?" title="? · Orange"> | モルデンカイネン著『洞察の魔法大全』第1巻<br>Mordekainen's Magical Compendium of Deep Thought Vol 1. | 0 | 自然生成なし / Not generated | 5 | 1 |  |  |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
+| 676 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-63.svg" width="32" height="46" alt="?" title="? · Orange"> | モルデンカイネン著『洞察の魔法大全』第2巻<br>Mordekainen's Magical Compendium of Deep Thought Vol 2. | 0 | 自然生成なし / Not generated | 5 | 1 |  |  |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
+| 677 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-63.svg" width="32" height="46" alt="?" title="? · Orange"> | モルデンカイネン著『洞察の魔法大全』第3巻<br>Mordekainen's Magical Compendium of Deep Thought Vol 3. | 0 | 自然生成なし / Not generated | 5 | 1 |  |  |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
+| 678 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-63.svg" width="32" height="46" alt="?" title="? · Orange"> | アーティファクトの伝承　第1巻　武器編<br>Artifact Lore, Vol. I "Ancient Weapons" | 0 | 自然生成なし / Not generated | 5 | 1 |  |  |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
+| 679 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-63.svg" width="32" height="46" alt="?" title="? · Orange"> | アーティファクトの伝承　第2巻　防具編<br>Artifact Lore, Vol. II, "Ancient Armor" | 0 | 自然生成なし / Not generated | 5 | 1 |  |  |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
+| 680 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-63.svg" width="32" height="46" alt="?" title="? · Orange"> | アーティファクトの伝承　第3巻　アクセサリ編<br>Artifact Lore, Vol. III, "Ancient Magical Tools" | 0 | 自然生成なし / Not generated | 5 | 1 |  |  |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
+| 681 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-63.svg" width="32" height="46" alt="?" title="? · Orange"> | 宝の地図<br>Treasure map | 0 | 自然生成なし / Not generated | 5 | 1 |  |  |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
 ---
 
 ### 凡例 / Legend
@@ -204,4 +204,4 @@ Base items of type 羊皮紙 / Parchment (tval 69) — 8 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-18 12:11 UTC · hengband `7d73047533` · `tools/generate-wiki.mjs`

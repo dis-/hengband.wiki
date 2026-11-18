@@ -30,7 +30,7 @@ Spellbooks and spells of the Hex realm.
 | 12 | 魔剣化<br>Swords to runeswords | 25 | 15 | 50 | 武器の攻撃力を上げる。切れ味を得、呪いに応じて与えるダメージが上昇し、善良なモンスターに対するダメージが2倍になる。<br>Gives vorpal ability to your weapon. Increases damage from your weapon acccording to curse of your weapon. | 【呪術】かけ続ける間、武器を魔剣化する（威力上昇）。 |
 | 13 | 混乱の手<br>Touch of confusion | 30 | 12 | 60 | 攻撃した際モンスターを混乱させる。<br>Confuses a monster when you attack. | 【呪術】かけ続ける間、近接攻撃に混乱効果を付与する。 |
 | 14 | 肉体強化<br>Building up | 35 | 10 | 60 | 術者の腕力、器用さ、耐久力を上昇させる。攻撃回数の上限を 1 増加させる。<br>Attempts to increases your strength, dexterity and constitusion. | 【呪術】かけ続ける間、肉体を鍛える（腕力・器用さ・耐久が上昇）。 |
-| 15 | 反テレポート結界<br>Anti teleport barrier | 40 | 16 | 70 | 視界内のモンスターのテレポートを阻害するバリアを張る。<br>Obstructs all teleportations by monsters in your sight. | 【呪術】かけ続ける間、敵のテレポートを封じる。威力 Lv×3/2。 |
+| 15 | 反テレポート結界<br>Anti-teleport barrier | 40 | 16 | 70 | 視界内のモンスターのテレポートを阻害するバリアを張る。<br>Obstructs all teleportations by monsters in your sight. | 【呪術】かけ続ける間、敵のテレポートを封じる。威力 Lv×3/2。 |
 
 ## [怨恨呪縛] / [Curse and Spelling]
 
@@ -49,17 +49,17 @@ Spellbooks and spells of the Hex realm.
 
 | No. | 呪文名 / Spell | 習得Lv | 消費MP | 難度 | 効果 / Effect | 詳細効果（ソース準拠） |
 | --- | --- | --- | --- | --- | --- | --- |
-| 24 | 反増殖結界<br>Anti multiply barrier | 5 | 6 | 35 | その階の増殖するモンスターの増殖を阻止する。<br>Obstructs all multiplying by monsters on entire floor. | 【呪術】かけ続ける間、モンスターの増殖を阻止する。 |
+| 24 | 反増殖結界<br>Anti-multiply barrier | 5 | 6 | 35 | その階の増殖するモンスターの増殖を阻止する。<br>Obstructs all multiplying by monsters on entire floor. | 【呪術】かけ続ける間、モンスターの増殖を阻止する。 |
 | 25 | 全復活<br>Restoration | 22 | 24 | 70 | 経験値を徐々に復活し、減少した能力値を回復させる。<br>Restores experience and status. | 【呪術】かけ続ける間、毎ターン低下した能力値と経験値を回復する（全回復で自動終了）。 |
 | 26 | 呪力吸収<br>Drain curse power | 25 | 2 | 65 | 呪われた装備品の呪いを吸収して魔力を回復する。<br>Drains curse on your equipment and heals SP a little. | 【単発】呪われた装備から魔力を吸収してMPを回復する（装備の呪いが解ける場合あり）。 |
 | 27 | 吸血の刃<br>Swords to vampires | 32 | 20 | 50 | 吸血属性で攻撃する。<br>Gives vampiric ability to your weapon. | 【呪術】かけ続ける間、武器に吸血能力を付与する。 |
 | 28 | 朦朧の言葉<br>Word of stun | 35 | 35 | 70 | 視界内のモンスターを朦朧とさせる。<br>Stuns all monsters in your sight. | 【呪術】かけ続ける間、毎ターン視界内の敵を朦朧させる。威力 Lv×4。 |
 | 29 | 影移動<br>Moving into shadow | 38 | 32 | 70 | モンスターの隣のマスに瞬間移動する。<br>Teleports you close to a monster. | 【単発】敵に隣接する地点へ影移動（テレポート）する。失敗すると近距離テレポート。 |
-| 30 | 反魔法結界<br>Anti magic barrier | 42 | 24 | 70 | 視界内のモンスターの魔法を阻害するバリアを張る。<br>Obstructs all magic spells of monsters in your sight. | 【呪術】かけ続ける間、敵の魔法詠唱を封じる。威力 Lv×3/2。 |
+| 30 | 反魔法結界<br>Anti-magic barrier | 42 | 24 | 70 | 視界内のモンスターの魔法を阻害するバリアを張る。<br>Obstructs all magic spells of monsters in your sight. | 【呪術】かけ続ける間、敵の魔法詠唱を封じる。威力 Lv×3/2。 |
 | 31 | 復讐の宣告<br>Revenge sentence | 46 | 45 | 80 | 数ターン後にそれまで受けたダメージに応じた威力の地獄の劫火の弾を放つ。<br>Fires a ball of hell fire to try avenging damage from a few turns. | 【呪術】復讐を宣告し、数ターン後に溜めたダメージを地獄の火で反射する（半径1）。 |
 
 ---
 
 > 🤖 このページは `lib/edit/SpellDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/SpellDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-18 12:10 UTC · hengband `7d73047533` · `tools/generate-wiki.mjs`

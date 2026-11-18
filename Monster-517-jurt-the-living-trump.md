@@ -40,7 +40,7 @@
 
 ## 解説 / Lore
 
-> 混沌の宮廷の女王ダラの息子で、ログルス使いである彼の心は復讐心で捻じ曲がっている。彼は復讐を果たすため魔法の儀式によって人間トランプとなった。”「どこでも移動できたとしても無意味だ」ジャスラは言った。「お前がどこにいても間抜けならね。」”（ロジャー・ゼラズニイ、アンバー８「混沌の徴」）
+> 混沌の宮廷の女王ダラの息子で、ログルス使いである彼の心は復讐心で捻じ曲がっている。彼は復讐を果たすため魔法の儀式によって人間トランプとなった。“「どこでも移動できたとしても無意味だ」ジャスラは言った。「お前がどこにいても間抜けならね。」”（ロジャー・ゼラズニイ、アンバー８「混沌の徴」）
 
 > A magical treatment has turned Jurt, an adept of Logrus, into a Living Trump.
 
@@ -48,4 +48,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-18 12:10 UTC · hengband `7d73047533` · `tools/generate-wiki.mjs`

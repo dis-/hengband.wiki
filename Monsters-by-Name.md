@@ -549,7 +549,7 @@ All monsters ordered by the reading of their Japanese name (gojūon / kana order
 
 <a name="name-sa"></a>
 
-## さ行（200）
+## さ行（201）
 
 | ID | 記号 / Sym | 名前 / Name | 階層 / Lv | 希少度 / Rar | 速度 / Spd | 体力 / HP | AC | 経験値 / Exp |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -605,7 +605,7 @@ All monsters ordered by the reading of their Japanese name (gojūon / kana order
 | 202 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-106.svg" width="32" height="46" alt="j" title="j · Brown"> | [死体の塊](Monster-202-undead-mass)<br>Undead mass | 10 | 2 | 110 | 8d8 | 12 | 33 |
 | 384 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-66.svg" width="32" height="46" alt="B" title="B · Brown"> | [疾翼『メネルドール』](Monster-384-meneldor-the-swift)<br>Meneldor the Swift | 38 | 1 | 140 | 13d100 | 65 | 7000 |
 | 765 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-65.svg" width="32" height="46" alt="A" title="A · Dark Gray"> | [死天使『アズリエル』](Monster-765-azriel-angel-of-death)<br>Azriel, Angel of Death | 80 | 3 | 130 | 65d100 | 190 | 80000 |
-| 1336 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-112.svg" width="32" height="46" alt="p" title="p · Light Gray"> | [『死神ももえ』 ](Monster-1336-momoe-shinigami)<br>Momoe Shinigami | 78 | 3 | 190 | 35d100 | 50 | 558 |
+| 1336 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-112.svg" width="32" height="46" alt="p" title="p · Light Gray"> | [『死神ももえ』](Monster-1336-momoe-shinigami)<br>Momoe Shinigami | 78 | 3 | 190 | 35d100 | 50 | 558 |
 | 1325 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-76.svg" width="32" height="46" alt="L" title="L · Dark Gray"> | [死の『バルマー卿』](Monster-1325-lord-ballmer-the-undead)<br>Lord Ballmer, the undead | 43 | 2 | 120 | 21d100 | 90 | 12000 |
 | 597 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-112.svg" width="32" height="46" alt="p" title="p · Gray"> | [死の騎士](Monster-597-death-knight)<br>Death knight | 38 | 1 | 120 | 60d10 | 100 | 1111 |
 | 817 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-112.svg" width="32" height="46" alt="p" title="p · Green"> | [死の女王『ヘラ』](Monster-817-hela-queen-of-the-dead)<br>Hela, Queen of the Dead | 78 | 3 | 130 | 74d100 | 110 | 40000 |
@@ -622,6 +622,7 @@ All monsters ordered by the reading of their Japanese name (gojūon / kana order
 | 1236 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-70.svg" width="32" height="46" alt="F" title="F · Green"> | [シャウラス・ハンター](Monster-1236-chaurus-hunter)<br>Chaurus hunter | 37 | 2 | 120 | 38d29 | 70 | 1200 |
 | 1235 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-70.svg" width="32" height="46" alt="F" title="F · Light Green"> | [シャウラス・ハンターの幼体](Monster-1235-chaurus-hunter-fledgling)<br>Chaurus hunter fledgling | 23 | 2 | 115 | 21d15 | 55 | 150 |
 | 1234 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-99.svg" width="32" height="46" alt="c" title="c · Gray"> | [シャウラス・リーパー](Monster-1234-chaurus-reaper)<br>Chaurus reaper | 33 | 2 | 115 | 30d25 | 80 | 500 |
+| 1419 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-72.svg" width="32" height="46" alt="H" title="H · White"> | [邪神『モッコス』](Monster-1419-m-o-c-c-o-s-the-evil-goddess)<br>M.O.C.C.O.S, the Evil Goddess | 76 | 3 | 130 | 60d100 | 150 | 35000 |
 | 363 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-108.svg" width="32" height="46" alt="l" title="l · White"> | [シャチ](Monster-363-killer-whale)<br>Killer whale | 22 | 1 | 115 | 30d10 | 55 | 85 |
 | 35 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-67.svg" width="32" height="46" alt="C" title="C · Light Brown"> | [ジャッカル](Monster-35-jackal)<br>Jackal | 1 | 1 | 110 | 1d4 | 3 | 3 |
 | 665 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-71.svg" width="32" height="46" alt="G" title="G · Violet"> | [シャドウ・デーモン](Monster-665-shadow-demon)<br>Shadow demon | 42 | 3 | 120 | 10d20 | 30 | 425 |
@@ -756,7 +757,7 @@ All monsters ordered by the reading of their Japanese name (gojūon / kana order
 
 <a name="name-ta"></a>
 
-## た行（180）
+## た行（181）
 
 | ID | 記号 / Sym | 名前 / Name | 階層 / Lv | 希少度 / Rar | 速度 / Spd | 体力 / HP | AC | 経験値 / Exp |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -804,7 +805,7 @@ All monsters ordered by the reading of their Japanese name (gojūon / kana order
 | 1255 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-99.svg" width="32" height="46" alt="c" title="c · Violet"> | [単龍虫](Monster-1255-dragon-insect)<br>Dragon insect | 61 | 255 | 120 | 25d20 | 150 | 2500 |
 | 1151 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-106.svg" width="32" height="46" alt="j" title="j · Light Blue"> | [小さな泡](Monster-1151-small-aqua-illusion)<br>Small aqua illusion | 15 | 2 | 110 | 12d12 | 30 | 50 |
 | 1168 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-104.svg" width="32" height="46" alt="h" title="h · Yellow"> | [チーターマン『アポロ』](Monster-1168-apollo-the-eldest-cheetahmen)<br>Apollo, the eldest cheetahmen | 15 | 1 | 120 | 16d18 | 40 | 320 |
-| 1166 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-104.svg" width="32" height="46" alt="h" title="h · Yellow"> | [チーターマン『アリエス』 ](Monster-1166-aries-the-youngest-cheetahmen)<br>Aries, the youngest cheetahmen | 11 | 1 | 110 | 15d15 | 30 | 200 |
+| 1166 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-104.svg" width="32" height="46" alt="h" title="h · Yellow"> | [チーターマン『アリエス』](Monster-1166-aries-the-youngest-cheetahmen)<br>Aries, the youngest cheetahmen | 11 | 1 | 110 | 15d15 | 30 | 200 |
 | 1167 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-104.svg" width="32" height="46" alt="h" title="h · Yellow"> | [チーターマン『ヘラクレス』](Monster-1167-hercules-the-second-eldest-cheetahmen)<br>Hercules, the second eldest cheetahmen | 12 | 1 | 110 | 15d16 | 35 | 250 |
 | 997 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-66.svg" width="32" height="46" alt="B" title="B · Yellow"> | [チォコヴォ](Monster-997-chiokovo)<br>Chiokovo | 8 | 3 | 110 | 8d8 | 35 | 20 |
 | 409 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-122.svg" width="32" height="46" alt="z" title="z · Brown"> | [力の亡者『カリス』](Monster-409-kharis-the-powerslave)<br>Kharis the Powerslave | 26 | 4 | 110 | 85d11 | 40 | 500 |
@@ -912,6 +913,7 @@ All monsters ordered by the reading of their Japanese name (gojūon / kana order
 | 700 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-104.svg" width="32" height="46" alt="h" title="h · Dark Gray"> | [突撃狂信レプラコーン](Monster-700-leprechaun-fanatic)<br>Leprechaun fanatic | 46 | 6 | 123 | 6d6 | 13 | 80 |
 | 1131 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-79.svg" width="32" height="46" alt="O" title="O · Brown"> | [土の鬼](Monster-1131-earth-ogre)<br>Earth ogre | 45 | 2 | 115 | 40d20 | 80 | 1100 |
 | 28 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-74.svg" width="32" height="46" alt="J" title="J · Brown"> | [土ヘビ](Monster-28-large-brown-snake)<br>Large brown snake | 1 | 1 | 100 | 4d6 | 35 | 6 |
+| 1417 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-72.svg" width="32" height="46" alt="H" title="H · White"> | [止め処無い奇談の図書館『ペロロジラ』](Monster-1417-perorodzilla-the-library-of-lore)<br>Perorodzilla, the Library of Lore | 66 | 2 | 120 | 70d100 | 175 | 40000 |
 | 1123 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-112.svg" width="32" height="46" alt="p" title="p · Orange"> | [巴流『葦名弦一郎』](Monster-1123-way-of-tomoe-genichiro-ashina)<br>Way of Tomoe, Genichiro Ashina | 29 | 2 | 120 | 30d24 | 70 | 1800 |
 | 230 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-102.svg" width="32" height="46" alt="f" title="f · Orange"> | [トラ](Monster-230-tiger)<br>Tiger | 12 | 2 | 120 | 12d10 | 40 | 40 |
 | 1214 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-122.svg" width="32" height="46" alt="z" title="z · Yellow"> | [ドラウグル](Monster-1214-draugr)<br>Draugr | 8 | 1 | 110 | 10d9 | 20 | 25 |
@@ -1007,7 +1009,7 @@ All monsters ordered by the reading of their Japanese name (gojūon / kana order
 
 <a name="name-ha"></a>
 
-## は行（219）
+## は行（220）
 
 | ID | 記号 / Sym | 名前 / Name | 階層 / Lv | 希少度 / Rar | 速度 / Spd | 体力 / HP | AC | 経験値 / Exp |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1199,6 +1201,7 @@ All monsters ordered by the reading of their Japanese name (gojūon / kana order
 | 1298 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-104.svg" width="32" height="46" alt="h" title="h · Brown"> | [ベルゼバブの四天王『サイアーク』](Monster-1298-saiaak-the-weakest-big-four-of-beelzebub)<br>Saiaak, the Weakest Big Four of Beelzebub | 2 | 1 | 110 | 1d1 | 0 | 35 |
 | 753 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-68.svg" width="32" height="46" alt="D" title="D · Dark Gray"> | [ヘルドレイク『ニーズホッグ』](Monster-753-nidhogg-the-hel-drake)<br>Nidhogg the Hel-Drake | 55 | 2 | 120 | 39d111 | 133 | 25000 |
 | 420 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-124.svg" width="32" height="46" alt="&#124;" title="&#124; · Violet"> | [ヘルブレード](Monster-420-hellblade)<br>Hellblade | 27 | 2 | 120 | 13d13 | 40 | 130 |
+| 1418 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-66.svg" width="32" height="46" alt="B" title="B · Light Gray"> | [ペロロミニオン](Monster-1418-perorominion)<br>Perorominion | 40 | 255 | 110 | 100d10 | 85 | 6500 |
 | 745 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-66.svg" width="32" height="46" alt="B" title="B · Violet"> | [変幻の魔公](Monster-745-lord-of-change)<br>Lord of Change | 61 | 3 | 130 | 50d70 | 150 | 17000 |
 | 1139 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-112.svg" width="32" height="46" alt="p" title="p · Brown"> | [遍在する意識『岩倉玲音』](Monster-1139-lain-the-master-of-wired)<br>lain, the Master of Wired | 80 | 3 | 130 | 130d50 | 100 | 90000 |
 | 1115 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-107.svg" width="32" height="46" alt="k" title="k · Light Green"> | [ポイズン・コボルド](Monster-1115-poison-kobold)<br>Poison kobold | 14 | 1 | 115 | 13d11 | 45 | 55 |
@@ -1495,16 +1498,14 @@ All monsters ordered by the reading of their Japanese name (gojūon / kana order
 
 <a name="name-other"></a>
 
-## 他（漢字・記号・英字 / other）（3）
+## 他（漢字・記号・英字 / other）（1）
 
 | ID | 記号 / Sym | 名前 / Name | 階層 / Lv | 希少度 / Rar | 速度 / Spd | 体力 / HP | AC | 経験値 / Exp |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 975 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-98.svg" width="32" height="46" alt="b" title="b · Blue"> | [『That @$^%& Black Bat』](Monster-975-that-black-bat)<br>That @$^%& Black Bat | 33 | 4 | 130 | 30d10 | 75 | 1000 |
-| 1418 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-66.svg" width="32" height="46" alt="B" title="B · Light Gray"> | [ペロロミニオン](Monster-1418-perorominion)<br>Perorominion | 40 | 255 | 110 | 100d10 | 85 | 6500 |
-| 1417 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-72.svg" width="32" height="46" alt="H" title="H · White"> | [止め処無い奇談の図書館『ペロロジラ』](Monster-1417-perorodzilla-the-library-of-lore)<br>Perorodzilla, the Library of Lore | 66 | 2 | 120 | 70d100 | 175 | 40000 |
 
 ---
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-10-19 12:41 UTC · hengband `c125b7fbc1` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-18 12:10 UTC · hengband `7d73047533` · `tools/generate-wiki.mjs`

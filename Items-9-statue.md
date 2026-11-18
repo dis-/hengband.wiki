@@ -18,7 +18,7 @@ Base items of type 像 / Statue (tval 9) — 11 entries.
 | 575 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-96.svg" width="32" height="46" alt="`" title="` · White"> | #の象牙の像<br>Ivory Statue of # | 45 | 45:3 | 500 | 2000 | 1d1 | 0 |  | 0 |  |  |  |
 | 576 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-96.svg" width="32" height="46" alt="`" title="` · Light Blue"> | #のミスリル像<br>Mithril Statue of # | 80 | 80:3 | 500 | 10000 | 1d1 | 0 |  | 0 |  |  |  |
 | 577 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-96.svg" width="32" height="46" alt="`" title="` · Violet"> | #の装飾された像<br>Ornate Statue of # | 50 | 50:3 | 500 | 5000 | 1d1 | 0 |  | 0 |  |  |  |
-| 643 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-126.svg" width="32" height="46" alt="~" title="~ · Gray"> | #の写真<br>Photograph of # | 0 | 0:255 | 1 | 0 | 1d1 | 0 |  | 0 |  |  |  |
+| 643 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-126.svg" width="32" height="46" alt="~" title="~ · Gray"> | #の写真<br>Photograph of # | 0 | 自然生成なし / Not generated | 1 | 0 | 1d1 | 0 |  | 0 |  |  |  |
 ---
 
 ### 凡例 / Legend
@@ -207,4 +207,4 @@ Base items of type 像 / Statue (tval 9) — 11 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-18 12:11 UTC · hengband `7d73047533` · `tools/generate-wiki.mjs`

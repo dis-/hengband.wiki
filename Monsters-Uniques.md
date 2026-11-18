@@ -1,8 +1,8 @@
 # ユニークモンスター / Unique Monsters
 
-ゲーム内に1体のみ存在する固有モンスター（367 体）。名前をクリックで詳細ページ。
+ゲーム内に1体のみ存在する固有モンスター（368 体）。名前をクリックで詳細ページ。
 
-One-of-a-kind boss monsters (367). Click a name for its detail page.
+One-of-a-kind boss monsters (368). Click a name for its detail page.
 
 [← モンスター一覧 / Back to index](Monsters)
 
@@ -48,7 +48,7 @@ One-of-a-kind boss monsters (367). Click a name for its detail page.
 | 1289 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-green-100.svg" width="32" height="46" alt="d" title="d · Light Green"> | [『ラムフォリンクス』](Monster-1289-babywyrm)<br>BabyWyrm | 10 | 2 | 119 | 9d9 | 8 | 45 |
 | 180 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-121.svg" width="32" height="46" alt="y" title="y · Light Blue"> | [ボルドールの息子『オルファックス』](Monster-180-orfax-son-of-boldor)<br>Orfax, Son of Boldor | 11 | 2 | 120 | 12d11 | 20 | 100 |
 | 1076 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [禿竜洞主『朶思大王』](Monster-1076-king-duosi-the-chief-of-the-southerners)<br>King Duosi, the Chief of the Southerners | 11 | 2 | 110 | 25d10 | 45 | 150 |
-| 1166 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-104.svg" width="32" height="46" alt="h" title="h · Yellow"> | [チーターマン『アリエス』 ](Monster-1166-aries-the-youngest-cheetahmen)<br>Aries, the youngest cheetahmen | 11 | 1 | 110 | 15d15 | 30 | 200 |
+| 1166 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-104.svg" width="32" height="46" alt="h" title="h · Yellow"> | [チーターマン『アリエス』](Monster-1166-aries-the-youngest-cheetahmen)<br>Aries, the youngest cheetahmen | 11 | 1 | 110 | 15d15 | 30 | 200 |
 | 215 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-111.svg" width="32" height="46" alt="o" title="o · Brown"> | [丘オークの隊長『ゴルフィンブール』](Monster-215-golfimbul-the-hill-orc-chief)<br>Golfimbul, the Hill Orc Chief | 12 | 3 | 110 | 24d10 | 60 | 230 |
 | 1072 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-111.svg" width="32" height="46" alt="o" title="o · Brown"> | [オークの隊長『マウフル』](Monster-1072-mauhur-the-orc-captain)<br>Mauhur, the Orc Captain | 12 | 3 | 110 | 24d10 | 60 | 160 |
 | 1073 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-orange-112.svg" width="32" height="46" alt="p" title="p · Orange"> | [孟獲の弟『孟優』](Monster-1073-meng-you-the-brother-of-meng-huo)<br>Meng You, the Brother of Meng Huo | 12 | 2 | 110 | 25d10 | 25 | 100 |
@@ -313,13 +313,14 @@ One-of-a-kind boss monsters (367). Click a name for its detail page.
 | 814 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-82.svg" width="32" height="46" alt="R" title="R · Green"> | [蛇たちの父『イグ』](Monster-814-yig-father-of-serpents)<br>Yig, Father of Serpents | 76 | 1 | 130 | 222d30 | 123 | 37500 |
 | 1050 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-80.svg" width="32" height="46" alt="P" title="P · Gray"> | [タイタンの『アトラス』](Monster-1050-atlas-the-titan)<br>Atlas, the Titan | 76 | 3 | 125 | 100d100 | 160 | 37000 |
 | 1259 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-73.svg" width="32" height="46" alt="I" title="I · Gray"> | [無敵の恐れ知らずの官能的なる不可思議なる魅惑の頑健なる勤勉なる圧倒的なる華麗なる情熱の恐るべき美しき強力なる灰色の王子『強靭なるゾート』](Monster-1259-tough-zote-the-invincible-fearless-sensual-mysterious-enchanting)<br>TOUGH ZOTE, the INVINCIBLE FEARLESS SENSUAL MYSTERIOUS ENCHANTING VIGOROUS DILIGENT OVERWHELMING GORGEOUS PASSIONATE TERRIFYING BEAUTIFUL POWERFUL GREY PRINCE | 76 | 3 | 130 | 70d100 | 170 | 36500 |
+| 1419 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-72.svg" width="32" height="46" alt="H" title="H · White"> | [邪神『モッコス』](Monster-1419-m-o-c-c-o-s-the-evil-goddess)<br>M.O.C.C.O.S, the Evil Goddess | 76 | 3 | 130 | 60d100 | 150 | 35000 |
 | 817 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-112.svg" width="32" height="46" alt="p" title="p · Green"> | [死の女王『ヘラ』](Monster-817-hela-queen-of-the-dead)<br>Hela, Queen of the Dead | 78 | 3 | 130 | 74d100 | 110 | 40000 |
 | 818 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [『サウロンの口』](Monster-818-the-mouth-of-sauron)<br>The Mouth of Sauron | 78 | 3 | 130 | 70d100 | 100 | 38000 |
 | 819 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-112.svg" width="32" height="46" alt="p" title="p · Yellow"> | [悪の魔術師『クリングゾール』](Monster-819-klingsor-evil-master-of-magic)<br>Klingsor, Evil Master of Magic | 78 | 3 | 130 | 70d100 | 100 | 40000 |
 | 820 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-112.svg" width="32" height="46" alt="p" title="p · Red"> | [アヴァロンの主『コーウィン』](Monster-820-corwin-lord-of-avalon)<br>Corwin, Lord of Avalon | 78 | 1 | 130 | 59d100 | 100 | 35500 |
 | 821 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-81.svg" width="32" height="46" alt="Q" title="Q · Yellow"> | [『エンペラー・クイルスルグ』](Monster-821-the-emperor-quylthulg)<br>The Emperor Quylthulg | 78 | 3 | 130 | 50d100 | 1 | 20000 |
 | 823 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-69.svg" width="32" height="46" alt="E" title="E · Light Red"> | [生ける炎『クトゥグァ』](Monster-823-cthugha-the-living-flame)<br>Cthugha, the Living Flame | 78 | 3 | 133 | 50d100 | 100 | 17500 |
-| 1336 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-112.svg" width="32" height="46" alt="p" title="p · Light Gray"> | [『死神ももえ』 ](Monster-1336-momoe-shinigami)<br>Momoe Shinigami | 78 | 3 | 190 | 35d100 | 50 | 558 |
+| 1336 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-112.svg" width="32" height="46" alt="p" title="p · Light Gray"> | [『死神ももえ』](Monster-1336-momoe-shinigami)<br>Momoe Shinigami | 78 | 3 | 190 | 35d100 | 50 | 558 |
 | 824 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-112.svg" width="32" height="46" alt="p" title="p · Light Gray"> | [理想の戦士『ベネディクト』](Monster-824-benedict-the-ideal-warrior)<br>Benedict, the Ideal Warrior | 79 | 1 | 130 | 69d100 | 100 | 38500 |
 | 931 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> | [銀河皇帝『カル・ダームIII世』](Monster-931-caldarm-the-third)<br>Caldarm the Third | 79 | 5 | 130 | 60d100 | 200 | 32000 |
 | 1353 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-80.svg" width="32" height="46" alt="P" title="P · White"> | [破壊と憎悪の化身『サルーイン』](Monster-1353-saruin-the-avatar-of-destruction-and-hatred)<br>Saruin, The avatar of destruction and hatred | 79 | 3 | 125 | 90d100 | 175 | 66666 |
@@ -379,4 +380,4 @@ One-of-a-kind boss monsters (367). Click a name for its detail page.
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-10-19 12:41 UTC · hengband `c125b7fbc1` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-18 12:10 UTC · hengband `7d73047533` · `tools/generate-wiki.mjs`

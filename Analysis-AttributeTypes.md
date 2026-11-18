@@ -23,13 +23,13 @@
 | 18 | [弱い暗黒<br><code>AttributeType::DARK_WEAK</code>](Analysis-AttributeType-DARK_WEAK) | ダメージ / Damage | - | - | ○ | - | `0x07` |
 | 20 | [破片<br><code>AttributeType::SHARDS</code>](Analysis-AttributeType-SHARDS) | ダメージ / Damage | `effect_player_shards()` | `effect_monster_shards()` | ○ | ○ | `0x08` |
 | 21 | [轟音<br><code>AttributeType::SOUND</code>](Analysis-AttributeType-SOUND) | ダメージ / Damage | `effect_player_sound()` | `effect_monster_sound()` | ○ | ○ | `0x09` |
-| 22 | [混乱<br><code>AttributeType::CONFUSION</code>](Analysis-AttributeType-CONFUSION) | ダメージ / Damage | `effect_player_confusion()` | `effect_monster_confusion()` | - | - | `mh_attr(4)` |
+| 22 | [混乱<br><code>AttributeType::CONFUSION</code>](Analysis-AttributeType-CONFUSION) | ダメージ / Damage | `effect_player_confusion()` | `effect_monster_confusion()` | - | - | `mh_attr(rng, 4)` |
 | 23 | [フォース<br><code>AttributeType::FORCE</code>](Analysis-AttributeType-FORCE) | ダメージ / Damage | `effect_player_force()` | `effect_monster_force()` | ○ | ○ | `0x09` |
 | 24 | [遅鈍<br><code>AttributeType::INERTIAL</code>](Analysis-AttributeType-INERTIAL) | ダメージ / Damage | `effect_player_inertial()` | `effect_monster_inertial()` | - | - | `0x09` |
 | 26 | [魔力<br><code>AttributeType::MANA</code>](Analysis-AttributeType-MANA) | ダメージ / Damage | `effect_player_mana()` | `effect_monster_nothing()` | ○ | ○ | `0x0E` |
 | 27 | [隕石<br><code>AttributeType::METEOR</code>](Analysis-AttributeType-METEOR) | ダメージ / Damage | `effect_player_meteor()` | `effect_monster_meteor()` | ○ | ○ | `0x00` |
 | 28 | [極寒<br><code>AttributeType::ICE</code>](Analysis-AttributeType-ICE) | ダメージ / Damage | `effect_player_icee()` | `effect_monster_icee_bolt()` | ○ | ○ | `0x01` |
-| 30 | [カオス<br><code>AttributeType::CHAOS</code>](Analysis-AttributeType-CHAOS) | ダメージ / Damage | `effect_player_chaos()` | `effect_monster_chaos()` | ○ | ○ | `mh_attr(15)` |
+| 30 | [カオス<br><code>AttributeType::CHAOS</code>](Analysis-AttributeType-CHAOS) | ダメージ / Damage | `effect_player_chaos()` | `effect_monster_chaos()` | ○ | ○ | `mh_attr(rng, 15)` |
 | 31 | [地獄<br><code>AttributeType::NETHER</code>](Analysis-AttributeType-NETHER) | ダメージ / Damage | `effect_player_nether()` | `effect_monster_nether()` | - | - | `0x07` |
 | 32 | [劣化<br><code>AttributeType::DISENCHANT</code>](Analysis-AttributeType-DISENCHANT) | ダメージ / Damage | `effect_player_disenchant()` | `effect_monster_disenchant()` | ○ | - | `0x05` |
 | 33 | [因果混乱<br><code>AttributeType::NEXUS</code>](Analysis-AttributeType-NEXUS) | ダメージ / Damage | `effect_player_nexus()` | `effect_monster_nexus()` | - | - | `0x0C` |
@@ -62,7 +62,7 @@
 | 70 | [悪魔退散<br><code>AttributeType::DISP_DEMON</code>](Analysis-AttributeType-DISP_DEMON) | モンスター制御 / Monster utility | - | `effect_monster_disp_demon()` | - | - | - |
 | 71 | [生命退散<br><code>AttributeType::DISP_LIVING</code>](Analysis-AttributeType-DISP_LIVING) | モンスター制御 / Monster utility | - | `effect_monster_disp_living()` | - | - | - |
 | 72 | [ロケット<br><code>AttributeType::ROCKET</code>](Analysis-AttributeType-ROCKET) | ダメージ / Damage | `effect_player_rocket()` | `effect_monster_rocket()` | ○ | - | `0x0F` |
-| 73 | [放射性廃棄物<br><code>AttributeType::NUKE</code>](Analysis-AttributeType-NUKE) | ダメージ / Damage | `effect_player_nuke()` | `effect_monster_nuke()` | ○ | - | `mh_attr(2)` |
+| 73 | [放射性廃棄物<br><code>AttributeType::NUKE</code>](Analysis-AttributeType-NUKE) | ダメージ / Damage | `effect_player_nuke()` | `effect_monster_nuke()` | ○ | - | `mh_attr(rng, 2)` |
 | 74 | [守りのルーン生成<br><code>AttributeType::MAKE_RUNE_PROTECTION</code>](Analysis-AttributeType-MAKE_RUNE_PROTECTION) | 地形 / Feature | - | - | ○ | - | - |
 | 75 | [モンスター拘束<br><code>AttributeType::STASIS</code>](Analysis-AttributeType-STASIS) | モンスター制御 / Monster utility | - | `effect_monster_stasis()` | - | - | - |
 | 76 | [壁生成<br><code>AttributeType::STONE_WALL</code>](Analysis-AttributeType-STONE_WALL) | 地形 / Feature | - | - | ○ | - | - |
@@ -118,4 +118,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/effect/attribute-types.h`, `src/effect/effect-player-switcher.cpp`, `src/effect/effect-monster-switcher.cpp`, `src/effect/effect-feature.cpp`, `src/effect/effect-item.cpp`, `src/term/gameterm.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-18 12:10 UTC · hengband `7d73047533` · `tools/generate-wiki.mjs`

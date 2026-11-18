@@ -15,7 +15,7 @@ Base items of type 箱 / Chest (tval 7) — 8 entries.
 | 339 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Light Brown"> | 大きな木の箱<br>Large wooden chest | 15 | 15:2 | 500 | 60 | 2d5 | 0 |  | 0 |  |  |  |
 | 341 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Gray"> | 大きな鉄の箱<br>Large iron chest | 35 | 35:2 | 1000 | 150 | 2d6 | 0 |  | 0 |  |  |  |
 | 343 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Light Gray"> | 大きな鋼鉄の箱<br>Large steel chest | 55 | 55:2 | 1000 | 250 | 2d6 | 0 |  | 0 |  |  |  |
-| 620 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Yellow"> | おもちゃのカンヅメ<br>Can of Toys | 1 | 1:255 | 50 | 500000 |  |  |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
+| 620 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-38.svg" width="32" height="46" alt="&amp;" title="&amp; · Yellow"> | おもちゃのカンヅメ<br>Can of Toys | 1 | 自然生成なし / Not generated | 50 | 500000 |  |  |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  |  |
 ---
 
 ### 凡例 / Legend
@@ -204,4 +204,4 @@ Base items of type 箱 / Chest (tval 7) — 8 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-18 12:11 UTC · hengband `7d73047533` · `tools/generate-wiki.mjs`

@@ -49,7 +49,7 @@ Monsters native to dungeon level 10–19 (218). Click a name for its detail page
 | 885 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-126.svg" width="32" height="46" alt="~" title="~ · Light Blue"> | [浅い水たまり](Monster-885-shallow-puddle)<br>Shallow puddle | 11 | 6 | 115 | 9d6 | 17 | 70 |
 | 1076 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [禿竜洞主『朶思大王』](Monster-1076-king-duosi-the-chief-of-the-southerners)<br>King Duosi, the Chief of the Southerners | 11 | 2 | 110 | 25d10 | 45 | 150 |
 | 1165 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-112.svg" width="32" height="46" alt="p" title="p · Light Brown"> | [鬼殺隊の隊士](Monster-1165-member-of-demon-slayer-corps)<br>Member of Demon Slayer Corps | 11 | 2 | 110 | 5d25 | 30 | 200 |
-| 1166 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-104.svg" width="32" height="46" alt="h" title="h · Yellow"> | [チーターマン『アリエス』 ](Monster-1166-aries-the-youngest-cheetahmen)<br>Aries, the youngest cheetahmen | 11 | 1 | 110 | 15d15 | 30 | 200 |
+| 1166 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-104.svg" width="32" height="46" alt="h" title="h · Yellow"> | [チーターマン『アリエス』](Monster-1166-aries-the-youngest-cheetahmen)<br>Aries, the youngest cheetahmen | 11 | 1 | 110 | 15d15 | 30 | 200 |
 | 179 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-121.svg" width="32" height="46" alt="y" title="y · Brown"> | [カミカゼ・イーク](Monster-179-kamikaze-yeek)<br>Kamikaze yeek | 12 | 1 | 113 | 5d8 | 18 | 15 |
 | 210 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-74.svg" width="32" height="46" alt="J" title="J · Dark Gray"> | [ブラック・マンバ](Monster-210-black-mamba)<br>Black mamba | 12 | 3 | 120 | 10d8 | 32 | 40 |
 | 211 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-67.svg" width="32" height="46" alt="C" title="C · White"> | [白狼](Monster-211-white-wolf)<br>White wolf | 12 | 1 | 120 | 7d7 | 30 | 30 |
@@ -230,4 +230,4 @@ Monsters native to dungeon level 10–19 (218). Click a name for its detail page
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-14 04:02 UTC · hengband `559732b34f` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-18 12:10 UTC · hengband `7d73047533` · `tools/generate-wiki.mjs`

@@ -4,8 +4,8 @@
 
 Definition data for every monster race in Hengband. Each entry describes one kind of monster that can be generated in the dungeon or wilderness, specifying its display symbol and color, its speed, hit-point dice (XdY), vision range, armor class and alertness, the dungeon level and rarity at which it appears, the experience awarded for killing it, its melee blows (a method paired with an effect), its flags (race type, resistances, and behaviors), activated abilities (breaths, spells, summons), evolution target, and any escorts or artifacts it drops. Monsters carrying the UNIQUE flag are one-of-a-kind bosses that exist only once per game and form the major obstacles of a descent. This table is the backbone of the game's combat balance and its monster-recall (lore) system.
 
-全 1418 種。一覧表は主要ステータスのみを表示します。各モンスター名から個別の詳細ページ（全打撃・全フラグ・発動能力・進化・護衛・ドロップ・解説）へリンクします。
-1418 entries. The list tables show key stats only — click a monster's name for its full detail page.
+全 1419 種。一覧表は主要ステータスのみを表示します。各モンスター名から個別の詳細ページ（全打撃・全フラグ・発動能力・進化・護衛・ドロップ・解説）へリンクします。
+1419 entries. The list tables show key stats only — click a monster's name for its full detail page.
 
 ### 探す / Find a monster
 
@@ -24,9 +24,9 @@ Definition data for every monster race in Hengband. Each entry describes one kin
 | [Lv30-39](Monsters-Lv30-39) | 253 |
 | [Lv40-49](Monsters-Lv40-49) | 174 |
 | [Lv50-69](Monsters-Lv50-69) | 199 |
-| [Lv70-99](Monsters-Lv70-99) | 122 |
+| [Lv70-99](Monsters-Lv70-99) | 123 |
 | [Lv100up](Monsters-Lv100up) | 4 |
-| [ユニーク / Uniques](Monsters-Uniques) | 367 |
+| [ユニーク / Uniques](Monsters-Uniques) | 368 |
 
 ---
 
@@ -261,4 +261,4 @@ Definition data for every monster race in Hengband. Each entry describes one kin
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-10-19 12:45 UTC · hengband `c125b7fbc1` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-18 12:10 UTC · hengband `7d73047533` · `tools/generate-wiki.mjs`

@@ -13,7 +13,7 @@ Base items of type 指輪 / Ring (tval 45) — 56 entries.
 | 145 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-61.svg" width="32" height="46" alt="=" title="= · Dark Gray"> | 脆弱<br>Weakness | 5 | 5:1 | 2 | 0 |  |  |  | -5 | 呪い, 腕力 |  | 御影石の<br>Granite |
 | 150 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-61.svg" width="32" height="46" alt="=" title="= · White"> | 無知<br>Stupidity | 5 | 5:1 | 2 | 0 |  |  |  | -5 | 呪い, 知能 |  | 大理石の<br>Marble |
 | 138 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-61.svg" width="32" height="46" alt="=" title="= · White"> | テレポート<br>Teleportation | 5 | 5:1 | 2 | 250 |  |  |  | 0 | テレポート, 呪い |  | 方解石の<br>Calcite |
-| 139 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-61.svg" width="32" height="46" alt="=" title="= · Red"> | 遅消化<br>Slow Digestion | 5 | 5:255 | 2 | 250 |  |  |  | 0 | SLOW_DIGEST |  | 赤めのうの<br>Carnelian |
+| 139 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-61.svg" width="32" height="46" alt="=" title="= · Red"> | 遅消化<br>Slow Digestion | 5 | 自然生成なし / Not generated | 2 | 250 |  |  |  | 0 | SLOW_DIGEST |  | 赤めのうの<br>Carnelian |
 | 142 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-61.svg" width="32" height="46" alt="=" title="= · Green"> | 浮遊<br>Levitation | 5 | 5:1 | 2 | 200 |  |  |  | 0 | LEVITATION |  | エメラルドの<br>Emerald |
 | 140 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-61.svg" width="32" height="46" alt="=" title="= · Gray"> | 耐火<br>Resist Fire | 10 | 10:1 | 2 | 250 |  |  |  | 0 | 耐火炎, 火炎で劣化しない |  | 綱玉の<br>Corundum |
 | 141 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-61.svg" width="32" height="46" alt="=" title="= · White"> | 耐冷<br>Resist Cold | 10 | 10:1 | 2 | 250 |  |  |  | 0 | 耐冷気, 冷気で劣化しない |  | ダイアモンドの<br>Diamond |
@@ -252,4 +252,4 @@ Base items of type 指輪 / Ring (tval 45) — 56 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-18 12:11 UTC · hengband `7d73047533` · `tools/generate-wiki.mjs`

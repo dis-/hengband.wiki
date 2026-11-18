@@ -1,8 +1,8 @@
 # モンスター (Lv70-99) / Monsters (Lv70-99)
 
-出現階層 70〜99 のモンスター（122 種）。名前をクリックすると個別の詳細ページが開きます。
+出現階層 70〜99 のモンスター（123 種）。名前をクリックすると個別の詳細ページが開きます。
 
-Monsters native to dungeon level 70–99 (122). Click a name for its detail page.
+Monsters native to dungeon level 70–99 (123). Click a name for its detail page.
 
 [← モンスター一覧 / Back to index](Monsters)
 
@@ -55,6 +55,7 @@ Monsters native to dungeon level 70–99 (122). Click a name for its detail page
 | 989 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-113.svg" width="32" height="46" alt="q" title="q · Yellow"> | [麒麟](Monster-989-kirin)<br>Kirin | 76 | 5 | 130 | 50d80 | 230 | 30000 |
 | 1050 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-80.svg" width="32" height="46" alt="P" title="P · Gray"> | [タイタンの『アトラス』](Monster-1050-atlas-the-titan)<br>Atlas, the Titan | 76 | 3 | 125 | 100d100 | 160 | 37000 |
 | 1259 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-73.svg" width="32" height="46" alt="I" title="I · Gray"> | [無敵の恐れ知らずの官能的なる不可思議なる魅惑の頑健なる勤勉なる圧倒的なる華麗なる情熱の恐るべき美しき強力なる灰色の王子『強靭なるゾート』](Monster-1259-tough-zote-the-invincible-fearless-sensual-mysterious-enchanting)<br>TOUGH ZOTE, the INVINCIBLE FEARLESS SENSUAL MYSTERIOUS ENCHANTING VIGOROUS DILIGENT OVERWHELMING GORGEOUS PASSIONATE TERRIFYING BEAUTIFUL POWERFUL GREY PRINCE | 76 | 3 | 130 | 70d100 | 170 | 36500 |
+| 1419 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-72.svg" width="32" height="46" alt="H" title="H · White"> | [邪神『モッコス』](Monster-1419-m-o-c-c-o-s-the-evil-goddess)<br>M.O.C.C.O.S, the Evil Goddess | 76 | 3 | 130 | 60d100 | 150 | 35000 |
 | 815 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-69.svg" width="32" height="46" alt="E" title="E · Violet"> | [混沌](Monster-815-unmaker)<br>Unmaker | 77 | 4 | 120 | 6d66 | 50 | 3000 |
 | 816 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-85.svg" width="32" height="46" alt="U" title="U · Brown"> | [サイバーデーモン](Monster-816-cyberdemon)<br>Cyberdemon | 77 | 4 | 120 | 70d101 | 90 | 30000 |
 | 1200 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-68.svg" width="32" height="46" alt="D" title="D · White"> | [幽体ワイアーム](Monster-1200-spectral-wyrm)<br>Spectral Wyrm | 77 | 4 | 130 | 60d100 | 200 | 35000 |
@@ -64,7 +65,7 @@ Monsters native to dungeon level 70–99 (122). Click a name for its detail page
 | 820 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-112.svg" width="32" height="46" alt="p" title="p · Red"> | [アヴァロンの主『コーウィン』](Monster-820-corwin-lord-of-avalon)<br>Corwin, Lord of Avalon | 78 | 1 | 130 | 59d100 | 100 | 35500 |
 | 821 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-81.svg" width="32" height="46" alt="Q" title="Q · Yellow"> | [『エンペラー・クイルスルグ』](Monster-821-the-emperor-quylthulg)<br>The Emperor Quylthulg | 78 | 3 | 130 | 50d100 | 1 | 20000 |
 | 823 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-69.svg" width="32" height="46" alt="E" title="E · Light Red"> | [生ける炎『クトゥグァ』](Monster-823-cthugha-the-living-flame)<br>Cthugha, the Living Flame | 78 | 3 | 133 | 50d100 | 100 | 17500 |
-| 1336 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-112.svg" width="32" height="46" alt="p" title="p · Light Gray"> | [『死神ももえ』 ](Monster-1336-momoe-shinigami)<br>Momoe Shinigami | 78 | 3 | 190 | 35d100 | 50 | 558 |
+| 1336 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-112.svg" width="32" height="46" alt="p" title="p · Light Gray"> | [『死神ももえ』](Monster-1336-momoe-shinigami)<br>Momoe Shinigami | 78 | 3 | 190 | 35d100 | 50 | 558 |
 | 824 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-112.svg" width="32" height="46" alt="p" title="p · Light Gray"> | [理想の戦士『ベネディクト』](Monster-824-benedict-the-ideal-warrior)<br>Benedict, the Ideal Warrior | 79 | 1 | 130 | 69d100 | 100 | 38500 |
 | 865 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-83.svg" width="32" height="46" alt="S" title="S · Brown"> | [ロゥフ](Monster-865-lourph)<br>Lourph | 79 | 7 | 140 | 23d7 | 110 | 3333 |
 | 931 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> | [銀河皇帝『カル・ダームIII世』](Monster-931-caldarm-the-third)<br>Caldarm the Third | 79 | 5 | 130 | 60d100 | 200 | 32000 |
@@ -134,4 +135,4 @@ Monsters native to dungeon level 70–99 (122). Click a name for its detail page
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-14 04:02 UTC · hengband `559732b34f` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-18 12:10 UTC · hengband `7d73047533` · `tools/generate-wiki.mjs`

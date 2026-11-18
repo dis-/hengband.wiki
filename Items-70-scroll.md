@@ -38,7 +38,7 @@ Base items of type 巻物 / Scroll (tval 70) — 54 entries.
 | 194 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-63.svg" width="32" height="46" alt="?" title="? · White"> | トラップ感知<br>Trap Detection | 5 | 5:1, 10:1 | 5 | 35 |  |  |  | 0 |  |  | 魍四 後両 欠縦<br>sri nelgun |
 | 197 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-63.svg" width="32" height="46" alt="?" title="? · White"> | ドア/階段感知<br>Door/Stair Location | 5 | 5:1, 10:1 | 5 | 35 |  |  |  | 0 |  |  | 七 乱能 興飛<br>sehsat ulkab |
 | 201 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-63.svg" width="32" height="46" alt="?" title="? · White"> | 透明物体感知<br>Detect Invisible | 1 | 1:1 | 5 | 15 |  |  |  | 0 |  |  | 無 日翔 惨魍<br>stafoo lechi |
-| 210 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-63.svg" width="32" height="46" alt="?" title="? · White"> | 空腹充足<br>Satisfy Hunger | 5 |  | 5 | 10 |  |  |  | 0 |  |  | 代風 軽地 感故<br>kli ing tadalf |
+| 210 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-63.svg" width="32" height="46" alt="?" title="? · White"> | 空腹充足<br>Satisfy Hunger | 5 | 自然生成なし / Not generated | 5 | 10 |  |  |  | 0 |  |  | 代風 軽地 感故<br>kli ing tadalf |
 | 217 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-63.svg" width="32" height="46" alt="?" title="? · White"> | 天恵<br>Blessing | 1 | 1:1 | 5 | 15 |  |  |  | 0 |  |  | 断縦 純 絶根<br>ooder dokrog |
 | 218 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-63.svg" width="32" height="46" alt="?" title="? · White"> | 聖唱歌<br>Holy Chant | 10 | 10:1 | 5 | 40 |  |  |  | 0 |  |  | 火回 絶胆 柳<br>nihum khomar |
 | 219 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-63.svg" width="32" height="46" alt="?" title="? · White"> | 聖祈言<br>Holy Prayer | 25 | 25:1 | 5 | 80 |  |  |  | 0 |  |  | 刀 生動 尾毒<br>wexab jahnag |
@@ -250,4 +250,4 @@ Base items of type 巻物 / Scroll (tval 70) — 54 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-18 12:11 UTC · hengband `7d73047533` · `tools/generate-wiki.mjs`

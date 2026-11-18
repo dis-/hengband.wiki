@@ -27,7 +27,7 @@ Base items of type 杖 / Staff (tval 55) — 33 entries.
 | 312 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-95.svg" width="32" height="46" alt="_" title="_ · Brown"> | 軽傷の治癒<br>Cure Light Wounds | 5 | 5:1 | 50 | 350 | 1d2 | 0 |  | 12 |  |  | 黒檀の<br>Ironwood |
 | 319 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-95.svg" width="32" height="46" alt="_" title="_ · Red"> | 癒し<br>Curing | 25 | 25:1 | 50 | 1000 | 1d2 | 0 |  | 8 |  |  | 杉の<br>Redwood |
 | 329 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-95.svg" width="32" height="46" alt="_" title="_ · Brown"> | 体力回復<br>Healing | 70 | 70:2 | 50 | 15000 | 1d2 | 0 |  | 4 |  |  | ルーンの<br>Runed |
-| 325 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-95.svg" width="32" height="46" alt="_" title="_ · Green"> | 賢者<br>the Magi | 100 | 100:255 | 50 | 100000 | 1d2 | 0 |  | 5 |  |  | ヤドリギの<br>Mistletoe |
+| 325 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-95.svg" width="32" height="46" alt="_" title="_ · Green"> | 賢者<br>the Magi | 100 | 自然生成なし / Not generated | 50 | 100000 | 1d2 | 0 |  | 5 |  |  | ヤドリギの<br>Mistletoe |
 | 311 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-95.svg" width="32" height="46" alt="_" title="_ · Light Brown"> | スリープ・モンスター<br>Sleep Monsters | 10 | 10:1 | 50 | 700 | 1d2 | 0 |  | 12 |  |  | ブナの<br>Hickory |
 | 310 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-95.svg" width="32" height="46" alt="_" title="_ · Light Brown"> | スロウ・モンスター<br>Slow Monsters | 10 | 10:1 | 50 | 800 | 1d2 | 0 |  | 12 |  |  | ツガの<br>Hemlock |
 | 314 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-95.svg" width="32" height="46" alt="_" title="_ · Brown"> | スピード<br>Speed | 40 | 40:1 | 50 | 3000 | 1d2 | 0 |  | 8 |  |  | マホガニーの<br>Mahogany |
@@ -40,7 +40,7 @@ Base items of type 杖 / Staff (tval 55) — 33 entries.
 | 307 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-95.svg" width="32" height="46" alt="_" title="_ · Light Brown"> | \*破壊\*<br>\*Destruction\* | 50 | 50:1 | 50 | 7500 | 1d2 | 0 |  | 5 |  |  | ミズキの<br>Dogwood |
 | 608 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-95.svg" width="32" height="46" alt="_" title="_ · Yellow"> | 死人返し<br>Animate Dead | 35 | 35:1 | 50 | 800 | 1d2 | 0 |  | 8 |  |  | 金色の<br>Golden |
 | 629 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-95.svg" width="32" height="46" alt="_" title="_ · Gray"> | 魔力の嵐<br>Mana Storm | 85 | 85:4 | 50 | 7000 | 1d2 | 0 |  | 5 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない |  | トネリコの<br>Ashen |
-| 658 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-95.svg" width="32" height="46" alt="_" title="_ · Gray"> | 杖<br>Staff | 1 |  | 50 | 20 | 1d2 | 0 |  | 20 | 完全名表示 |  | 月桂樹の<br>Gnarled |
+| 658 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-95.svg" width="32" height="46" alt="_" title="_ · Gray"> | 杖<br>Staff | 1 | 自然生成なし / Not generated | 50 | 20 | 1d2 | 0 |  | 20 | 完全名表示 |  | 月桂樹の<br>Gnarled |
 ---
 
 ### 凡例 / Legend
@@ -229,4 +229,4 @@ Base items of type 杖 / Staff (tval 55) — 33 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-18 12:11 UTC · hengband `7d73047533` · `tools/generate-wiki.mjs`

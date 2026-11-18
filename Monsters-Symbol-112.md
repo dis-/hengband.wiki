@@ -172,7 +172,7 @@ Monsters displayed as `p` on screen (174).
 | 818 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-112.svg" width="32" height="46" alt="p" title="p · Violet"> | [『サウロンの口』](Monster-818-the-mouth-of-sauron)<br>The Mouth of Sauron | 78 | 3 | 130 | 70d100 | 100 | 38000 |
 | 819 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-112.svg" width="32" height="46" alt="p" title="p · Yellow"> | [悪の魔術師『クリングゾール』](Monster-819-klingsor-evil-master-of-magic)<br>Klingsor, Evil Master of Magic | 78 | 3 | 130 | 70d100 | 100 | 40000 |
 | 820 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-112.svg" width="32" height="46" alt="p" title="p · Red"> | [アヴァロンの主『コーウィン』](Monster-820-corwin-lord-of-avalon)<br>Corwin, Lord of Avalon | 78 | 1 | 130 | 59d100 | 100 | 35500 |
-| 1336 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-112.svg" width="32" height="46" alt="p" title="p · Light Gray"> | [『死神ももえ』 ](Monster-1336-momoe-shinigami)<br>Momoe Shinigami | 78 | 3 | 190 | 35d100 | 50 | 558 |
+| 1336 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-112.svg" width="32" height="46" alt="p" title="p · Light Gray"> | [『死神ももえ』](Monster-1336-momoe-shinigami)<br>Momoe Shinigami | 78 | 3 | 190 | 35d100 | 50 | 558 |
 | 824 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-112.svg" width="32" height="46" alt="p" title="p · Light Gray"> | [理想の戦士『ベネディクト』](Monster-824-benedict-the-ideal-warrior)<br>Benedict, the Ideal Warrior | 79 | 1 | 130 | 69d100 | 100 | 38500 |
 | 931 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-112.svg" width="32" height="46" alt="p" title="p · Dark Gray"> | [銀河皇帝『カル・ダームIII世』](Monster-931-caldarm-the-third)<br>Caldarm the Third | 79 | 5 | 130 | 60d100 | 200 | 32000 |
 | 1139 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-112.svg" width="32" height="46" alt="p" title="p · Brown"> | [遍在する意識『岩倉玲音』](Monster-1139-lain-the-master-of-wired)<br>lain, the Master of Wired | 80 | 3 | 130 | 130d50 | 100 | 90000 |
@@ -186,4 +186,4 @@ Monsters displayed as `p` on screen (174).
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-18 12:10 UTC · hengband `7d73047533` · `tools/generate-wiki.mjs`

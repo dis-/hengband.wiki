@@ -11,7 +11,7 @@ Base items of type アミュレット / Amulet (tval 40) — 31 entries.
 | 172 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-34.svg" width="32" height="46" alt="&quot;" title="&quot; · Light Brown"> | 破壊<br>Destruction | 50 | 50:1 | 3 | 0 | 7d7 | 0 | (-5,-5) [+5] | -5 | 呪い, HEAVY_CURSE, 腕力, 知能, 賢さ, 器用さ, 耐久力, 魅力, TY_CURSE, NO_TELE, NO_MAGIC, REGEN, RANDOM_CURSE2 |  | 青銅の<br>Bronze |
 | 166 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-gray-34.svg" width="32" height="46" alt="&quot;" title="&quot; · Light Gray"> | テレポート<br>Teleportation | 15 | 15:1 | 3 | 250 |  |  |  | 0 | テレポート, 呪い |  | めのうの<br>Agate |
 | 169 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-34.svg" width="32" height="46" alt="&quot;" title="&quot; · White"> | 装飾<br>Adornment | 15 | 15:1 | 3 | 20 |  |  |  | 0 |  |  | 骨の<br>Bone |
-| 167 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-34.svg" width="32" height="46" alt="&quot;" title="&quot; · White"> | 遅消化<br>Slow Digestion | 15 | 15:255 | 3 | 200 |  |  |  | 0 | SLOW_DIGEST |  | 象牙の<br>Ivory |
+| 167 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-34.svg" width="32" height="46" alt="&quot;" title="&quot; · White"> | 遅消化<br>Slow Digestion | 15 | 自然生成なし / Not generated | 3 | 200 |  |  |  | 0 | SLOW_DIGEST |  | 象牙の<br>Ivory |
 | 168 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-34.svg" width="32" height="46" alt="&quot;" title="&quot; · Dark Gray"> | 耐酸<br>Resist Acid | 20 | 20:1 | 3 | 300 |  |  |  | 0 | 耐酸, 酸で劣化しない |  | 黒曜石の<br>Obsidian |
 | 165 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-34.svg" width="32" height="46" alt="&quot;" title="&quot; · White"> | 探索<br>Searching | 15 | 15:8, 30:4 | 3 | 1500 |  |  |  | 0 | 探索, INFRA |  | サンゴの<br>Coral |
 | 163 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-34.svg" width="32" height="46" alt="&quot;" title="&quot; · Yellow"> | 知性<br>Brilliance | 50 | 30:4 | 3 | 5000 |  |  |  | 0 | 知能, 賢さ, 魅力, 知能維持, 賢さ維持, 魅力維持 |  | 琥珀の<br>Amber |
@@ -227,4 +227,4 @@ Base items of type アミュレット / Amulet (tval 40) — 31 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-18 12:11 UTC · hengband `7d73047533` · `tools/generate-wiki.mjs`

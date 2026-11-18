@@ -412,8 +412,10 @@ const FOOD_LABEL = {
 
 function sourceExpr(source) {
   const src = (source || "").trim();
-  const fm = src.match(/^format\("([^"]+)"\s*,\s*([\s\S]+)\)$/);
+  // printf 形式の format("%s%d", ...) と fmt::format("{}{}", ...) の両方を読む
+  const fm = src.match(/^(?:fmt::)?format\("([^"]+)"\s*,\s*([\s\S]+)\)$/);
   if (fm) {
+    fm[1] = fm[1].replace(/^\{\}/, "%s").replace(/\{\}/g, "%d");
     const args = splitTopLevel(fm[2]);
     const label = { KWD_DAM: "ダメージ", KWD_DURATION: "期間", KWD_SPHERE: "範囲", KWD_POWER: "パワー" }[args[0]?.trim()] || args[0]?.trim() || "";
     const a = args.slice(1).map((x) => sourceExpr(x));
@@ -602,7 +604,8 @@ const HANDLERS = {
       const v = getPath(e, "itemkind.type_value");
       return v == null ? "" : bothOf(L, "itemType", String(v));
     },
-    "@rarity": (e) => (e.allocations || []).map((x) => `${x.depth}:${x.rarity}`).join(", "),
+    // natural_generation: false の品（宝の地図など）は自然には生成されないので、その旨を書く
+    "@rarity": (e) => (e.natural_generation === false ? "自然生成なし / Not generated" : (e.allocations || []).map((x) => `${x.depth}:${x.rarity}`).join(", ")),
     "@bonuses": (e) => {
       const h = e.hit_bonus || 0, d = e.damage_bonus || 0, ac = e.ac_bonus || 0;
       let s = "";
@@ -1881,18 +1884,31 @@ function buildFlatSingle(cat, file, titleJa, titleEn) {
   ];
 }
 
-// Per-spell level/cost/fail for the 3 technic realms (src/spell/technic-info-table.cpp
-// `technic_info[NUM_TECHNIC][32]`, each entry {level, mana, fail, exp}). Order = Music,
-// Hissatsu, Hex (RealmType MUSIC/HISSATSU/HEX). These are NOT class-dependent, unlike the
-// magic realms whose per-spell cost lives in the class-magic tables.
+// Per-spell level/cost/fail for the 3 technic realms (Music, Hissatsu, Hex).
+// Since #5905 the values are the base values in SpellDefinitions.jsonc
+// (learn_level / mana_cost / difficulty per spell); the old fixed table
+// src/spell/technic-info-table.cpp (`technic_info`) was removed. Older sources
+// without the base values fall back to that C++ table.
 function parseTechnicInfo() {
+  const realmNames = ["MUSIC", "HISSATSU", "HEX"];
+  const out = new Map();
+  for (const realm of D.Spell || []) {
+    if (!realmNames.includes(realm.name)) continue;
+    const entries = [];
+    for (const book of realm.books || []) {
+      for (const s of book.spells || []) {
+        if (s.learn_level === undefined) continue;
+        entries[Number(s.spell_id)] = { level: Number(s.learn_level), mana: Number(s.mana_cost), fail: Number(s.difficulty) };
+      }
+    }
+    if (entries.length) out.set(realm.name, entries);
+  }
+  if (out.size === realmNames.length) return out;
   const src = readSource("src/spell/technic-info-table.cpp");
   const at = src.indexOf("technic_info");
   const body = extractBalanced(src, src.indexOf("{", src.indexOf("=", at)));
-  const realmNames = ["MUSIC", "HISSATSU", "HEX"];
-  const out = new Map();
   splitTopLevel(body).forEach((block, i) => {
-    if (!realmNames[i]) return;
+    if (!realmNames[i] || out.has(realmNames[i])) return;
     const entries = [...block.matchAll(/\{\s*(-?\d+)\s*,\s*(-?\d+)\s*,\s*(-?\d+)\s*,\s*(-?\d+)\s*\}/g)].map((m) => ({
       level: Number(m[1]),
       mana: Number(m[2]),

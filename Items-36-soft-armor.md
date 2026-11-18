@@ -8,7 +8,7 @@ Base items of type 軽鎧 / Soft Armor (tval 36) — 18 entries.
 
 | ID / ID | 記号 / Sym | 名前 / Name | 階層 / Lvl | 希少度 / Rarity | 重量 / Wt | 価格 / Cost | ダイス / Dice | AC / AC | 補正 / Bonuses | パラメータ / Pval | フラグ / Flags | 発動 / Activate | 未鑑定名 / Flavor |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 580 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-126.svg" width="32" height="46" alt="~" title="~ · White"> | Ｔシャツ<br>T-shirt | 1 | 1:255 | 10 | 0 | 1d1 | 1 |  | 0 |  |  |  |
+| 580 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-126.svg" width="32" height="46" alt="~" title="~ · White"> | Ｔシャツ<br>T-shirt | 1 | 自然生成なし / Not generated | 10 | 0 | 1d1 | 1 |  | 0 |  |  |  |
 | 102 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-40.svg" width="32" height="46" alt="(" title="( · Dark Gray"> | 汚れたボロ服<br>Filthy Rag | 0 | 0:1 | 20 | 1 |  | 1 | [-1] | 0 |  |  |  |
 | 101 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-40.svg" width="32" height="46" alt="(" title="( · Blue"> | ローブ<br>Robe | 1 | 1:1, 50:1 | 20 | 4 |  | 2 |  | 0 |  |  |  |
 | 558 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-40.svg" width="32" height="46" alt="(" title="( · White"> | 紙甲<br>Paper Armour | 5 | 7:2 | 30 | 50 | 1d1 | 4 |  | 0 |  |  |  |
@@ -24,7 +24,7 @@ Base items of type 軽鎧 / Soft Armor (tval 36) — 18 entries.
 | 653 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-40.svg" width="32" height="46" alt="(" title="( · Dark Gray"> | 黒装束<br>Black Clothes | 15 | 40:4 | 80 | 5000 | 1d1 | 4 | [+12] | 1 | STEALTH, 火炎で劣化しない |  |  |
 | 561 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-40.svg" width="32" height="46" alt="(" title="( · Light Brown"> | 皮石よろい<br>Stone and Hide Armour | 15 | 15:7 | 200 | 1000 | 1d1 | 15 | (-1,+0) | 0 |  |  |  |
 | 614 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-40.svg" width="32" height="46" alt="(" title="( · Violet"> | 危ない水着<br>Sexy Swimsuit | 30 | 30:20, 50:8 | 2 | 78000 |  | 0 |  | 0 | 酸で劣化しない, 電撃で劣化しない, 火炎で劣化しない, 冷気で劣化しない, AGGRAVATE |  |  |
-| 645 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-40.svg" width="32" height="46" alt="(" title="( · Dark Gray"> | ローブ<br>Robe | 1 | 1:255 | 20 | 4 |  | 0 |  | 0 |  |  |  |
+| 645 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-40.svg" width="32" height="46" alt="(" title="( · Dark Gray"> | ローブ<br>Robe | 1 | 自然生成なし / Not generated | 20 | 4 |  | 0 |  | 0 |  |  |  |
 | 623 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-40.svg" width="32" height="46" alt="(" title="( · Yellow"> | 服<br>Clothes | 1 |  | 10 | 1000000 |  |  |  | 0 | 即アーティファクト化 |  |  |
 ---
 
@@ -214,4 +214,4 @@ Base items of type 軽鎧 / Soft Armor (tval 36) — 18 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-18 12:11 UTC · hengband `7d73047533` · `tools/generate-wiki.mjs`

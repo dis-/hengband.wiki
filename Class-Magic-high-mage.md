@@ -419,7 +419,7 @@ Spells the ハイ=メイジ / High-Mage class can learn, grouped by realm (learn
 | 魔剣化<br>Swords to runeswords | 25 | 15 | 50 |
 | 混乱の手<br>Touch of confusion | 30 | 12 | 60 |
 | 肉体強化<br>Building up | 35 | 10 | 60 |
-| 反テレポート結界<br>Anti teleport barrier | 40 | 16 | 70 |
+| 反テレポート結界<br>Anti-teleport barrier | 40 | 16 | 70 |
 | 衝撃のクローク<br>Cloak of shock | 15 | 8 | 20 |
 | 致命傷の治癒<br>Cure critical wounds | 18 | 15 | 50 |
 | 呪力封入<br>Recharging | 22 | 10 | 65 |
@@ -428,13 +428,13 @@ Spells the ハイ=メイジ / High-Mage class can learn, grouped by realm (learn
 | 影のクローク<br>Cloak of shadow | 30 | 20 | 60 |
 | 苦痛を魔力に<br>Pain to mana | 36 | 22 | 70 |
 | 目には目を<br>Eye for an eye | 40 | 28 | 70 |
-| 反増殖結界<br>Anti multiply barrier | 5 | 6 | 35 |
+| 反増殖結界<br>Anti-multiply barrier | 5 | 6 | 35 |
 | 全復活<br>Restoration | 22 | 24 | 70 |
 | 呪力吸収<br>Drain curse power | 25 | 2 | 65 |
 | 吸血の刃<br>Swords to vampires | 32 | 20 | 50 |
 | 朦朧の言葉<br>Word of stun | 35 | 35 | 70 |
 | 影移動<br>Moving into shadow | 38 | 32 | 70 |
-| 反魔法結界<br>Anti magic barrier | 42 | 24 | 70 |
+| 反魔法結界<br>Anti-magic barrier | 42 | 24 | 70 |
 | 復讐の宣告<br>Revenge sentence | 46 | 45 | 80 |
 
 ---
@@ -540,4 +540,4 @@ Spells the ハイ=メイジ / High-Mage class can learn, grouped by realm (learn
 
 > 🤖 このページは `lib/edit/ClassMagicDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ClassMagicDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-09-10 01:44 UTC · hengband `9ca375aff8` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-18 12:10 UTC · hengband `7d73047533` · `tools/generate-wiki.mjs`

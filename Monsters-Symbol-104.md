@@ -25,7 +25,7 @@ Monsters displayed as `h` on screen (65).
 | 178 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-violet-104.svg" width="32" height="46" alt="h" title="h · Violet"> | [ダークエルフ・メイジ](Monster-178-dark-elven-mage)<br>Dark elven mage | 10 | 1 | 120 | 7d10 | 16 | 50 |
 | 182 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-dark-gray-104.svg" width="32" height="46" alt="h" title="h · Dark Gray"> | [ダークエルフ戦士](Monster-182-dark-elven-warrior)<br>Dark elven warrior | 10 | 1 | 110 | 10d11 | 16 | 50 |
 | 201 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-104.svg" width="32" height="46" alt="h" title="h · Gray"> | [フィオナの影の怪物](Monster-201-shadow-creature-of-fiona)<br>Shadow Creature of Fiona | 10 | 2 | 110 | 9d8 | 12 | 35 |
-| 1166 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-104.svg" width="32" height="46" alt="h" title="h · Yellow"> | [チーターマン『アリエス』 ](Monster-1166-aries-the-youngest-cheetahmen)<br>Aries, the youngest cheetahmen | 11 | 1 | 110 | 15d15 | 30 | 200 |
+| 1166 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-104.svg" width="32" height="46" alt="h" title="h · Yellow"> | [チーターマン『アリエス』](Monster-1166-aries-the-youngest-cheetahmen)<br>Aries, the youngest cheetahmen | 11 | 1 | 110 | 15d15 | 30 | 200 |
 | 226 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-blue-104.svg" width="32" height="46" alt="h" title="h · Blue"> | [ダークエルフ・プリースト](Monster-226-dark-elven-priest)<br>Dark elven priest | 12 | 1 | 115 | 7d10 | 30 | 50 |
 | 1167 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-104.svg" width="32" height="46" alt="h" title="h · Yellow"> | [チーターマン『ヘラクレス』](Monster-1167-hercules-the-second-eldest-cheetahmen)<br>Hercules, the second eldest cheetahmen | 12 | 1 | 110 | 15d16 | 35 | 250 |
 | 248 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-104.svg" width="32" height="46" alt="h" title="h · Light Blue"> | [ニクシー](Monster-248-nixie)<br>Nixie | 14 | 1 | 110 | 16d10 | 45 | 60 |
@@ -77,4 +77,4 @@ Monsters displayed as `h` on screen (65).
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-10-19 12:41 UTC · hengband `c125b7fbc1` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-18 12:10 UTC · hengband `7d73047533` · `tools/generate-wiki.mjs`

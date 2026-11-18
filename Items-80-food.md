@@ -28,13 +28,13 @@ Base items of type 食料 / Food (tval 80) — 27 entries.
 | 18 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-44.svg" width="32" height="46" alt="," title=", · White"> | 腕力復活<br>Restore Strength | 20 | 20:1 | 1 | 350 |  |  |  | 500 |  |  | 白い<br>White |
 | 11 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-44.svg" width="32" height="46" alt="," title=", · Gray"> | 耐久力復活<br>Restore Constitution | 20 | 20:1 | 1 | 350 |  |  |  | 500 |  |  | グレーの<br>Grey |
 | 12 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-44.svg" width="32" height="46" alt="," title=", · Light Blue"> | 全復活<br>Restoring | 20 | 20:8, 30:4, 40:1 | 1 | 1000 |  |  |  | 500 |  |  | 空色の<br>Light Blue |
-| 22 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-44.svg" width="32" height="46" alt="," title=", · Light Brown"> | ビスケット<br>Hard Biscuit | 0 |  | 2 | 1 |  |  |  | 500 |  |  |  |
-| 23 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-44.svg" width="32" height="46" alt="," title=", · Brown"> | 乾し肉<br>Strip of Venison | 0 |  | 2 | 2 |  |  |  | 1500 |  |  |  |
+| 22 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-44.svg" width="32" height="46" alt="," title=", · Light Brown"> | ビスケット<br>Hard Biscuit | 0 | 自然生成なし / Not generated | 2 | 1 |  |  |  | 500 |  |  |  |
+| 23 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-brown-44.svg" width="32" height="46" alt="," title=", · Brown"> | 乾し肉<br>Strip of Venison | 0 | 自然生成なし / Not generated | 2 | 2 |  |  |  | 1500 |  |  |  |
 | 21 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-brown-44.svg" width="32" height="46" alt="," title=", · Light Brown"> | 食料<br>Ration of Food | 0 | 0:1, 5:1, 10:1, 20:1 | 10 | 3 |  |  |  | 5000 |  |  |  |
 | 24 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-green-44.svg" width="32" height="46" alt="," title=", · Green"> | スライムモルド<br>Slime Mold | 1 | 1:1 | 5 | 2 |  |  |  | 3000 |  |  |  |
 | 25 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-44.svg" width="32" height="46" alt="," title=", · Light Blue"> | エルフの行糧<br>Piece of Elvish Waybread | 5 | 5:1, 10:1 | 3 | 30 |  |  |  | 7500 |  |  |  |
-| 26 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-44.svg" width="32" height="46" alt="," title=", · Yellow"> | 高級エール<br>Pint of Fine Ale | 0 |  | 5 | 1 |  |  |  | 500 |  |  |  |
-| 27 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-44.svg" width="32" height="46" alt="," title=", · Red"> | 高級ワイン<br>Pint of Fine Wine | 0 |  | 10 | 2 |  |  |  | 1000 |  |  |  |
+| 26 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-yellow-44.svg" width="32" height="46" alt="," title=", · Yellow"> | 高級エール<br>Pint of Fine Ale | 0 | 自然生成なし / Not generated | 5 | 1 |  |  |  | 500 |  |  |  |
+| 27 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-red-44.svg" width="32" height="46" alt="," title=", · Red"> | 高級ワイン<br>Pint of Fine Wine | 0 | 自然生成なし / Not generated | 10 | 2 |  |  |  | 1000 |  |  |  |
 ---
 
 ### 凡例 / Legend
@@ -223,4 +223,4 @@ Base items of type 食料 / Food (tval 80) — 27 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-18 12:11 UTC · hengband `7d73047533` · `tools/generate-wiki.mjs`

@@ -1,4 +1,4 @@
-# ★運命のオーブ / The Orb of Fate 
+# ★運命のオーブ / The Orb of Fate
 
 [← 光源のアーティファクト / Lite Artifacts](Artifacts-39-lite) ・ [アーティファクト種別一覧 / All types](Artifacts) ・ [🏠 ホーム / Home](Home)
 
@@ -26,4 +26,4 @@
 
 > 🤖 このページは `lib/edit/ArtifactDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ArtifactDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-09 07:14 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-18 12:10 UTC · hengband `7d73047533` · `tools/generate-wiki.mjs`

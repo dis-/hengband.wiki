@@ -1,8 +1,8 @@
 # 記号 `H` のモンスター / Monsters with symbol `H`
 
-画面上で `H` と表示されるモンスター（40 種）。
+画面上で `H` と表示されるモンスター（41 種）。
 
-Monsters displayed as `H` on screen (40).
+Monsters displayed as `H` on screen (41).
 
 [← 記号から探す / Browse by symbol](Monsters-by-Symbol) · [モンスター索引 / Index](Monsters)
 
@@ -48,8 +48,9 @@ Monsters displayed as `H` on screen (40).
 | 1332 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-gray-72.svg" width="32" height="46" alt="H" title="H · Gray"> | [巨獣『ヅガッダグドマネング』](Monster-1332-the-zguddagdmanaing-gigantic-beast)<br>The Zguddagdmanaing Gigantic-Beast | 67 | 3 | 100 | 111d111 | 111 | 25000 |
 | 796 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-blue-72.svg" width="32" height="46" alt="H" title="H · Light Blue"> | [『ノーサ』](Monster-796-the-norsa)<br>The Norsa | 70 | 4 | 130 | 100d100 | 125 | 47500 |
 | 810 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-light-red-72.svg" width="32" height="46" alt="H" title="H · Light Red"> | [『ヰ=ゴロゥナク』](Monster-810-y-golonac)<br>Y'golonac | 75 | 1 | 120 | 130d99 | 160 | 32500 |
+| 1419 | <img src="https://raw.githubusercontent.com/wiki/dis-/hengband/images/glyph-white-72.svg" width="32" height="46" alt="H" title="H · White"> | [邪神『モッコス』](Monster-1419-m-o-c-c-o-s-the-evil-goddess)<br>M.O.C.C.O.S, the Evil Goddess | 76 | 3 | 130 | 60d100 | 150 | 35000 |
 ---
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-10-19 12:41 UTC · hengband `c125b7fbc1` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-18 12:10 UTC · hengband `7d73047533` · `tools/generate-wiki.mjs`

@@ -50,7 +50,7 @@
 
 ## 解説 / Lore
 
-> この今では小人のような男が審判の宝石を使ってこの宇宙を作り上げた。少なくともあなたはそう聞かされてきた。彼はたとえ今でもその力を持っていたとしても、もう理性をほとんど失っている。”かれは小さな男だった。いや、ちっちゃなといった方がいいかもしれない。身長150センチぐらいで、せむしだ。ぼくと同じように、頭髪もひげももじゃもじゃに伸びている。そのものすごい毛のかたまりの中で、唯一の特長は、長い鈎鼻と、ほとんど真っ黒な目だ。今は、光がまぶしくて、その目をしかめている。…ドワーキン「こっちはオベロン様の捕虜だから」　コーウィン：「へーえ？　父があんたを監禁したなんて、だれも知らなかった」　かれがすすり泣くのが聞こえた。「うん」かれはしばらくして、いった。「あの方はわしを信用してなかった」「なぜ？」「アンバーを破壊する方法を思いついたといったのさ。それを詳しく説明したら、監禁されちまった」”（ロジャー・ゼラズニイ、岡部宏之訳「アンバーの九王子」早川書房、pp.263-264）
+> この今では小人のような男が審判の宝石を使ってこの宇宙を作り上げた。少なくともあなたはそう聞かされてきた。彼はたとえ今でもその力を持っていたとしても、もう理性をほとんど失っている。“かれは小さな男だった。いや、ちっちゃなといった方がいいかもしれない。身長150センチぐらいで、せむしだ。ぼくと同じように、頭髪もひげももじゃもじゃに伸びている。そのものすごい毛のかたまりの中で、唯一の特長は、長い鈎鼻と、ほとんど真っ黒な目だ。今は、光がまぶしくて、その目をしかめている。…ドワーキン「こっちはオベロン様の捕虜だから」　コーウィン：「へーえ？　父があんたを監禁したなんて、だれも知らなかった」　かれがすすり泣くのが聞こえた。「うん」かれはしばらくして、いった。「あの方はわしを信用してなかった」「なぜ？」「アンバーを破壊する方法を思いついたといったのさ。それを詳しく説明したら、監禁されちまった」”（ロジャー・ゼラズニイ、岡部宏之訳「アンバーの九王子」早川書房、pp.263-264）
 
 > Once this now gnomish creature created the universe with the Jewel of Judgement - or so you have been told. There is little sanity left in his present form even if he still has the power. "He was a small man. Tiny, might be an even better word. He was around five feet tall and a hunchback. His hair and beard were as heavy as (Corwin's). The only distinguishing features in that great mass of fur were his long, hook nose and his almost black eyes, now squinted against the light... Dworkin: 'I am Oberon's prisoner.' Corwin: 'Oh? None of us knew that Dad had locked you up.' (Corwin) heard (Dworkin) weeping. 'Yes,' he said after a long time. 'He didn't trust me.' 'Why not?' 'I told him I'd thought of a way to destroy Amber. I described it to him, and he locked me in.'"
 
@@ -58,4 +58,4 @@
 
 > 🤖 このページは `lib/edit/MonraceDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/MonraceDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-09 08:50 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-18 12:10 UTC · hengband `7d73047533` · `tools/generate-wiki.mjs`
