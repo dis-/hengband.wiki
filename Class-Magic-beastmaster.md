@@ -10,40 +10,36 @@ Spells the 魔獣使い / BeastMaster class can learn, grouped by realm (learn l
 
 [📖 各呪文の効果・詳細効果 / Spell effects → トランプ領域](Spell-Trump)
 
+得意さの段階 / Aptitude: **-2** · 個別の段階 / Per-spell: 蜘蛛のカード 0, 動物のカード 0, 移動のカード 0, カミカゼのカード 0, スピード・モンスター 0, 位置交換のカード 0, 爬虫類のカード 0, モンスターのカード 0, ハウンドのカード 0, 予見のカード 0, 知識のカード 0, 回復モンスター 0, ドラゴンのカード 0, 古代ドラゴンのカード 0
+
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
-| ショート・テレポート<br>Phase Door | 5 | 3 | 25 | 3 |
+| ショート・テレポート<br>Phase Door | 2 | 1 | 31 | 3 |
 | 蜘蛛のカード<br>Trump Spiders | 3 | 3 | 25 | 4 |
-| シャッフル<br>Shuffle | 8 | 7 | 37 | 8 |
-| フロア・リセット<br>Reset Recall | 12 | 12 | 40 | 8 |
-| テレポート<br>Teleport | 16 | 15 | 20 | 4 |
-| 感知のカード<br>Trump Spying | 20 | 25 | 30 | 6 |
-| テレポート・モンスター<br>Teleport Away | 24 | 30 | 30 | 5 |
-| 動物のカード<br>Trump Animals | 21 | 22 | 30 | 8 |
-| 移動のカード<br>Trump Reach | 32 | 30 | 40 | 8 |
-| カミカゼのカード<br>Trump Kamikaze | 23 | 25 | 35 | 9 |
-| 幻霊召喚<br>Phantasmal Servant | 99 | 0 | 0 | 0 |
-| スピード・モンスター<br>Haste Monster | 29 | 28 | 40 | 12 |
-| テレポート・レベル<br>Teleport Level | 37 | 50 | 35 | 10 |
-| 次元の扉<br>Dimension Door | 40 | 45 | 45 | 12 |
-| 帰還の呪文<br>Word of Recall | 42 | 60 | 40 | 15 |
-| 怪物追放<br>Banish | 44 | 80 | 35 | 12 |
-| 位置交換のカード<br>Swap Position | 20 | 32 | 65 | 40 |
-| アンデッドのカード<br>Trump Undead | 99 | 0 | 0 | 0 |
-| 爬虫類のカード<br>Trump Reptile | 23 | 26 | 35 | 30 |
-| モンスターのカード<br>Trump Monsters | 25 | 25 | 35 | 9 |
-| ハウンドのカード<br>Trump Hounds | 27 | 30 | 35 | 35 |
-| トランプの刃<br>Trump Branding | 40 | 100 | 40 | 100 |
-| 人間トランプ<br>Living Trump | 45 | 120 | 45 | 250 |
-| サイバーデーモンのカード<br>Trump Cyberdemon | 99 | 0 | 0 | 0 |
-| 予見のカード<br>Trump Divination | 33 | 35 | 30 | 50 |
-| 知識のカード<br>Trump Lore | 38 | 60 | 45 | 100 |
-| 回復モンスター<br>Heal Monster | 32 | 50 | 40 | 150 |
-| ドラゴンのカード<br>Trump Dragon | 36 | 80 | 40 | 150 |
-| 隕石のカード<br>Trump Meteor | 99 | 0 | 0 | 0 |
-| デーモンのカード<br>Trump Demon | 99 | 0 | 0 | 0 |
-| 地獄のカード<br>Trump Greater Undead | 99 | 0 | 0 | 0 |
-| 古代ドラゴンのカード<br>Trump Ancient Dragon | 47 | 100 | 40 | 220 |
+| シャッフル<br>Shuffle | 8 | 7 | 43 | 8 |
+| フロア・リセット<br>Reset Recall | 9 | 8 | 46 | 8 |
+| テレポート<br>Teleport | 11 | 9 | 26 | 4 |
+| 感知のカード<br>Trump Spying | 16 | 16 | 36 | 6 |
+| テレポート・モンスター<br>Teleport Away | 20 | 20 | 36 | 5 |
+| 動物のカード<br>Trump Animals | 18 | 20 | 30 | 8 |
+| 移動のカード<br>Trump Reach | 20 | 20 | 40 | 8 |
+| カミカゼのカード<br>Trump Kamikaze | 23 | 20 | 35 | 9 |
+| スピード・モンスター<br>Haste Monster | 30 | 28 | 40 | 12 |
+| テレポート・レベル<br>Teleport Level | 40 | 39 | 41 | 10 |
+| 次元の扉<br>Dimension Door | 41 | 43 | 51 | 12 |
+| 帰還の呪文<br>Word of Recall | 45 | 46 | 46 | 15 |
+| 怪物追放<br>Banish | 46 | 52 | 41 | 12 |
+| 位置交換のカード<br>Swap Position | 22 | 35 | 70 | 40 |
+| 爬虫類のカード<br>Trump Reptile | 26 | 26 | 35 | 30 |
+| モンスターのカード<br>Trump Monsters | 30 | 25 | 35 | 9 |
+| ハウンドのカード<br>Trump Hounds | 30 | 30 | 35 | 35 |
+| トランプの刃<br>Trump Branding | 41 | 91 | 46 | 100 |
+| 人間トランプ<br>Living Trump | 45 | 130 | 51 | 250 |
+| 予見のカード<br>Trump Divination | 30 | 30 | 30 | 50 |
+| 知識のカード<br>Trump Lore | 35 | 50 | 45 | 100 |
+| 回復モンスター<br>Heal Monster | 36 | 55 | 40 | 150 |
+| ドラゴンのカード<br>Trump Dragon | 39 | 80 | 40 | 150 |
+| 古代ドラゴンのカード<br>Trump Ancient Dragon | 49 | 100 | 40 | 220 |
 
 ---
 
@@ -148,4 +144,4 @@ Spells the 魔獣使い / BeastMaster class can learn, grouped by realm (learn l
 
 > 🤖 このページは `lib/edit/ClassMagicDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ClassMagicDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-23 04:51 UTC · hengband `c83aac3100` · `tools/generate-wiki.mjs`

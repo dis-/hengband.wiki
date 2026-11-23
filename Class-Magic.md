@@ -10,7 +10,7 @@ This data defines the **magic capabilities of each player class**. At the class 
 
 | 職業 / Class | 詠唱型 / Type | 能力値 / Stat | 籠手penalty / Glove | 失率上限 / Fail cap | 習得可 / Trainable | 初呪文Lv / 1st Lv | 鎧重量上限 / Armor wt |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 戦士/Warrior | 魔法なし/None | 腕力/Strength | — | — | — | 99 | 0 |
+| 戦士/Warrior | 魔法なし/None | 腕力/Strength | — | — | — | — | 0 |
 | [メイジ/Mage](Class-Magic-mage) | 仙術/Sorcery | 知能/Intelligence | ○ | — | ○ | 1 | 430 |
 | [プリースト/Priest](Class-Magic-priest) | 生命/Life | 賢さ/Wisdom | — | — | ○ | 1 | 430 |
 | [盗賊/Rogue](Class-Magic-rogue) | 仙術/Sorcery | 知能/Intelligence | ○ | ○ | ○ | 5 | 400 |
@@ -22,22 +22,22 @@ This data defines the **magic capabilities of each player class**. At the class 
 | 超能力者/Mindcrafter | 魔法なし/None | 賢さ/Wisdom | — | — | — | 1 | 400 |
 | [ハイ=メイジ/High-Mage](Class-Magic-high-mage) | 仙術/Sorcery | 知能/Intelligence | ○ | — | ○ | 1 | 430 |
 | [観光客/Tourist](Class-Magic-tourist) | 仙術/Sorcery | 知能/Intelligence | ○ | ○ | ○ | 5 | 450 |
-| ものまね師/Imitator | 魔法なし/None | 腕力/Strength | — | — | — | 99 | 0 |
+| ものまね師/Imitator | 魔法なし/None | 腕力/Strength | — | — | — | — | 0 |
 | [魔獣使い/BeastMaster](Class-Magic-beastmaster) | 仙術/Sorcery | 魅力/Charisma | — | ○ | ○ | 3 | 430 |
 | [スペルマスター/Sorcerer](Class-Magic-sorcerer) | 仙術/Sorcery | 知能/Intelligence | ○ | — | — | 1 | 40 |
-| アーチャー/Archer | 魔法なし/None | 腕力/Strength | — | — | — | 99 | 0 |
-| 魔道具術師/Magic-Eater | 魔法なし/None | 知能/Intelligence | — | — | — | 99 | 0 |
+| アーチャー/Archer | 魔法なし/None | 腕力/Strength | — | — | — | — | 0 |
+| 魔道具術師/Magic-Eater | 魔法なし/None | 知能/Intelligence | — | — | — | — | 0 |
 | 吟遊詩人/Bard | 歌/Music | 魅力/Charisma | — | — | ○ | 1 | 400 |
 | [赤魔道師/Red-Mage](Class-Magic-red-mage) | 仙術/Sorcery | 知能/Intelligence | ○ | ○ | — | 1 | 430 |
 | 剣術家/Samurai | 武芸(剣術)/Kendo | 賢さ/Wisdom | — | — | — | 0 | 0 |
 | [練気術師/ForceTrainer](Class-Magic-forcetrainer) | 生命/Life | 賢さ/Wisdom | — | ○ | ○ | 1 | 350 |
 | 青魔道師/Blue-Mage | 魔法なし/None | 知能/Intelligence | ○ | — | — | 1 | 430 |
-| 騎兵/Cavalry | 魔法なし/None | 腕力/Strength | — | — | — | 99 | 0 |
-| 狂戦士/Berserker | 魔法なし/None | 腕力/Strength | — | — | — | 99 | 0 |
-| 鍛冶師/Weaponsmith | 魔法なし/None | 腕力/Strength | — | — | — | 99 | 0 |
+| 騎兵/Cavalry | 魔法なし/None | 腕力/Strength | — | — | — | — | 0 |
+| 狂戦士/Berserker | 魔法なし/None | 腕力/Strength | — | — | — | — | 0 |
+| 鍛冶師/Weaponsmith | 魔法なし/None | 腕力/Strength | — | — | — | — | 0 |
 | 鏡使い/Mirror-Master | 魔法なし/None | 知能/Intelligence | — | — | — | 1 | 400 |
-| 忍者/Ninja | 魔法なし/None | 器用さ/Dexterity | — | — | — | 99 | 0 |
-| スナイパー/Sniper | 魔法なし/None | 器用さ/Dexterity | — | — | — | 99 | 0 |
+| 忍者/Ninja | 魔法なし/None | 器用さ/Dexterity | — | — | — | — | 0 |
+| スナイパー/Sniper | 魔法なし/None | 器用さ/Dexterity | — | — | — | — | 0 |
 | 元素使い/Elementalist | 魔法なし/None | 賢さ/Wisdom | — | — | — | 1 | 430 |
 
 ---
@@ -143,4 +143,4 @@ This data defines the **magic capabilities of each player class**. At the class 
 
 > 🤖 このページは `lib/edit/ClassMagicDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ClassMagicDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-23 04:51 UTC · hengband `c83aac3100` · `tools/generate-wiki.mjs`

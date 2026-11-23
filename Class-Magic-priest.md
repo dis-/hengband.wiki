@@ -10,391 +10,567 @@ Spells the プリースト / Priest class can learn, grouped by realm (learn lev
 
 [📖 各呪文の効果・詳細効果 / Spell effects → 生命領域](Spell-Life)
 
+得意さの段階 / Aptitude: **+2**（第二領域 / as second realm: **+1**）
+
+### 第一領域として選んだとき / As first realm
+
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
-| 軽傷の治癒<br>Cure Light Wounds | 1 | 1 | 10 | 4 |
-| 祝福<br>Bless | 1 | 2 | 15 | 4 |
-| 軽傷<br>Cause Light Wounds | 1 | 2 | 20 | 4 |
-| 光の召喚<br>Call Light | 3 | 2 | 25 | 1 |
-| 罠 & 隠し扉感知<br>Detect Doors & Traps | 3 | 3 | 27 | 2 |
-| 重傷の治癒<br>Cure Medium Wounds | 4 | 4 | 28 | 2 |
-| 解毒<br>Cure Poison | 5 | 4 | 32 | 4 |
-| 空腹充足<br>Satisfy Hunger | 7 | 5 | 38 | 4 |
-| 解呪<br>Remove Curse | 7 | 6 | 38 | 5 |
-| 重傷<br>Cause Medium Wounds | 9 | 6 | 38 | 4 |
-| 致命傷の治癒<br>Cure Critical Wounds | 9 | 7 | 40 | 4 |
-| 耐熱耐寒<br>Resist Heat and Cold | 10 | 8 | 38 | 4 |
-| 周辺感知<br>Sense Surroundings | 10 | 8 | 40 | 4 |
-| パニック・アンデッド<br>Turn Undead | 11 | 8 | 42 | 4 |
-| 体力回復<br>Healing | 20 | 16 | 60 | 7 |
-| 結界の紋章<br>Rune of Protection | 33 | 55 | 90 | 15 |
-| \*解呪\*<br>Dispel Curse | 15 | 14 | 50 | 50 |
-| 鑑識<br>Perception | 16 | 14 | 80 | 60 |
-| アンデッド退散<br>Dispel Undead | 17 | 14 | 55 | 70 |
-| 凪の刻<br>Day of the Dove | 24 | 20 | 55 | 70 |
-| 致命傷<br>Cause Critical Wounds | 25 | 20 | 70 | 120 |
-| 帰還の詔<br>Word of Recall | 25 | 25 | 80 | 250 |
-| 真実の祭壇<br>Alter Reality | 39 | 32 | 95 | 200 |
-| 真・結界<br>Warding True | 44 | 44 | 80 | 250 |
-| 不毛化<br>Sterilization | 5 | 9 | 50 | 80 |
-| 全感知<br>Detection | 15 | 14 | 50 | 100 |
-| アンデッド消滅<br>Annihilate Undead | 30 | 30 | 80 | 130 |
-| 千里眼<br>Clairvoyance | 35 | 70 | 90 | 250 |
-| 全復活<br>Restoration | 40 | 50 | 80 | 130 |
-| \*体力回復\*<br>Healing True | 40 | 40 | 80 | 200 |
-| 聖なるビジョン<br>Holy Vision | 42 | 90 | 85 | 200 |
-| 究極の耐性<br>Ultimate Resistance | 45 | 90 | 85 | 250 |
+| 軽傷の治癒<br>Cure Light Wounds | 1 | 1 | 24 | 4 |
+| 祝福<br>Bless | 1 | 1 | 29 | 4 |
+| 軽傷<br>Cause Light Wounds | 2 | 2 | 29 | 4 |
+| 光の召喚<br>Call Light | 2 | 4 | 29 | 4 |
+| 罠 & 隠し扉感知<br>Detect Doors & Traps | 3 | 5 | 29 | 4 |
+| 重傷の治癒<br>Cure Medium Wounds | 5 | 6 | 34 | 4 |
+| 解毒<br>Cure Poison | 7 | 8 | 34 | 3 |
+| 空腹充足<br>Satisfy Hunger | 9 | 10 | 39 | 3 |
+| 解呪<br>Remove Curse | 9 | 11 | 39 | 4 |
+| 重傷<br>Cause Medium Wounds | 10 | 12 | 44 | 4 |
+| 致命傷の治癒<br>Cure Critical Wounds | 11 | 13 | 44 | 4 |
+| 耐熱耐寒<br>Resist Heat and Cold | 12 | 13 | 44 | 4 |
+| 周辺感知<br>Sense Surroundings | 13 | 14 | 44 | 4 |
+| パニック・アンデッド<br>Turn Undead | 16 | 16 | 44 | 4 |
+| 体力回復<br>Healing | 23 | 21 | 49 | 5 |
+| 結界の紋章<br>Rune of Protection | 29 | 49 | 69 | 5 |
+| \*解呪\*<br>Dispel Curse | 19 | 21 | 44 | 75 |
+| 鑑識<br>Perception | 21 | 18 | 64 | 150 |
+| アンデッド退散<br>Dispel Undead | 26 | 23 | 54 | 75 |
+| 凪の刻<br>Day of the Dove | 29 | 25 | 54 | 75 |
+| 致命傷<br>Cause Critical Wounds | 29 | 25 | 64 | 75 |
+| 帰還の詔<br>Word of Recall | 29 | 39 | 74 | 115 |
+| 真実の祭壇<br>Alter Reality | 34 | 28 | 74 | 125 |
+| 真・結界<br>Warding True | 44 | 49 | 74 | 150 |
+| 不毛化<br>Sterilization | 5 | 11 | 44 | 40 |
+| 全感知<br>Detection | 17 | 18 | 44 | 50 |
+| アンデッド消滅<br>Annihilate Undead | 29 | 39 | 74 | 115 |
+| 千里眼<br>Clairvoyance | 38 | 70 | 74 | 225 |
+| 全復活<br>Restoration | 42 | 63 | 74 | 115 |
+| \*体力回復\*<br>Healing True | 47 | 35 | 74 | 100 |
+| 聖なるビジョン<br>Holy Vision | 48 | 70 | 74 | 250 |
+| 究極の耐性<br>Ultimate Resistance | 50 | 70 | 74 | 250 |
+
+### 第二領域として選んだとき / As second realm
+
+| 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
+| --- | --- | --- | --- | --- |
+| 軽傷の治癒<br>Cure Light Wounds | 1 | 1 | 27 | 4 |
+| 祝福<br>Bless | 2 | 2 | 32 | 4 |
+| 軽傷<br>Cause Light Wounds | 3 | 3 | 32 | 4 |
+| 光の召喚<br>Call Light | 4 | 4 | 32 | 4 |
+| 罠 & 隠し扉感知<br>Detect Doors & Traps | 5 | 6 | 32 | 4 |
+| 重傷の治癒<br>Cure Medium Wounds | 7 | 7 | 37 | 4 |
+| 解毒<br>Cure Poison | 9 | 10 | 37 | 3 |
+| 空腹充足<br>Satisfy Hunger | 12 | 12 | 42 | 3 |
+| 解呪<br>Remove Curse | 13 | 14 | 42 | 4 |
+| 重傷<br>Cause Medium Wounds | 14 | 14 | 47 | 4 |
+| 致命傷の治癒<br>Cure Critical Wounds | 15 | 15 | 47 | 4 |
+| 耐熱耐寒<br>Resist Heat and Cold | 15 | 16 | 47 | 4 |
+| 周辺感知<br>Sense Surroundings | 16 | 17 | 47 | 4 |
+| パニック・アンデッド<br>Turn Undead | 19 | 20 | 47 | 4 |
+| 体力回復<br>Healing | 26 | 26 | 52 | 5 |
+| 結界の紋章<br>Rune of Protection | 32 | 60 | 72 | 5 |
+| \*解呪\*<br>Dispel Curse | 22 | 26 | 47 | 75 |
+| 鑑識<br>Perception | 24 | 21 | 67 | 150 |
+| アンデッド退散<br>Dispel Undead | 30 | 28 | 57 | 75 |
+| 凪の刻<br>Day of the Dove | 32 | 30 | 57 | 75 |
+| 致命傷<br>Cause Critical Wounds | 32 | 30 | 67 | 75 |
+| 帰還の詔<br>Word of Recall | 32 | 47 | 77 | 115 |
+| 真実の祭壇<br>Alter Reality | 36 | 34 | 77 | 125 |
+| 真・結界<br>Warding True | 45 | 60 | 77 | 150 |
+| 不毛化<br>Sterilization | 7 | 13 | 47 | 40 |
+| 全感知<br>Detection | 21 | 21 | 47 | 50 |
+| アンデッド消滅<br>Annihilate Undead | 32 | 47 | 77 | 115 |
+| 千里眼<br>Clairvoyance | 40 | 85 | 77 | 225 |
+| 全復活<br>Restoration | 44 | 77 | 77 | 115 |
+| \*体力回復\*<br>Healing True | 47 | 43 | 77 | 100 |
+| 聖なるビジョン<br>Holy Vision | 49 | 85 | 77 | 250 |
+| 究極の耐性<br>Ultimate Resistance | 50 | 85 | 77 | 250 |
 
 ## 仙術/Sorcery
 
 [📖 各呪文の効果・詳細効果 / Spell effects → 仙術領域](Spell-Sorcery)
 
+得意さの段階 / Aptitude: **-1**
+
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
-| モンスター感知<br>Detect Monsters | 2 | 1 | 18 | 4 |
-| ショート・テレポート<br>Phase Door | 3 | 2 | 19 | 4 |
-| 罠と扉感知<br>Detect Doors and Traps | 4 | 3 | 20 | 1 |
-| ライト・エリア<br>Light Area | 5 | 4 | 25 | 1 |
-| パニック・モンスター<br>Confuse Monster | 6 | 5 | 25 | 1 |
-| テレポート<br>Teleport | 7 | 6 | 30 | 5 |
-| スリープ・モンスター<br>Sleep Monster | 9 | 7 | 25 | 4 |
-| 魔力充填<br>Recharging | 11 | 10 | 70 | 9 |
-| 魔法の地図<br>Magic Mapping | 13 | 11 | 70 | 8 |
-| 鑑定<br>Identify | 14 | 12 | 70 | 6 |
-| スロウ・モンスター<br>Slow Monster | 15 | 13 | 70 | 7 |
-| 周辺スリープ<br>Mass Sleep | 16 | 14 | 45 | 6 |
-| テレポート・モンスター<br>Teleport Away | 22 | 15 | 55 | 8 |
-| スピード<br>Haste Self | 27 | 17 | 60 | 10 |
-| 真・感知<br>Detection True | 30 | 22 | 65 | 15 |
-| 真・鑑定<br>Identify True | 36 | 33 | 70 | 20 |
-| 物体と財宝感知<br>Detect items and Treasure | 7 | 7 | 20 | 15 |
-| チャーム・モンスター<br>Charm Monster | 14 | 14 | 75 | 40 |
-| 精神感知<br>Sense Minds | 18 | 18 | 55 | 25 |
-| 街移動<br>Teleport to town | 20 | 33 | 65 | 40 |
-| 自己分析<br>Self Knowledge | 20 | 20 | 80 | 50 |
-| テレポート・レベル<br>Teleport Level | 22 | 22 | 55 | 25 |
-| 帰還の呪文<br>Word of Recall | 27 | 27 | 70 | 19 |
-| 次元の扉<br>Dimension Door | 42 | 45 | 75 | 100 |
-| 調査<br>Probing | 13 | 13 | 35 | 20 |
-| 爆発のルーン<br>Explosive Rune | 21 | 25 | 75 | 100 |
-| 念動力<br>Telekinesis | 24 | 24 | 70 | 70 |
-| 千里眼<br>Clairvoyance | 33 | 40 | 75 | 120 |
-| 魅了の視線<br>Charm monsters | 35 | 40 | 60 | 100 |
-| 錬金術<br>Alchemy | 45 | 50 | 85 | 175 |
-| 怪物追放<br>Banishment | 46 | 45 | 55 | 200 |
-| 無傷の球<br>Globe of Invulnerability | 48 | 70 | 80 | 250 |
+| モンスター感知<br>Detect Monsters | 1 | 1 | 26 | 4 |
+| ショート・テレポート<br>Phase Door | 1 | 2 | 27 | 4 |
+| 罠と扉感知<br>Detect Doors and Traps | 4 | 3 | 28 | 1 |
+| ライト・エリア<br>Light Area | 4 | 3 | 33 | 1 |
+| パニック・モンスター<br>Confuse Monster | 5 | 5 | 33 | 1 |
+| テレポート<br>Teleport | 6 | 6 | 38 | 5 |
+| スリープ・モンスター<br>Sleep Monster | 8 | 6 | 33 | 4 |
+| 魔力充填<br>Recharging | 9 | 8 | 78 | 9 |
+| 魔法の地図<br>Magic Mapping | 11 | 8 | 78 | 8 |
+| 鑑定<br>Identify | 12 | 8 | 78 | 8 |
+| スロウ・モンスター<br>Slow Monster | 14 | 8 | 78 | 7 |
+| 周辺スリープ<br>Mass Sleep | 16 | 8 | 53 | 6 |
+| テレポート・モンスター<br>Teleport Away | 21 | 14 | 63 | 8 |
+| スピード<br>Haste Self | 26 | 14 | 63 | 8 |
+| 真・感知<br>Detection True | 32 | 23 | 73 | 15 |
+| 真・鑑定<br>Identify True | 36 | 35 | 78 | 20 |
+| 物体と財宝感知<br>Detect items and Treasure | 4 | 3 | 28 | 15 |
+| チャーム・モンスター<br>Charm Monster | 12 | 12 | 83 | 40 |
+| 精神感知<br>Sense Minds | 17 | 12 | 63 | 25 |
+| 街移動<br>Teleport to town | 21 | 35 | 73 | 40 |
+| 自己分析<br>Self Knowledge | 24 | 21 | 88 | 50 |
+| テレポート・レベル<br>Teleport Level | 24 | 21 | 63 | 25 |
+| 帰還の呪文<br>Word of Recall | 29 | 29 | 78 | 19 |
+| 次元の扉<br>Dimension Door | 42 | 46 | 83 | 100 |
+| 調査<br>Probing | 12 | 12 | 43 | 20 |
+| 爆発のルーン<br>Explosive Rune | 24 | 23 | 83 | 100 |
+| 念動力<br>Telekinesis | 29 | 29 | 78 | 70 |
+| 千里眼<br>Clairvoyance | 34 | 46 | 83 | 120 |
+| 魅了の視線<br>Charm monsters | 36 | 40 | 63 | 100 |
+| 錬金術<br>Alchemy | 44 | 58 | 93 | 175 |
+| 怪物追放<br>Banishment | 45 | 46 | 58 | 200 |
+| 無傷の球<br>Globe of Invulnerability | 46 | 81 | 88 | 250 |
 
 ## 自然/Nature
 
 [📖 各呪文の効果・詳細効果 / Spell effects → 自然領域](Spell-Nature)
 
+得意さの段階 / Aptitude: **-1**
+
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
-| モンスター感知<br>Detect Creatures | 2 | 1 | 20 | 4 |
-| 稲妻<br>Lightning | 5 | 3 | 20 | 4 |
-| 罠と扉感知<br>Detect Doors and Traps | 5 | 4 | 20 | 1 |
-| 食糧生成<br>Produce Food | 6 | 5 | 30 | 4 |
-| 日の光<br>Daylight | 6 | 5 | 45 | 5 |
-| 動物習し<br>Animal Taming | 6 | 6 | 45 | 5 |
-| 環境への耐性<br>Resist Environment | 7 | 7 | 45 | 5 |
-| 傷と毒治療<br>Cure Wounds & Poison | 7 | 7 | 30 | 4 |
-| 岩石溶解<br>Stone to Mud | 7 | 7 | 35 | 6 |
-| アイス・ボルト<br>Frost Bolt | 8 | 7 | 25 | 6 |
-| 自然の覚醒<br>Nature Awareness | 9 | 10 | 35 | 6 |
-| ファイア・ボルト<br>Fire Bolt | 10 | 10 | 35 | 6 |
-| 太陽光線<br>Ray of Sunlight | 11 | 11 | 25 | 5 |
-| 足かせ<br>Entangle | 20 | 20 | 60 | 7 |
-| 動物召喚<br>Summon Animal | 30 | 30 | 50 | 8 |
-| 薬草治療<br>Herbal Healing | 42 | 60 | 85 | 50 |
-| 階段生成<br>Stair Building | 11 | 12 | 35 | 44 |
-| 肌石化<br>Stone Skin | 12 | 13 | 70 | 120 |
-| 真・耐性<br>Resistance True | 18 | 20 | 80 | 60 |
-| 森林創造<br>Forest Creation | 23 | 25 | 75 | 40 |
-| 動物友和<br>Animal Friendship | 35 | 35 | 75 | 50 |
-| 試金石<br>Stone Tell | 39 | 40 | 85 | 200 |
-| 石の壁<br>Wall of Stone | 40 | 50 | 80 | 250 |
-| 腐食防止<br>Protect from Corrosion | 42 | 90 | 85 | 250 |
-| 地震<br>Earthquake | 22 | 22 | 55 | 24 |
-| カマイタチ<br>Whirlwind | 25 | 25 | 55 | 25 |
-| ブリザード<br>Blizzard | 27 | 27 | 70 | 29 |
-| 稲妻嵐<br>Lightning Storm | 32 | 30 | 70 | 29 |
-| 渦潮<br>Whirlpool | 37 | 32 | 80 | 65 |
-| 陽光召喚<br>Call Sunlight | 39 | 37 | 85 | 100 |
-| 精霊の刃<br>Elemental Branding | 42 | 90 | 90 | 250 |
-| 自然の脅威<br>Nature's Wrath | 44 | 80 | 60 | 150 |
+| モンスター感知<br>Detect Creatures | 1 | 1 | 26 | 4 |
+| 稲妻<br>Lightning | 4 | 3 | 28 | 3 |
+| 罠と扉感知<br>Detect Doors and Traps | 4 | 3 | 28 | 1 |
+| 食糧生成<br>Produce Food | 5 | 5 | 38 | 4 |
+| 日の光<br>Daylight | 5 | 5 | 53 | 5 |
+| 動物習し<br>Animal Taming | 5 | 6 | 53 | 5 |
+| 環境への耐性<br>Resist Environment | 6 | 6 | 53 | 5 |
+| 傷と毒治療<br>Cure Wounds & Poison | 6 | 6 | 38 | 4 |
+| 岩石溶解<br>Stone to Mud | 6 | 6 | 43 | 6 |
+| アイス・ボルト<br>Frost Bolt | 6 | 6 | 33 | 6 |
+| 自然の覚醒<br>Nature Awareness | 9 | 7 | 48 | 6 |
+| ファイア・ボルト<br>Fire Bolt | 9 | 7 | 43 | 6 |
+| 太陽光線<br>Ray of Sunlight | 11 | 7 | 33 | 5 |
+| 足かせ<br>Entangle | 23 | 14 | 58 | 8 |
+| 動物召喚<br>Summon Animal | 29 | 29 | 93 | 50 |
+| 薬草治療<br>Herbal Healing | 42 | 69 | 93 | 50 |
+| 階段生成<br>Stair Building | 11 | 14 | 43 | 44 |
+| 肌石化<br>Stone Skin | 12 | 14 | 78 | 120 |
+| 真・耐性<br>Resistance True | 18 | 23 | 88 | 60 |
+| 森林創造<br>Forest Creation | 24 | 25 | 83 | 40 |
+| 動物友和<br>Animal Friendship | 34 | 35 | 93 | 100 |
+| 試金石<br>Stone Tell | 40 | 46 | 93 | 200 |
+| 石の壁<br>Wall of Stone | 41 | 52 | 78 | 200 |
+| 腐食防止<br>Protect from Corrosion | 42 | 104 | 93 | 250 |
+| 地震<br>Earthquake | 24 | 21 | 63 | 25 |
+| カマイタチ<br>Whirlwind | 27 | 26 | 83 | 50 |
+| ブリザード<br>Blizzard | 29 | 29 | 78 | 29 |
+| 稲妻嵐<br>Lightning Storm | 34 | 31 | 78 | 35 |
+| 渦潮<br>Whirlpool | 38 | 35 | 88 | 65 |
+| 陽光召喚<br>Call Sunlight | 40 | 40 | 93 | 100 |
+| 精霊の刃<br>Elemental Branding | 42 | 104 | 98 | 250 |
+| 自然の脅威<br>Nature's Wrath | 42 | 86 | 68 | 150 |
 
 ## カオス/Chaos
 
 [📖 各呪文の効果・詳細効果 / Spell effects → カオス領域](Spell-Chaos)
 
+得意さの段階 / Aptitude: **-1**
+
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
-| マジック・ミサイル<br>Magic Missile | 2 | 1 | 17 | 4 |
-| トラップ/ドア破壊<br>Trap / Door Destruction | 3 | 2 | 19 | 4 |
-| 閃光<br>Flash of Light | 4 | 3 | 21 | 4 |
-| 混乱の手<br>Touch of Confusion | 5 | 4 | 25 | 6 |
-| 魔力炸裂<br>Mana Burst | 10 | 6 | 25 | 5 |
-| ファイア・ボルト<br>Fire Bolt | 11 | 6 | 45 | 5 |
-| 力の拳<br>Fist of Force | 16 | 11 | 45 | 6 |
-| テレポート<br>Teleport Self | 17 | 11 | 30 | 5 |
-| ワンダー<br>Wonder | 19 | 15 | 45 | 7 |
-| カオス・ボルト<br>Chaos Bolt | 21 | 16 | 45 | 9 |
-| ソニック・ブーム<br>Sonic Boom | 23 | 18 | 75 | 20 |
-| 破滅の矢<br>Doom Bolt | 25 | 18 | 45 | 11 |
-| ファイア・ボール<br>Fire Ball | 27 | 20 | 60 | 12 |
-| テレポート・アウェイ<br>Teleport Other | 29 | 22 | 55 | 8 |
-| 破壊の言葉<br>Word of Destruction | 33 | 23 | 75 | 15 |
-| ログルス発動<br>Invoke Logrus | 37 | 42 | 80 | 40 |
-| 他者変容<br>Polymorph Other | 14 | 11 | 40 | 9 |
-| 連鎖稲妻<br>Chain Lightning | 17 | 17 | 65 | 20 |
-| 魔力封入<br>Arcane Binding | 20 | 18 | 75 | 35 |
-| 原子分解<br>Disintegrate | 27 | 27 | 65 | 35 |
-| 現実変容<br>Alter Reality | 35 | 30 | 80 | 150 |
-| マジック・ロケット<br>Magic Rocket | 44 | 45 | 85 | 150 |
-| 混沌の刃<br>Chaos Branding | 47 | 90 | 85 | 250 |
-| 悪魔召喚<br>Summon Demon | 49 | 100 | 85 | 250 |
-| 重力光線<br>Beam of Gravity | 25 | 25 | 61 | 8 |
-| 流星群<br>Meteor Swarm | 37 | 37 | 80 | 35 |
-| 焔の一撃<br>Flame Strike | 39 | 37 | 70 | 50 |
-| 混沌召来<br>Call Chaos | 41 | 45 | 80 | 100 |
-| 自己変容<br>Polymorph Self | 45 | 55 | 90 | 250 |
-| 魔力の嵐<br>Mana Storm | 47 | 60 | 90 | 200 |
-| ログルスのブレス<br>Breathe Logrus | 49 | 95 | 75 | 200 |
-| 虚無召来<br>Call the Void | 50 | 100 | 90 | 250 |
+| マジック・ミサイル<br>Magic Missile | 1 | 1 | 23 | 4 |
+| トラップ/ドア破壊<br>Trap / Door Destruction | 1 | 2 | 25 | 4 |
+| 閃光<br>Flash of Light | 3 | 2 | 28 | 4 |
+| 混乱の手<br>Touch of Confusion | 6 | 6 | 33 | 1 |
+| 魔力炸裂<br>Mana Burst | 11 | 7 | 53 | 1 |
+| ファイア・ボルト<br>Fire Bolt | 16 | 10 | 48 | 6 |
+| 力の拳<br>Fist of Force | 17 | 10 | 48 | 6 |
+| テレポート<br>Teleport Self | 18 | 10 | 38 | 5 |
+| ワンダー<br>Wonder | 20 | 12 | 28 | 5 |
+| カオス・ボルト<br>Chaos Bolt | 23 | 14 | 48 | 9 |
+| ソニック・ブーム<br>Sonic Boom | 25 | 15 | 48 | 10 |
+| 破滅の矢<br>Doom Bolt | 27 | 17 | 53 | 11 |
+| ファイア・ボール<br>Fire Ball | 29 | 18 | 53 | 12 |
+| テレポート・アウェイ<br>Teleport Other | 29 | 21 | 63 | 8 |
+| 破壊の言葉<br>Word of Destruction | 34 | 23 | 83 | 15 |
+| ログルス発動<br>Invoke Logrus | 38 | 46 | 88 | 40 |
+| 他者変容<br>Polymorph Other | 14 | 8 | 48 | 9 |
+| 連鎖稲妻<br>Chain Lightning | 18 | 17 | 83 | 35 |
+| 魔力封入<br>Arcane Binding | 19 | 16 | 83 | 35 |
+| 原子分解<br>Disintegrate | 29 | 29 | 88 | 100 |
+| 現実変容<br>Alter Reality | 34 | 29 | 88 | 150 |
+| マジック・ロケット<br>Magic Rocket | 42 | 47 | 83 | 150 |
+| 混沌の刃<br>Chaos Branding | 46 | 104 | 83 | 250 |
+| 悪魔召喚<br>Summon Demon | 48 | 115 | 93 | 250 |
+| 重力光線<br>Beam of Gravity | 24 | 23 | 69 | 8 |
+| 流星群<br>Meteor Swarm | 38 | 37 | 88 | 35 |
+| 焔の一撃<br>Flame Strike | 40 | 39 | 78 | 40 |
+| 混沌召来<br>Call Chaos | 42 | 48 | 88 | 100 |
+| 自己変容<br>Polymorph Self | 44 | 58 | 88 | 250 |
+| 魔力の嵐<br>Mana Storm | 46 | 67 | 88 | 200 |
+| ログルスのブレス<br>Breathe Logrus | 48 | 86 | 83 | 200 |
+| 虚無召来<br>Call the Void | 49 | 115 | 88 | 250 |
 
 ## 暗黒/Death
 
 [📖 各呪文の効果・詳細効果 / Spell effects → 暗黒領域](Spell-Death)
 
+得意さの段階 / Aptitude: **+1**（第二領域 / as second realm: **0**）
+
+### 第一領域として選んだとき / As first realm
+
+| 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
+| --- | --- | --- | --- | --- |
+| 無生命感知<br>Detect Unlife | 1 | 1 | 22 | 4 |
+| 呪殺弾<br>Malediction | 1 | 2 | 22 | 4 |
+| 邪悪感知<br>Detect Evil | 1 | 2 | 22 | 4 |
+| 悪臭雲<br>Stinking Cloud | 2 | 3 | 24 | 3 |
+| 黒い眠り<br>Black Sleep | 4 | 4 | 27 | 4 |
+| 耐毒<br>Resist Poison | 5 | 9 | 72 | 6 |
+| 恐慌<br>Horrify | 7 | 8 | 27 | 4 |
+| アンデッド従属<br>Enslave Undead | 8 | 9 | 27 | 4 |
+| エントロピーの球<br>Orb of Entropy | 9 | 10 | 37 | 5 |
+| 地獄の矢<br>Nether Bolt | 10 | 10 | 27 | 4 |
+| 殺戮雲<br>Cloud kill | 15 | 13 | 47 | 10 |
+| モンスター消滅<br>Genocide One | 20 | 18 | 57 | 30 |
+| 毒の刃<br>Poison Branding | 26 | 64 | 77 | 30 |
+| 吸血の矢<br>Vampiric Bolt | 29 | 26 | 57 | 16 |
+| 反魂の術<br>Animate dead | 33 | 30 | 77 | 70 |
+| 抹殺<br>Genocide | 36 | 26 | 92 | 25 |
+| 狂戦士化<br>Berserk | 8 | 17 | 77 | 180 |
+| 悪霊召喚<br>Invoke Spirits | 8 | 13 | 77 | 30 |
+| 暗黒の矢<br>Dark Bolt | 8 | 9 | 27 | 15 |
+| 狂乱戦士<br>Battle Frenzy | 26 | 21 | 72 | 50 |
+| 吸血の刃<br>Vampiric Branding | 31 | 77 | 67 | 90 |
+| 吸血の連矢<br>Vampiric Bolts | 33 | 30 | 57 | 125 |
+| 死の言魂<br>Nether Wave | 35 | 30 | 67 | 40 |
+| 暗黒の嵐<br>Darkness Storm | 38 | 34 | 67 | 200 |
+| 死の光線<br>Death Ray | 16 | 17 | 72 | 50 |
+| 死者召喚<br>Raise the Dead | 21 | 56 | 92 | 250 |
+| 死者の秘伝<br>Secrets of the Dead | 26 | 34 | 92 | 250 |
+| 吸血鬼変化<br>Polymorph Vampire | 32 | 34 | 77 | 100 |
+| 経験値復活<br>Restore Life | 40 | 43 | 72 | 150 |
+| 周辺抹殺<br>Mass Genocide | 41 | 64 | 77 | 100 |
+| 地獄の劫火<br>Hellfire | 44 | 81 | 87 | 250 |
+| 幽体化<br>Wraithform | 46 | 85 | 87 | 250 |
+
+### 第二領域として選んだとき / As second realm
+
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
 | 無生命感知<br>Detect Unlife | 1 | 1 | 25 | 4 |
 | 呪殺弾<br>Malediction | 2 | 2 | 25 | 4 |
-| 邪悪感知<br>Detect Evil | 3 | 3 | 25 | 4 |
-| 悪臭雲<br>Stinking Cloud | 5 | 4 | 27 | 4 |
-| 黒い眠り<br>Black Sleep | 7 | 7 | 30 | 4 |
-| 耐毒<br>Resist Poison | 9 | 11 | 75 | 6 |
-| 恐慌<br>Horrify | 11 | 11 | 30 | 4 |
-| アンデッド従属<br>Enslave Undead | 12 | 12 | 40 | 5 |
-| エントロピーの球<br>Orb of Entropy | 14 | 14 | 40 | 5 |
-| 地獄の矢<br>Nether Bolt | 16 | 16 | 30 | 4 |
-| 殺戮雲<br>Cloud kill | 21 | 20 | 50 | 10 |
-| モンスター消滅<br>Genocide One | 26 | 25 | 60 | 30 |
-| 毒の刃<br>Poison Branding | 33 | 75 | 90 | 30 |
-| 吸血の矢<br>Vampiric Bolt | 35 | 32 | 60 | 16 |
-| 反魂の術<br>Animate dead | 41 | 40 | 80 | 70 |
-| 抹殺<br>Genocide | 43 | 35 | 95 | 100 |
-| 狂戦士化<br>Berserk | 13 | 20 | 80 | 180 |
-| 悪霊召喚<br>Invoke Spirits | 13 | 15 | 80 | 30 |
-| 暗黒の矢<br>Dark Bolt | 14 | 15 | 30 | 15 |
-| 狂乱戦士<br>Battle Frenzy | 33 | 33 | 70 | 33 |
-| 吸血の刃<br>Vampiric Branding | 36 | 95 | 70 | 90 |
-| 吸血の連矢<br>Vampiric Bolts | 38 | 35 | 60 | 125 |
-| 死の言魂<br>Nether Wave | 40 | 40 | 70 | 40 |
-| 暗黒の嵐<br>Darkness Storm | 44 | 44 | 80 | 200 |
-| 死の光線<br>Death Ray | 25 | 25 | 75 | 50 |
-| 死者召喚<br>Raise the Dead | 30 | 75 | 95 | 250 |
-| 死者の秘伝<br>Secrets of the Dead | 35 | 45 | 95 | 250 |
-| 吸血鬼変化<br>Polymorph Vampire | 37 | 50 | 85 | 150 |
-| 経験値復活<br>Restore Life | 44 | 52 | 75 | 150 |
-| 周辺抹殺<br>Mass Genocide | 47 | 75 | 80 | 100 |
-| 地獄の劫火<br>Hellfire | 48 | 100 | 90 | 250 |
-| 幽体化<br>Wraithform | 50 | 111 | 90 | 250 |
+| 邪悪感知<br>Detect Evil | 2 | 2 | 25 | 4 |
+| 悪臭雲<br>Stinking Cloud | 3 | 3 | 27 | 3 |
+| 黒い眠り<br>Black Sleep | 5 | 5 | 30 | 4 |
+| 耐毒<br>Resist Poison | 7 | 10 | 75 | 6 |
+| 恐慌<br>Horrify | 9 | 9 | 30 | 4 |
+| アンデッド従属<br>Enslave Undead | 10 | 10 | 30 | 4 |
+| エントロピーの球<br>Orb of Entropy | 12 | 12 | 40 | 5 |
+| 地獄の矢<br>Nether Bolt | 13 | 12 | 30 | 4 |
+| 殺戮雲<br>Cloud kill | 18 | 15 | 50 | 10 |
+| モンスター消滅<br>Genocide One | 24 | 21 | 60 | 30 |
+| 毒の刃<br>Poison Branding | 30 | 75 | 80 | 30 |
+| 吸血の矢<br>Vampiric Bolt | 32 | 30 | 60 | 16 |
+| 反魂の術<br>Animate dead | 36 | 35 | 80 | 70 |
+| 抹殺<br>Genocide | 39 | 30 | 95 | 25 |
+| 狂戦士化<br>Berserk | 10 | 20 | 80 | 180 |
+| 悪霊召喚<br>Invoke Spirits | 10 | 15 | 80 | 30 |
+| 暗黒の矢<br>Dark Bolt | 11 | 11 | 30 | 15 |
+| 狂乱戦士<br>Battle Frenzy | 30 | 25 | 75 | 50 |
+| 吸血の刃<br>Vampiric Branding | 34 | 90 | 70 | 90 |
+| 吸血の連矢<br>Vampiric Bolts | 36 | 35 | 60 | 125 |
+| 死の言魂<br>Nether Wave | 38 | 35 | 70 | 40 |
+| 暗黒の嵐<br>Darkness Storm | 40 | 40 | 70 | 200 |
+| 死の光線<br>Death Ray | 20 | 20 | 75 | 50 |
+| 死者召喚<br>Raise the Dead | 25 | 66 | 95 | 250 |
+| 死者の秘伝<br>Secrets of the Dead | 30 | 40 | 95 | 250 |
+| 吸血鬼変化<br>Polymorph Vampire | 35 | 40 | 80 | 100 |
+| 経験値復活<br>Restore Life | 42 | 50 | 75 | 150 |
+| 周辺抹殺<br>Mass Genocide | 43 | 75 | 80 | 100 |
+| 地獄の劫火<br>Hellfire | 45 | 95 | 90 | 250 |
+| 幽体化<br>Wraithform | 47 | 100 | 90 | 250 |
 
 ## トランプ/Trump
 
 [📖 各呪文の効果・詳細効果 / Spell effects → トランプ領域](Spell-Trump)
 
+得意さの段階 / Aptitude: **-1**
+
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
-| ショート・テレポート<br>Phase Door | 1 | 1 | 20 | 3 |
-| 蜘蛛のカード<br>Trump Spiders | 4 | 4 | 20 | 4 |
-| シャッフル<br>Shuffle | 6 | 5 | 32 | 8 |
-| フロア・リセット<br>Reset Recall | 7 | 7 | 35 | 8 |
-| テレポート<br>Teleport | 9 | 9 | 15 | 4 |
-| 感知のカード<br>Trump Spying | 13 | 14 | 25 | 6 |
-| テレポート・モンスター<br>Teleport Away | 17 | 17 | 25 | 5 |
-| 動物のカード<br>Trump Animals | 29 | 22 | 25 | 8 |
-| 移動のカード<br>Trump Reach | 22 | 22 | 35 | 8 |
-| カミカゼのカード<br>Trump Kamikaze | 26 | 22 | 30 | 9 |
-| 幻霊召喚<br>Phantasmal Servant | 28 | 25 | 25 | 8 |
-| スピード・モンスター<br>Haste Monster | 32 | 30 | 35 | 12 |
-| テレポート・レベル<br>Teleport Level | 35 | 35 | 30 | 10 |
-| 次元の扉<br>Dimension Door | 38 | 37 | 25 | 6 |
-| 帰還の呪文<br>Word of Recall | 42 | 40 | 35 | 15 |
-| 怪物追放<br>Banish | 45 | 45 | 30 | 12 |
-| 位置交換のカード<br>Swap Position | 24 | 38 | 65 | 40 |
-| アンデッドのカード<br>Trump Undead | 27 | 25 | 30 | 25 |
-| 爬虫類のカード<br>Trump Reptile | 29 | 27 | 30 | 30 |
-| モンスターのカード<br>Trump Monsters | 32 | 30 | 30 | 9 |
-| ハウンドのカード<br>Trump Hounds | 33 | 30 | 30 | 35 |
-| トランプの刃<br>Trump Branding | 38 | 75 | 35 | 100 |
-| 人間トランプ<br>Living Trump | 41 | 110 | 40 | 250 |
-| サイバーデーモンのカード<br>Trump Cyberdemon | 49 | 125 | 40 | 200 |
-| 予見のカード<br>Trump Divination | 32 | 30 | 25 | 50 |
-| 知識のカード<br>Trump Lore | 38 | 55 | 40 | 100 |
-| 回復モンスター<br>Heal Monster | 40 | 60 | 35 | 150 |
-| ドラゴンのカード<br>Trump Dragon | 43 | 85 | 35 | 150 |
-| 隕石のカード<br>Trump Meteor | 43 | 50 | 65 | 100 |
-| デーモンのカード<br>Trump Demon | 48 | 115 | 35 | 150 |
-| 地獄のカード<br>Trump Greater Undead | 49 | 120 | 35 | 200 |
-| 古代ドラゴンのカード<br>Trump Ancient Dragon | 50 | 125 | 35 | 220 |
+| ショート・テレポート<br>Phase Door | 1 | 1 | 28 | 3 |
+| 蜘蛛のカード<br>Trump Spiders | 4 | 3 | 28 | 4 |
+| シャッフル<br>Shuffle | 6 | 6 | 40 | 8 |
+| フロア・リセット<br>Reset Recall | 8 | 7 | 43 | 8 |
+| テレポート<br>Teleport | 9 | 8 | 23 | 4 |
+| 感知のカード<br>Trump Spying | 14 | 14 | 33 | 6 |
+| テレポート・モンスター<br>Teleport Away | 17 | 17 | 33 | 5 |
+| 動物のカード<br>Trump Animals | 21 | 23 | 33 | 8 |
+| 移動のカード<br>Trump Reach | 24 | 23 | 43 | 8 |
+| カミカゼのカード<br>Trump Kamikaze | 27 | 23 | 38 | 9 |
+| 幻霊召喚<br>Phantasmal Servant | 29 | 28 | 33 | 8 |
+| スピード・モンスター<br>Haste Monster | 34 | 32 | 43 | 12 |
+| テレポート・レベル<br>Teleport Level | 36 | 35 | 38 | 10 |
+| 次元の扉<br>Dimension Door | 38 | 38 | 48 | 12 |
+| 帰還の呪文<br>Word of Recall | 42 | 40 | 43 | 15 |
+| 怪物追放<br>Banish | 44 | 46 | 38 | 12 |
+| 位置交換のカード<br>Swap Position | 26 | 40 | 73 | 40 |
+| アンデッドのカード<br>Trump Undead | 28 | 28 | 38 | 25 |
+| 爬虫類のカード<br>Trump Reptile | 30 | 30 | 38 | 30 |
+| モンスターのカード<br>Trump Monsters | 34 | 29 | 38 | 9 |
+| ハウンドのカード<br>Trump Hounds | 34 | 35 | 38 | 35 |
+| トランプの刃<br>Trump Branding | 38 | 81 | 43 | 100 |
+| 人間トランプ<br>Living Trump | 42 | 115 | 48 | 250 |
+| サイバーデーモンのカード<br>Trump Cyberdemon | 46 | 115 | 48 | 200 |
+| 予見のカード<br>Trump Divination | 34 | 35 | 33 | 50 |
+| 知識のカード<br>Trump Lore | 38 | 58 | 48 | 100 |
+| 回復モンスター<br>Heal Monster | 39 | 63 | 43 | 150 |
+| ドラゴンのカード<br>Trump Dragon | 42 | 92 | 43 | 150 |
+| 隕石のカード<br>Trump Meteor | 43 | 52 | 73 | 100 |
+| デーモンのカード<br>Trump Demon | 48 | 115 | 43 | 150 |
+| 地獄のカード<br>Trump Greater Undead | 49 | 115 | 43 | 200 |
+| 古代ドラゴンのカード<br>Trump Ancient Dragon | 49 | 115 | 43 | 220 |
 
 ## 秘術/Arcane
 
 [📖 各呪文の効果・詳細効果 / Spell effects → 秘術領域](Spell-Arcane)
 
+得意さの段階 / Aptitude: **-1**
+
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
-| 電撃<br>Zap | 1 | 1 | 15 | 4 |
-| 魔法の施錠<br>Wizard Lock | 1 | 1 | 28 | 5 |
-| 透明体感知<br>Detect Invisibility | 2 | 1 | 28 | 4 |
-| モンスター感知<br>Detect Monsters | 2 | 2 | 28 | 5 |
-| ショート・テレポート<br>Blink | 3 | 3 | 28 | 5 |
-| ライト・エリア<br>Light Area | 5 | 5 | 35 | 6 |
-| 罠と扉 破壊<br>Trap & Door Destruction | 6 | 6 | 28 | 7 |
-| 軽傷の治癒<br>Cure Light Wounds | 7 | 6 | 39 | 5 |
-| 罠と扉 感知<br>Detect Doors & Traps | 8 | 7 | 35 | 7 |
-| 燃素<br>Phlogiston | 9 | 8 | 55 | 7 |
-| 財宝感知<br>Detect Treasure | 10 | 9 | 45 | 6 |
-| 魔法 感知<br>Detect Enchantment | 11 | 10 | 45 | 6 |
-| アイテム感知<br>Detect Objects | 12 | 11 | 45 | 6 |
-| 解毒<br>Cure Poison | 13 | 12 | 45 | 6 |
-| 耐冷<br>Resist Cold | 14 | 13 | 45 | 5 |
-| 耐火<br>Resist Fire | 15 | 14 | 45 | 5 |
-| 耐電<br>Resist Lightning | 16 | 15 | 45 | 5 |
-| 耐酸<br>Resist Acid | 17 | 16 | 45 | 5 |
-| 重傷の治癒<br>Cure Medium Wounds | 18 | 17 | 28 | 6 |
-| テレポート<br>Teleport | 19 | 18 | 45 | 8 |
-| 鑑定<br>Identify | 22 | 25 | 55 | 25 |
-| 岩石溶解<br>Stone to Mud | 24 | 22 | 55 | 9 |
-| 閃光<br>Ray of Light | 27 | 24 | 55 | 9 |
-| 空腹充足<br>Satisfy Hunger | 29 | 26 | 65 | 12 |
-| 透明視認<br>See Invisible | 33 | 30 | 55 | 13 |
-| エレメンタル召喚<br>Conjure Elemental | 37 | 32 | 75 | 50 |
-| テレポート・レベル<br>Teleport Level | 40 | 36 | 75 | 25 |
-| テレポート・モンスター<br>Teleport Away | 42 | 38 | 65 | 25 |
-| 元素の球<br>Elemental Ball | 44 | 39 | 61 | 30 |
-| 全感知<br>Detection | 46 | 40 | 75 | 40 |
-| 帰還の呪文<br>Word of Recall | 47 | 55 | 65 | 50 |
-| 千里眼<br>Clairvoyance | 50 | 120 | 75 | 200 |
+| 電撃<br>Zap | 1 | 1 | 23 | 4 |
+| 魔法の施錠<br>Wizard Lock | 1 | 1 | 36 | 5 |
+| 透明体感知<br>Detect Invisibility | 1 | 1 | 36 | 4 |
+| モンスター感知<br>Detect Monsters | 3 | 1 | 36 | 5 |
+| ショート・テレポート<br>Blink | 3 | 2 | 36 | 5 |
+| ライト・エリア<br>Light Area | 5 | 5 | 43 | 6 |
+| 罠と扉 破壊<br>Trap & Door Destruction | 6 | 6 | 36 | 7 |
+| 軽傷の治癒<br>Cure Light Wounds | 8 | 6 | 47 | 5 |
+| 罠と扉 感知<br>Detect Doors & Traps | 9 | 7 | 43 | 7 |
+| 燃素<br>Phlogiston | 10 | 9 | 63 | 7 |
+| 財宝感知<br>Detect Treasure | 11 | 9 | 53 | 6 |
+| 魔法 感知<br>Detect Enchantment | 11 | 10 | 53 | 6 |
+| アイテム感知<br>Detect Objects | 11 | 10 | 53 | 6 |
+| 解毒<br>Cure Poison | 14 | 12 | 53 | 6 |
+| 耐冷<br>Resist Cold | 15 | 14 | 53 | 5 |
+| 耐火<br>Resist Fire | 16 | 14 | 53 | 5 |
+| 耐電<br>Resist Lightning | 17 | 14 | 53 | 5 |
+| 耐酸<br>Resist Acid | 18 | 14 | 53 | 5 |
+| 重傷の治癒<br>Cure Medium Wounds | 19 | 16 | 36 | 6 |
+| テレポート<br>Teleport | 21 | 17 | 53 | 8 |
+| 鑑定<br>Identify | 24 | 23 | 63 | 25 |
+| 岩石溶解<br>Stone to Mud | 26 | 18 | 63 | 9 |
+| 閃光<br>Ray of Light | 29 | 21 | 63 | 9 |
+| 空腹充足<br>Satisfy Hunger | 32 | 23 | 73 | 12 |
+| 透明視認<br>See Invisible | 32 | 23 | 63 | 13 |
+| エレメンタル召喚<br>Conjure Elemental | 35 | 29 | 73 | 30 |
+| テレポート・レベル<br>Teleport Level | 38 | 40 | 83 | 25 |
+| テレポート・モンスター<br>Teleport Away | 42 | 35 | 73 | 25 |
+| 元素の球<br>Elemental Ball | 43 | 35 | 69 | 30 |
+| 全感知<br>Detection | 44 | 35 | 83 | 40 |
+| 帰還の呪文<br>Word of Recall | 46 | 58 | 73 | 50 |
+| 千里眼<br>Clairvoyance | 49 | 115 | 83 | 200 |
 
 ## 匠/Craft
 
 [📖 各呪文の効果・詳細効果 / Spell effects → 匠領域](Spell-Craft)
 
+得意さの段階 / Aptitude: **-1**
+
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
-| 赤外線視力<br>Infravision | 1 | 1 | 20 | 4 |
-| 回復力強化<br>Regeneration | 3 | 3 | 20 | 4 |
-| 空腹充足<br>Satisfy Hunger | 4 | 4 | 30 | 3 |
-| 耐冷気<br>Resist Cold | 6 | 6 | 35 | 5 |
-| 耐火炎<br>Resist Fire | 7 | 6 | 35 | 5 |
-| 士気高揚<br>Heroism | 9 | 7 | 45 | 6 |
-| 耐電撃<br>Resist Lightning | 10 | 6 | 35 | 5 |
-| 耐酸<br>Resist Acid | 11 | 6 | 35 | 5 |
-| 透明視認<br>See Invisibility | 13 | 15 | 45 | 4 |
-| 解呪<br>Remove Curse | 15 | 13 | 30 | 4 |
-| 耐毒<br>Resist Poison | 18 | 17 | 60 | 6 |
-| 狂戦士化<br>Berserk | 22 | 20 | 75 | 80 |
-| 自己分析<br>Self Knowledge | 23 | 21 | 85 | 50 |
-| 対邪悪結界<br>Protection from Evil | 26 | 24 | 50 | 4 |
-| 癒し<br>Cure | 29 | 28 | 60 | 5 |
-| 魔法剣<br>Mana Branding | 42 | 70 | 85 | 50 |
-| テレパシー<br>Telepathy | 14 | 14 | 45 | 12 |
-| 肌石化<br>Stone Skin | 16 | 12 | 70 | 120 |
-| 全耐性<br>Resistance | 22 | 23 | 85 | 60 |
-| スピード<br>Haste Self | 27 | 17 | 60 | 10 |
-| 壁抜け<br>Walk through Wall | 33 | 58 | 75 | 50 |
-| 盾磨き<br>Polish Shield | 36 | 80 | 85 | 150 |
-| ゴーレム製造<br>Create Golem | 43 | 90 | 90 | 200 |
-| 魔法の鎧<br>Magical armor | 46 | 60 | 70 | 200 |
-| 装備無力化<br>Remove Enchantment | 15 | 15 | 65 | 50 |
-| 呪い粉砕<br>Remove All Curse | 30 | 28 | 60 | 150 |
-| 完全なる知識<br>Knowledge True | 38 | 50 | 85 | 200 |
-| 武器強化<br>Enchant Weapon | 40 | 80 | 90 | 200 |
-| 防具強化<br>Enchant Armor | 40 | 100 | 90 | 200 |
-| 武器属性付与<br>Brand Weapon | 42 | 100 | 90 | 250 |
-| 人間トランプ<br>Living Trump | 45 | 110 | 75 | 250 |
-| 属性への免疫<br>Immunity | 48 | 70 | 75 | 250 |
+| 赤外線視力<br>Infravision | 1 | 1 | 23 | 4 |
+| 回復力強化<br>Regeneration | 3 | 2 | 23 | 4 |
+| 空腹充足<br>Satisfy Hunger | 4 | 3 | 33 | 3 |
+| 耐冷気<br>Resist Cold | 6 | 6 | 38 | 5 |
+| 耐火炎<br>Resist Fire | 8 | 6 | 38 | 5 |
+| 士気高揚<br>Heroism | 10 | 7 | 48 | 6 |
+| 耐電撃<br>Resist Lightning | 11 | 6 | 38 | 5 |
+| 耐酸<br>Resist Acid | 12 | 6 | 38 | 5 |
+| 透明視認<br>See Invisibility | 15 | 14 | 48 | 4 |
+| 解呪<br>Remove Curse | 18 | 16 | 43 | 4 |
+| 耐毒<br>Resist Poison | 20 | 17 | 63 | 6 |
+| 狂戦士化<br>Berserk | 24 | 20 | 78 | 80 |
+| 自己分析<br>Self Knowledge | 27 | 21 | 88 | 50 |
+| 対邪悪結界<br>Protection from Evil | 30 | 25 | 53 | 4 |
+| 癒し<br>Cure | 33 | 35 | 63 | 5 |
+| 魔法剣<br>Mana Branding | 41 | 75 | 98 | 50 |
+| テレパシー<br>Telepathy | 15 | 14 | 48 | 12 |
+| 肌石化<br>Stone Skin | 17 | 12 | 78 | 120 |
+| 全耐性<br>Resistance | 24 | 23 | 88 | 60 |
+| スピード<br>Haste Self | 28 | 14 | 63 | 10 |
+| 壁抜け<br>Walk through Wall | 34 | 63 | 83 | 50 |
+| 盾磨き<br>Polish Shield | 37 | 81 | 83 | 150 |
+| ゴーレム製造<br>Create Golem | 43 | 92 | 93 | 200 |
+| 魔法の鎧<br>Magical armor | 46 | 63 | 73 | 200 |
+| 装備無力化<br>Remove Enchantment | 17 | 16 | 68 | 50 |
+| 呪い粉砕<br>Remove All Curse | 34 | 37 | 78 | 150 |
+| 完全なる知識<br>Knowledge True | 39 | 52 | 93 | 200 |
+| 武器強化<br>Enchant Weapon | 41 | 92 | 98 | 200 |
+| 防具強化<br>Enchant Armor | 41 | 115 | 98 | 200 |
+| 武器属性付与<br>Brand Weapon | 42 | 115 | 93 | 250 |
+| 人間トランプ<br>Living Trump | 45 | 115 | 73 | 250 |
+| 属性への免疫<br>Immunity | 48 | 81 | 83 | 250 |
 
 ## 悪魔/Daemon
 
 [📖 各呪文の効果・詳細効果 / Spell effects → 悪魔領域](Spell-Daemon)
 
+得意さの段階 / Aptitude: **+1**（第二領域 / as second realm: **0**）
+
+### 第一領域として選んだとき / As first realm
+
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
-| マジック・ミサイル<br>Magic Missile | 2 | 1 | 22 | 4 |
-| 無生命感知<br>Detect Unlife | 3 | 2 | 24 | 4 |
-| 邪なる祝福<br>Evil Bless | 4 | 3 | 26 | 4 |
-| 耐火炎<br>Resist Fire | 5 | 6 | 30 | 6 |
-| ファイア・ボルト<br>Fire Bolt | 8 | 8 | 50 | 6 |
-| 古代の死霊召喚<br>Summon Manes | 11 | 12 | 35 | 5 |
-| 地獄球<br>Nether Ball | 13 | 15 | 50 | 7 |
-| 士気高揚<br>Raise the Morale | 15 | 9 | 66 | 5 |
-| ビジョン<br>Vision | 20 | 19 | 65 | 20 |
-| 耐地獄<br>Resist Nether | 23 | 23 | 60 | 11 |
-| プラズマ・ボルト<br>Plasma bolt | 25 | 18 | 65 | 12 |
-| ファイア・ボール<br>Fire Ball | 27 | 17 | 60 | 12 |
-| 炎の刃<br>Fire Branding | 30 | 75 | 90 | 30 |
-| 地獄の波動<br>Nether Wave | 32 | 20 | 80 | 100 |
-| 堕落<br>Corrupt | 34 | 38 | 70 | 30 |
-| デーモン召喚<br>Summon Demon | 37 | 85 | 85 | 40 |
-| 悪魔の目<br>Devilish Eye | 14 | 14 | 45 | 9 |
-| 悪魔のクローク<br>Devil Cloak | 18 | 20 | 70 | 20 |
-| 溶岩流<br>Lava Flow | 27 | 25 | 75 | 35 |
-| プラズマ球<br>Plasma Ball | 36 | 34 | 80 | 100 |
-| 悪魔変化<br>Polymorph Demon | 37 | 50 | 85 | 150 |
-| 火炎破<br>Fireblast | 38 | 35 | 60 | 100 |
-| サキュバスの接吻<br>Succubus's Kiss | 44 | 44 | 70 | 50 |
-| 破滅の手<br>Doom Hand | 47 | 95 | 90 | 250 |
-| 不滅の肉体<br>Immortal Body | 28 | 28 | 85 | 35 |
-| 狂気の円環<br>Insanity Circle | 38 | 40 | 80 | 200 |
-| ペット爆破<br>Explode Pets | 43 | 58 | 85 | 100 |
-| グレーターデーモン召喚<br>Summon Greater Demon | 45 | 100 | 90 | 250 |
-| 炎の嵐<br>Fire Storm | 46 | 60 | 90 | 150 |
-| 地獄嵐<br>Nether Storm | 47 | 60 | 90 | 150 |
-| 深淵招来<br>Call the Abyss | 49 | 95 | 85 | 200 |
-| 魔王変化<br>Polymorph Demonlord | 50 | 80 | 85 | 250 |
+| マジック・ミサイル<br>Magic Missile | 1 | 1 | 17 | 4 |
+| 無生命感知<br>Detect Unlife | 1 | 1 | 19 | 1 |
+| 邪なる祝福<br>Evil Bless | 2 | 2 | 22 | 4 |
+| 耐火炎<br>Resist Fire | 3 | 4 | 27 | 4 |
+| ファイア・ボルト<br>Fire Bolt | 5 | 5 | 37 | 6 |
+| 古代の死霊召喚<br>Summon Manes | 7 | 8 | 32 | 5 |
+| 地獄球<br>Nether Ball | 8 | 11 | 37 | 10 |
+| 士気高揚<br>Raise the Morale | 11 | 8 | 47 | 4 |
+| ビジョン<br>Vision | 14 | 13 | 57 | 10 |
+| 耐地獄<br>Resist Nether | 16 | 15 | 47 | 11 |
+| プラズマ・ボルト<br>Plasma bolt | 19 | 13 | 47 | 12 |
+| ファイア・ボール<br>Fire Ball | 21 | 11 | 42 | 12 |
+| 炎の刃<br>Fire Branding | 23 | 64 | 77 | 30 |
+| 地獄の波動<br>Nether Wave | 24 | 15 | 77 | 100 |
+| 堕落<br>Corrupt | 26 | 26 | 67 | 15 |
+| デーモン召喚<br>Summon Demon | 30 | 60 | 82 | 40 |
+| 悪魔の目<br>Devilish Eye | 9 | 10 | 42 | 9 |
+| 悪魔のクローク<br>Devil Cloak | 12 | 17 | 57 | 20 |
+| 溶岩流<br>Lava Flow | 21 | 19 | 62 | 35 |
+| プラズマ球<br>Plasma Ball | 31 | 26 | 77 | 100 |
+| 悪魔変化<br>Polymorph Demon | 32 | 34 | 77 | 100 |
+| 火炎破<br>Fireblast | 33 | 30 | 57 | 100 |
+| サキュバスの接吻<br>Succubus's Kiss | 38 | 34 | 67 | 40 |
+| 破滅の手<br>Doom Hand | 45 | 68 | 77 | 250 |
+| 不滅の肉体<br>Immortal Body | 22 | 21 | 82 | 35 |
+| 狂気の円環<br>Insanity Circle | 33 | 30 | 77 | 200 |
+| ペット爆破<br>Explode Pets | 39 | 43 | 82 | 100 |
+| グレーターデーモン召喚<br>Summon Greater Demon | 41 | 85 | 87 | 250 |
+| 炎の嵐<br>Fire Storm | 42 | 49 | 82 | 200 |
+| 地獄嵐<br>Nether Storm | 44 | 49 | 82 | 200 |
+| 深淵招来<br>Call the Abyss | 46 | 77 | 77 | 200 |
+| 魔王変化<br>Polymorph Demonlord | 49 | 68 | 82 | 250 |
+
+### 第二領域として選んだとき / As second realm
+
+| 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
+| --- | --- | --- | --- | --- |
+| マジック・ミサイル<br>Magic Missile | 1 | 1 | 20 | 4 |
+| 無生命感知<br>Detect Unlife | 2 | 1 | 22 | 1 |
+| 邪なる祝福<br>Evil Bless | 3 | 2 | 25 | 4 |
+| 耐火炎<br>Resist Fire | 4 | 5 | 30 | 4 |
+| ファイア・ボルト<br>Fire Bolt | 7 | 6 | 40 | 6 |
+| 古代の死霊召喚<br>Summon Manes | 9 | 9 | 35 | 5 |
+| 地獄球<br>Nether Ball | 11 | 13 | 40 | 10 |
+| 士気高揚<br>Raise the Morale | 14 | 9 | 50 | 4 |
+| ビジョン<br>Vision | 17 | 15 | 60 | 10 |
+| 耐地獄<br>Resist Nether | 20 | 18 | 50 | 11 |
+| プラズマ・ボルト<br>Plasma bolt | 23 | 15 | 50 | 12 |
+| ファイア・ボール<br>Fire Ball | 25 | 13 | 45 | 12 |
+| 炎の刃<br>Fire Branding | 27 | 75 | 80 | 30 |
+| 地獄の波動<br>Nether Wave | 28 | 18 | 80 | 100 |
+| 堕落<br>Corrupt | 30 | 30 | 70 | 15 |
+| デーモン召喚<br>Summon Demon | 33 | 70 | 85 | 40 |
+| 悪魔の目<br>Devilish Eye | 12 | 12 | 45 | 9 |
+| 悪魔のクローク<br>Devil Cloak | 15 | 20 | 60 | 20 |
+| 溶岩流<br>Lava Flow | 25 | 22 | 65 | 35 |
+| プラズマ球<br>Plasma Ball | 34 | 30 | 80 | 100 |
+| 悪魔変化<br>Polymorph Demon | 35 | 40 | 80 | 100 |
+| 火炎破<br>Fireblast | 36 | 35 | 60 | 100 |
+| サキュバスの接吻<br>Succubus's Kiss | 40 | 40 | 70 | 40 |
+| 破滅の手<br>Doom Hand | 46 | 80 | 80 | 250 |
+| 不滅の肉体<br>Immortal Body | 26 | 25 | 85 | 35 |
+| 狂気の円環<br>Insanity Circle | 36 | 35 | 80 | 200 |
+| ペット爆破<br>Explode Pets | 41 | 50 | 85 | 100 |
+| グレーターデーモン召喚<br>Summon Greater Demon | 43 | 100 | 90 | 250 |
+| 炎の嵐<br>Fire Storm | 44 | 58 | 85 | 200 |
+| 地獄嵐<br>Nether Storm | 45 | 58 | 85 | 200 |
+| 深淵招来<br>Call the Abyss | 47 | 90 | 80 | 200 |
+| 魔王変化<br>Polymorph Demonlord | 49 | 80 | 85 | 250 |
 
 ## 破邪/Crusade
 
 [📖 各呪文の効果・詳細効果 / Spell effects → 破邪領域](Spell-Crusade)
 
+得意さの段階 / Aptitude: **+1**（第二領域 / as second realm: **0**）
+
+### 第一領域として選んだとき / As first realm
+
+| 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
+| --- | --- | --- | --- | --- |
+| 光のしずく<br>Drip of Light | 1 | 1 | 17 | 4 |
+| 邪悪存在感知<br>Detect Evil | 1 | 1 | 12 | 4 |
+| 開かれた道<br>Unbarring Ways | 4 | 4 | 30 | 4 |
+| 耐光耐暗<br>Resist Lite and Dark | 5 | 9 | 72 | 4 |
+| 懲罰<br>Punishment | 6 | 5 | 37 | 6 |
+| 入口<br>Portal | 7 | 6 | 27 | 2 |
+| 身体浄化<br>Purify | 12 | 9 | 52 | 4 |
+| 解呪<br>Remove Curse | 19 | 17 | 67 | 5 |
+| 士気高揚<br>Heroism | 7 | 8 | 47 | 8 |
+| 邪悪飛ばし<br>Scatter Evil | 13 | 13 | 52 | 8 |
+| 聖なる光球<br>Holy Orb | 14 | 12 | 47 | 4 |
+| 啓明<br>Revelation | 15 | 13 | 57 | 8 |
+| 対邪悪結界<br>Protection from Evil | 25 | 20 | 57 | 10 |
+| 呪い退散<br>Dispel Curse | 26 | 30 | 77 | 10 |
+| 太陽の槍<br>Sunlance | 27 | 26 | 67 | 15 |
+| 聖なる御言葉<br>Holy Word | 38 | 30 | 82 | 20 |
+| 聖なるオーラ<br>Holy Aura | 17 | 14 | 57 | 70 |
+| 悪魔祓い<br>Exorcism | 26 | 47 | 77 | 50 |
+| 聖なる刃<br>Holy Blade | 31 | 64 | 92 | 100 |
+| 熾天使の抱擁<br>Seraph's Embrace | 32 | 34 | 77 | 70 |
+| 裁きの雷<br>Judgment Thunder | 33 | 30 | 57 | 50 |
+| 太陽降下<br>Sunfall | 38 | 38 | 67 | 200 |
+| 魔力消去<br>Dispel Magic | 38 | 34 | 67 | 250 |
+| 天使召喚<br>Summon Angel | 42 | 85 | 87 | 250 |
+| 邪悪追放<br>Banish Evil | 29 | 27 | 72 | 100 |
+| ハルマゲドン<br>Armageddon | 33 | 19 | 77 | 150 |
+| 目には目を<br>An Eye for an Eye | 38 | 34 | 77 | 150 |
+| 黒の防御円<br>Circle of Protection Black | 39 | 43 | 82 | 200 |
+| 神の怒り<br>Wrath of the God | 41 | 55 | 87 | 200 |
+| 神雷<br>Divine Thunder | 42 | 49 | 82 | 250 |
+| 神威<br>Divine Intervention | 45 | 77 | 87 | 200 |
+| 神性変異<br>Divine Transformation | 49 | 68 | 82 | 250 |
+
+### 第二領域として選んだとき / As second realm
+
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
 | 光のしずく<br>Drip of Light | 1 | 1 | 20 | 4 |
-| 邪悪存在感知<br>Detect Evil | 1 | 1 | 10 | 4 |
-| 開かれた道<br>Unbarring Ways | 5 | 5 | 33 | 4 |
-| 耐光耐暗<br>Resist Lite and Dark | 8 | 11 | 75 | 4 |
-| 懲罰<br>Punishment | 8 | 8 | 50 | 6 |
-| 入口<br>Portal | 10 | 7 | 35 | 2 |
-| 身体浄化<br>Purify | 14 | 10 | 50 | 4 |
-| 解呪<br>Remove Curse | 21 | 19 | 70 | 5 |
-| 士気高揚<br>Heroism | 9 | 9 | 66 | 8 |
-| 邪悪飛ばし<br>Scatter Evil | 15 | 13 | 50 | 8 |
-| 聖なる光球<br>Holy Orb | 16 | 14 | 50 | 4 |
-| 啓明<br>Revelation | 20 | 19 | 65 | 8 |
+| 邪悪存在感知<br>Detect Evil | 2 | 1 | 15 | 4 |
+| 開かれた道<br>Unbarring Ways | 6 | 5 | 33 | 4 |
+| 耐光耐暗<br>Resist Lite and Dark | 7 | 10 | 75 | 4 |
+| 懲罰<br>Punishment | 8 | 6 | 40 | 6 |
+| 入口<br>Portal | 9 | 7 | 30 | 2 |
+| 身体浄化<br>Purify | 15 | 11 | 55 | 4 |
+| 解呪<br>Remove Curse | 23 | 20 | 70 | 5 |
+| 士気高揚<br>Heroism | 9 | 9 | 50 | 8 |
+| 邪悪飛ばし<br>Scatter Evil | 16 | 15 | 55 | 8 |
+| 聖なる光球<br>Holy Orb | 17 | 14 | 50 | 4 |
+| 啓明<br>Revelation | 18 | 15 | 60 | 8 |
 | 対邪悪結界<br>Protection from Evil | 29 | 23 | 60 | 10 |
-| 呪い退散<br>Dispel Curse | 28 | 30 | 80 | 10 |
-| 太陽の槍<br>Sunlance | 34 | 38 | 70 | 15 |
+| 呪い退散<br>Dispel Curse | 30 | 35 | 80 | 10 |
+| 太陽の槍<br>Sunlance | 31 | 30 | 70 | 15 |
 | 聖なる御言葉<br>Holy Word | 40 | 35 | 85 | 20 |
-| 聖なるオーラ<br>Holy Aura | 20 | 15 | 55 | 70 |
-| 悪魔祓い<br>Exorcism | 33 | 58 | 75 | 50 |
+| 聖なるオーラ<br>Holy Aura | 21 | 16 | 60 | 70 |
+| 悪魔祓い<br>Exorcism | 30 | 55 | 80 | 50 |
 | 聖なる刃<br>Holy Blade | 34 | 75 | 95 | 100 |
-| 熾天使の抱擁<br>Seraph's Embrace | 37 | 50 | 85 | 70 |
-| 裁きの雷<br>Judgment Thunder | 38 | 35 | 60 | 50 |
-| 太陽降下<br>Sunfall | 41 | 45 | 70 | 200 |
-| 魔力消去<br>Dispel Magic | 44 | 44 | 70 | 250 |
-| 天使召喚<br>Summon Angel | 43 | 100 | 90 | 250 |
-| 邪悪追放<br>Banish Evil | 30 | 28 | 65 | 100 |
-| ハルマゲドン<br>Armageddon | 38 | 22 | 80 | 150 |
+| 熾天使の抱擁<br>Seraph's Embrace | 35 | 40 | 80 | 70 |
+| 裁きの雷<br>Judgment Thunder | 36 | 35 | 60 | 50 |
+| 太陽降下<br>Sunfall | 40 | 45 | 70 | 200 |
+| 魔力消去<br>Dispel Magic | 40 | 40 | 70 | 250 |
+| 天使召喚<br>Summon Angel | 44 | 100 | 90 | 250 |
+| 邪悪追放<br>Banish Evil | 32 | 32 | 75 | 100 |
+| ハルマゲドン<br>Armageddon | 36 | 22 | 80 | 150 |
 | 目には目を<br>An Eye for an Eye | 40 | 40 | 80 | 150 |
-| 黒の防御円<br>Circle of Protection Black | 43 | 58 | 85 | 200 |
+| 黒の防御円<br>Circle of Protection Black | 41 | 50 | 85 | 200 |
 | 神の怒り<br>Wrath of the God | 43 | 65 | 90 | 200 |
-| 神雷<br>Divine Thunder | 45 | 60 | 90 | 250 |
-| 神威<br>Divine Intervention | 45 | 90 | 90 | 200 |
-| 神性変異<br>Divine Transformation | 50 | 80 | 85 | 250 |
+| 神雷<br>Divine Thunder | 44 | 58 | 85 | 250 |
+| 神威<br>Divine Intervention | 46 | 90 | 90 | 200 |
+| 神性変異<br>Divine Transformation | 49 | 80 | 85 | 250 |
 
 ---
 
@@ -499,4 +675,4 @@ Spells the プリースト / Priest class can learn, grouped by realm (learn lev
 
 > 🤖 このページは `lib/edit/ClassMagicDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ClassMagicDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-23 04:51 UTC · hengband `c83aac3100` · `tools/generate-wiki.mjs`

@@ -67,9 +67,68 @@ const D = {
   Dungeon: load("DungeonDefinitions.jsonc").dungeons,
   Terrain: load("TerrainDefinitions.jsonc").terrains,
   Spell: load("SpellDefinitions.jsonc").realms,
-  ClassMagic: load("ClassMagicDefinitions.jsonc").classes,
+  ClassMagic: deriveClassMagic(load("ClassMagicDefinitions.jsonc")),
 };
 const readSource = (rel) => readFileSync(join(REPO, rel), "utf8");
+
+// ClassMagicDefinitions の version 2 (#5905) は、職業×領域に得意さの段階 (aptitude) と例外だけを書き、
+// 職業別の値はゲームの読み込み時に SpellDefinitions の基準値から式で求める
+// (src/spell/magic-aptitude.cpp の derive_magic_by_aptitude と
+//  src/definitions-reader/magic-reader.cpp)。ここでも同じ式で求め、
+// 以前の形 (realms[].spells_info) に組み立てて、表の生成をそのまま使えるようにする。
+// 第二領域として選んだときの段階が違う領域には spells_info_second も足す。
+function deriveClassMagic(root) {
+  const classes = root.classes || [];
+  if (!root.aptitude_steps) return classes; // version 1: 職業別の値が直に書かれている
+  const steps = root.aptitude_steps;
+  const PY_MAX_LEVEL = 50;
+  const SPELLS_IN_BOOK = 8;
+  const MAX_BOOKS = 4;
+  const roundHalfAway = (num, den) => {
+    const q = Math.floor((Math.abs(num) * 2 + den) / (den * 2));
+    return num < 0 ? -q : q;
+  };
+  const derive = (base, a) => {
+    const manaPercent = 100 - steps.mana_cost_percent * a;
+    const mana = Math.max(1, Math.floor((base.mana_cost * manaPercent + 50) / 100));
+    const lv = base.learn_level;
+    const move = roundHalfAway(lv * (PY_MAX_LEVEL - lv) * steps.learn_level_percent * a, PY_MAX_LEVEL * 100);
+    return {
+      spell_tag: base.spell_tag,
+      learn_level: Math.min(PY_MAX_LEVEL, Math.max(1, lv - move)),
+      mana_cost: mana,
+      difficulty: Math.min(100, Math.max(0, base.difficulty - steps.difficulty * a)),
+      first_cast_exp_rate: base.first_cast_exp_rate,
+    };
+  };
+  const spellRoot = load("SpellDefinitions.jsonc").realms || [];
+  const baseSpells = new Map(spellRoot.map((r) => [r.name, (r.books || []).flatMap((b) => b.spells || [])]));
+  return classes.map((c) => ({
+    ...c,
+    first_spell_level: c.first_spell_level ?? "—",
+    realms: (c.realms || []).map((r) => {
+      const aptitude = r.aptitude ?? 0;
+      const second = r.aptitude_as_second ?? aptitude;
+      const maxBook = r.max_book ?? MAX_BOOKS;
+      const unlearnable = new Set(r.unlearnable || []);
+      const overrides = new Map((r.overrides || []).map((o) => [o.spell_tag, o.aptitude]));
+      const first = [];
+      const asSecond = [];
+      for (const s of baseSpells.get(r.name) || []) {
+        if (s.learn_level === undefined) continue;
+        if (Math.floor(Number(s.spell_id) / SPELLS_IN_BOOK) + 1 > maxBook || unlearnable.has(s.spell_tag)) continue;
+        first.push(derive(s, overrides.get(s.spell_tag) ?? aptitude));
+        asSecond.push(derive(s, overrides.get(s.spell_tag) ?? second));
+      }
+      return {
+        ...r,
+        aptitude,
+        spells_info: first,
+        ...(r.aptitude_as_second !== undefined ? { spells_info_second: asSecond } : {}),
+      };
+    }),
+  }));
+}
 
 // Canonical monster-ability names (JA/EN) parsed straight from the in-game blue-magic /
 // ものまね table, which is the authoritative source for how each ability is named in-game
@@ -2039,18 +2098,38 @@ function buildClassMagic() {
       const spellSlug = String(rl.en).replace(/[^A-Za-z0-9]+/g, "-").replace(/^-|-$/g, "");
       cbody += `\n## ${bothOf(L, "realmLabel", r.name)}\n\n`;
       cbody += `[📖 各呪文の効果・詳細効果 / Spell effects → ${esc(rl.ja)}領域](Spell-${spellSlug})\n\n`;
+      const signed = (a) => (a > 0 ? `+${a}` : String(a));
+      if (r.aptitude !== undefined) {
+        let note = `得意さの段階 / Aptitude: **${signed(r.aptitude)}**`;
+        if (r.aptitude_as_second !== undefined) note += `（第二領域 / as second realm: **${signed(r.aptitude_as_second)}**）`;
+        if (r.overrides && r.overrides.length) {
+          note += ` · 個別の段階 / Per-spell: ${r.overrides
+            .map((o) => {
+              const nm = spellName(r.name, o.spell_tag);
+              return `${esc(nm ? nm.ja : o.spell_tag)} ${signed(o.aptitude)}`;
+            })
+            .join(", ")}`;
+        }
+        cbody += `${note}\n\n`;
+      }
       const headers = ["呪文 / Spell", "習得Lv / Learn", "消費MP / Mana", "難易度 / Diff", "初回EXP率 / 1st-EXP"];
-      const rows = (r.spells_info || []).map((sp) => {
-        const nm = spellName(r.name, sp.spell_tag);
-        return [
-          nm ? biCell(nm.ja, nm.en) : esc(String(sp.spell_tag).replace(/_/g, " ")),
-          esc(sp.learn_level),
-          esc(sp.mana_cost),
-          esc(sp.difficulty),
-          esc(sp.first_cast_exp_rate),
-        ];
-      });
-      cbody += mdTable(headers, rows) + "\n";
+      const spellRows = (list) =>
+        (list || []).map((sp) => {
+          const nm = spellName(r.name, sp.spell_tag);
+          return [
+            nm ? biCell(nm.ja, nm.en) : esc(String(sp.spell_tag).replace(/_/g, " ")),
+            esc(sp.learn_level),
+            esc(sp.mana_cost),
+            esc(sp.difficulty),
+            esc(sp.first_cast_exp_rate),
+          ];
+        });
+      if (r.spells_info_second) {
+        cbody += `### 第一領域として選んだとき / As first realm\n\n` + mdTable(headers, spellRows(r.spells_info)) + "\n";
+        cbody += `\n### 第二領域として選んだとき / As second realm\n\n` + mdTable(headers, spellRows(r.spells_info_second)) + "\n";
+      } else {
+        cbody += mdTable(headers, spellRows(r.spells_info)) + "\n";
+      }
     }
     // Selectable technic realms (e.g. High-Mage's Hex): global spell tables, no per-class difficulty/EXP.
     const ownRealms = new Set(c.realms.map((r) => r.name));

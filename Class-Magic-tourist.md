@@ -10,40 +10,34 @@ Spells the 観光客 / Tourist class can learn, grouped by realm (learn level, m
 
 [📖 各呪文の効果・詳細効果 / Spell effects → 秘術領域](Spell-Arcane)
 
+得意さの段階 / Aptitude: **-1** · 個別の段階 / Per-spell: 鑑定 +3
+
 | 呪文 / Spell | 習得Lv / Learn | 消費MP / Mana | 難易度 / Diff | 初回EXP率 / 1st-EXP |
 | --- | --- | --- | --- | --- |
-| 電撃<br>Zap | 99 | 0 | 0 | 0 |
-| 魔法の施錠<br>Wizard Lock | 1 | 1 | 33 | 5 |
-| 透明体感知<br>Detect Invisibility | 2 | 1 | 33 | 4 |
-| モンスター感知<br>Detect Monsters | 2 | 2 | 33 | 5 |
-| ショート・テレポート<br>Blink | 3 | 3 | 33 | 5 |
-| ライト・エリア<br>Light Area | 5 | 5 | 40 | 6 |
-| 罠と扉 破壊<br>Trap & Door Destruction | 6 | 6 | 33 | 7 |
-| 軽傷の治癒<br>Cure Light Wounds | 99 | 0 | 0 | 0 |
-| 罠と扉 感知<br>Detect Doors & Traps | 8 | 8 | 40 | 7 |
-| 燃素<br>Phlogiston | 9 | 9 | 60 | 7 |
-| 財宝感知<br>Detect Treasure | 10 | 10 | 50 | 6 |
-| 魔法 感知<br>Detect Enchantment | 99 | 0 | 0 | 0 |
-| アイテム感知<br>Detect Objects | 13 | 11 | 50 | 6 |
-| 解毒<br>Cure Poison | 14 | 12 | 50 | 6 |
-| 耐冷<br>Resist Cold | 15 | 13 | 50 | 5 |
-| 耐火<br>Resist Fire | 16 | 14 | 50 | 5 |
-| 耐電<br>Resist Lightning | 17 | 15 | 50 | 5 |
-| 耐酸<br>Resist Acid | 18 | 16 | 50 | 5 |
-| 重傷の治癒<br>Cure Medium Wounds | 99 | 0 | 0 | 0 |
-| テレポート<br>Teleport | 20 | 20 | 50 | 8 |
-| 鑑定<br>Identify | 5 | 3 | 30 | 8 |
-| 岩石溶解<br>Stone to Mud | 25 | 22 | 60 | 9 |
-| 閃光<br>Ray of Light | 28 | 24 | 60 | 9 |
-| 空腹充足<br>Satisfy Hunger | 20 | 25 | 70 | 12 |
-| 透明視認<br>See Invisible | 30 | 28 | 60 | 13 |
-| エレメンタル召喚<br>Conjure Elemental | 35 | 33 | 80 | 40 |
-| テレポート・レベル<br>Teleport Level | 99 | 0 | 0 | 0 |
-| テレポート・モンスター<br>Teleport Away | 44 | 40 | 70 | 25 |
-| 元素の球<br>Elemental Ball | 99 | 0 | 0 | 0 |
-| 全感知<br>Detection | 99 | 0 | 0 | 0 |
-| 帰還の呪文<br>Word of Recall | 48 | 70 | 70 | 50 |
-| 千里眼<br>Clairvoyance | 99 | 0 | 0 | 0 |
+| 魔法の施錠<br>Wizard Lock | 1 | 1 | 36 | 5 |
+| 透明体感知<br>Detect Invisibility | 1 | 1 | 36 | 4 |
+| モンスター感知<br>Detect Monsters | 3 | 1 | 36 | 5 |
+| ショート・テレポート<br>Blink | 3 | 2 | 36 | 5 |
+| ライト・エリア<br>Light Area | 5 | 5 | 43 | 6 |
+| 罠と扉 破壊<br>Trap & Door Destruction | 6 | 6 | 36 | 7 |
+| 罠と扉 感知<br>Detect Doors & Traps | 9 | 7 | 43 | 7 |
+| 燃素<br>Phlogiston | 10 | 9 | 63 | 7 |
+| 財宝感知<br>Detect Treasure | 11 | 9 | 53 | 6 |
+| アイテム感知<br>Detect Objects | 11 | 10 | 53 | 6 |
+| 解毒<br>Cure Poison | 14 | 12 | 53 | 6 |
+| 耐冷<br>Resist Cold | 15 | 14 | 53 | 5 |
+| 耐火<br>Resist Fire | 16 | 14 | 53 | 5 |
+| 耐電<br>Resist Lightning | 17 | 14 | 53 | 5 |
+| 耐酸<br>Resist Acid | 18 | 14 | 53 | 5 |
+| テレポート<br>Teleport | 21 | 17 | 53 | 8 |
+| 鑑定<br>Identify | 9 | 11 | 51 | 25 |
+| 岩石溶解<br>Stone to Mud | 26 | 18 | 63 | 9 |
+| 閃光<br>Ray of Light | 29 | 21 | 63 | 9 |
+| 空腹充足<br>Satisfy Hunger | 32 | 23 | 73 | 12 |
+| 透明視認<br>See Invisible | 32 | 23 | 63 | 13 |
+| エレメンタル召喚<br>Conjure Elemental | 35 | 29 | 73 | 30 |
+| テレポート・モンスター<br>Teleport Away | 42 | 35 | 73 | 25 |
+| 帰還の呪文<br>Word of Recall | 46 | 58 | 73 | 50 |
 
 ---
 
@@ -148,4 +142,4 @@ Spells the 観光客 / Tourist class can learn, grouped by realm (learn level, m
 
 > 🤖 このページは `lib/edit/ClassMagicDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ClassMagicDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-11-23 04:51 UTC · hengband `c83aac3100` · `tools/generate-wiki.mjs`
