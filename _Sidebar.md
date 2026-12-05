@@ -92,4 +92,6 @@
   - [Bot向けJSON出力モード](Analysis-BotJsonOutput)
   - [固定クエストのJSONC移行](Analysis-FixedQuestJsonc)
   - [職業魔法の得意さの段階（仮仕様）](Analysis-ClassMagicAptitude)
+  - [憑依術師の移植案（仮仕様）](Analysis-SnatcherPort)
+  - [憑依術師の移植案（仮仕様）: 試算の付録](Analysis-SnatcherPort-Appendix)
   - [テスト対象一覧 / Test targets](Development-Tests)

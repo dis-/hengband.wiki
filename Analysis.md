@@ -87,6 +87,8 @@
 | [Bot向けJSON出力モード](Analysis-BotJsonOutput) | `--bot-json-output` で有効になるJSON Lines出力（5種のスナップショットとその出力タイミング・共通スナップショットの全フィールド・記憶マップ/モンスター3系統/アイテムの鑑定段階・store/character/knowledge/lookの各ブロック・ファイル運用とフェアプレイのための伏せ字規則） |
 | [固定クエストのJSONC移行](Analysis-FixedQuestJsonc) | 固定クエスト定義の .txt → per-quest JSONC 移行の仕様（ファイル構成・スキーマ・データモデル・旧 parse_qtw_* との挙動対応）とフォローアップ予定 |
 | [職業魔法の得意さの段階（仮仕様）](Analysis-ClassMagicAptitude) | ClassMagicDefinitions を「魔法の基準表＋得意さの段階」に変える仮仕様（データ形式・導出の式・職業×領域の段階・移行）と、職業別の現行値との差分一覧 |
+| [憑依術師の移植案（仮仕様）](Analysis-SnatcherPort) | XAngband の職業「憑依術師（Snatcher）」を変愚蛮怒へ移植する設計案（憑依の条件、身体から得る速度・HP・AC・耐性、身体の魔法、素手の打撃と打撃回数、触るソース、判断が要る点） |
+| [憑依術師の移植案（仮仕様）: 試算の付録](Analysis-SnatcherPort-Appendix) | 憑依できる 930 種族について、身体のヒットダイス・速度・AC・素手の打撃ダメージ・打撃回数を試算した表 |
 | [テスト対象一覧 / Test targets](Development-Tests) | 開発用のテスト対象の一覧 |
 
 ※ 旧 Wiki「解析」の全項目を移植し、現行ソースで再検証・再導出済みです。関連: [鉄人オプション](Ironman)。
@@ -94,4 +96,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `mars.kmc.gr.jp/~dis/heng_wiki` 解析/* を現行ソースで再検証）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-11-10 16:56 UTC · hengband `925e893e28` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-12-05 23:45 UTC · hengband `e8c2e42724` · `tools/generate-wiki.mjs`
