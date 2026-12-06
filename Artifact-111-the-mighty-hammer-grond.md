@@ -13,7 +13,7 @@
 | 売値 / Cost | 500000 |
 | ダイス / Dice | 9d9 (+5,+25) |
 | AC / AC | 0 [+10] |
-| 能力フラグ / Flags | 竜殺し, 動物倍打, 邪悪倍打, 地震発動, EARTHQUAKE, 不死倍打, 反魔法, 悪魔倍打, トロル倍打, オーク倍打, 耐酸, 耐電, 耐火, 耐冷, 透明視認, テレパシー, 反感, 瞬間生成, 人間倍打, 乗馬適性, QUESTITEM |
+| 能力フラグ / Flags | 竜殺し, 動物倍打, 邪悪倍打, 地震発動, EARTHQUAKE, 不死倍打, 反魔法, 悪魔倍打, トロル倍打, オーク倍打, 耐酸, 耐電, 耐火, 耐冷, 透明視認, テレパシー, 反感, 瞬間生成, 人間倍打, 乗馬適性, QUESTITEM, 邪の祝福 |
 
 ## 解説 / Flavor
 
@@ -25,4 +25,4 @@ The mighty Hammer of the Underworld, blackened by doomspells of shattering, whos
 
 > 🤖 このページは `lib/edit/ArtifactDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ArtifactDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-09 07:14 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-12-06 00:37 UTC · hengband `e8c2e42724` · `tools/generate-wiki.mjs`

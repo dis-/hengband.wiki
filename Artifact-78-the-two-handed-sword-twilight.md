@@ -14,7 +14,7 @@
 | pval / pval | 10 |
 | ダイス / Dice | 4d6 (-40,-60) |
 | AC / AC | 0 [-50] |
-| 能力フラグ / Flags | 加速, 火炎免疫, 耐火, 火炎属性, 耐劣化, 耐恐怖, 反感, 呪い, 強い呪い, 太古の怨念, 永遠の光源, RANDOM_CURSE2 |
+| 能力フラグ / Flags | 加速, 火炎免疫, 耐火, 火炎属性, 耐劣化, 耐恐怖, 反感, 呪い, 強い呪い, 太古の怨念, 永遠の光源, RANDOM_CURSE2, 邪の祝福 |
 
 ## 解説 / Flavor
 
@@ -26,4 +26,4 @@ The flame sword with which Surtr set the world on fire at Ragnarok.
 
 > 🤖 このページは `lib/edit/ArtifactDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ArtifactDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-09 07:14 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-12-06 00:37 UTC · hengband `e8c2e42724` · `tools/generate-wiki.mjs`

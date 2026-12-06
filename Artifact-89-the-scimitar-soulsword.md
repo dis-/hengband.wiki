@@ -13,7 +13,7 @@
 | 売値 / Cost | 111111 |
 | pval / pval | 2 |
 | ダイス / Dice | 2d5 (+9,+11) |
-| 能力フラグ / Flags | 知能+, 賢さ+, 追加打撃, 透明視認, 祝福, 動物倍打, 邪悪倍打, 不死倍打, 竜倍打, 悪魔倍打, 耐カオス, 耐劣化, 耐因果混乱, 耐地獄, 経験値維持, XTRA_RES_OR_POWER |
+| 能力フラグ / Flags | 知能+, 賢さ+, 追加打撃, 透明視認, 善の祝福, 動物倍打, 邪悪倍打, 不死倍打, 竜倍打, 悪魔倍打, 耐カオス, 耐劣化, 耐因果混乱, 耐地獄, 経験値維持, XTRA_RES_OR_POWER |
 
 ## 解説 / Flavor
 
@@ -25,4 +25,4 @@ This sword will help you to kill your evil enemies and will protect your soul fr
 
 > 🤖 このページは `lib/edit/ArtifactDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ArtifactDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-09 07:14 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-12-06 00:37 UTC · hengband `e8c2e42724` · `tools/generate-wiki.mjs`

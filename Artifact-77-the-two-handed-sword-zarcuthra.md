@@ -13,7 +13,7 @@
 | 売値 / Cost | 205000 |
 | pval / pval | 4 |
 | ダイス / Dice | 4d6 (+19,+21) |
-| 能力フラグ / Flags | 腕力+, 魅力+, 赤外線視力, 切れ味, XTRA_RES_OR_POWER, 人間倍打, 竜殺し, 動物倍打, 邪悪倍打, 火炎属性, 永遠の光源, 不死倍打, 悪魔倍打, トロル倍打, 巨人倍打, オーク倍打, 耐火, 耐混乱, 耐カオス, 麻痺知らず, 透明視認, 反感 |
+| 能力フラグ / Flags | 腕力+, 魅力+, 赤外線視力, 切れ味, XTRA_RES_OR_POWER, 人間倍打, 竜殺し, 動物倍打, 邪悪倍打, 火炎属性, 永遠の光源, 不死倍打, 悪魔倍打, トロル倍打, 巨人倍打, オーク倍打, 耐火, 耐混乱, 耐カオス, 麻痺知らず, 透明視認, 反感, 邪の祝福 |
 
 ## 解説 / Flavor
 
@@ -25,4 +25,4 @@ Dark and deadly runes stand stark against the naked steel of this awesome weapon
 
 > 🤖 このページは `lib/edit/ArtifactDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ArtifactDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-09 07:14 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-12-06 00:37 UTC · hengband `e8c2e42724` · `tools/generate-wiki.mjs`

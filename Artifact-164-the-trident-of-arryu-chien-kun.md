@@ -14,7 +14,7 @@
 | pval / pval | 2 |
 | ダイス / Dice | 2d8 (+12,+16) |
 | 発動 / Activation | SUMMON_HOUND |
-| 能力フラグ / Flags | 賢さ+, 器用+, 竜倍打, 悪魔倍打, 動物倍打, 麻痺知らず, 経験値維持, 耐冷, 耐因果混乱, 透明視認, 遅消化, 急回復, 祝福, 乗馬適性, ESP_ANIMAL |
+| 能力フラグ / Flags | 賢さ+, 器用+, 竜倍打, 悪魔倍打, 動物倍打, 麻痺知らず, 経験値維持, 耐冷, 耐因果混乱, 透明視認, 遅消化, 急回復, 善の祝福, 乗馬適性, ESP_ANIMAL |
 
 ## 解説 / Flavor
 
@@ -26,4 +26,4 @@
 
 > 🤖 このページは `lib/edit/ArtifactDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ArtifactDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-09 07:14 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-12-06 00:37 UTC · hengband `e8c2e42724` · `tools/generate-wiki.mjs`

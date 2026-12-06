@@ -101,7 +101,7 @@ Base items of type 弾 / Shots (tval 16) — 3 entries.
 </details>
 
 <details>
-<summary>能力フラグ / Ability Flags (45)</summary>
+<summary>能力フラグ / Ability Flags (46)</summary>
 
 | Token | 日本語 | English |
 | --- | --- | --- |
@@ -149,7 +149,8 @@ Base items of type 弾 / Shots (tval 16) — 3 entries.
 | `BR_DRAGON` | ドラゴンブレス発動 | Dragon breath (activation flag) |
 | `TELEPORT` | テレポート | Random teleport |
 | `SLAY_EVIL` | 邪悪倍打 | Slay evil |
-| `BLESSED` | 祝福 | Blessed |
+| `BLESSED` | 善の祝福 | Blessed (good) |
+| `BLESSED_EVIL` | 邪の祝福 | Blessed (evil) |
 
 </details>
 
@@ -199,4 +200,4 @@ Base items of type 弾 / Shots (tval 16) — 3 entries.
 
 > 🤖 このページは `lib/edit/BaseitemDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/BaseitemDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-08 10:57 UTC · hengband `6f8eeac1e4` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-12-06 00:37 UTC · hengband `e8c2e42724` · `tools/generate-wiki.mjs`

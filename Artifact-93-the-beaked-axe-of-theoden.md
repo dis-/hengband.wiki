@@ -14,7 +14,7 @@
 | pval / pval | 3 |
 | ダイス / Dice | 2d6 (+8,+10) |
 | 発動 / Activation | 吸収の矢 (3\*100)/Drain bolt (3\*100) |
-| 能力フラグ / Flags | 賢さ+, 耐久+, 祝福, 竜倍打, テレパシー, 遅消化 |
+| 能力フラグ / Flags | 賢さ+, 耐久+, 善の祝福, 竜倍打, テレパシー, 遅消化 |
 
 ## 解説 / Flavor
 
@@ -26,4 +26,4 @@ The narrow axe head of this weapon, finely balanced by a crow's beak, would pier
 
 > 🤖 このページは `lib/edit/ArtifactDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ArtifactDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-09 07:14 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-12-06 00:37 UTC · hengband `e8c2e42724` · `tools/generate-wiki.mjs`

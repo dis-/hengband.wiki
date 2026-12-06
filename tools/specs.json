@@ -1790,8 +1790,13 @@
           },
           {
             "token": "BLESSED",
-            "ja": "祝福",
-            "en": "Blessed"
+            "ja": "善の祝福",
+            "en": "Blessed (good)"
+          },
+          {
+            "token": "BLESSED_EVIL",
+            "ja": "邪の祝福",
+            "en": "Blessed (evil)"
           }
         ]
       },
@@ -2314,8 +2319,13 @@
           },
           {
             "token": "BLESSED",
-            "ja": "祝福",
-            "en": "Blessed"
+            "ja": "善の祝福",
+            "en": "Blessed (good)"
+          },
+          {
+            "token": "BLESSED_EVIL",
+            "ja": "邪の祝福",
+            "en": "Blessed (evil)"
           },
           {
             "token": "RIDING",

@@ -14,7 +14,7 @@
 | pval / pval | 4 |
 | ダイス / Dice | 2d9 (+15,+15) |
 | 発動 / Activation | 岩石溶解/Stone to mud |
-| 能力フラグ / Flags | 知能+, 賢さ+, 赤外線視力, 探索, 火炎属性, 巨人倍打, 邪悪倍打, 悪魔倍打, 不死倍打, 竜倍打, 耐火, 耐光, 経験値維持, 耐恐怖, 浮遊, 光源半径+3, 透明視認, 祝福, 乗馬適性, EASY_SPELL |
+| 能力フラグ / Flags | 知能+, 賢さ+, 赤外線視力, 探索, 火炎属性, 巨人倍打, 邪悪倍打, 悪魔倍打, 不死倍打, 竜倍打, 耐火, 耐光, 経験値維持, 耐恐怖, 浮遊, 光源半径+3, 透明視認, 善の祝福, 乗馬適性, EASY_SPELL |
 
 ## 解説 / Flavor
 
@@ -26,4 +26,4 @@ It is said that the person wielding this spear which is known as the Holy Lance 
 
 > 🤖 このページは `lib/edit/ArtifactDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ArtifactDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-09 07:14 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-12-06 00:37 UTC · hengband `e8c2e42724` · `tools/generate-wiki.mjs`

@@ -14,7 +14,7 @@
 | pval / pval | 4 |
 | ダイス / Dice | 3d8 (+16,+20) |
 | 発動 / Activation | BA_WATER |
-| 能力フラグ / Flags | 賢さ+, 魅力+, 賢さ維持, 魅力維持, 邪悪倍打, 悪魔倍打, 不死倍打, 耐酸, 耐冷, 耐盲目, 耐カオス, RES_WATER, 永遠の光源, 祝福, 透明視認 |
+| 能力フラグ / Flags | 賢さ+, 魅力+, 賢さ維持, 魅力維持, 邪悪倍打, 悪魔倍打, 不死倍打, 耐酸, 耐冷, 耐盲目, 耐カオス, RES_WATER, 永遠の光源, 善の祝福, 透明視認 |
 
 ## 解説 / Flavor
 
@@ -26,4 +26,4 @@ From the bridge between heaven and earth, Izanagi and Izanami churned the sea wi
 
 > 🤖 このページは `lib/edit/ArtifactDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ArtifactDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-09 07:14 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-12-06 00:37 UTC · hengband `e8c2e42724` · `tools/generate-wiki.mjs`

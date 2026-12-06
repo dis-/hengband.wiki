@@ -14,7 +14,7 @@
 | pval / pval | 2 |
 | ダイス / Dice | 3d3 (+11,+22) |
 | 発動 / Activation | 士気高揚/Heroism |
-| 能力フラグ / Flags | 腕力+, 器用+, 魅力+, 採掘, 祝福, 邪悪倍打, 竜倍打, オーク倍打, 巨人倍打, 悪魔倍打, 耐冷, 透明視認, 耐恐怖, 急回復 |
+| 能力フラグ / Flags | 腕力+, 器用+, 魅力+, 採掘, 善の祝福, 邪悪倍打, 竜倍打, オーク倍打, 巨人倍打, 悪魔倍打, 耐冷, 透明視認, 耐恐怖, 急回復 |
 
 ## 解説 / Flavor
 
@@ -26,4 +26,4 @@
 
 > 🤖 このページは `lib/edit/ArtifactDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ArtifactDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-09 07:14 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-12-06 00:37 UTC · hengband `e8c2e42724` · `tools/generate-wiki.mjs`
