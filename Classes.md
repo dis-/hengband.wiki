@@ -6,35 +6,35 @@
 
 | 職業 / Class | 腕力 / STR | 知能 / INT | 賢さ / WIS | 器用 / DEX | 耐久 / CON | 魅力 / CHR | HD | Exp% | ペット維持 / Pet | 魔法種別 / Magic | 詠唱能力 / Stat | 選択可能領域 / Realms |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [戦士](Class-warrior)<br>Warrior | +4 | -2 | -2 | +2 | +2 | -1 | 9 | 70 | 5 | 魔法なし/None | 腕力/Strength | - |
-| [メイジ](Class-mage)<br>Mage | -4 | +3 | +0 | +1 | -2 | +1 | 0 | 100 | 2 | 仙術/Sorcery | 知能/Intelligence | 生命/Life, 仙術/Sorcery, 自然/Nature, カオス/Chaos, 暗黒/Death, トランプ/Trump, 秘術/Arcane, 匠/Craft, 悪魔/Daemon, 破邪/Crusade |
-| [プリースト](Class-priest)<br>Priest | -1 | -3 | +3 | -1 | +0 | +2 | 2 | 100 | 3 | 生命/Life | 賢さ/Wisdom | 生命/Life, 仙術/Sorcery, 自然/Nature, カオス/Chaos, 暗黒/Death, トランプ/Trump, 秘術/Arcane, 匠/Craft, 悪魔/Daemon, 破邪/Crusade |
-| [盗賊](Class-rogue)<br>Rogue | +2 | +1 | -2 | +3 | +1 | -1 | 6 | 40 | 3 | 仙術/Sorcery | 知能/Intelligence | 仙術/Sorcery, 暗黒/Death, トランプ/Trump, 秘術/Arcane, 匠/Craft |
-| [レンジャー](Class-ranger)<br>Ranger | +2 | +2 | +0 | +1 | +1 | +1 | 4 | 70 | 4 | 仙術/Sorcery | 知能/Intelligence | 仙術/Sorcery, 自然/Nature, カオス/Chaos, 暗黒/Death, トランプ/Trump, 秘術/Arcane, 悪魔/Daemon |
-| [パラディン](Class-paladin)<br>Paladin | +3 | -3 | +1 | +0 | +2 | +2 | 6 | 70 | 4 | 生命/Life | 賢さ/Wisdom | 暗黒/Death, 破邪/Crusade |
-| [魔法戦士](Class-warrior-mage)<br>Warrior-Mage | +2 | +2 | +0 | +1 | +0 | +1 | 4 | 70 | 3 | 仙術/Sorcery | 知能/Intelligence | 生命/Life, 仙術/Sorcery, 自然/Nature, カオス/Chaos, 暗黒/Death, トランプ/Trump, 秘術/Arcane, 匠/Craft, 悪魔/Daemon, 破邪/Crusade |
-| [混沌の戦士](Class-chaos-warrior)<br>Chaos-Warrior | +2 | +1 | -1 | +0 | +2 | -2 | 6 | 70 | 4 | 仙術/Sorcery | 知能/Intelligence | カオス/Chaos, 悪魔/Daemon |
-| [修行僧](Class-monk)<br>Monk | +2 | -1 | +1 | +3 | +2 | +1 | 6 | 60 | 3 | 生命/Life | 賢さ/Wisdom | 生命/Life, 自然/Nature, 暗黒/Death, 匠/Craft |
-| [超能力者](Class-mindcrafter)<br>Mindcrafter | -1 | +0 | +3 | -1 | -1 | +2 | 2 | 100 | 3 | 魔法なし/None | 賢さ/Wisdom | - |
-| [ハイ=メイジ](Class-high-mage)<br>High-Mage | -4 | +4 | +0 | +0 | -2 | +1 | 0 | 100 | 2 | 仙術/Sorcery | 知能/Intelligence | 生命/Life, 仙術/Sorcery, 自然/Nature, カオス/Chaos, 暗黒/Death, トランプ/Trump, 秘術/Arcane, 匠/Craft, 悪魔/Daemon, 破邪/Crusade, 呪術/Hex |
-| [観光客](Class-tourist)<br>Tourist | -1 | -1 | -1 | -1 | -1 | -1 | 0 | 100 | 3 | 仙術/Sorcery | 知能/Intelligence | 秘術/Arcane |
-| [ものまね師](Class-imitator)<br>Imitator | +0 | +1 | -1 | +2 | +0 | +1 | 5 | 70 | 4 | 魔法なし/None | 腕力/Strength | - |
-| [魔獣使い](Class-beastmaster)<br>BeastMaster | +1 | -1 | -1 | +1 | +0 | +2 | 3 | 70 | 3 | 仙術/Sorcery | 魅力/Charisma | トランプ/Trump |
-| [スペルマスター](Class-sorcerer)<br>Sorcerer | -5 | +6 | -2 | +2 | +0 | -2 | 4 | 1 | 1 | 仙術/Sorcery | 知能/Intelligence | 生命/Life, 仙術/Sorcery, 自然/Nature, カオス/Chaos, 暗黒/Death, トランプ/Trump, 秘術/Arcane, 匠/Craft, 悪魔/Daemon, 破邪/Crusade |
-| [アーチャー](Class-archer)<br>Archer | +2 | -1 | -1 | +2 | +1 | +0 | 6 | 70 | 2 | 魔法なし/None | 腕力/Strength | - |
-| [魔道具術師](Class-magic-eater)<br>Magic-Eater | -1 | +2 | +1 | +2 | -2 | +1 | 3 | 100 | 3 | 魔法なし/None | 知能/Intelligence | - |
-| [吟遊詩人](Class-bard)<br>Bard | -2 | +1 | +2 | -1 | -2 | +4 | 2 | 70 | 2 | 歌/Music | 魅力/Charisma | - |
-| [赤魔道師](Class-red-mage)<br>Red-Mage | +2 | +2 | -1 | +1 | +0 | -1 | 4 | 70 | 3 | 仙術/Sorcery | 知能/Intelligence | 生命/Life, 仙術/Sorcery, 自然/Nature, カオス/Chaos, 暗黒/Death, トランプ/Trump, 秘術/Arcane, 匠/Craft, 悪魔/Daemon, 破邪/Crusade |
-| [剣術家](Class-samurai)<br>Samurai | +3 | -2 | +1 | +2 | +1 | +0 | 6 | 70 | 4 | 武芸(剣術)/Kendo | 賢さ/Wisdom | - |
-| [練気術師](Class-forcetrainer)<br>ForceTrainer | +0 | -1 | +3 | +2 | +1 | +1 | 2 | 60 | 2 | 生命/Life | 賢さ/Wisdom | 生命/Life, 自然/Nature, 暗黒/Death, 匠/Craft, 破邪/Crusade |
-| [青魔道師](Class-blue-mage)<br>Blue-Mage | -4 | +4 | -1 | +1 | -2 | -1 | 2 | 100 | 2 | 魔法なし/None | 知能/Intelligence | - |
-| [騎兵](Class-cavalry)<br>Cavalry | +2 | -2 | -2 | +2 | +2 | +0 | 5 | 100 | 3 | 魔法なし/None | 腕力/Strength | - |
-| [狂戦士](Class-berserker)<br>Berserker | +8 | -20 | -20 | +4 | +4 | -5 | 11 | 70 | 7 | 魔法なし/None | 腕力/Strength | - |
-| [鍛冶師](Class-smith)<br>Weaponsmith | +3 | -1 | -1 | +1 | +0 | -1 | 6 | 150 | 5 | 魔法なし/None | 腕力/Strength | - |
-| [鏡使い](Class-mirror-master)<br>Mirror-Master | -2 | +3 | +1 | -1 | -2 | +1 | 2 | 100 | 3 | 魔法なし/None | 知能/Intelligence | - |
-| [忍者](Class-ninja)<br>Ninja | +0 | -1 | -1 | +3 | +2 | -1 | 2 | 20 | 1 | 魔法なし/None | 器用さ/Dexterity | - |
-| [スナイパー](Class-sniper)<br>Sniper | +2 | -1 | -1 | +2 | +1 | +0 | 2 | 70 | 2 | 魔法なし/None | 器用さ/Dexterity | - |
-| [元素使い](Class-elementalist)<br>Elementalist | -3 | +1 | +3 | +0 | -1 | +0 | 0 | 100 | 2 | 魔法なし/None | 賢さ/Wisdom | - |
+| [戦士](Class-warrior)<br>Warrior | +4 | -2 | -2 | +2 | +2 | -1 | 9 | 0 | 40 | 魔法なし/None | 腕力/Strength | - |
+| [メイジ](Class-mage)<br>Mage | -4 | +3 | +0 | +1 | -2 | +1 | 0 | 30 | 30 | 仙術/Sorcery | 知能/Intelligence | 生命/Life, 仙術/Sorcery, 自然/Nature, カオス/Chaos, 暗黒/Death, トランプ/Trump, 秘術/Arcane, 匠/Craft, 悪魔/Daemon, 破邪/Crusade |
+| [プリースト](Class-priest)<br>Priest | -1 | -3 | +3 | -1 | +0 | +2 | 2 | 20 | 35 | 生命/Life | 賢さ/Wisdom | 生命/Life, 仙術/Sorcery, 自然/Nature, カオス/Chaos, 暗黒/Death, トランプ/Trump, 秘術/Arcane, 匠/Craft, 悪魔/Daemon, 破邪/Crusade |
+| [盗賊](Class-rogue)<br>Rogue | +2 | +1 | -2 | +3 | +1 | -1 | 6 | 25 | 40 | 仙術/Sorcery | 知能/Intelligence | 仙術/Sorcery, 暗黒/Death, トランプ/Trump, 秘術/Arcane, 匠/Craft |
+| [レンジャー](Class-ranger)<br>Ranger | +2 | +2 | +0 | +1 | +1 | +1 | 4 | 40 | 35 | 仙術/Sorcery | 知能/Intelligence | 仙術/Sorcery, 自然/Nature, カオス/Chaos, 暗黒/Death, トランプ/Trump, 秘術/Arcane, 悪魔/Daemon |
+| [パラディン](Class-paladin)<br>Paladin | +3 | -3 | +1 | +0 | +2 | +2 | 6 | 35 | 40 | 生命/Life | 賢さ/Wisdom | 暗黒/Death, 破邪/Crusade |
+| [魔法戦士](Class-warrior-mage)<br>Warrior-Mage | +2 | +2 | +0 | +1 | +0 | +1 | 4 | 40 | 35 | 仙術/Sorcery | 知能/Intelligence | 生命/Life, 仙術/Sorcery, 自然/Nature, カオス/Chaos, 暗黒/Death, トランプ/Trump, 秘術/Arcane, 匠/Craft, 悪魔/Daemon, 破邪/Crusade |
+| [混沌の戦士](Class-chaos-warrior)<br>Chaos-Warrior | +2 | +1 | -1 | +0 | +2 | -2 | 6 | 25 | 40 | 仙術/Sorcery | 知能/Intelligence | カオス/Chaos, 悪魔/Daemon |
+| [修行僧](Class-monk)<br>Monk | +2 | -1 | +1 | +3 | +2 | +1 | 6 | 30 | 35 | 生命/Life | 賢さ/Wisdom | 生命/Life, 自然/Nature, 暗黒/Death, 匠/Craft |
+| [超能力者](Class-mindcrafter)<br>Mindcrafter | -1 | +0 | +3 | -1 | -1 | +2 | 2 | 25 | 35 | 魔法なし/None | 賢さ/Wisdom | - |
+| [ハイ=メイジ](Class-high-mage)<br>High-Mage | -4 | +4 | +0 | +0 | -2 | +1 | 0 | 30 | 25 | 仙術/Sorcery | 知能/Intelligence | 生命/Life, 仙術/Sorcery, 自然/Nature, カオス/Chaos, 暗黒/Death, トランプ/Trump, 秘術/Arcane, 匠/Craft, 悪魔/Daemon, 破邪/Crusade, 呪術/Hex |
+| [観光客](Class-tourist)<br>Tourist | -1 | -1 | -1 | -1 | -1 | -1 | 0 | -30 | 40 | 仙術/Sorcery | 知能/Intelligence | 秘術/Arcane |
+| [ものまね師](Class-imitator)<br>Imitator | +0 | +1 | -1 | +2 | +0 | +1 | 5 | 10 | 20 | 魔法なし/None | 腕力/Strength | - |
+| [魔獣使い](Class-beastmaster)<br>BeastMaster | +1 | -1 | -1 | +1 | +0 | +2 | 3 | 20 | 10 | 仙術/Sorcery | 魅力/Charisma | トランプ/Trump |
+| [スペルマスター](Class-sorcerer)<br>Sorcerer | -5 | +6 | -2 | +2 | +0 | -2 | 4 | 60 | 25 | 仙術/Sorcery | 知能/Intelligence | 生命/Life, 仙術/Sorcery, 自然/Nature, カオス/Chaos, 暗黒/Death, トランプ/Trump, 秘術/Arcane, 匠/Craft, 悪魔/Daemon, 破邪/Crusade |
+| [アーチャー](Class-archer)<br>Archer | +2 | -1 | -1 | +2 | +1 | +0 | 6 | 10 | 40 | 魔法なし/None | 腕力/Strength | - |
+| [魔道具術師](Class-magic-eater)<br>Magic-Eater | -1 | +2 | +1 | +2 | -2 | +1 | 3 | 30 | 30 | 魔法なし/None | 知能/Intelligence | - |
+| [吟遊詩人](Class-bard)<br>Bard | -2 | +1 | +2 | -1 | -2 | +4 | 2 | 40 | 25 | 歌/Music | 魅力/Charisma | - |
+| [赤魔道師](Class-red-mage)<br>Red-Mage | +2 | +2 | -1 | +1 | +0 | -1 | 4 | 40 | 40 | 仙術/Sorcery | 知能/Intelligence | 生命/Life, 仙術/Sorcery, 自然/Nature, カオス/Chaos, 暗黒/Death, トランプ/Trump, 秘術/Arcane, 匠/Craft, 悪魔/Daemon, 破邪/Crusade |
+| [剣術家](Class-samurai)<br>Samurai | +3 | -2 | +1 | +2 | +1 | +0 | 6 | 30 | 40 | 武芸(剣術)/Kendo | 賢さ/Wisdom | - |
+| [練気術師](Class-forcetrainer)<br>ForceTrainer | +0 | -1 | +3 | +2 | +1 | +1 | 2 | 35 | 40 | 生命/Life | 賢さ/Wisdom | 生命/Life, 自然/Nature, 暗黒/Death, 匠/Craft, 破邪/Crusade |
+| [青魔道師](Class-blue-mage)<br>Blue-Mage | -4 | +4 | -1 | +1 | -2 | -1 | 2 | 30 | 35 | 魔法なし/None | 知能/Intelligence | - |
+| [騎兵](Class-cavalry)<br>Cavalry | +2 | -2 | -2 | +2 | +2 | +0 | 5 | 20 | 35 | 魔法なし/None | 腕力/Strength | - |
+| [狂戦士](Class-berserker)<br>Berserker | +8 | -20 | -20 | +4 | +4 | -5 | 11 | 60 | 255 | 魔法なし/None | 腕力/Strength | - |
+| [鍛冶師](Class-smith)<br>Weaponsmith | +3 | -1 | -1 | +1 | +0 | -1 | 6 | 30 | 40 | 魔法なし/None | 腕力/Strength | - |
+| [鏡使い](Class-mirror-master)<br>Mirror-Master | -2 | +3 | +1 | -1 | -2 | +1 | 2 | 30 | 30 | 魔法なし/None | 知能/Intelligence | - |
+| [忍者](Class-ninja)<br>Ninja | +0 | -1 | -1 | +3 | +2 | -1 | 2 | 20 | 40 | 魔法なし/None | 器用さ/Dexterity | - |
+| [スナイパー](Class-sniper)<br>Sniper | +2 | -1 | -1 | +2 | +1 | +0 | 2 | 20 | 40 | 魔法なし/None | 器用さ/Dexterity | - |
+| [元素使い](Class-elementalist)<br>Elementalist | -3 | +1 | +3 | +0 | -1 | +0 | 0 | 30 | 25 | 魔法なし/None | 賢さ/Wisdom | - |
 
 ## 技能補正
 
@@ -81,4 +81,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-info/class-info.cpp`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-09-10 01:44 UTC · hengband `9ca375aff8` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-12-07 12:16 UTC · hengband `e8c2e42724` · `tools/generate-wiki.mjs`

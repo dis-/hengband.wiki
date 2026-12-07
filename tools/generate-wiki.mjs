@@ -2231,8 +2231,9 @@ function parseClassInfo() {
       skill: nums.slice(0, 8),
       skillPerLevel: nums.slice(8, 16),
       hitDie: nums[16],
-      exp: nums[20],
-      petUpkeepDiv: nums[21],
+      // 並びは c_mhp, c_exp, pet_upkeep_div, num, wgt, mul（src/player-info/class-info.h）
+      exp: nums[17],
+      petUpkeepDiv: nums[18],
     });
   }
   return out;
