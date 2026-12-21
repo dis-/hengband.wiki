@@ -3682,6 +3682,7 @@ const ANALYSIS = [
     { file: "Analysis-ClassMagicAptitude", ja: "職業魔法の得意さの段階（仮仕様）", cat: "dev", desc: "ClassMagicDefinitions を「魔法の基準表＋得意さの段階」に変える仮仕様（データ形式・導出の式・職業×領域の段階・移行）と、職業別の現行値との差分一覧", src: "`lib/edit/ClassMagicDefinitions.jsonc`, `lib/edit/SpellDefinitions.jsonc`, `src/info-reader/magic-reader.cpp`, `src/spell/technic-info-table.cpp`" },
     { file: "Analysis-SnatcherPort", ja: "憑依術師の移植案（仮仕様）", cat: "dev", desc: "XAngband の職業「憑依術師（Snatcher）」を変愚蛮怒へ移植する設計案（憑依の条件、身体から得る速度・HP・AC・耐性、身体の魔法、素手の打撃と打撃回数、触るソース、判断が要る点）", src: "XAngband 1.3.1 `src/snatch.c`, `src/mspells3.c`, `src/cmd1.c`; 変愚蛮怒 `src/player/player-status.cpp`, `lib/edit/MonraceDefinitions.jsonc`" },
     { file: "Analysis-SnatcherPort-Appendix", ja: "憑依術師の移植案（仮仕様）: 試算の付録", cat: "dev", desc: "憑依できる 930 種族について、身体のヒットダイス・速度・AC・素手の打撃ダメージ・打撃回数を試算した表", src: "`lib/edit/MonraceDefinitions.jsonc`, `src/combat/attack-accuracy.cpp`, `src/combat/attack-power-table.cpp`" },
+    { file: "Analysis-DeathRealmRework", ja: "暗黒領域の調整案（仮仕様）", cat: "dev", desc: "暗黒領域を近接主体のキャラクターにも魅力のある領域にする調整の仮案（削除・追加・巻の移動の一覧、調整後の 4 冊の配置、追加する呪文の仮仕様、残っている論点、職業への影響）", src: "`lib/edit/SpellDefinitions.jsonc`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/realm/realm-death.cpp`, `src/mspell/mspell-damage-calculator.cpp`" },
   ];
   // Categorised to match the sidebar's Analysis grouping (buildSidebar): Resistances and
   // Mutations sit under Character, AttributeType under System (last, after the system prose
@@ -4509,6 +4510,7 @@ function buildHome() {
     `- 🎓 **[職業魔法の得意さの段階（仮仕様）](Analysis-ClassMagicAptitude)** — ClassMagicDefinitions を「基準表＋得意さの段階」に変える仮仕様と職業別の差分\n` +
     `- 👻 **[憑依術師の移植案（仮仕様）](Analysis-SnatcherPort)** — XAngband の憑依術師を変愚蛮怒へ移植する設計案と試算
 ` +
+    `- 💀 **[暗黒領域の調整案（仮仕様）](Analysis-DeathRealmRework)** — 暗黒領域を近接主体のキャラクターにも魅力のある領域にする調整の仮案\n` +
     `\n---\n\n` +
     `> 🤖 全ページ自動生成。手動編集しないでください（\`tools/generate-wiki.mjs\` で再生成）。\n` +
     `> All pages auto-generated — do not edit by hand (regenerate via \`tools/generate-wiki.mjs\`).\n` +

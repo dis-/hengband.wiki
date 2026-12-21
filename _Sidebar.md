@@ -94,4 +94,5 @@
   - [職業魔法の得意さの段階（仮仕様）](Analysis-ClassMagicAptitude)
   - [憑依術師の移植案（仮仕様）](Analysis-SnatcherPort)
   - [憑依術師の移植案（仮仕様）: 試算の付録](Analysis-SnatcherPort-Appendix)
+  - [暗黒領域の調整案（仮仕様）](Analysis-DeathRealmRework)
   - [テスト対象一覧 / Test targets](Development-Tests)

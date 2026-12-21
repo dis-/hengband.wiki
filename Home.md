@@ -33,9 +33,10 @@ Bilingual (Japanese / English) reference tables auto-generated from Hengband's g
 - 🧪 **[テスト対象一覧 / Test targets](Development-Tests)** — 最新 `develop` の doctest 対象
 - 🎓 **[職業魔法の得意さの段階（仮仕様）](Analysis-ClassMagicAptitude)** — ClassMagicDefinitions を「基準表＋得意さの段階」に変える仮仕様と職業別の差分
 - 👻 **[憑依術師の移植案（仮仕様）](Analysis-SnatcherPort)** — XAngband の憑依術師を変愚蛮怒へ移植する設計案と試算
+- 💀 **[暗黒領域の調整案（仮仕様）](Analysis-DeathRealmRework)** — 暗黒領域を近接主体のキャラクターにも魅力のある領域にする調整の仮案
 
 ---
 
 > 🤖 全ページ自動生成。手動編集しないでください（`tools/generate-wiki.mjs` で再生成）。
 > All pages auto-generated — do not edit by hand (regenerate via `tools/generate-wiki.mjs`).
-> 生成 / Generated: 2026-12-05 23:45 UTC · hengband `e8c2e42724`
+> 生成 / Generated: 2026-12-21 06:18 UTC · hengband `850059b4b6`
