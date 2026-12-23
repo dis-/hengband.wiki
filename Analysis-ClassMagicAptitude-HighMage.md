@@ -40,7 +40,7 @@
 | 2 | 13 | パニック・アンデッド | 21/19/40/4 | 16/16/44/4 | <b style="background:rgba(46,160,67,.30);padding:0 .3em;border-radius:3px">-5</b>/-3/+4/0 | 大 |
 | 2 | 14 | 体力回復 | 25/25/45/5 | 23/21/49/5 | -2/-4/+4/0 |  |
 | 2 | 15 | 結界の紋章 | 30/50/55/5 | 29/49/69/5 | -1/-1/<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+14</b>/0 | 大 |
-| 3 | 16 | *解呪* | 20/20/40/75 | 19/21/44/75 | -1/+1/+4/0 |  |
+| 3 | 16 | \*解呪\* | 20/20/40/75 | 19/21/44/75 | -1/+1/+4/0 |  |
 | 3 | 17 | 鑑識 | 24/24/60/150 | 21/18/64/150 | <b style="background:rgba(46,160,67,.30);padding:0 .3em;border-radius:3px">-3</b>/<b style="background:rgba(46,160,67,.30);padding:0 .3em;border-radius:3px">-6</b>/+4/0 | 大 |
 | 3 | 18 | アンデッド退散 | 30/30/50/75 | 26/23/54/75 | <b style="background:rgba(46,160,67,.30);padding:0 .3em;border-radius:3px">-4</b>/-7/+4/0 | 大 |
 | 3 | 19 | 凪の刻 | 31/30/50/75 | 29/25/54/75 | -2/-5/+4/0 |  |
@@ -53,7 +53,7 @@
 | 4 | 26 | アンデッド消滅 | 30/50/60/115 | 29/39/74/115 | -1/-11/<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+14</b>/0 | 大 |
 | 4 | 27 | 千里眼 | 40/80/60/225 | 38/70/74/225 | -2/-10/<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+14</b>/0 | 大 |
 | 4 | 28 | 全復活 | 42/75/60/115 | 42/63/74/115 | 0/-12/<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+14</b>/0 | 大 |
-| 4 | 29 | *体力回復* | 45/40/60/100 | 47/35/74/100 | +2/-5/<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+14</b>/0 | 大 |
+| 4 | 29 | \*体力回復\* | 45/40/60/100 | 47/35/74/100 | +2/-5/<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+14</b>/0 | 大 |
 | 4 | 30 | 聖なるビジョン | 47/90/70/250 | 48/70/74/250 | +1/-20/+4/0 |  |
 | 4 | 31 | 究極の耐性 | 49/90/70/250 | 50/70/74/250 | +1/-20/+4/0 |  |
 
@@ -430,4 +430,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/ClassMagicDefinitions.jsonc` の現行値と仮仕様の導出値の比較（仮仕様の試案から生成））。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-11-10 21:38 UTC · hengband `925e893e28` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-12-23 08:12 UTC · hengband `850059b4b6` · `tools/generate-wiki.mjs`

@@ -41,7 +41,7 @@
 | 2 | 13 | パニック・アンデッド | 11/8/42/4 | 16/16/44/4 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+5</b>/<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+8</b>/+2/0 | 大 |
 | 2 | 14 | 体力回復 | 20/16/60/7 | 23/21/49/5 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+3</b>/<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+5</b>/<b style="background:rgba(46,160,67,.30);padding:0 .3em;border-radius:3px">-11</b>/-2 | 大 |
 | 2 | 15 | 結界の紋章 | 33/55/90/15 | 29/49/69/5 | <b style="background:rgba(46,160,67,.30);padding:0 .3em;border-radius:3px">-4</b>/-6/<b style="background:rgba(46,160,67,.30);padding:0 .3em;border-radius:3px">-21</b>/-10 | 大 |
-| 3 | 16 | *解呪* | 15/14/50/50 | 19/21/44/75 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+4</b>/<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+7</b>/-6/+25 | 大 |
+| 3 | 16 | \*解呪\* | 15/14/50/50 | 19/21/44/75 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+4</b>/<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+7</b>/-6/+25 | 大 |
 | 3 | 17 | 鑑識 | 16/14/80/60 | 21/18/64/150 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+5</b>/<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+4</b>/<b style="background:rgba(46,160,67,.30);padding:0 .3em;border-radius:3px">-16</b>/+90 | 大 |
 | 3 | 18 | アンデッド退散 | 17/14/55/70 | 26/23/54/75 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+9</b>/<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+9</b>/-1/+5 | 大 |
 | 3 | 19 | 凪の刻 | 24/20/55/70 | 29/25/54/75 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+5</b>/<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+5</b>/-1/+5 | 大 |
@@ -54,7 +54,7 @@
 | 4 | 26 | アンデッド消滅 | 30/30/80/130 | 29/39/74/115 | -1/<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+9</b>/-6/-15 | 大 |
 | 4 | 27 | 千里眼 | 35/70/90/250 | 38/70/74/225 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+3</b>/0/<b style="background:rgba(46,160,67,.30);padding:0 .3em;border-radius:3px">-16</b>/-25 | 大 |
 | 4 | 28 | 全復活 | 40/50/80/130 | 42/63/74/115 | +2/<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+13</b>/-6/-15 | 大 |
-| 4 | 29 | *体力回復* | 40/40/80/200 | 47/35/74/100 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+7</b>/-5/-6/-100 | 大 |
+| 4 | 29 | \*体力回復\* | 40/40/80/200 | 47/35/74/100 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+7</b>/-5/-6/-100 | 大 |
 | 4 | 30 | 聖なるビジョン | 42/90/85/200 | 48/70/74/250 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+6</b>/-20/<b style="background:rgba(46,160,67,.30);padding:0 .3em;border-radius:3px">-11</b>/+50 | 大 |
 | 4 | 31 | 究極の耐性 | 45/90/85/250 | 50/70/74/250 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+5</b>/-20/<b style="background:rgba(46,160,67,.30);padding:0 .3em;border-radius:3px">-11</b>/0 | 大 |
 
@@ -78,7 +78,7 @@
 | 2 | 13 | パニック・アンデッド | 11/8/42/4 | 19/20/47/4 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+8</b>/<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+12</b>/+5/0 | 大 |
 | 2 | 14 | 体力回復 | 20/16/60/7 | 26/26/52/5 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+6</b>/<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+10</b>/-8/-2 | 大 |
 | 2 | 15 | 結界の紋章 | 33/55/90/15 | 32/60/72/5 | -1/+5/<b style="background:rgba(46,160,67,.30);padding:0 .3em;border-radius:3px">-18</b>/-10 | 大 |
-| 3 | 16 | *解呪* | 15/14/50/50 | 22/26/47/75 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+7</b>/<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+12</b>/-3/+25 | 大 |
+| 3 | 16 | \*解呪\* | 15/14/50/50 | 22/26/47/75 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+7</b>/<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+12</b>/-3/+25 | 大 |
 | 3 | 17 | 鑑識 | 16/14/80/60 | 24/21/67/150 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+8</b>/<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+7</b>/<b style="background:rgba(46,160,67,.30);padding:0 .3em;border-radius:3px">-13</b>/+90 | 大 |
 | 3 | 18 | アンデッド退散 | 17/14/55/70 | 30/28/57/75 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+13</b>/<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+14</b>/+2/+5 | 大 |
 | 3 | 19 | 凪の刻 | 24/20/55/70 | 32/30/57/75 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+8</b>/<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+10</b>/+2/+5 | 大 |
@@ -91,7 +91,7 @@
 | 4 | 26 | アンデッド消滅 | 30/30/80/130 | 32/47/77/115 | +2/<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+17</b>/-3/-15 | 大 |
 | 4 | 27 | 千里眼 | 35/70/90/250 | 40/85/77/225 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+5</b>/+15/<b style="background:rgba(46,160,67,.30);padding:0 .3em;border-radius:3px">-13</b>/-25 | 大 |
 | 4 | 28 | 全復活 | 40/50/80/130 | 44/77/77/115 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+4</b>/<b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+27</b>/-3/-15 | 大 |
-| 4 | 29 | *体力回復* | 40/40/80/200 | 47/43/77/100 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+7</b>/+3/-3/-100 | 大 |
+| 4 | 29 | \*体力回復\* | 40/40/80/200 | 47/43/77/100 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+7</b>/+3/-3/-100 | 大 |
 | 4 | 30 | 聖なるビジョン | 42/90/85/200 | 49/85/77/250 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+7</b>/-5/-8/+50 | 大 |
 | 4 | 31 | 究極の耐性 | 45/90/85/250 | 50/85/77/250 | <b style="background:rgba(248,81,73,.30);padding:0 .3em;border-radius:3px">+5</b>/-5/-8/0 | 大 |
 
