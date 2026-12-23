@@ -47,6 +47,7 @@
 | [アンドロイドのレベル](Analysis-Android) | 経験値でなく装備の価値で決まるレベル |
 | [オートローラー](Analysis-Autoroller) | 能力値のダイスと自動振り直しの仕組み |
 | [カオスパトロンからの報酬](Analysis-ChaosPatron) | カオスの守護悪魔が与える報酬・懲罰 |
+| [職業魔法の習得レベル・消費MP・難易度（得意さの段階）](Analysis-ClassMagicDerivation) | 職業別の魔法の習得レベル・消費MP・難易度を「魔法の基準値＋職業×領域の得意さの段階」から求める仕組み（develop にマージ済みの式・職業×領域の段階・例外・定義の書き方・仮仕様から変わった点） |
 | [暗黒領域の失敗ペナルティ](Analysis-DarkRealmPenalty) | 死の領域などの詠唱失敗時の副作用 |
 | [最大MPへの装備重量ペナルティ](Analysis-ArmorManaPenalty) | 装備重量・籠手による最大MP減少 |
 | [騎乗時処理](Analysis-Riding) | 騎乗の速度・落馬判定・戦闘への影響 |
@@ -97,4 +98,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `mars.kmc.gr.jp/~dis/heng_wiki` 解析/* を現行ソースで再検証）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-12-21 06:18 UTC · hengband `850059b4b6` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-12-23 04:13 UTC · hengband `850059b4b6` · `tools/generate-wiki.mjs`

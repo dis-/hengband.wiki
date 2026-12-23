@@ -81,26 +81,9 @@ function deriveClassMagic(root) {
   const classes = root.classes || [];
   if (!root.aptitude_steps) return classes; // version 1: 職業別の値が直に書かれている
   const steps = root.aptitude_steps;
-  const PY_MAX_LEVEL = 50;
   const SPELLS_IN_BOOK = 8;
   const MAX_BOOKS = 4;
-  const roundHalfAway = (num, den) => {
-    const q = Math.floor((Math.abs(num) * 2 + den) / (den * 2));
-    return num < 0 ? -q : q;
-  };
-  const derive = (base, a) => {
-    const manaPercent = 100 - steps.mana_cost_percent * a;
-    const mana = Math.max(1, Math.floor((base.mana_cost * manaPercent + 50) / 100));
-    const lv = base.learn_level;
-    const move = roundHalfAway(lv * (PY_MAX_LEVEL - lv) * steps.learn_level_percent * a, PY_MAX_LEVEL * 100);
-    return {
-      spell_tag: base.spell_tag,
-      learn_level: Math.min(PY_MAX_LEVEL, Math.max(1, lv - move)),
-      mana_cost: mana,
-      difficulty: Math.min(100, Math.max(0, base.difficulty - steps.difficulty * a)),
-      first_cast_exp_rate: base.first_cast_exp_rate,
-    };
-  };
+  const derive = (base, a) => deriveMagicByAptitude(steps, base, a);
   const spellRoot = load("SpellDefinitions.jsonc").realms || [];
   const baseSpells = new Map(spellRoot.map((r) => [r.name, (r.books || []).flatMap((b) => b.spells || [])]));
   return classes.map((c) => ({
@@ -128,6 +111,29 @@ function deriveClassMagic(root) {
       };
     }),
   }));
+}
+
+// 魔法の基準値と得意さの段階から職業別の値を求める式
+// (src/spell/magic-aptitude.cpp の derive_magic_by_aptitude と同じ整数演算)。
+// deriveClassMagic と、解析ページの早見表 (ANALYSIS_TABLES) の両方から使う。
+// D の初期化より前に呼ばれるので、巻き上げの効く関数宣言にしてある。
+function deriveMagicByAptitude(steps, base, a) {
+  const PY_MAX_LEVEL = 50;
+  const roundHalfAway = (num, den) => {
+    const q = Math.floor((Math.abs(num) * 2 + den) / (den * 2));
+    return num < 0 ? -q : q;
+  };
+  const manaPercent = 100 - steps.mana_cost_percent * a;
+  const mana = Math.max(1, Math.floor((base.mana_cost * manaPercent + 50) / 100));
+  const lv = base.learn_level;
+  const move = roundHalfAway(lv * (PY_MAX_LEVEL - lv) * steps.learn_level_percent * a, PY_MAX_LEVEL * 100);
+  return {
+    spell_tag: base.spell_tag,
+    learn_level: Math.min(PY_MAX_LEVEL, Math.max(1, lv - move)),
+    mana_cost: mana,
+    difficulty: Math.min(100, Math.max(0, base.difficulty - steps.difficulty * a)),
+    first_cast_exp_rate: base.first_cast_exp_rate,
+  };
 }
 
 // Canonical monster-ability names (JA/EN) parsed straight from the in-game blue-magic /
@@ -3659,6 +3665,7 @@ const ANALYSIS = [
     { file: "Analysis-Android", ja: "アンドロイドのレベル", cat: "chara", desc: "経験値でなく装備の価値で決まるレベル", src: "`src/racial/racial-android.cpp`, `src/player/player-status.cpp`" },
     { file: "Analysis-Autoroller", ja: "オートローラー", cat: "chara", desc: "能力値のダイスと自動振り直しの仕組み", src: "`src/birth/auto-roller.cpp`, `src/birth/birth-stat.cpp`" },
     { file: "Analysis-ChaosPatron", ja: "カオスパトロンからの報酬", cat: "chara", desc: "カオスの守護悪魔が与える報酬・懲罰", src: "`src/player/patron.cpp`" },
+    { file: "Analysis-ClassMagicDerivation", ja: "職業魔法の習得レベル・消費MP・難易度（得意さの段階）", cat: "chara", desc: "職業別の魔法の習得レベル・消費MP・難易度を「魔法の基準値＋職業×領域の得意さの段階」から求める仕組み（develop にマージ済みの式・職業×領域の段階・例外・定義の書き方・仮仕様から変わった点）", src: "`lib/edit/ClassMagicDefinitions.jsonc`, `lib/edit/ClassMagicDefinitions.md`, `lib/edit/SpellDefinitions.jsonc`, `src/spell/magic-aptitude.cpp`, `src/definitions-reader/magic-reader.cpp`, `src/player/player-realm.cpp`" },
     { file: "Analysis-DarkRealmPenalty", ja: "暗黒領域の失敗ペナルティ", cat: "chara", desc: "死の領域などの詠唱失敗時の副作用", src: "`src/cmd-action/cmd-spell.cpp`, `src/realm/realm-death.cpp`" },
     { file: "Analysis-ArmorManaPenalty", ja: "最大MPへの装備重量ペナルティ", cat: "chara", desc: "装備重量・籠手による最大MP減少", src: "`src/player/player-status.cpp`（calc_mana）" },
     { file: "Analysis-Riding", ja: "騎乗時処理", cat: "chara", desc: "騎乗の速度・落馬判定・戦闘への影響", src: "`src/pet/pet-fall-off.cpp`, `src/mind/mind-cavalry.cpp`" },
@@ -3707,6 +3714,90 @@ const ANALYSIS_SIDEBAR_CATS = [
 // Generated tables that an analysis body can embed with a `<!--GEN:name-->` line of its own.
 // Keeps the long prose in tools/analysis/*.md while the data-derived tables stay derived.
 const ANALYSIS_TABLES = {
+  // 得意さの段階 1 つあたりの動き (ClassMagicDefinitions の aptitude_steps)。
+  "class-magic-aptitude-steps": () => {
+    const steps = load("ClassMagicDefinitions.jsonc").aptitude_steps;
+    return mdTable(
+      ["記号", "項目", "値", "意味"],
+      [
+        ["L", "`learn_level_percent`", String(steps.learn_level_percent), "習得レベルの動き（基準 × (50 − 基準) / 50 に対する百分率）"],
+        ["M", "`mana_cost_percent`", String(steps.mana_cost_percent), "消費MP の倍率の動き（百分率）"],
+        ["D", "`difficulty`", String(steps.difficulty), "難易度の動き"],
+      ],
+    );
+  },
+  // 段階 −3〜+3 の早見表。消費MP の倍率・難易度の増減・基準の習得レベルごとの習得レベル。
+  "class-magic-aptitude-quick": () => {
+    const steps = load("ClassMagicDefinitions.jsonc").aptitude_steps;
+    const stages = [-3, -2, -1, 0, 1, 2, 3];
+    const head = (a) => (a > 0 ? `+${a}` : a < 0 ? `−${-a}` : "0");
+    const baseLevels = [1, 2, 3, 5, 7, 10, 12, 15, 20, 25, 30, 35, 40, 45, 48, 50];
+    const general = mdTable(
+      ["段階", ...stages.map(head)],
+      [
+        ["消費MP", ...stages.map((a) => `×${100 - steps.mana_cost_percent * a}%`)],
+        ["難易度", ...stages.map((a) => { const d = -steps.difficulty * a; return d > 0 ? `+${d}` : d < 0 ? `−${-d}` : "0"; })],
+      ],
+    );
+    const levels = mdTable(
+      ["基準 Lv", ...stages.map(head)],
+      baseLevels.map((lv) => [
+        String(lv),
+        ...stages.map((a) => String(deriveMagicByAptitude(steps, { learn_level: lv, mana_cost: 1, difficulty: 0 }, a).learn_level)),
+      ]),
+    );
+    return `${general}\n\n習得レベル（左端が基準の習得レベル）:\n\n${levels}`;
+  },
+  // 職業 × 領域の得意さの段階と例外の数。
+  "class-magic-aptitude": () => {
+    const L = legends("ClassMagic");
+    const signed = (a) => (a > 0 ? `+${a}` : a < 0 ? `−${-a}` : "0");
+    const rows = [];
+    for (const c of D.ClassMagic) {
+      const lbl = L.classLabel.get(c.name) || { ja: c.name };
+      (c.realms || []).forEach((r, i) => {
+        const rl = (L.realmLabel && L.realmLabel.get(r.name)) || { ja: r.name };
+        const byStage = new Map();
+        for (const o of r.overrides || []) byStage.set(o.aptitude, (byStage.get(o.aptitude) || 0) + 1);
+        const overrides = [...byStage].map(([a, n]) => `${n} 魔法は ${signed(a)}`).join("、");
+        rows.push([
+          i === 0 ? `[${esc(lbl.ja)}](Class-Magic-${CLASS_SLUG(c.name)})` : "",
+          esc(rl.ja),
+          signed(r.aptitude),
+          r.aptitude_as_second !== undefined ? signed(r.aptitude_as_second) : "—",
+          r.max_book !== undefined ? `${r.max_book} 冊目まで` : "4 冊すべて",
+          overrides || "—",
+          (r.unlearnable || []).length ? String(r.unlearnable.length) : "—",
+        ]);
+      });
+    }
+    return mdTable(["職業", "領域", "段階", "第二領域に選んだときの段階", "習得できる巻", "魔法ごとの段階", "習得できない魔法"], rows);
+  },
+  // 職業 × 領域の例外 (魔法ごとの段階と、習得できない魔法) の名前の一覧。
+  "class-magic-aptitude-exceptions": () => {
+    const L = legends("ClassMagic");
+    const spellName = buildSpellNameIndex();
+    const signed = (a) => (a > 0 ? `+${a}` : a < 0 ? `−${-a}` : "0");
+    const nameOf = (realm, tag) => {
+      const nm = spellName(realm, tag);
+      return esc(nm ? nm.ja : tag);
+    };
+    const rows = [];
+    for (const c of D.ClassMagic) {
+      const lbl = L.classLabel.get(c.name) || { ja: c.name };
+      for (const r of c.realms || []) {
+        const rl = (L.realmLabel && L.realmLabel.get(r.name)) || { ja: r.name };
+        const byStage = new Map();
+        for (const o of r.overrides || []) {
+          if (!byStage.has(o.aptitude)) byStage.set(o.aptitude, []);
+          byStage.get(o.aptitude).push(nameOf(r.name, o.spell_tag));
+        }
+        for (const [a, names] of byStage) rows.push([esc(lbl.ja), esc(rl.ja), `段階 ${signed(a)}（領域は ${signed(r.aptitude)}）`, names.join("、")]);
+        if ((r.unlearnable || []).length) rows.push([esc(lbl.ja), esc(rl.ja), "習得できない", r.unlearnable.map((t) => nameOf(r.name, t)).join("、")]);
+      }
+    }
+    return mdTable(["職業", "領域", "扱い", "魔法"], rows);
+  },
   // 職業 × 技能4種（素手・二刀流・乗馬・盾）の開始/上限ランク。
   "class-skill-caps": () => {
     const L = legends("ClassMagic");

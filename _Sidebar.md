@@ -63,6 +63,7 @@
   - [アンドロイドのレベル](Analysis-Android)
   - [オートローラー](Analysis-Autoroller)
   - [カオスパトロンからの報酬](Analysis-ChaosPatron)
+  - [職業魔法の習得レベル・消費MP・難易度（得意さの段階）](Analysis-ClassMagicDerivation)
   - [暗黒領域の失敗ペナルティ](Analysis-DarkRealmPenalty)
   - [最大MPへの装備重量ペナルティ](Analysis-ArmorManaPenalty)
   - [騎乗時処理](Analysis-Riding)

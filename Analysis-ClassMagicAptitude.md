@@ -3,6 +3,8 @@
 [← 解析 / Analysis](Analysis)
 
 > ⚠️ **仮仕様（検討中）**。本家への提案前の設計案で、数値も含めて変わる可能性があります。
+>
+> **追記（2026 年 11 月）**: この案は本家の `develop` にマージされました。入った内容は [職業魔法の習得レベル・消費MP・難易度（得意さの段階）](Analysis-ClassMagicDerivation) にまとめています。このページは検討時の記録として残します。
 
 ## 目的
 
@@ -262,4 +264,4 @@ book > max_book、または unlearnable にある → 習得不可（99 / 0 / 0 
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `lib/edit/ClassMagicDefinitions.jsonc`, `lib/edit/SpellDefinitions.jsonc`, `src/info-reader/magic-reader.cpp`, `src/spell/technic-info-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-11-10 22:05 UTC · hengband `925e893e28` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-12-23 04:13 UTC · hengband `850059b4b6` · `tools/generate-wiki.mjs`
