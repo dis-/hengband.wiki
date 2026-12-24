@@ -4604,6 +4604,11 @@
             "token": "ELEMENTALIST",
             "ja": "元素使い",
             "en": "Elementalist"
+          },
+          {
+            "token": "DANCER",
+            "ja": "踊り子",
+            "en": "Dancer"
           }
         ]
       },

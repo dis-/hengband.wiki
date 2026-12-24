@@ -175,7 +175,7 @@ Spells the 修行僧 / Monk class can learn, grouped by realm (learn level, mana
 ### 凡例 / Legend
 
 <details>
-<summary>職業名 / Class name (29)</summary>
+<summary>職業名 / Class name (30)</summary>
 
 | Token | 日本語 | English |
 | --- | --- | --- |
@@ -208,6 +208,7 @@ Spells the 修行僧 / Monk class can learn, grouped by realm (learn level, mana
 | `NINJA` | 忍者 | Ninja |
 | `SNIPER` | スナイパー | Sniper |
 | `ELEMENTALIST` | 元素使い | Elementalist |
+| `DANCER` | 踊り子 | Dancer |
 
 </details>
 
@@ -273,4 +274,4 @@ Spells the 修行僧 / Monk class can learn, grouped by realm (learn level, mana
 
 > 🤖 このページは `lib/edit/ClassMagicDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ClassMagicDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-11-23 04:51 UTC · hengband `c83aac3100` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-12-24 04:21 UTC · hengband `6eb7c9624b` · `tools/generate-wiki.mjs`

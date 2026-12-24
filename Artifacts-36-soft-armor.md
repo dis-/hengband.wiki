@@ -1,8 +1,8 @@
 # 軽鎧のアーティファクト（tval 36） / Soft Armor Artifacts (tval 36)
 
-ベースが「軽鎧 / Soft Armor」(tval 36) の固定アーティファクト（12 種）。名前をクリックすると個別ページ（発動能力・能力フラグ・解説を含む全データ）へ。
+ベースが「軽鎧 / Soft Armor」(tval 36) の固定アーティファクト（13 種）。名前をクリックすると個別ページ（発動能力・能力フラグ・解説を含む全データ）へ。
 
-Fixed artifacts whose base item is 軽鎧 / Soft Armor (tval 36) — 12 entries. Click a name for its detail page (activation, flags and flavor).
+Fixed artifacts whose base item is 軽鎧 / Soft Armor (tval 36) — 13 entries. Click a name for its detail page (activation, flags and flavor).
 
 [← アーティファクト種別一覧 / All artifact types](Artifacts) · [🏠 ホーム / Home](Home)
 
@@ -20,8 +20,9 @@ Fixed artifacts whose base item is 軽鎧 / Soft Armor (tval 36) — 12 entries.
 | 246 | [戦乙女ミリムの危ない水着](Artifact-246-the-sexy-swimsuit-of-milim-the-valkyrie)<br>[The Sexy Swimsuit of Milim the Valkyrie](Artifact-246-the-sexy-swimsuit-of-milim-the-valkyrie) | 60 | 2 | 60 | 80000 |  |  | 0 [+20] |
 | 256 | [防護服『デモニカスーツ』](Artifact-256-the-cord-armour-demonica-suit)<br>[The Cord Armour 'Demonica Suit'](Artifact-256-the-cord-armour-demonica-suit) | 30 | 10 | 80 | 100000 | 2 |  | 6 [+24] |
 | 268 | [鼠小僧の黒装束](Artifact-268-the-black-clothes-of-nezumi-kozou)<br>[The Black Clothes of Nezumi-Kozou](Artifact-268-the-black-clothes-of-nezumi-kozou) | 15 | 30 | 80 | 12500 | 7 |  | 4 [+12] |
+| 272 | [ローブ『アメノウズメ』](Artifact-272-the-robe-ame-no-uzume)<br>[The Robe 'Ame-no-Uzume'](Artifact-272-the-robe-ame-no-uzume) | 40 | 40 | 10 | 90000 | 3 |  | 2 [+18] |
 ---
 
 > 🤖 このページは `lib/edit/ArtifactDefinitions.jsonc` から自動生成されています。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。
 > This page is auto-generated from `lib/edit/ArtifactDefinitions.jsonc`. **Do not edit by hand** — changes are overwritten on regeneration.
-> 生成 / Generated: 2026-07-09 07:12 UTC · hengband `fb8802bf02` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-12-24 04:21 UTC · hengband `6eb7c9624b` · `tools/generate-wiki.mjs`

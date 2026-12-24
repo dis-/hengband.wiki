@@ -8,12 +8,12 @@ Bilingual (Japanese / English) reference tables auto-generated from Hengband's g
 
 - 🧬 **[種族 / Races](Races)** — 38 種族 / races
 - 🧑‍🚀 **[職業 / Classes](Classes)** — 能力値・技能・魔法適性の職業補正
-  - 🎓 **[クラス別魔法 / Class Magic](Class-Magic)** — 29 職業 / classes
+  - 🎓 **[クラス別魔法 / Class Magic](Class-Magic)** — 30 職業 / classes
 - 🙂 **[性格 / Personalities](Personalities)** — 能力値・技能・内部フラグの性格補正
 - 👹 **[モンスター / Monsters](Monsters)** — 1419 種 / entries
   - 🔤 [記号から / By symbol](Monsters-by-Symbol) ・ 🔎 [名前で検索 / By name](Monsters-by-Name) ・ 🛡️ [耐性表 / Resistance table](Monster-Resistance)
 - 🗡️ **[アイテム / Items](Items)** — 643
-- 💎 **[アーティファクト / Artifacts](Artifacts)** — 271
+- 💎 **[アーティファクト / Artifacts](Artifacts)** — 272
 - 🏰 **[ダンジョン / Dungeons](Dungeons)** — 21
 - 📜 **[クエスト / Quests](Quests)** — 固定＋ランダム
 - 🌲 **[地形 / Terrain](Terrain)** — 190
@@ -39,4 +39,4 @@ Bilingual (Japanese / English) reference tables auto-generated from Hengband's g
 
 > 🤖 全ページ自動生成。手動編集しないでください（`tools/generate-wiki.mjs` で再生成）。
 > All pages auto-generated — do not edit by hand (regenerate via `tools/generate-wiki.mjs`).
-> 生成 / Generated: 2026-12-21 06:18 UTC · hengband `850059b4b6`
+> 生成 / Generated: 2026-12-24 04:21 UTC · hengband `6eb7c9624b`

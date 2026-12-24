@@ -35,6 +35,7 @@
 | [忍者](Class-ninja)<br>Ninja | +0 | -1 | -1 | +3 | +2 | -1 | 2 | 20 | 40 | 魔法なし/None | 器用さ/Dexterity | - |
 | [スナイパー](Class-sniper)<br>Sniper | +2 | -1 | -1 | +2 | +1 | +0 | 2 | 20 | 40 | 魔法なし/None | 器用さ/Dexterity | - |
 | [元素使い](Class-elementalist)<br>Elementalist | -3 | +1 | +3 | +0 | -1 | +0 | 0 | 30 | 25 | 魔法なし/None | 賢さ/Wisdom | - |
+| [踊り子](Class-dancer)<br>Dancer | +0 | -1 | -2 | +2 | -1 | +3 | 6 | 30 | 15 | 魔法なし/None | 魅力/Charisma | - |
 
 ## 技能補正
 
@@ -71,6 +72,7 @@
 | 忍者<br>Ninja | +45 | +24 | +36 | +8 | +48 | +32 | +70 | +66 | +15 | +10 | +10 | +0 | +0 | +0 | +25 | +18 |
 | スナイパー<br>Sniper | +25 | +24 | +28 | +5 | +32 | +18 | +56 | +72 | +12 | +10 | +10 | +0 | +0 | +0 | +18 | +28 |
 | 元素使い<br>Elementalist | +30 | +40 | +38 | +3 | +16 | +20 | +34 | +20 | +7 | +15 | +11 | +0 | +0 | +0 | +6 | +7 |
+| 踊り子<br>Dancer | +35 | +24 | +36 | +0 | +20 | +15 | +60 | +30 | +10 | +10 | +10 | +0 | +0 | +0 | +22 | +12 |
 
 ## 関連ページ
 
@@ -81,4 +83,4 @@
 ---
 
 > 🤖 この解説ページは `tools/generate-wiki.mjs` により生成されています（出典: `src/player-info/class-info.cpp`, `lib/edit/ClassMagicDefinitions.jsonc`, `src/birth/birth-explanations-table.cpp`）。**手動で編集しないでください** — 変更は次回の再生成で上書きされます。内容の修正は生成スクリプトを編集してください。
-> 生成 / Generated: 2026-12-07 12:16 UTC · hengband `e8c2e42724` · `tools/generate-wiki.mjs`
+> 生成 / Generated: 2026-12-24 04:21 UTC · hengband `6eb7c9624b` · `tools/generate-wiki.mjs`
